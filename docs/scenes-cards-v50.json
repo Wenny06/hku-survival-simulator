@@ -1,0 +1,122 @@
+[
+  {
+    "key": "v50-loading-day",
+    "url": "/assets/v50/scenes-cards/loading-day.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-scenes-cards-v50",
+    "sourceFile": "/assets/v50/scenes-cards/sources/loading-day-master.png",
+    "sourceSha256": "940b38417cee9f16dcc2c6434633265d22934d1bfca251d01b2223c6818dd9d0",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "note": "Genuine generated raster art. Full-frame nearest-neighbour normalization. No baked UI text; runtime DOM data overlays remain interactive."
+  },
+  {
+    "key": "v50-loading-rain",
+    "url": "/assets/v50/scenes-cards/loading-rain.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-scenes-cards-v50",
+    "sourceFile": "/assets/v50/scenes-cards/sources/loading-rain-master.png",
+    "sourceSha256": "47716035874820cc974489dff11e78b732e081f8ec3e1bca794db5cfb5269c2a",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "note": "Genuine generated raster art. Full-frame nearest-neighbour normalization. No baked UI text; runtime DOM data overlays remain interactive."
+  },
+  {
+    "key": "v50-loading-sunset",
+    "url": "/assets/v50/scenes-cards/loading-sunset.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-scenes-cards-v50",
+    "sourceFile": "/assets/v50/scenes-cards/sources/loading-sunset-master.png",
+    "sourceSha256": "028237ba55144afbd7f8c593cebaf086a916da0c82ad94f142b949a6411c0dd5",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "note": "Genuine generated raster art. Full-frame nearest-neighbour normalization. No baked UI text; runtime DOM data overlays remain interactive."
+  },
+  {
+    "key": "v50-report-journal",
+    "url": "/assets/v50/scenes-cards/report-journal.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-scenes-cards-v50",
+    "sourceFile": "/assets/v50/scenes-cards/sources/report-journal-master.png",
+    "sourceSha256": "82cb77536f946e80247770665eafc209a1633c86d617ce76af85c5775ff3b7c6",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "note": "Genuine generated raster art. Full-frame nearest-neighbour normalization. No baked UI text; runtime DOM data overlays remain interactive."
+  },
+  {
+    "key": "v50-report-ticket",
+    "url": "/assets/v50/scenes-cards/report-ticket.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-scenes-cards-v50",
+    "sourceFile": "/assets/v50/scenes-cards/sources/report-ticket-master.png",
+    "sourceSha256": "e306c4be659a6efa47365bb3d730d0c9f6104328a0542b7e765b6a84450e9e0a",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "note": "Genuine generated raster art. Full-frame nearest-neighbour normalization. No baked UI text; runtime DOM data overlays remain interactive."
+  },
+  {
+    "key": "v50-report-student",
+    "url": "/assets/v50/scenes-cards/report-student.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-scenes-cards-v50",
+    "sourceFile": "/assets/v50/scenes-cards/sources/report-student-master.png",
+    "sourceSha256": "537c231287e2df75300bf8b31f0c34f8f0c22c06d81d8b6c17d7839e0c1ff971",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "note": "Genuine generated raster art. Full-frame nearest-neighbour normalization. No baked UI text; runtime DOM data overlays remain interactive."
+  }
+]

@@ -1,0 +1,158 @@
+{
+  "revision": "V4.3",
+  "date": "2026-12-12 Asia/Hong_Kong",
+  "scope": "Desktop Chrome managed preview. Development-only ordinary-input pilot at 1x game speed; not human manual play. Both routes include deliberate memory hold/wrong input, timed-key timeout, one wrong IP and one wrong maths answer.",
+  "gameOriginConsoleErrors": [],
+  "routes": [
+    {
+      "route": "admiralty",
+      "character": "M01",
+      "language": "en",
+      "normalSpeed": true,
+      "result": "won",
+      "retries": 0,
+      "runnerHits": 0,
+      "missingImages": [],
+      "memoryPreviewWallMs": 2000,
+      "memoryInputHeldWallMs": 4515,
+      "memoryInputRaceSecondsSpent": 4.515700000000006,
+      "timedKeysTimeoutWallMs": 3016,
+      "ipWrongPenaltySeconds": 1,
+      "mathWrongPenaltySeconds": 1,
+      "doorWaitWallMs": 1999,
+      "doorWaitRaceSeconds": 1.999609999999997,
+      "classroomSurvivalSeconds": 60,
+      "energy": 100,
+      "stamina": 83.19999999999622,
+      "foodsEaten": 4,
+      "timesPicked": 0,
+      "correctChoices": 5,
+      "questions": 5,
+      "bossSeconds": 30,
+      "bossSpawned": 264,
+      "bossPeakVisible": 39,
+      "bossSkillUsed": true,
+      "bossDestroyed": 2,
+      "trainSecondsLeft": 9.070180000000043,
+      "checkinSecondsLeft": 58.20269999999971,
+      "totalActiveSeconds": 175.62798000001564,
+      "phases": [
+        "menu",
+        "sleep",
+        "tutorial",
+        "alarm",
+        "gate",
+        "tutorial",
+        "metro",
+        "train",
+        "tutorial",
+        "runner",
+        "tutorial",
+        "classroom",
+        "boss-tutorial",
+        "boss",
+        "result"
+      ],
+      "grade": {
+        "stars": 5,
+        "score": 98
+      }
+    },
+    {
+      "route": "hku",
+      "character": "F02",
+      "language": "zh",
+      "normalSpeed": true,
+      "result": "won",
+      "retries": 0,
+      "runnerHits": 0,
+      "missingImages": [],
+      "memoryPreviewWallMs": 1999,
+      "memoryInputHeldWallMs": 4516,
+      "memoryInputRaceSecondsSpent": 4.51568000000001,
+      "timedKeysTimeoutWallMs": 3017,
+      "ipWrongPenaltySeconds": 1,
+      "mathWrongPenaltySeconds": 1,
+      "doorWaitWallMs": 2000,
+      "doorWaitRaceSeconds": 1.999580000000023,
+      "classroomSurvivalSeconds": 60,
+      "energy": 100,
+      "stamina": 83.19999999999628,
+      "foodsEaten": 4,
+      "timesPicked": 0,
+      "correctChoices": 5,
+      "questions": 5,
+      "bossSeconds": 30,
+      "bossSpawned": 264,
+      "bossPeakVisible": 39,
+      "bossSkillUsed": true,
+      "bossDestroyed": 26,
+      "trainSecondsLeft": 9.126810000000054,
+      "checkinSecondsLeft": 58.21938999999931,
+      "totalActiveSeconds": 175.55468000001616,
+      "phases": [
+        "menu",
+        "sleep",
+        "tutorial",
+        "alarm",
+        "gate",
+        "tutorial",
+        "metro",
+        "train",
+        "tutorial",
+        "runner",
+        "tutorial",
+        "classroom",
+        "boss-tutorial",
+        "boss",
+        "result"
+      ],
+      "grade": {
+        "stars": 5,
+        "score": 98
+      }
+    }
+  ],
+  "targetedResourceChecks": {
+    "fullStart": {
+      "energy": 100,
+      "stamina": 100,
+      "elapsed": 0
+    },
+    "afterGrace": {
+      "elapsed": 6.033659999999993,
+      "energy": 90.89901999999952,
+      "stamina": 92.71921599999956
+    },
+    "lockedQuestion": {
+      "energy": 0,
+      "stamina": 74.928,
+      "blocked": [
+        "book",
+        "bend",
+        "laptop"
+      ],
+      "actualLockedDigit4Rejected": true,
+      "suspicionUnchanged": 20
+    },
+    "sleepRecovery": {
+      "energy": 2.5457400000000083,
+      "stamina": 73.93747200000004,
+      "blocked": [],
+      "ordinaryPauseUnchanged": true
+    },
+    "foodRecovery": {
+      "energy": 70.02572000000009,
+      "stamina": 29.764143999999998,
+      "foodsEaten": 1,
+      "blocked": [],
+      "nextFood": "fries"
+    },
+    "bothZeroFailedWithExhaustionMessage": true,
+    "localRetryRestored100and100": true,
+    "tiredPoseAndTransparentRedEdgesVisuallyInspected": true,
+    "englishAndSimplifiedChineseLabelsObserved": true,
+    "hungryIrisAndDisabledCardsVisuallyInspected": true,
+    "correctedChineseGradeVerifiedAfterCopyFix": true
+  }
+}

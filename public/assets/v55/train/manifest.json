@@ -1,0 +1,74 @@
+[
+  {
+    "key": "v55-train-U01",
+    "url": "/assets/v55/train/U01-train-fixed.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "train",
+    "student": "U01",
+    "sourceId": "imagegen-v55-missing-leg-repair-U01",
+    "sourceFile": "/assets/v55/train/sources/U01-train-fixed-master.png",
+    "sourceSha256": "6a411e42d21fc80d4a4d77252926ec4682bb4c4608d08ea93f9ba3c003ef3b0a",
+    "sha256": "3be441987648ed98e63fb4a4d913605abe937bf9f20d04974f341690b198224f",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "integratedCharacter": true,
+    "note": "Original complete train plate edited through image_gen to restore the navy-uniform seated NPC’s missing lower legs. Runtime uses only aspect-preserving fit and format conversion; no actor overlays or hand-painted limb patches."
+  },
+  {
+    "key": "v55-train-U03",
+    "url": "/assets/v55/train/U03-train-fixed.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "train",
+    "student": "U03",
+    "sourceId": "imagegen-v55-missing-leg-repair-U03",
+    "sourceFile": "/assets/v55/train/sources/U03-train-fixed-master.png",
+    "sourceSha256": "2ce67a3f1412a828eba7d4e2cfbdfe930fb1f3750182104839cadbd953b47b52",
+    "sha256": "bcd92ba68770c6c2fdf5bab44093acab3d0e11a44cb185c10a1ef4b5d1f58772",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "integratedCharacter": true,
+    "note": "Original complete train plate edited through image_gen to restore the navy-uniform seated NPC’s missing lower legs. Runtime uses only aspect-preserving fit and format conversion; no actor overlays or hand-painted limb patches."
+  },
+  {
+    "key": "v55-train-U04",
+    "url": "/assets/v55/train/U04-train-fixed.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "train",
+    "student": "U04",
+    "sourceId": "imagegen-v55-missing-leg-repair-U04",
+    "sourceFile": "/assets/v55/train/sources/U04-train-fixed-master.png",
+    "sourceSha256": "52d45a3c7f33695d86ce564bfef1f001984ebdac2bc8e9a056c7945c0a42123b",
+    "sha256": "7280ecbdd818b6465d3f6327174be608d63fa5d2c7dc3e2a3fde198c444307ee",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "integratedCharacter": true,
+    "note": "Original complete train plate edited through image_gen to restore the navy-uniform seated NPC’s missing lower legs. Runtime uses only aspect-preserving fit and format conversion; no actor overlays or hand-painted limb patches."
+  },
+  {
+    "key": "v55-train-U08",
+    "url": "/assets/v55/train/U08-train-fixed.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "train",
+    "student": "U08",
+    "sourceId": "imagegen-v74-missing-leg-repair-U08",
+    "sourceFile": "/assets/v55/train/sources/U08-train-fixed-master.png",
+    "sourceSha256": "88bc1834b5f4de685a7b0bdccdb45ec0db8289437688aea72e8fb99dbfb1003e",
+    "sha256": "bef0918845d64aebbcc06ef76c920f5ba44665b5fcd51748592367ad61ba682a",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "integratedCharacter": true,
+    "note": "Original complete Aria train plate edited through image_gen to restore the adjacent navy-uniform seated NPC’s two missing lower legs, socks and loafers. Aria and other passengers are retained. Runtime uses only aspect-preserving fit and format conversion; no actor overlays or hand-painted limb patches."
+  }
+]

@@ -1,0 +1,22 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {CHAPTERS} from '../src/game/device-progress.ts';
+import {gradeRun,type ChapterGrade} from '../src/game/chapter-grades.ts';
+import {renderFinalReport,type FinalReportRun} from '../src/final-report.ts';
+import {Localizer} from '../src/i18n.ts';
+
+function render(difficulty:'standard'|'hell',score=80,stars=4,lang:'en'|'zh'='zh',skipped=false){
+ const grades:Partial<Record<typeof CHAPTERS[number],ChapterGrade>>=Object.fromEntries(CHAPTERS.map(chapter=>[chapter,{chapter,stars,score,parts:[]}]));if(skipped)delete grades.metro;
+ const report:FinalReportRun={chapterGrades:grades,earnedTitles:[],coinsEarned:0,totalTime:300,deaths:1,trainRemaining:10,checkinRemaining:25,energy:80,satiety:80,timesPicked:0,helpGiven:2,bossDifficulty:difficulty,bossTargetSeconds:difficulty==='hell'?45:35};
+ const rating=gradeRun(grades,1,difficulty),rescueModes=Object.fromEntries(CHAPTERS.map(chapter=>[chapter,skipped&&chapter==='metro'?'story':'standard'])) as Parameters<typeof renderFinalReport>[0]['rescueModes'];
+ return renderFinalReport({report,loc:new Localizer(lang),theme:'report-ticket',skinUrl:'/skin.png',heroHtml:'',name:'Matthew',routeName:'HKU',kind:skipped?'story':'standard',rescueModes,overall:rating,starHTML:n=>`<b data-rating="${n}">${n}/5</b>`,buttonsHtml:'',persistent:true});
+}
+
+test('final and archived report renderer shows the applied Hell bonus in both languages',()=>{
+ for(const lang of ['en','zh'] as const){const html=render('hell',80,4,lang);assert.match(html,/data-rating="4.3"/);assert.match(html,/86<small>\/100/);assert.match(html,/data-hell-bonus="included"/);assert.match(html,/\+0.3★/);assert.match(html,/\+6/);assert.equal((html.match(/data-chapter="/g)||[]).length,5);assert.equal((html.match(/80\/100/g)||[]).length,5);}
+});
+
+test('ordinary and skipped runs have no Hell bonus notice and a perfect Hell run remains capped',()=>{
+ assert.doesNotMatch(render('standard'),/data-hell-bonus/);assert.doesNotMatch(render('hell',80,4,'zh',true),/data-hell-bonus/);
+ const capped=render('hell',100,5);assert.match(capped,/data-rating="5"/);assert.match(capped,/100<small>\/100/);assert.match(capped,/已达评分上限/);assert.doesNotMatch(capped,/106|5.3/);
+});

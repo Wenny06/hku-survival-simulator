@@ -1,0 +1,79 @@
+{
+  "scope": "Actual browser UI checks plus accelerated ordinary-action dev rehearsals; not human manual full playthroughs",
+  "tests": 177,
+  "modelCases": 8,
+  "runtimeImages": 929,
+  "castImages": 475,
+  "routes": [
+    {
+      "student": "U01",
+      "name": "Aurora",
+      "route": "admiralty",
+      "skill": "shield",
+      "stars": [
+        5,
+        3,
+        5,
+        5,
+        5
+      ],
+      "failures": 0,
+      "missingImages": [],
+      "boss": {
+        "spawned": 209,
+        "peakVisible": 26,
+        "destroyed": 5
+      }
+    },
+    {
+      "student": "U07",
+      "name": "Rowan",
+      "route": "hku",
+      "skill": "aegis",
+      "stars": [
+        5,
+        3,
+        5,
+        5,
+        5
+      ],
+      "failures": 0,
+      "missingImages": [],
+      "boss": {
+        "spawned": 209,
+        "peakVisible": 24,
+        "destroyed": 15
+      },
+      "repeatedAfterFinalArtFix": true
+    }
+  ],
+  "purchases": [
+    {
+      "id": "cast-U01",
+      "before": 1915,
+      "after": 1235
+    },
+    {
+      "id": "cast-U07",
+      "before": 1691,
+      "after": 1531
+    },
+    {
+      "id": "skill-aegis",
+      "before": 1531,
+      "after": 31
+    }
+  ],
+  "legacyCosmeticRefund": 160,
+  "classroom": {
+    "energy": 100,
+    "stamina": 72.83333333334,
+    "correctChoices": 5,
+    "timesPicked": 0
+  },
+  "limits": [
+    "No comprehensive physical-phone/Safari/Firefox retest",
+    "Supernova tested by model, not bought with earned browser coins",
+    "Generated pose reuse recorded in source metadata"
+  ]
+}

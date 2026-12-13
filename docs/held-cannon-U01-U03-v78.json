@@ -1,0 +1,143 @@
+[
+  {
+    "id": "U01",
+    "runtimeUrl": "/assets/v78/held/U01.png",
+    "width": 512,
+    "height": 768,
+    "footBaseline": 744,
+    "contentBounds": [
+      76,
+      44,
+      435,
+      744
+    ],
+    "muzzlePoint": [
+      391.4,
+      67.5
+    ],
+    "muzzlePointNote": "Approximate visual center of the upward-facing open brass muzzle, manually checked in generated master.",
+    "sourceMuzzlePoint": [
+      765,
+      111
+    ],
+    "sourceDimensions": [
+      1024,
+      1536
+    ],
+    "sourceAlphaCrop": [
+      136,
+      64,
+      852,
+      1462
+    ],
+    "runtimeOffset": [
+      76,
+      44
+    ],
+    "runtimeContentSize": [
+      359,
+      700
+    ],
+    "runtimeSha256": "cfe08da6b9f41fddf29689721e627f91f74bd213dc56ae9e7f05c0c5273d0ae6",
+    "runtimeBytes": 317450,
+    "masterFile": "asset-sources/v78/held/U01-master.png",
+    "masterSha256": "9e0a61c9280009ff9605a0ed67796c8fb22453722e6f73cbcd4c4148acc9cd4a",
+    "generatedOriginal": "/workspace/scratch/f0d0931a00af/generated_images/exec-06c4f574-0d0f-43b3-a730-7574af8cf7e0.png",
+    "reference": "/assets/v47/cast-a/char-U01-front.png",
+    "processing": "Unmodified generated master retained outside runtime. For canonical delivery only: remove alpha<=8 fringe, crop to alpha bounds, preserve aspect into max464×700, center in512×768, foot alpha baseline744. No painted visual changes."
+  },
+  {
+    "id": "U02",
+    "runtimeUrl": "/assets/v78/held/U02.png",
+    "width": 512,
+    "height": 768,
+    "footBaseline": 744,
+    "contentBounds": [
+      104,
+      44,
+      407,
+      744
+    ],
+    "muzzlePoint": [
+      372.0,
+      90.5
+    ],
+    "muzzlePointNote": "Approximate visual center of the upward-facing open brass muzzle, manually checked in generated master.",
+    "sourceMuzzlePoint": [
+      765,
+      149
+    ],
+    "sourceDimensions": [
+      1024,
+      1536
+    ],
+    "sourceAlphaCrop": [
+      229,
+      56,
+      835,
+      1455
+    ],
+    "runtimeOffset": [
+      104,
+      44
+    ],
+    "runtimeContentSize": [
+      303,
+      700
+    ],
+    "runtimeSha256": "b4236a770d57cb6698ebbfa4087566d6221ac21bc06b4e401528d3af4cdf741f",
+    "runtimeBytes": 350330,
+    "masterFile": "asset-sources/v78/held/U02-master.png",
+    "masterSha256": "fdea15cc31fc88582182eb3e10e881ffaf586bf33b3d85858ad8a945b8e959c1",
+    "generatedOriginal": "/workspace/scratch/f0d0931a00af/generated_images/exec-f0906fdd-a20b-41c8-a147-c04f5c3027a8.png",
+    "reference": "/assets/v47/cast-a/char-U02-front.png",
+    "processing": "Unmodified generated master retained outside runtime. For canonical delivery only: remove alpha<=8 fringe, crop to alpha bounds, preserve aspect into max464×700, center in512×768, foot alpha baseline744. No painted visual changes."
+  },
+  {
+    "id": "U03",
+    "runtimeUrl": "/assets/v78/held/U03.png",
+    "width": 512,
+    "height": 768,
+    "footBaseline": 744,
+    "contentBounds": [
+      115,
+      44,
+      397,
+      744
+    ],
+    "muzzlePoint": [
+      364.9,
+      73.6
+    ],
+    "muzzlePointNote": "Approximate visual center of the upward-facing open brass muzzle, manually checked in generated master.",
+    "sourceMuzzlePoint": [
+      769,
+      136
+    ],
+    "sourceDimensions": [
+      1024,
+      1536
+    ],
+    "sourceAlphaCrop": [
+      271,
+      77,
+      833,
+      1474
+    ],
+    "runtimeOffset": [
+      115,
+      44
+    ],
+    "runtimeContentSize": [
+      282,
+      700
+    ],
+    "runtimeSha256": "a324fc08c0f7a1f3f0a95fa03e5728eef0264b365f5085a9f0e73754ff335d8a",
+    "runtimeBytes": 282802,
+    "masterFile": "asset-sources/v78/held/U03-master.png",
+    "masterSha256": "d49b565dcce56d9d6975e4d1cf523e312c0517b972a4578da57e19fb7d72bec0",
+    "generatedOriginal": "/workspace/scratch/f0d0931a00af/generated_images/exec-c9b42b5e-7f2e-433c-bf51-3652f6be5dfe.png",
+    "reference": "/assets/v47/cast-a/char-U03-front.png",
+    "processing": "Unmodified generated master retained outside runtime. For canonical delivery only: remove alpha<=8 fringe, crop to alpha bounds, preserve aspect into max464×700, center in512×768, foot alpha baseline744. No painted visual changes."
+  }
+]

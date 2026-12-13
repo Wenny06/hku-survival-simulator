@@ -1,0 +1,98 @@
+{
+  "U01": {
+    "generatedSource": "exec-9df300e2-56ae-435e-8d8d-698674e3ab87.png",
+    "generatedSHA256": "38d0e4d3dec67e0c5499c7afaaa7e161332649752d3673cdf8981e9185caa13a",
+    "sourceClip": [
+      183,
+      36,
+      886,
+      1067
+    ],
+    "url": "/assets/v68/poses/U01-class_bend.png",
+    "runtimeSHA256": "04616bacd2fd2b11f7ae9857bc9c2bef339a72ceb2845c3345e26056b42823cb",
+    "runtimeSize": [
+      384,
+      320
+    ],
+    "previousSourceURL": "/assets/v47/cast-a/char-U01-class_bend.png",
+    "previousSourceSHA256": "980ab3636c5e60c801d2e2d824dade3d4a535c8e6416ce33db454cf9e6058886",
+    "retainedBoundsPixels": [
+      384,
+      320,
+      69,
+      12,
+      316,
+      311,
+      72,
+      12,
+      316,
+      108
+    ],
+    "action": "Complete awake crouch reaching for a yellow pencil, preserving both legs, both shoes and the character identity.",
+    "mode": "built-in image_gen transparent edit using identity front and complete U05 pencil-reach reference"
+  },
+  "U02": {
+    "generatedSource": "exec-c1a5841f-03da-4d57-93aa-19b859ca5387.png",
+    "generatedSHA256": "338abf18228ad582f1b055a51f4780f6a25556e38fe2ade56319e887c86a1457",
+    "sourceClip": [
+      257,
+      64,
+      817,
+      1045
+    ],
+    "url": "/assets/v68/poses/U02-class_bend.png",
+    "runtimeSHA256": "0a82dd47e9f139949f597f980654e6ca65c2e24b5c40853272e986073b22dcd6",
+    "runtimeSize": [
+      384,
+      320
+    ],
+    "previousSourceURL": "/assets/v47/cast-a/char-U02-class_bend.png",
+    "previousSourceSHA256": "11c1967af45ff32769ff8e4b0e60118ed69f7387c167a9cfb866545f7d4847ce",
+    "retainedBoundsPixels": [
+      384,
+      320,
+      75,
+      15,
+      306,
+      309,
+      132,
+      15,
+      306,
+      109
+    ],
+    "action": "Complete awake crouch reaching for a yellow pencil, preserving both legs, both shoes and the character identity.",
+    "mode": "built-in image_gen transparent edit using identity front and complete U05 pencil-reach reference"
+  },
+  "U03": {
+    "generatedSource": "exec-e1e0950f-e6d7-4c78-9d0f-cb2ab2085f72.png",
+    "generatedSHA256": "39ed63f80a8685f93d50a3621865405c1e1819edf7dc71e9369da1951d6bfe31",
+    "sourceClip": [
+      242,
+      62,
+      801,
+      1031
+    ],
+    "url": "/assets/v68/poses/U03-class_bend.png",
+    "runtimeSHA256": "7e8350980a1d66c56c8bc1f3f6d3fbbacce6b71eebb198f21e50315cbbaafac6",
+    "runtimeSize": [
+      384,
+      320
+    ],
+    "previousSourceURL": "/assets/v47/cast-a/char-U03-class_bend.png",
+    "previousSourceSHA256": "6c5ebfbf1dcfbc5af3a9f65a00277f44e33545df4ecc563b7c826b1a633cdcee",
+    "retainedBoundsPixels": [
+      384,
+      320,
+      78,
+      15,
+      306,
+      312,
+      145,
+      15,
+      306,
+      110
+    ],
+    "action": "Complete awake crouch reaching for a yellow pencil, preserving both legs, both shoes and the character identity.",
+    "mode": "built-in image_gen transparent edit using identity front and complete U05 pencil-reach reference"
+  }
+}

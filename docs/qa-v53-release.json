@@ -1,0 +1,78 @@
+{
+  "version": "5.3",
+  "dateHongKong": "2026-12-13",
+  "scope": "Only requested input-label, mouse-swap demonstrations, classroom rule demonstrations/results, and event pool/opening conversations. Other game presentation and gameplay retained.",
+  "tests": {
+    "total": 276,
+    "passed": 276,
+    "failed": 0,
+    "skipped": 0,
+    "command": "npm test",
+    "lastObservedDurationMs": 6230.749723
+  },
+  "modelAudit": {
+    "file": "docs/qa-v53-flows.json",
+    "flows": 56,
+    "students": 14,
+    "campuses": 2,
+    "modes": [
+      "standard",
+      "assisted"
+    ],
+    "allFiveChaptersWon": true,
+    "sampledStories": 9,
+    "sampledGames": 6,
+    "distinctEventsPerRun": 3,
+    "runtimeImagesVerified": 1329
+  },
+  "browser": {
+    "surface": "Managed Sites preview / Cloud Chrome",
+    "viewport": [
+      1363,
+      936
+    ],
+    "checks": [
+      "Removed input-device label absent in menu/tutorial/game rendering; source scan finds none of the forbidden EN/ZH labels.",
+      "Sorting: explicit mouse instructions plus moving pointer/click/swap picture rehearsal; clicked positions0and4 and observed exchanged item order.",
+      "Matching: all16real tile buttons remain; mouse rehearsal in side gutter; clicked adjacent positions3and7 and saw3/6cleared.",
+      "Automatedmatching: real-board pointer visible with mouse cue; no arrow/Enter requirement in this guide.",
+      "New janitor: registered complete NPC with mop/bucket/cone; NPC opening bubble right, no old reading panel.",
+      "New kitten scenario: registered guard holding kitten; player reply bubble left, correctly placed above hero.",
+      "Classroom example24s EN: +33.3visible, suspicion53%; whole sidebar/cue fits.",
+      "Classroom example36s ZH: suspicion100%, actual quiz/timer and0/3saveHUD; question/portraits stable.",
+      "Classroom example54.2s:3/3used and fourthcallfailure shown.",
+      "Classroom example66.5s:energy39% and actual frozen option shown.",
+      "Formalmax-suspicionchoice: +80resultnotice visible duringteacher callout; three-second pause-aware duration covered by model unit tests."
+    ],
+    "fullFlow": {
+      "pilot": "ordinary automatic inputs at30simulationsteps/frame, notmanualorreal-timeplay",
+      "student": "U10",
+      "route": "admiralty",
+      "chapters": [
+        "alarm",
+        "metro",
+        "runner",
+        "classroom",
+        "boss"
+      ],
+      "failures": 0,
+      "missingImages": [],
+      "gameOriginConsoleErrors": [],
+      "incidentStories": [
+        "janitor",
+        "visitor",
+        "classmate"
+      ],
+      "incidentGames": [
+        "rps",
+        "timing",
+        "balance"
+      ]
+    }
+  },
+  "limits": [
+    "No physical phone/Safari test.",
+    "Autoplay demo fixtures use isolated development-only starting times/holds; production build removes these controls.",
+    "Actual audible listening not asserted."
+  ]
+}

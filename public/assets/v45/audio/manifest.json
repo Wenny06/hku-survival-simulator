@@ -1,0 +1,666 @@
+[
+  {
+    "key": "bgm_runner_fast",
+    "url": "/assets/v45/audio/bgm_runner_fast.mp3",
+    "oggUrl": "/assets/v45/audio/bgm_runner_fast.ogg",
+    "masterUrl": "/assets/v45/audio/masters/bgm_runner_fast.wav",
+    "kind": "loop",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 14.545458,
+    "masterDuration": 14.545458,
+    "oggDuration": 14.545458,
+    "design": "132 BPM / E dorian: eight-bar plucked melody, warm bass, soft syncopated drums, stereo delay",
+    "bpm": 132
+  },
+  {
+    "key": "bgm_boss_tense",
+    "url": "/assets/v45/audio/bgm_boss_tense.mp3",
+    "oggUrl": "/assets/v45/audio/bgm_boss_tense.ogg",
+    "masterUrl": "/assets/v45/audio/masters/bgm_boss_tense.wav",
+    "kind": "loop",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 12.631583,
+    "masterDuration": 12.631583,
+    "oggDuration": 12.631583,
+    "design": "152 BPM / B minor: eight-bar pulsing bass, suspended glass notes, restrained drums; no human speech",
+    "bpm": 152
+  },
+  {
+    "key": "amb_steps_light",
+    "url": "/assets/v45/audio/amb_steps_light.mp3",
+    "oggUrl": "/assets/v45/audio/amb_steps_light.ogg",
+    "masterUrl": "/assets/v45/audio/masters/amb_steps_light.wav",
+    "kind": "loop",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 7.272979,
+    "masterDuration": 7.272729,
+    "oggDuration": 7.272729,
+    "design": "Quiet alternating shoe taps and cloth texture, 4.4 steps/second, aligned to the 132 BPM runner",
+    "bpm": 132
+  },
+  {
+    "key": "amb_alarm_grip",
+    "url": "/assets/v45/audio/amb_alarm_grip.mp3",
+    "oggUrl": "/assets/v45/audio/amb_alarm_grip.ogg",
+    "masterUrl": "/assets/v45/audio/masters/amb_alarm_grip.wav",
+    "kind": "loop",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 4.0,
+    "masterDuration": 4.0,
+    "oggDuration": 4.0,
+    "design": "Quick alternating physical twin-bell alarm with quiet mechanical ticks; 240 strikes/minute",
+    "bpm": 240
+  },
+  {
+    "key": "sfx_input",
+    "url": "/assets/v45/audio/sfx_input.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_input.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_input.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.11,
+    "masterDuration": 0.11,
+    "oggDuration": 0.107333,
+    "design": "Tactile soft button click with a tiny pitched glint"
+  },
+  {
+    "key": "sfx_event_alert",
+    "url": "/assets/v45/audio/sfx_event_alert.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_event_alert.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_event_alert.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.65,
+    "masterDuration": 0.65,
+    "oggDuration": 0.647333,
+    "design": "Two-note amber event bell"
+  },
+  {
+    "key": "sfx_event_success",
+    "url": "/assets/v45/audio/sfx_event_success.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_event_success.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_event_success.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.64,
+    "masterDuration": 0.64,
+    "oggDuration": 0.637333,
+    "design": "Three-note green event confirmation"
+  },
+  {
+    "key": "sfx_stair_step",
+    "url": "/assets/v45/audio/sfx_stair_step.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_stair_step.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_stair_step.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.19,
+    "masterDuration": 0.19,
+    "oggDuration": 0.187333,
+    "design": "Rounded stair shoe impact and quiet sole scuff"
+  },
+  {
+    "key": "sfx_stair_sort",
+    "url": "/assets/v45/audio/sfx_stair_sort.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_stair_sort.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_stair_sort.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.3,
+    "masterDuration": 0.3,
+    "oggDuration": 0.297333,
+    "design": "Paper card slide, short snap and wooden placement tap"
+  },
+  {
+    "key": "sfx_stair_math",
+    "url": "/assets/v45/audio/sfx_stair_math.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_stair_math.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_stair_math.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.33,
+    "masterDuration": 0.33,
+    "oggDuration": 0.327333,
+    "design": "Bright calculated two-note xylophone answer"
+  },
+  {
+    "key": "sfx_stair_ip",
+    "url": "/assets/v45/audio/sfx_stair_ip.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_stair_ip.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_stair_ip.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.34,
+    "masterDuration": 0.34,
+    "oggDuration": 0.337333,
+    "design": "Small original electronic character-token sparkle"
+  },
+  {
+    "key": "sfx_sleep",
+    "url": "/assets/v45/audio/sfx_sleep.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_sleep.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_sleep.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.95,
+    "masterDuration": 0.95,
+    "oggDuration": 0.947333,
+    "design": "Soft fabric settling and a warm low cushion tone; no voice"
+  },
+  {
+    "key": "sfx_eat_burger",
+    "url": "/assets/v45/audio/sfx_eat_burger.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_eat_burger.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_eat_burger.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.39,
+    "masterDuration": 0.39,
+    "oggDuration": 0.387333,
+    "design": "Soft bread bite, paper crinkle and rounded crunch"
+  },
+  {
+    "key": "sfx_eat_fries",
+    "url": "/assets/v45/audio/sfx_eat_fries.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_eat_fries.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_eat_fries.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.39,
+    "masterDuration": 0.39,
+    "oggDuration": 0.387333,
+    "design": "Four tiny crisp fried-potato crunch grains"
+  },
+  {
+    "key": "sfx_eat_cola",
+    "url": "/assets/v45/audio/sfx_eat_cola.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_eat_cola.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_eat_cola.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.66,
+    "masterDuration": 0.66,
+    "oggDuration": 0.657333,
+    "design": "Carbonated liquid fizz, six rising bubbles and a glass glint"
+  },
+  {
+    "key": "sfx_charge_quarter",
+    "url": "/assets/v45/audio/sfx_charge_quarter.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_charge_quarter.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_charge_quarter.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.32,
+    "masterDuration": 0.32,
+    "oggDuration": 0.317333,
+    "design": "Short progress-charge two-note sparkle"
+  },
+  {
+    "key": "sfx_charge_full",
+    "url": "/assets/v45/audio/sfx_charge_full.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_charge_full.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_charge_full.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.85,
+    "masterDuration": 0.85,
+    "oggDuration": 0.847333,
+    "design": "Full-charge ascending major arpeggio with a longer clear tail"
+  },
+  {
+    "key": "sfx_skill_shield",
+    "url": "/assets/v45/audio/sfx_skill_shield.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_skill_shield.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_skill_shield.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.86,
+    "masterDuration": 0.86,
+    "oggDuration": 0.857333,
+    "design": "Protective glass chord and a gentle shimmering envelope"
+  },
+  {
+    "key": "sfx_skill_laser",
+    "url": "/assets/v45/audio/sfx_skill_laser.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_skill_laser.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_skill_laser.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.4,
+    "masterDuration": 0.4,
+    "oggDuration": 0.397333,
+    "design": "Layered descending sci-fi zap with a soft rising reflection"
+  },
+  {
+    "key": "sfx_skill_slow",
+    "url": "/assets/v45/audio/sfx_skill_slow.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_skill_slow.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_skill_slow.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.82,
+    "masterDuration": 0.82,
+    "oggDuration": 0.817333,
+    "design": "Low descending time-stretch-like sweep, created without speech"
+  },
+  {
+    "key": "sfx_skill_pulse",
+    "url": "/assets/v45/audio/sfx_skill_pulse.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_skill_pulse.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_skill_pulse.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.64,
+    "masterDuration": 0.64,
+    "oggDuration": 0.66,
+    "design": "Rounded radial bass pulse with a crystalline rim"
+  },
+  {
+    "key": "sfx_clear_alarm",
+    "url": "/assets/v45/audio/sfx_clear_alarm.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_clear_alarm.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_clear_alarm.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 1.1,
+    "masterDuration": 1.1,
+    "oggDuration": 1.1,
+    "design": "Alarm cleared: gentle morning major marimba"
+  },
+  {
+    "key": "sfx_clear_metro",
+    "url": "/assets/v45/audio/sfx_clear_metro.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_clear_metro.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_clear_metro.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 1.25,
+    "masterDuration": 1.25,
+    "oggDuration": 1.25,
+    "design": "Metro cleared: original clean station-style cadence"
+  },
+  {
+    "key": "sfx_clear_runner",
+    "url": "/assets/v45/audio/sfx_clear_runner.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_clear_runner.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_clear_runner.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 1.05,
+    "masterDuration": 1.05,
+    "oggDuration": 1.05,
+    "design": "Runner cleared: fast rising finish-line arpeggio"
+  },
+  {
+    "key": "sfx_clear_classroom",
+    "url": "/assets/v45/audio/sfx_clear_classroom.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_clear_classroom.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_clear_classroom.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 1.25,
+    "masterDuration": 1.25,
+    "oggDuration": 1.25,
+    "design": "Classroom cleared: quiet complete-answer chime"
+  },
+  {
+    "key": "sfx_clear_boss",
+    "url": "/assets/v45/audio/sfx_clear_boss.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_clear_boss.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_clear_boss.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 1.6,
+    "masterDuration": 1.6,
+    "oggDuration": 1.6,
+    "design": "Boss cleared: longer harmonic release in B major"
+  },
+  {
+    "key": "sfx_fail_alarm",
+    "url": "/assets/v45/audio/sfx_fail_alarm.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_fail_alarm.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_fail_alarm.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.9,
+    "masterDuration": 0.9,
+    "oggDuration": 0.897333,
+    "design": "Alarm failure: descending muted bell"
+  },
+  {
+    "key": "sfx_fail_metro",
+    "url": "/assets/v45/audio/sfx_fail_metro.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_fail_metro.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_fail_metro.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 1.0,
+    "masterDuration": 1.0,
+    "oggDuration": 0.997333,
+    "design": "Metro failure: low mechanical wooden cadence"
+  },
+  {
+    "key": "sfx_fail_runner",
+    "url": "/assets/v45/audio/sfx_fail_runner.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_fail_runner.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_fail_runner.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.8,
+    "masterDuration": 0.8,
+    "oggDuration": 0.797333,
+    "design": "Runner failure: short falling plucked motif"
+  },
+  {
+    "key": "sfx_fail_classroom",
+    "url": "/assets/v45/audio/sfx_fail_classroom.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_fail_classroom.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_fail_classroom.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 1.05,
+    "masterDuration": 1.05,
+    "oggDuration": 1.05,
+    "design": "Classroom failure: two subdued answer tones; no voice"
+  },
+  {
+    "key": "sfx_fail_boss",
+    "url": "/assets/v45/audio/sfx_fail_boss.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_fail_boss.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_fail_boss.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 1.3,
+    "masterDuration": 1.3,
+    "oggDuration": 1.3,
+    "design": "Boss failure: dark descending low synth cadence; no voice"
+  },
+  {
+    "key": "sfx_metro_bump",
+    "url": "/assets/v45/audio/sfx_metro_bump.mp3",
+    "oggUrl": "/assets/v45/audio/sfx_metro_bump.ogg",
+    "masterUrl": "/assets/v45/audio/masters/sfx_metro_bump.wav",
+    "kind": "sfx",
+    "origin": "original nonverbal game composition and sound design · scripts/prepare_audio_v45.py · deterministic seed 702545 · no speech",
+    "duration": 0.38,
+    "masterDuration": 0.38,
+    "oggDuration": 0.377333,
+    "design": "Soft padded collision thud and clothing scrape"
+  },
+  {
+    "key": "voice_close_recorded",
+    "url": "/assets/v45/audio/voice_close_recorded.mp3",
+    "oggUrl": "/assets/v45/audio/voice_close_recorded.ogg",
+    "masterUrl": "/assets/v45/audio/masters/voice_close_recorded.wav",
+    "kind": "voice",
+    "origin": "user-selected SoundCloud source recording · MTR Sound · https://soundcloud.com/mtrsound/mtr2014-18-mtr",
+    "duration": 14.210625,
+    "masterDuration": 14.210625,
+    "oggDuration": 14.210625,
+    "subtitle": {
+      "en": "Please stand back from the platform doors.",
+      "zh": "请不要靠近幕门。"
+    },
+    "cues": [
+      {
+        "start": 3.34,
+        "end": 4.95,
+        "en": "Please stand back from the platform doors.",
+        "zh": "请勿靠近幕门。",
+        "language": "yue"
+      },
+      {
+        "start": 5.37,
+        "end": 7.0,
+        "en": "Please stand back from the platform doors.",
+        "zh": "请不要靠近幕门。",
+        "language": "zh"
+      },
+      {
+        "start": 7.34,
+        "end": 10.1,
+        "en": "Please stand back from the platform doors.",
+        "zh": "请勿靠近幕门。",
+        "language": "en"
+      }
+    ],
+    "cueVerification": "Machine-assisted timing: faster-whisper small multilingual word timestamps, targeted English/Chinese passes, Silero VAD and 10 ms energy-boundary review. No manual listening verification was possible because this model did not receive the Video Tool audio payload.",
+    "trimStart": 0,
+    "trimEnd": 0,
+    "speed": 1,
+    "languageOrder": [
+      "yue",
+      "zh",
+      "en"
+    ]
+  },
+  {
+    "key": "voice_arrival_admiralty",
+    "url": "/assets/v45/audio/voice_arrival_admiralty.mp3",
+    "oggUrl": "/assets/v45/audio/voice_arrival_admiralty.ogg",
+    "masterUrl": "/assets/v45/audio/masters/voice_arrival_admiralty.wav",
+    "kind": "voice",
+    "origin": "user-supplied source recording · 金钟.mp3",
+    "duration": 64.776,
+    "masterDuration": 64.776,
+    "oggDuration": 64.776,
+    "subtitle": {
+      "en": "Next station: Admiralty. Interchange station for the Island Line, Tsuen Wan Line and South Island Line. Doors will open on the right. Admiralty. End of the East Rail Line. Thank you for travelling on the MTR! Please exit from the train.",
+      "zh": "下一站：金钟，乘客可以转乘港岛线、荃湾线或南港岛线。右边的车门将会打开。金钟，这是东铁线的终点站。谢谢乘搭港铁！请所有乘客下车。"
+    },
+    "cues": [
+      {
+        "start": 2.16,
+        "end": 3.49,
+        "en": "Next station: Admiralty.",
+        "zh": "下一站：金钟。",
+        "language": "yue"
+      },
+      {
+        "start": 3.78,
+        "end": 5.87,
+        "en": "Interchange station for the Island Line,",
+        "zh": "乘客可以转乘港岛线、",
+        "language": "yue"
+      },
+      {
+        "start": 6.08,
+        "end": 8.63,
+        "en": "Tsuen Wan Line and South Island Line.",
+        "zh": "荃湾线或南港岛线。",
+        "language": "yue"
+      },
+      {
+        "start": 9.03,
+        "end": 11.08,
+        "en": "Doors will open on the right.",
+        "zh": "右边的车门将会打开。",
+        "language": "yue"
+      },
+      {
+        "start": 12.0,
+        "end": 13.82,
+        "en": "Next station: Admiralty.",
+        "zh": "下一站：金钟。",
+        "language": "zh"
+      },
+      {
+        "start": 14.4,
+        "end": 17.1,
+        "en": "Interchange station for the Island Line,",
+        "zh": "乘客可以转乘港岛线、",
+        "language": "zh"
+      },
+      {
+        "start": 17.4,
+        "end": 20.45,
+        "en": "Tsuen Wan Line and South Island Line.",
+        "zh": "荃湾线或南港岛线。",
+        "language": "zh"
+      },
+      {
+        "start": 20.82,
+        "end": 23.13,
+        "en": "Doors will open on the right.",
+        "zh": "右边的车门将会打开。",
+        "language": "zh"
+      },
+      {
+        "start": 24.04,
+        "end": 26.03,
+        "en": "Next station: Admiralty.",
+        "zh": "下一站：金钟。",
+        "language": "en"
+      },
+      {
+        "start": 26.36,
+        "end": 28.74,
+        "en": "Interchange station for the Island Line,",
+        "zh": "乘客可以转乘港岛线、",
+        "language": "en"
+      },
+      {
+        "start": 28.9,
+        "end": 31.54,
+        "en": "Tsuen Wan Line and South Island Line.",
+        "zh": "荃湾线或南港岛线。",
+        "language": "en"
+      },
+      {
+        "start": 31.62,
+        "end": 33.5,
+        "en": "Doors will open on the right.",
+        "zh": "右边的车门将会打开。",
+        "language": "en"
+      },
+      {
+        "start": 37.24,
+        "end": 39.99,
+        "en": "Admiralty. End of the East Rail Line.",
+        "zh": "金钟，这是东铁线的终点站。",
+        "language": "yue"
+      },
+      {
+        "start": 40.9,
+        "end": 44.83,
+        "en": "Admiralty. End of the East Rail Line.",
+        "zh": "金钟，这是东铁线的终点站。",
+        "language": "zh"
+      },
+      {
+        "start": 45.68,
+        "end": 48.15,
+        "en": "Admiralty. End of the East Rail Line.",
+        "zh": "金钟，这是东铁线的终点站。",
+        "language": "en"
+      },
+      {
+        "start": 48.67,
+        "end": 50.19,
+        "en": "Thank you for travelling on the MTR.",
+        "zh": "谢谢乘搭港铁！",
+        "language": "yue"
+      },
+      {
+        "start": 50.91,
+        "end": 52.6,
+        "en": "Thank you for travelling on the MTR.",
+        "zh": "谢谢乘搭港铁！",
+        "language": "zh"
+      },
+      {
+        "start": 53.32,
+        "end": 55.6,
+        "en": "Thank you for travelling on the MTR.",
+        "zh": "谢谢乘搭港铁！",
+        "language": "en"
+      },
+      {
+        "start": 55.98,
+        "end": 57.66,
+        "en": "Please exit from the train.",
+        "zh": "请所有乘客下车。",
+        "language": "yue"
+      },
+      {
+        "start": 58.4,
+        "end": 60.73,
+        "en": "Please exit from the train.",
+        "zh": "请所有乘客下车。",
+        "language": "zh"
+      },
+      {
+        "start": 61.5,
+        "end": 63.19,
+        "en": "Please exit from the train.",
+        "zh": "请所有乘客下车。",
+        "language": "en"
+      }
+    ],
+    "cueVerification": "Machine-assisted timing: faster-whisper small multilingual word timestamps, targeted English/Chinese passes, Silero VAD and 10 ms energy-boundary review. No manual listening verification was possible because this model did not receive the Video Tool audio payload.",
+    "trimStart": 0,
+    "trimEnd": 0,
+    "speed": 1,
+    "languageOrder": [
+      "yue",
+      "zh",
+      "en",
+      "yue",
+      "zh",
+      "en",
+      "yue",
+      "zh",
+      "en",
+      "yue",
+      "zh",
+      "en"
+    ]
+  },
+  {
+    "key": "voice_arrival_hku",
+    "url": "/assets/v45/audio/voice_arrival_hku.mp3",
+    "oggUrl": "/assets/v45/audio/voice_arrival_hku.ogg",
+    "masterUrl": "/assets/v45/audio/masters/voice_arrival_hku.wav",
+    "kind": "voice",
+    "origin": "user-supplied source recording · 香港大学.mp3",
+    "duration": 12.408,
+    "masterDuration": 12.408,
+    "oggDuration": 12.408,
+    "subtitle": {
+      "en": "Next station: HKU.",
+      "zh": "下一站，香港大学。"
+    },
+    "cues": [
+      {
+        "start": 1.68,
+        "end": 3.46,
+        "en": "Next station: HKU.",
+        "zh": "下一站，香港大学。",
+        "language": "yue"
+      },
+      {
+        "start": 4.12,
+        "end": 6.92,
+        "en": "Next station: HKU.",
+        "zh": "下一站，香港大学。",
+        "language": "zh"
+      },
+      {
+        "start": 7.7,
+        "end": 10.15,
+        "en": "Next station: HKU.",
+        "zh": "下一站，香港大学。",
+        "language": "en"
+      }
+    ],
+    "cueVerification": "Machine-assisted timing: faster-whisper small multilingual word timestamps, targeted English/Chinese passes, Silero VAD and 10 ms energy-boundary review. No manual listening verification was possible because this model did not receive the Video Tool audio payload.",
+    "trimStart": 0,
+    "trimEnd": 0,
+    "speed": 1,
+    "languageOrder": [
+      "yue",
+      "zh",
+      "en"
+    ]
+  }
+]

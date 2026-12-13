@@ -1,0 +1,58 @@
+{
+  "file": "关门.mp3",
+  "decodedDuration": 25.608,
+  "language": "en",
+  "probability": 0.5786424279212952,
+  "method": "faster-whisper small multilingual, CPU int8, beam=5, word_timestamps=true; machine transcript, not a human listening check",
+  "segments": [
+    {
+      "start": 17.88,
+      "end": 20.62,
+      "text": " Please stand back from the train doors.",
+      "words": [
+        {
+          "start": 17.88,
+          "end": 18.52,
+          "word": " Please",
+          "probability": 0.2659691274166107
+        },
+        {
+          "start": 18.52,
+          "end": 19.16,
+          "word": " stand",
+          "probability": 0.44400694966316223
+        },
+        {
+          "start": 19.16,
+          "end": 19.5,
+          "word": " back",
+          "probability": 0.9723265171051025
+        },
+        {
+          "start": 19.5,
+          "end": 19.8,
+          "word": " from",
+          "probability": 0.9362918138504028
+        },
+        {
+          "start": 19.8,
+          "end": 20.0,
+          "word": " the",
+          "probability": 0.9716118574142456
+        },
+        {
+          "start": 20.0,
+          "end": 20.22,
+          "word": " train",
+          "probability": 0.9865121841430664
+        },
+        {
+          "start": 20.22,
+          "end": 20.62,
+          "word": " doors.",
+          "probability": 0.9549655914306641
+        }
+      ]
+    }
+  ]
+}

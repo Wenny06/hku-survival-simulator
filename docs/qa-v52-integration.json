@@ -1,0 +1,79 @@
+{
+  "version": "5.2",
+  "clientDate": "2026-12-12",
+  "scope": "Node tests, model flows and read-only integration review. Browser visual and audible checks are separate evidence.",
+  "tests": {
+    "command": "npm test",
+    "runner": "node --experimental-strip-types --test tests/*.test.ts tests/*.test.mjs",
+    "total": 258,
+    "passed": 258,
+    "failed": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "durationMs": 7631.518947,
+    "targetedNavigationAndMigration": {
+      "command": "node --experimental-strip-types --test tests/navigation-v52.test.ts tests/device-progress-v44.test.ts tests/revision-v47.test.ts tests/revision-v49.test.ts",
+      "passed": 60,
+      "failed": 0,
+      "newBehavioralCases": 6
+    },
+    "note": "Final run258/258; no failed, cancelled or skipped tests. Browser evidence is separate."
+  },
+  "modelFlows": {
+    "evidence": "docs/qa-v52-rules.json",
+    "count": 56,
+    "coverage": "14 students, two campuses, standard and assisted difficulty; ordinary model action methods driven by the QA pilot",
+    "allFiveChaptersWon": true,
+    "incidentGamesCovered": [
+      "balance",
+      "keys",
+      "match",
+      "memory",
+      "rps",
+      "timing"
+    ],
+    "browserOrHumanPlay": false
+  },
+  "readOnlyIntegrationReview": {
+    "files": [
+      "src/main.ts",
+      "src/game/chapter-navigation.ts",
+      "src/game/device-progress.ts",
+      "src/game/workshop.ts",
+      "src/game/cosmetics.ts",
+      "src/game/runner-v2.ts",
+      "src/game/classroom-v2.ts",
+      "src/audio.ts"
+    ],
+    "checked": [
+      "Previous-chapter selection from live play, tutorial, gate, train and boss tutorial",
+      "Rewind invalidates target and future grades and clear state; earlier charge rebuilds; archived runs cannot archive twice",
+      "Chapter coin claims retain the same run ID during full-day rewind and cannot pay twice",
+      "Held keys, touch balance and puzzle drags clear at pause, story, chapter and incident stage changes",
+      "Classroom reply beats freeze simulation before pending correct/failure feedback is processed",
+      "Incident outcome freezes race and report clock for the two 2.4-second dialogue beats",
+      "Audio scene changes precede crisis or grip effects; generation guards cancel obsolete asynchronous audio work",
+      "Completed paid characters open the same practice passport as original characters"
+    ],
+    "findings": [
+      {
+        "id": "paid-practice-asset-race",
+        "problem": "A completed paid character could open practice before its asynchronously loaded scene and pose textures were ready.",
+        "fix": "Integrator adds cast-loading guards to practice entry and disables practice chapter buttons while loading.",
+        "status": "fixed-and-source-reviewed"
+      },
+      {
+        "id": "second-dialogue-babble",
+        "problem": "The second incident dialogue beat resets elapsed time but retained the first beat's babble time, suppressing student turn chatter.",
+        "fix": "Integrator resets babble timing and sequence when the incident dialogue beat index changes.",
+        "status": "fixed-and-source-reviewed"
+      }
+    ]
+  },
+  "browser": {
+    "performedByThisAudit": false,
+    "note": "No browser, pixel-layout, mouse-play or actual audible-output result is claimed by this file. Use the integrator's separate browser verification.",
+    "evidence": "docs/qa-v52-browser.json"
+  }
+}

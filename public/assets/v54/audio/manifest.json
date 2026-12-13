@@ -1,0 +1,54 @@
+[
+  {
+    "key": "sfx_v54_eat_burger",
+    "url": "/assets/v54/audio/sfx_v54_eat_burger.wav",
+    "kind": "sfx",
+    "duration": 1.28,
+    "origin": "Original deterministic nonverbal mouth/breath Foley synthesis; no sampled recording, words, melody or UI beeps",
+    "use": "Classroom burger action, cute quiet bite and three soft munches",
+    "description": "Dry soft bread fracture, rounded closed-mouth chewing and tiny crumb crackles; no lip-smacking exaggeration",
+    "source": "scripts/create_audio_v54.py",
+    "sha256": "0302d42bc9c5d3003f5f75d9cefc3527e612568213c2c5311430e263ca179869",
+    "peak": 0.8,
+    "rms": 0.106455
+  },
+  {
+    "key": "sfx_v54_eat_fries",
+    "url": "/assets/v54/audio/sfx_v54_eat_fries.wav",
+    "kind": "sfx",
+    "duration": 1.24,
+    "origin": "Original deterministic nonverbal mouth/breath Foley synthesis; no sampled recording, words, melody or UI beeps",
+    "use": "Classroom fries action, small crisp bites",
+    "description": "Three irregular crunchy bites and gentle closed-mouth chewing, with softened high frequencies",
+    "source": "scripts/create_audio_v54.py",
+    "sha256": "3532ffa45fdcd2d3aa83ae172963d5d3fb3dfbd747de18a2a0a1b8ac45a88a39",
+    "peak": 0.8,
+    "rms": 0.108007
+  },
+  {
+    "key": "sfx_v54_eat_cola",
+    "url": "/assets/v54/audio/sfx_v54_eat_cola.wav",
+    "kind": "sfx",
+    "duration": 1.3,
+    "origin": "Original deterministic nonverbal mouth/breath Foley synthesis; no sampled recording, words, melody or UI beeps",
+    "use": "Classroom drink action, little straw sip",
+    "description": "Continuous gentle straw sip with irregular liquid gurgles and a soft swallow; no glass-glint chime",
+    "source": "scripts/create_audio_v54.py",
+    "sha256": "f991b2303557815530ee8384235b628bc9d68bdb430d39933035713e5c21cb5e",
+    "peak": 0.8,
+    "rms": 0.125481
+  },
+  {
+    "key": "sfx_v54_snore",
+    "url": "/assets/v54/audio/sfx_v54_snore.wav",
+    "kind": "sfx",
+    "duration": 1.9,
+    "origin": "Original deterministic nonverbal mouth/breath Foley synthesis; no sampled recording, words, melody or UI beeps",
+    "use": "Classroom nap action and tutorial, one gentle snore every 2.4s",
+    "description": "Soft rough nasal snore inhale, short breath pause, airy exhale and a tiny final snort; no words or sleep melody",
+    "source": "scripts/create_audio_v54.py",
+    "sha256": "529d3f21887e287b7eb72dd50568c0eb46a31618b653322abf544b263ee38d11",
+    "peak": 0.703981,
+    "rms": 0.14
+  }
+]

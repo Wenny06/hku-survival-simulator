@@ -1,0 +1,674 @@
+[
+  {
+    "id": "dobby",
+    "names": {
+      "en": "Dobby",
+      "zh": "多比"
+    },
+    "category": {
+      "en": "Wizarding World",
+      "zh": "魔法世界"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/dobby-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/dobby-reveal.png",
+    "source_type": "public-web",
+    "source_url": "https://image.pngaaa.com/428/1073428.png",
+    "source_page": "https://www.pngaaa.com/detail/1073428",
+    "source_file": "/assets/v48/ip-toons/sources/dobby-full.png",
+    "source_sha256": "c1b25474cb07e2d9de0dd2574d3682dd645b69eca87b1445c3882e1e92069c8a",
+    "source_dimensions": [
+      495,
+      639
+    ],
+    "source_roi": [
+      0,
+      0,
+      495,
+      639
+    ],
+    "source_crop": [
+      3,
+      0,
+      495,
+      639
+    ],
+    "content_bounds": [
+      31,
+      32,
+      288,
+      366
+    ],
+    "foreground_coverage": 0.19454,
+    "alpha_matches_exactly": true,
+    "processing": "source-alpha; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Full body, large ears, house-elf tunic; original transparent cutout.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  },
+  {
+    "id": "olaf",
+    "names": {
+      "en": "Olaf",
+      "zh": "雪宝"
+    },
+    "category": {
+      "en": "Disney",
+      "zh": "迪士尼"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/olaf-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/olaf-reveal.png",
+    "source_type": "public-web",
+    "source_url": "https://pngimg.com/uploads/frozen/frozen_PNG77.png",
+    "source_page": "https://pngimg.com/image/86909",
+    "source_file": "/assets/v48/ip-toons/sources/olaf.png",
+    "source_sha256": "b5a5f5f88d763ffaf62f8a2fa68e4db4bf353e65ddad977b589f1dda51628a34",
+    "source_dimensions": [
+      1400,
+      1494
+    ],
+    "source_roi": [
+      0,
+      0,
+      1400,
+      1494
+    ],
+    "source_crop": [
+      410,
+      47,
+      990,
+      1447
+    ],
+    "content_bounds": [
+      91,
+      32,
+      229,
+      366
+    ],
+    "foreground_coverage": 0.16446,
+    "alpha_matches_exactly": true,
+    "processing": "source-alpha; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Full-body snowman with twig arms and hair; waving pose.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  },
+  {
+    "id": "chiikawa",
+    "names": {
+      "en": "Chiikawa",
+      "zh": "吉伊卡哇"
+    },
+    "category": {
+      "en": "Chiikawa",
+      "zh": "吉伊卡哇"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/chiikawa-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/chiikawa-reveal.png",
+    "source_type": "official-publisher",
+    "source_url": "https://images.squarespace-cdn.com/content/v1/6670add926f2a64cd00fb0e7/7828ba38-8302-4215-b4e9-2873c2a27ecc/characters+chiikawa+phonetic+and+name+copy.png",
+    "source_page": "https://www.chiikawaofficial.com/characters",
+    "source_file": "/assets/v48/ip-toons/sources/chiikawa.png",
+    "source_sha256": "00367403f4f397274ebcd00b52265c943906041233d9011c37ab9afde504ac48",
+    "source_dimensions": [
+      383,
+      396
+    ],
+    "source_roi": [
+      0,
+      60,
+      383,
+      340
+    ],
+    "source_crop": [
+      66,
+      60,
+      318,
+      340
+    ],
+    "content_bounds": [
+      24,
+      64,
+      296,
+      366
+    ],
+    "foreground_coverage": 0.46346,
+    "alpha_matches_exactly": true,
+    "processing": "source-alpha; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Official character illustration; publisher name/pronunciation labels cropped away.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  },
+  {
+    "id": "hachiware",
+    "names": {
+      "en": "Hachiware",
+      "zh": "小八"
+    },
+    "category": {
+      "en": "Chiikawa",
+      "zh": "吉伊卡哇"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/hachiware-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/hachiware-reveal.png",
+    "source_type": "official-publisher",
+    "source_url": "https://images.squarespace-cdn.com/content/v1/6670add926f2a64cd00fb0e7/fd996c1c-d3d0-401a-8000-505f6d6dc1e7/characters+Hachiware+phonetic+and+name+copy.png",
+    "source_page": "https://www.chiikawaofficial.com/characters",
+    "source_file": "/assets/v48/ip-toons/sources/hachiware.png",
+    "source_sha256": "6d0e246a1d4f3019c82b26b1bb56986981b81ca4c9c1bb6db4376ff80c6ee5dc",
+    "source_dimensions": [
+      383,
+      396
+    ],
+    "source_roi": [
+      0,
+      46,
+      383,
+      333
+    ],
+    "source_crop": [
+      68,
+      46,
+      313,
+      333
+    ],
+    "content_bounds": [
+      24,
+      47,
+      296,
+      366
+    ],
+    "foreground_coverage": 0.48583,
+    "alpha_matches_exactly": true,
+    "processing": "source-alpha; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Official character illustration; publisher name/pronunciation labels cropped away.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  },
+  {
+    "id": "usagi",
+    "names": {
+      "en": "Usagi",
+      "zh": "乌萨奇"
+    },
+    "category": {
+      "en": "Chiikawa",
+      "zh": "吉伊卡哇"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/usagi-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/usagi-reveal.png",
+    "source_type": "official-publisher",
+    "source_url": "https://images.squarespace-cdn.com/content/v1/6670add926f2a64cd00fb0e7/5e8cf75b-774f-49b6-9765-2c3bd74f0443/characters+USAGI+phonetic+and+name+copy.png",
+    "source_page": "https://www.chiikawaofficial.com/characters",
+    "source_file": "/assets/v48/ip-toons/sources/usagi.png",
+    "source_sha256": "2c7b9a9e1975e57c18b7c48a2dc9fdb8ad8654141976b17c24776a4c01bce374",
+    "source_dimensions": [
+      383,
+      396
+    ],
+    "source_roi": [
+      0,
+      38,
+      383,
+      357
+    ],
+    "source_crop": [
+      80,
+      38,
+      303,
+      357
+    ],
+    "content_bounds": [
+      43,
+      32,
+      276,
+      366
+    ],
+    "foreground_coverage": 0.36962,
+    "alpha_matches_exactly": true,
+    "processing": "source-alpha; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Official character illustration; publisher name/pronunciation labels cropped away.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  },
+  {
+    "id": "peppa-pig",
+    "names": {
+      "en": "Peppa Pig",
+      "zh": "小猪佩奇"
+    },
+    "category": {
+      "en": "Cartoons",
+      "zh": "动画角色"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/peppa-pig-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/peppa-pig-reveal.png",
+    "source_type": "official-publisher",
+    "source_url": "https://assets-us-01.kc-usercontent.com/500e0a65-283d-00ef-33b2-7f1f20488fe2/442b7436-d438-4d8f-8b40-03e07f0db72d/peppa_pig.webp",
+    "source_page": "https://www.peppapig.com/en-us/characters",
+    "source_file": "/assets/v48/ip-toons/sources/peppa-pig.webp",
+    "source_sha256": "1f8aa6e9bc40096e07413650c8d4715de39c5c9b3b21525b97074977aaf20260",
+    "source_dimensions": [
+      433,
+      380
+    ],
+    "source_roi": [
+      0,
+      0,
+      433,
+      380
+    ],
+    "source_crop": [
+      77,
+      59,
+      310,
+      356
+    ],
+    "content_bounds": [
+      29,
+      32,
+      291,
+      366
+    ],
+    "foreground_coverage": 0.32253,
+    "alpha_matches_exactly": true,
+    "processing": "edge-white; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Official character artwork; surrounding white splash removed by edge-connected background extraction.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  },
+  {
+    "id": "doraemon",
+    "names": {
+      "en": "Doraemon",
+      "zh": "哆啦A梦"
+    },
+    "category": {
+      "en": "Anime",
+      "zh": "日本动漫"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/doraemon-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/doraemon-reveal.png",
+    "source_type": "public-web",
+    "source_url": "https://freepngimg.com/thumb/doraemon/34988-3-doraemon-photo.png",
+    "source_page": "https://freepngimg.com/png/34988-doraemon-photo",
+    "source_file": "/assets/v48/ip-toons/sources/doraemon-correct.png",
+    "source_sha256": "7ed0ad67bccb03b78e2d4ce0d1bbc2c4098e3c9e35920ca0bcbfe2d2eb931979",
+    "source_dimensions": [
+      306,
+      298
+    ],
+    "source_roi": [
+      0,
+      0,
+      306,
+      298
+    ],
+    "source_crop": [
+      50,
+      24,
+      249,
+      282
+    ],
+    "content_bounds": [
+      31,
+      32,
+      289,
+      366
+    ],
+    "foreground_coverage": 0.49544,
+    "alpha_matches_exactly": true,
+    "processing": "source-alpha; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Round blue robotic cat; detached musical notes and small ground shadow excluded.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  },
+  {
+    "id": "patrick-star",
+    "names": {
+      "en": "Patrick Star",
+      "zh": "派大星"
+    },
+    "category": {
+      "en": "Cartoons",
+      "zh": "动画角色"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/patrick-star-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/patrick-star-reveal.png",
+    "source_type": "public-web",
+    "source_url": "https://image.pngaaa.com/191/2789191.png",
+    "source_page": "https://www.pngaaa.com/detail/2789191",
+    "source_file": "/assets/v48/ip-toons/sources/patrick-star-full.png",
+    "source_sha256": "03398af72aac3f4bf57e62257a42a6d6d2bce00bdfc09ae955896ac8c7365e11",
+    "source_dimensions": [
+      1022,
+      1162
+    ],
+    "source_roi": [
+      0,
+      0,
+      1022,
+      1162
+    ],
+    "source_crop": [
+      3,
+      4,
+      1020,
+      1160
+    ],
+    "content_bounds": [
+      24,
+      57,
+      296,
+      366
+    ],
+    "foreground_coverage": 0.32038,
+    "alpha_matches_exactly": true,
+    "processing": "source-alpha; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Full-body pink starfish in green flower shorts, arms outstretched.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  },
+  {
+    "id": "spongebob",
+    "names": {
+      "en": "SpongeBob",
+      "zh": "海绵宝宝"
+    },
+    "category": {
+      "en": "Cartoons",
+      "zh": "动画角色"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/spongebob-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/spongebob-reveal.png",
+    "source_type": "public-web",
+    "source_url": "https://pngimg.com/uploads/spongebob/spongebob_PNG63.png",
+    "source_page": "https://pngimg.com/images/cartoons/spongebob",
+    "source_file": "/assets/v48/ip-toons/sources/spongebob.png",
+    "source_sha256": "61b6a070838424a87134c5e450e1690f525cac65df1ab7a640f9ae5e8f7ed4a3",
+    "source_dimensions": [
+      500,
+      600
+    ],
+    "source_roi": [
+      0,
+      0,
+      500,
+      600
+    ],
+    "source_crop": [
+      52,
+      30,
+      432,
+      579
+    ],
+    "content_bounds": [
+      44,
+      32,
+      275,
+      366
+    ],
+    "foreground_coverage": 0.41988,
+    "alpha_matches_exactly": true,
+    "processing": "source-alpha; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Complete square-bodied sponge, trousers, red tie, arms and legs.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  },
+  {
+    "id": "luffy",
+    "names": {
+      "en": "Monkey D. Luffy",
+      "zh": "路飞"
+    },
+    "category": {
+      "en": "One Piece",
+      "zh": "海贼王"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/luffy-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/luffy-reveal.png",
+    "source_type": "official-publisher",
+    "source_url": "https://one-piece.com/o/assets/images/anime/character/data/luffy/img.jpg",
+    "source_page": "https://one-piece.com/character/luffy/index.html",
+    "source_file": "/assets/v48/ip-toons/sources/luffy.jpg",
+    "source_sha256": "f81b9841a12b9d8f0ba8237f04e7981b19243ecdd66d8efe8c4529881f14e31a",
+    "source_dimensions": [
+      1200,
+      998
+    ],
+    "source_roi": [
+      0,
+      0,
+      1200,
+      998
+    ],
+    "source_crop": [
+      385,
+      15,
+      772,
+      976
+    ],
+    "content_bounds": [
+      92,
+      32,
+      227,
+      366
+    ],
+    "foreground_coverage": 0.1527,
+    "alpha_matches_exactly": true,
+    "processing": "edge-white; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Official full-body character reference, straw hat, open red jacket and blue shorts. Download requires publisher Referer header.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  },
+  {
+    "id": "harry-potter",
+    "names": {
+      "en": "Harry Potter",
+      "zh": "哈利波特"
+    },
+    "category": {
+      "en": "Wizarding World",
+      "zh": "魔法世界"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/harry-potter-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/harry-potter-reveal.png",
+    "source_type": "public-web",
+    "source_url": "https://pngimg.com/uploads/harry_potter/harry_potter_PNG34.png",
+    "source_page": "https://pngimg.com/images/heroes/harry_potter",
+    "source_file": "/assets/v48/ip-toons/sources/harry-potter.png",
+    "source_sha256": "70c86234942be7ca5596d94390db59c403a9375a665fd8d8d1dcd73f41036e4c",
+    "source_dimensions": [
+      300,
+      300
+    ],
+    "source_roi": [
+      0,
+      0,
+      300,
+      300
+    ],
+    "source_crop": [
+      99,
+      0,
+      201,
+      299
+    ],
+    "content_bounds": [
+      103,
+      32,
+      217,
+      366
+    ],
+    "foreground_coverage": 0.19708,
+    "alpha_matches_exactly": true,
+    "processing": "source-alpha; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Full-body school-robed live-action character cutout, spectacles visible in reveal.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  },
+  {
+    "id": "elsa",
+    "names": {
+      "en": "Elsa",
+      "zh": "艾莎"
+    },
+    "category": {
+      "en": "Disney",
+      "zh": "迪士尼"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/elsa-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/elsa-reveal.png",
+    "source_type": "public-web",
+    "source_url": "https://pngimg.com/uploads/frozen/frozen_PNG107.png",
+    "source_page": "https://pngimg.com/images/cartoons/frozen",
+    "source_file": "/assets/v48/ip-toons/sources/elsa.png",
+    "source_sha256": "f4220f9f7842b9a60b1e35f8e0c8997582e12b1b3d69b67e7e36828e797b4d77",
+    "source_dimensions": [
+      500,
+      694
+    ],
+    "source_roi": [
+      0,
+      0,
+      500,
+      694
+    ],
+    "source_crop": [
+      8,
+      3,
+      495,
+      689
+    ],
+    "content_bounds": [
+      41,
+      32,
+      278,
+      366
+    ],
+    "foreground_coverage": 0.27142,
+    "alpha_matches_exactly": true,
+    "processing": "source-alpha; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Full-body ice queen with side braid, turquoise gown and long cape.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  },
+  {
+    "id": "totoro",
+    "names": {
+      "en": "Totoro",
+      "zh": "龙猫"
+    },
+    "category": {
+      "en": "Studio Ghibli",
+      "zh": "吉卜力"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/totoro-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/totoro-reveal.png",
+    "source_type": "public-web",
+    "source_url": "https://image.pngaaa.com/822/997822.png",
+    "source_page": "https://www.pngaaa.com/detail/997822",
+    "source_file": "/assets/v48/ip-toons/sources/totoro-full.png",
+    "source_sha256": "e525b9aa103f9429f7e8a466b880748fe0a986d65e10b4ebdc759cba55ada8d1",
+    "source_dimensions": [
+      398,
+      523
+    ],
+    "source_roi": [
+      0,
+      0,
+      398,
+      523
+    ],
+    "source_crop": [
+      2,
+      1,
+      397,
+      522
+    ],
+    "content_bounds": [
+      33,
+      32,
+      286,
+      366
+    ],
+    "foreground_coverage": 0.44639,
+    "alpha_matches_exactly": true,
+    "processing": "source-alpha; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Complete seated forest spirit, pointed ears, whiskers and belly markings.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  },
+  {
+    "id": "mario",
+    "names": {
+      "en": "Mario",
+      "zh": "马力欧"
+    },
+    "category": {
+      "en": "Nintendo",
+      "zh": "任天堂"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-toons/mario-silhouette.png",
+    "revealUrl": "/assets/v48/ip-toons/mario-reveal.png",
+    "source_type": "public-web",
+    "source_url": "https://pngimg.com/uploads/mario/mario_PNG124.png",
+    "source_page": "https://pngimg.com/images/cartoons/mario",
+    "source_file": "/assets/v48/ip-toons/sources/mario.png",
+    "source_sha256": "fa648a176787e02e5dcee41d841aacd06764e40add23f59acecdb9d71e00379b",
+    "source_dimensions": [
+      877,
+      1085
+    ],
+    "source_roi": [
+      0,
+      0,
+      877,
+      1085
+    ],
+    "source_crop": [
+      18,
+      0,
+      867,
+      1085
+    ],
+    "content_bounds": [
+      29,
+      32,
+      290,
+      366
+    ],
+    "foreground_coverage": 0.44538,
+    "alpha_matches_exactly": true,
+    "processing": "source-alpha; verified character component; original alpha preserved; contain within 272x334; baseline y366; exact 320x400 silhouette/reveal alpha",
+    "note": "Complete red-cap Mario with raised gloved fist, blue overalls and brown shoes.",
+    "retrieved_on": "2026-12-12",
+    "license_status": "Character artwork belongs to its respective rights holder. Source provenance recorded; redistribution license not independently verified."
+  }
+]

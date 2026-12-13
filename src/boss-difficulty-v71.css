@@ -1,0 +1,18 @@
+/* Only the finale introduction gets this compact selector. Other guides retain their spacing. */
+.training-story.demo-story.boss-difficulty71-story{gap:calc(10*var(--u))}
+.training-story.demo-story.boss-difficulty71-story h2{font-size:calc(30*var(--u))}
+.training-story.demo-story.boss-difficulty71-story>p{font-size:calc(14*var(--u));line-height:1.45}
+.training-story.demo-story.boss-difficulty71-story>strong{font-size:calc(17*var(--u));line-height:1.4}
+.boss-difficulty71-story .demo-rules{gap:calc(5*var(--u))}
+.boss-difficulty71-story .demo-rules p{font-size:calc(12*var(--u));line-height:1.4}
+.boss-difficulty71-story .demo-keyboard-note b{font-size:calc(15*var(--u))}
+.boss-difficulty71{padding:0;margin:0;min-width:0;border:0;color:#315e68}
+.boss-difficulty71 legend{padding:0;margin-bottom:calc(5*var(--u));font-size:calc(11*var(--u));font-weight:800}
+.boss-difficulty71-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(7*var(--u))}
+.boss-difficulty71-option{appearance:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(2*var(--u));min-width:0;min-height:calc(43*var(--u));padding:calc(5*var(--u));border:calc(1.5*var(--u)) solid #91afa1;border-radius:calc(9*var(--u));background:#fffaf0;color:#456a65;box-shadow:0 calc(2*var(--u)) #b4c4ac;cursor:pointer;font-family:inherit}
+.boss-difficulty71-option b{font-size:calc(12*var(--u));line-height:1.25;font-weight:800}
+.boss-difficulty71-option span{font-size:calc(11*var(--u));line-height:1.2}
+.boss-difficulty71-option[aria-pressed=true]{border-color:#2f897c;background:#dcefe3;color:#246c63;box-shadow:0 calc(2*var(--u)) #6fa38c}
+.boss-difficulty71-option[data-act="boss-difficulty:hell"][aria-pressed=true]{border-color:#ad8050;background:#f7e8c5;color:#795430;box-shadow:0 calc(2*var(--u)) #c5a46c}
+.boss-difficulty71-option:focus-visible{outline:calc(3*var(--u)) solid #367c91;outline-offset:calc(3*var(--u))}
+.boss-difficulty71 p{margin:calc(6*var(--u)) 0 0;font-size:calc(10.5*var(--u));line-height:1.4;color:#687c70;min-height:calc(30*var(--u))}

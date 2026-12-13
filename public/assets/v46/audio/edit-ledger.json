@@ -1,0 +1,87 @@
+{
+  "sourceOriginalName": "金钟.mp3",
+  "sourceMaster": "/assets/v45/audio/masters/voice_arrival_admiralty.wav",
+  "sourceMasterSha256Before": "8c799713c8ec320ba2beed2a93ebb2c0d9c132256d0d7d8c382cc5c463539cfd",
+  "sourceMasterSha256After": "8c799713c8ec320ba2beed2a93ebb2c0d9c132256d0d7d8c382cc5c463539cfd",
+  "sourceOriginalPath": "/assets/v45/audio/sources/voice_arrival_admiralty-original.mp3",
+  "sourceOriginalSha256": "08cbdbc0bffbaf67df0fea40b8d50d81b39ae039616cb58778eaedb8b46b9847",
+  "sourceOriginalMatchesV45Ledger": true,
+  "originalDuration": 64.776,
+  "sampleRate": 48000,
+  "outputFrames": 1262880,
+  "retained": [
+    {
+      "language": "yue",
+      "sourceStart": 0.0,
+      "sourceEnd": 8.8,
+      "outputStart": 0.0,
+      "outputEnd": 8.8
+    },
+    {
+      "language": "zh",
+      "sourceStart": 11.7,
+      "sourceEnd": 20.65,
+      "outputStart": 9.12,
+      "outputEnd": 18.07
+    },
+    {
+      "language": "en",
+      "sourceStart": 23.8,
+      "sourceEnd": 31.72,
+      "outputStart": 18.39,
+      "outputEnd": 26.31
+    }
+  ],
+  "removed": [
+    [
+      8.8,
+      11.7
+    ],
+    [
+      20.65,
+      23.8
+    ],
+    [
+      31.72,
+      64.776
+    ]
+  ],
+  "gapSeconds": 0.32,
+  "edgeFadeSeconds": 0.008,
+  "speed": 1,
+  "contains": "Original opening ambience, then Cantonese / Mandarin / English next-station and interchange only.",
+  "excluded": "All three right-hand-door sentences; all terminus / thank-you / exit announcements.",
+  "evidence": [
+    "/assets/v45/audio/evidence/machine-admiralty-asr.json",
+    "/assets/v45/audio/evidence/machine-targeted-asr.json",
+    "/assets/v45/audio/evidence/machine-silero-vad.json",
+    "/assets/v45/audio/evidence/voice_arrival_admiralty-rms.csv"
+  ],
+  "validation": {
+    "decodedDurations": {
+      "wav": 26.31,
+      "mp3": 26.31,
+      "ogg": 26.31
+    },
+    "cueCount": 9,
+    "sourceUnchanged": true,
+    "humanListening": false
+  },
+  "outputs": [
+    {
+      "file": "/assets/v46/audio/masters/voice_arrival_admiralty-short.wav",
+      "sha256": "943bcb17bbd8622c8d9b9fd06a62b698199e30cbe0e1bab63840e89cf4f9bbca",
+      "bytes": 2525804
+    },
+    {
+      "file": "/assets/v46/audio/voice_arrival_admiralty-short.mp3",
+      "sha256": "e2d92202fe9f98678de4b0feeea8fe7ebb995120745a8471f7962d3b269e1be7",
+      "bytes": 283757
+    },
+    {
+      "file": "/assets/v46/audio/voice_arrival_admiralty-short.ogg",
+      "sha256": "f4a733f46b1685e60008dbee8b7861b16e23163da1fb4496a04d5e847c4ed7d5",
+      "bytes": 226087
+    }
+  ]
+}

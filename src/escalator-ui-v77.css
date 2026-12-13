@@ -1,0 +1,51 @@
+/* Scoped staircase additions. Existing sorting and silhouette layouts stay as-is. */
+.football77,.palette77{margin-top:calc(8*var(--u));color:#385f58;min-width:0}
+.climb-panel.panel .stair77-instruction,.stair77-instruction{font-size:calc(14*var(--u));line-height:1.45;color:#486d5d;margin:0 0 calc(9*var(--u))}
+.football77-field{width:100%;height:calc(175*var(--u));border:calc(1*var(--u)) solid #9bb99d;border-radius:calc(12*var(--u));overflow:hidden;background:#c4e8c4}
+.football77-field>svg{display:block;width:100%;height:100%;overflow:visible}
+.football77-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(9*var(--u));margin-top:calc(10*var(--u))}
+.football77-controls .button{min-width:0;min-height:calc(43*var(--u));padding:calc(8*var(--u)) calc(9*var(--u));gap:calc(7*var(--u));font-size:calc(13*var(--u));line-height:1.15;color:#355f57;background:#f3f3dd;border-color:#a4bda0}
+.football77-controls .button kbd{font-size:calc(11*var(--u));flex:none}
+.stair77-feedback{min-height:calc(26*var(--u));margin-top:calc(10*var(--u));padding:calc(5*var(--u)) calc(8*var(--u));border-radius:calc(6*var(--u));font-size:calc(13*var(--u));line-height:1.35;background:#e3edd7;color:#4d735a}
+.stair77-feedback.is-wrong{color:#a94c3c;background:#fae3cd}
+.stair77-feedback.is-correct{color:#37774f;background:#d2e8c6}
+.stair77-note{display:block;font-size:calc(11*var(--u));line-height:1.3;margin-top:calc(7*var(--u));color:#6e7b60}
+.palette77-swatches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:calc(12*var(--u));margin:calc(14*var(--u)) calc(28*var(--u))}
+.palette77-swatch{display:flex;flex-direction:column;align-items:center;gap:calc(7*var(--u))}
+.palette77-swatch>i{display:block;width:100%;height:calc(69*var(--u));border-radius:calc(9*var(--u));background:var(--palette-color);border:calc(2*var(--u)) solid #fff9e5;box-shadow:0 calc(3*var(--u)) 0 #a7b7a0}
+.palette77-swatch>small{font-size:calc(11*var(--u));color:#6b7c65}
+.palette77-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:calc(9*var(--u));margin-top:calc(13*var(--u))}
+.palette77-options .palette77-choice{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(4*var(--u));min-height:calc(132*var(--u));min-width:0;padding:calc(11*var(--u)) calc(5*var(--u)) calc(8*var(--u));color:#3f6359;background:#f1f0dc;border-color:#a7b99e;box-shadow:0 calc(3*var(--u)) 0 #8b9f8b}
+.palette77-choice>kbd{position:absolute;top:calc(5*var(--u));left:calc(5*var(--u));font-size:calc(10*var(--u))}
+.palette77-choice>.palette77-face{width:calc(72*var(--u));height:calc(76*var(--u));object-fit:contain;image-rendering:pixelated}
+.palette77-choice>b{font-size:calc(12*var(--u));font-weight:800;line-height:1.25;overflow-wrap:anywhere}
+
+.palette77-options .palette77-choice.is-picked{background:#f0d58e;border-color:#bc9852;box-shadow:0 calc(3*var(--u)) 0 #ad8b4a}
+.climb-panel.panel.football-climb77,.climb-panel.panel.palette-climb77{top:calc(110*var(--u));max-height:calc(582*var(--u));padding:calc(18*var(--u)) calc(24*var(--u))}
+/* This small lesson has its own nine-second CSS clock, independent of the
+   production ball and keeper. Live redraws preserve its node and phase. */
+.football77-instructions{display:grid;grid-template-columns:minmax(0,1fr) calc(166*var(--u));gap:calc(12*var(--u));align-items:center;margin-bottom:calc(9*var(--u))}
+.football77-instructions>.stair77-instruction{margin:0}
+.football77-coach{width:calc(166*var(--u));height:calc(112*var(--u));margin:0;padding:calc(5*var(--u));border:calc(1*var(--u)) solid #b1c7a1;border-radius:calc(9*var(--u));background:#f4f3df;box-shadow:0 calc(2*var(--u)) 0 #d6dfbe;pointer-events:none;overflow:hidden}
+.football77-coach figcaption{display:flex;justify-content:space-between;align-items:center;color:#5d7e60;font-size:calc(10*var(--u));font-weight:800;line-height:1.2}
+.football77-coach>svg{display:block;width:100%;height:calc(61*var(--u));margin-top:calc(2*var(--u))}
+.football77-coach-ball{transform:translate(84px,55px);animation:football77-coach-ball 9s linear infinite}
+.football77-coach-keeper{transform:translate(84px,27px);animation:football77-coach-keeper 9s ease-in-out infinite}
+.football77-coach-keys{display:grid;grid-template-columns:1fr 1.35fr 1fr;gap:calc(3*var(--u));margin-top:calc(2*var(--u))}
+.football77-coach-keys>span{display:flex;align-items:center;justify-content:center;gap:calc(3*var(--u));border-radius:calc(3*var(--u));color:#668069;background:#e2ead5;line-height:1.1;padding:calc(1*var(--u)) calc(2*var(--u))}
+.football77-coach-keys kbd{padding:calc(1*var(--u)) calc(3*var(--u));font-size:calc(8.5*var(--u));border-color:#a9b99f;background:#fffbe9;line-height:1}
+.football77-coach-keys small{font-size:calc(8*var(--u));line-height:1}
+.football77-coach-left{animation:football77-coach-key-left 9s linear infinite}
+.football77-coach-centre{animation:football77-coach-key-centre 9s linear infinite}
+.football77-coach-right{animation:football77-coach-key-right 9s linear infinite}
+@keyframes football77-coach-ball{0%,9%{transform:translate(84px,55px) scale(1);opacity:1}23%,28%{transform:translate(38px,19px) scale(.75);opacity:1}30%,32%{transform:translate(38px,19px) scale(.75);opacity:0}33%,42%{transform:translate(84px,55px) scale(1);opacity:1}54%{transform:translate(84px,20px) scale(.75);opacity:1}61%{transform:translate(90px,46px) scale(.8);opacity:1}63%,65%{transform:translate(90px,46px) scale(.8);opacity:0}66%,75%{transform:translate(84px,55px) scale(1);opacity:1}89%,94%{transform:translate(130px,19px) scale(.75);opacity:1}96%,100%{transform:translate(130px,19px) scale(.75);opacity:0}}
+@keyframes football77-coach-keeper{0%,9%,30%,42%,63%,75%,96%,100%{transform:translate(84px,27px) rotate(0deg)}23%,28%{transform:translate(130px,27px) rotate(32deg)}54%{transform:translate(84px,20px) rotate(0deg)}61%{transform:translate(84px,27px) rotate(0deg)}89%,94%{transform:translate(38px,27px) rotate(-32deg)}}
+@keyframes football77-coach-key-left{0%,8%,29%,100%{background:#e2ead5;color:#668069;box-shadow:none}9%,28%{background:#efd084;color:#456758;box-shadow:0 0 0 calc(1*var(--u)) #c79d55}}
+@keyframes football77-coach-key-centre{0%,41%,62%,100%{background:#e2ead5;color:#668069;box-shadow:none}42%,61%{background:#efd084;color:#456758;box-shadow:0 0 0 calc(1*var(--u)) #c79d55}}
+@keyframes football77-coach-key-right{0%,74%,95%,100%{background:#e2ead5;color:#668069;box-shadow:none}75%,94%{background:#efd084;color:#456758;box-shadow:0 0 0 calc(1*var(--u)) #c79d55}}
+.game-paused .football77-coach *{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.football77-coach *{animation:none!important}}
+
+/* The generated chibi actors share a canonical128×192 foot baseline. Keep their
+   proportions intact while the existing SVG groups handle a small kick/dive. */
+.football77-keeper-art,.football77-shooter-art,.football77-coach-keeper-art{image-rendering:pixelated;filter:drop-shadow(0 1px 1px #426a5226)}

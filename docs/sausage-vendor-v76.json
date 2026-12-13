@@ -1,0 +1,14 @@
+{
+  "asset": "/assets/v76/npcs/sausage-vendor.png",
+  "key": "v76-event-sausage-vendor",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "source_file": "generated_images/exec-6b9ee5fd-ac91-47dd-bd3b-56e6e0747887.png",
+  "size": [
+    1374,
+    1145
+  ],
+  "postprocessing": "None. Original generated RGBA PNG copied into project without raster modification.",
+  "visual_check": "Single fictional elderly vendor with two complete arms, two complete legs and feet; five grilled sausages; cart beside the vendor with complete wheels; no text; original generic face.",
+  "prompt": "Use case: stylized-concept. Asset type: one integrated full-body NPC plus food cart sprite for a bright cozy campus pixel-art game. Primary request: an original friendly elderly Chinese grandfather street-food vendor grilling Chinese sausages, standing alongside his compact wheeled grill cart. This is a fictional generic elderly vendor, not any real person. Show the complete man from gray hair to both shoes, with a kind smiling lined face, short silver-gray hair, a light cream shirt with rolled sleeves, warm orange-brown apron, dark teal trousers and comfortable charcoal shoes. Exactly two arms and two legs, natural anatomy; both legs and both feet visible. His right hand uses metal tongs to turn a sausage on the grill; his left hand rests lightly on the side handle of the cart. The cart is beside him on his right, not directly in front of his body, so his torso, apron and two whole legs are clear. A small mint-teal and warm steel unroofed rectangular grill cart with an amber metal grate and exactly five plump browned Chinese grilled sausages, subtle sear lines and a few tiny wisps of cooking steam. The sausages look appetizing and clearly sausage-shaped. Two little dark cart wheels and a low shelf, no canopy. The man and cart form one connected, balanced isolated sprite group, approximately6:5 width-to-height overall, seen at a friendly three-quarter game view, ground-level foot/wheel baseline aligned. Complete tongs, hands, feet, grill and wheels inside the canvas with generous transparent padding on every side. Style: charming hand-painted pixel-art campus NPC with crisp fine stepped dark outlines, small intentional pixel clusters, soft shaded highlights, warm expressive character proportions, matching a friendly gray-haired janitor game sprite rather than realistic photography. Bright mint/teal, cream, warm amber and restrained orange, natural skin tones. Truly transparent background; no setting, pavement, floor panel, frame or opaque rectangle. No text, letters, prices, signs, brands, logos, watermark, flags, extra people, duplicate limbs or detached body parts. Nothing cropped."
+}

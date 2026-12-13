@@ -1,0 +1,7 @@
+key,runtime,dimensions,source,sha256,purpose
+v49-journal-day,/assets/v49/journal/journal-day.webp,1280x720,/assets/v49/journal/sources/journal-day-master.png,3522378fb64f1aeea3d29f859743d2831bd5a8ea1b267ca3275734805bfc37ae,loading journal theme
+v49-journal-rain,/assets/v49/journal/journal-rain.webp,1280x720,/assets/v49/journal/sources/journal-rain-master.png,acff05ee44b3ab2d921081fba45ed1f5bfa08418a341b4bb846dec2e0dbce151,loading journal theme
+v49-journal-sunset,/assets/v49/journal/journal-sunset.webp,1280x720,/assets/v49/journal/sources/journal-sunset-master.png,8dc0a17c8036e191aa3b680d540fba19509fc8a9484db0bf80b5c4c893d0050f,loading journal theme
+v49-prof-close,/assets/v49/journal/prof-close.png,384x480,/assets/v49/journal/sources/professor-story-master.png,d168cd05781bc7380ebf65576147a8e7f6dfb0e057ec1ab634853c8bef89ee5e,classroom call-out story
+v49-prof-ask,/assets/v49/journal/prof-ask.png,384x480,/assets/v49/journal/sources/professor-story-master.png,d168cd05781bc7380ebf65576147a8e7f6dfb0e057ec1ab634853c8bef89ee5e,classroom call-out story
+v49-prof-caught,/assets/v49/journal/prof-caught.png,384x480,/assets/v49/journal/sources/professor-story-master.png,d168cd05781bc7380ebf65576147a8e7f6dfb0e057ec1ab634853c8bef89ee5e,classroom call-out story

@@ -1,0 +1,1702 @@
+{
+  "version": 50,
+  "fps": 16,
+  "frameCount": 12,
+  "baseline": 282,
+  "identities": {
+    "M01": {
+      "name": "Matthew",
+      "sourceFile": "/assets/v50/motion-a/sources/M01-master.png",
+      "sourceSha256": "87d50716473d06d1505cab07988d412b5c12898b2c807a341f9beefd0e7c34d7",
+      "sharedScale": 0.8737864077669902,
+      "nativeBodyHeight": 267.81553398058253,
+      "standingReferenceFile": "/assets/characters/char-M01-front.png",
+      "standingReferenceHeightAt192": 271.20000000000005,
+      "renderScaleCorrection": 1.012637,
+      "baseline": 282,
+      "headAnchorX": 106.89220598324358,
+      "frames": [
+        {
+          "key": "v50-M01-run0",
+          "actualAlphaBounds": [
+            12,
+            15,
+            173,
+            282
+          ],
+          "sourceCrop": [
+            99,
+            18,
+            283,
+            324
+          ],
+          "x": 12,
+          "y": 15,
+          "flightLift": 0,
+          "scale": 0.8737864077669902
+        },
+        {
+          "key": "v50-M01-run1",
+          "actualAlphaBounds": [
+            32,
+            15,
+            145,
+            282
+          ],
+          "sourceCrop": [
+            483,
+            18,
+            612,
+            324
+          ],
+          "x": 32,
+          "y": 15,
+          "flightLift": 0,
+          "scale": 0.8737864077669902
+        },
+        {
+          "key": "v50-M01-run2",
+          "actualAlphaBounds": [
+            35,
+            14,
+            149,
+            281
+          ],
+          "sourceCrop": [
+            849,
+            17,
+            980,
+            323
+          ],
+          "x": 35,
+          "y": 14,
+          "flightLift": 1,
+          "scale": 0.8737864077669902
+        },
+        {
+          "key": "v50-M01-run3",
+          "actualAlphaBounds": [
+            34,
+            14,
+            144,
+            279
+          ],
+          "sourceCrop": [
+            1210,
+            18,
+            1336,
+            321
+          ],
+          "x": 34,
+          "y": 14,
+          "flightLift": 3,
+          "scale": 0.8737864077669902
+        },
+        {
+          "key": "v50-M01-run4",
+          "actualAlphaBounds": [
+            20,
+            14,
+            173,
+            255
+          ],
+          "sourceCrop": [
+            109,
+            380,
+            284,
+            656
+          ],
+          "x": 20,
+          "y": 14,
+          "flightLift": 27,
+          "scale": 0.8737864077669902
+        },
+        {
+          "key": "v50-M01-run5",
+          "actualAlphaBounds": [
+            20,
+            14,
+            165,
+            273
+          ],
+          "sourceCrop": [
+            471,
+            381,
+            637,
+            677
+          ],
+          "x": 20,
+          "y": 14,
+          "flightLift": 9,
+          "scale": 0.8737864077669902
+        },
+        {
+          "key": "v50-M01-run6",
+          "actualAlphaBounds": [
+            21,
+            14,
+            145,
+            282
+          ],
+          "sourceCrop": [
+            834,
+            381,
+            976,
+            688
+          ],
+          "x": 21,
+          "y": 14,
+          "flightLift": 0,
+          "scale": 0.8737864077669902
+        },
+        {
+          "key": "v50-M01-run7",
+          "actualAlphaBounds": [
+            34,
+            13,
+            143,
+            282
+          ],
+          "sourceCrop": [
+            1211,
+            381,
+            1336,
+            689
+          ],
+          "x": 34,
+          "y": 13,
+          "flightLift": 0,
+          "scale": 0.8737864077669902
+        },
+        {
+          "key": "v50-M01-run8",
+          "actualAlphaBounds": [
+            35,
+            12,
+            143,
+            282
+          ],
+          "sourceCrop": [
+            126,
+            743,
+            250,
+            1052
+          ],
+          "x": 35,
+          "y": 12,
+          "flightLift": 0,
+          "scale": 0.8737864077669902
+        },
+        {
+          "key": "v50-M01-run9",
+          "actualAlphaBounds": [
+            25,
+            14,
+            150,
+            277
+          ],
+          "sourceCrop": [
+            476,
+            744,
+            619,
+            1045
+          ],
+          "x": 25,
+          "y": 14,
+          "flightLift": 5,
+          "scale": 0.8737864077669902
+        },
+        {
+          "key": "v50-M01-run10",
+          "actualAlphaBounds": [
+            6,
+            14,
+            181,
+            259
+          ],
+          "sourceCrop": [
+            817,
+            743,
+            1017,
+            1023
+          ],
+          "x": 6,
+          "y": 14,
+          "flightLift": 23,
+          "scale": 0.8737864077669902
+        },
+        {
+          "key": "v50-M01-run11",
+          "actualAlphaBounds": [
+            27,
+            14,
+            153,
+            282
+          ],
+          "sourceCrop": [
+            1202,
+            744,
+            1346,
+            1051
+          ],
+          "x": 27,
+          "y": 14,
+          "flightLift": 0,
+          "scale": 0.8737864077669902
+        }
+      ]
+    },
+    "F01": {
+      "name": "Chloe",
+      "sourceFile": "/assets/v50/motion-a/sources/F01-master.png",
+      "sourceSha256": "5de565af872079f4e4476fe646ee1e4a87f90df54ff4b9007b31f8bd06be4a52",
+      "sharedScale": 0.7890482782718172,
+      "nativeBodyHeight": 246.9721110990788,
+      "standingReferenceFile": "/assets/characters/char-F01-front.png",
+      "standingReferenceHeightAt192": 270.0,
+      "renderScaleCorrection": 1.093241,
+      "baseline": 282,
+      "headAnchorX": 100.7137332962427,
+      "frames": [
+        {
+          "key": "v50-F01-run0",
+          "actualAlphaBounds": [
+            6,
+            35,
+            162,
+            282
+          ],
+          "sourceCrop": [
+            72,
+            21,
+            270,
+            334
+          ],
+          "x": 6,
+          "y": 35,
+          "flightLift": 0,
+          "scale": 0.7890482782718172
+        },
+        {
+          "key": "v50-F01-run1",
+          "actualAlphaBounds": [
+            24,
+            36,
+            146,
+            282
+          ],
+          "sourceCrop": [
+            456,
+            21,
+            611,
+            333
+          ],
+          "x": 24,
+          "y": 36,
+          "flightLift": 0,
+          "scale": 0.7890482782718172
+        },
+        {
+          "key": "v50-F01-run2",
+          "actualAlphaBounds": [
+            32,
+            35,
+            153,
+            280
+          ],
+          "sourceCrop": [
+            828,
+            21,
+            981,
+            331
+          ],
+          "x": 32,
+          "y": 35,
+          "flightLift": 2,
+          "scale": 0.7890482782718172
+        },
+        {
+          "key": "v50-F01-run3",
+          "actualAlphaBounds": [
+            27,
+            35,
+            152,
+            275
+          ],
+          "sourceCrop": [
+            1185,
+            21,
+            1344,
+            325
+          ],
+          "x": 27,
+          "y": 35,
+          "flightLift": 7,
+          "scale": 0.7890482782718172
+        },
+        {
+          "key": "v50-F01-run4",
+          "actualAlphaBounds": [
+            6,
+            35,
+            184,
+            254
+          ],
+          "sourceCrop": [
+            75,
+            383,
+            301,
+            660
+          ],
+          "x": 6,
+          "y": 35,
+          "flightLift": 28,
+          "scale": 0.7890482782718172
+        },
+        {
+          "key": "v50-F01-run5",
+          "actualAlphaBounds": [
+            15,
+            35,
+            169,
+            275
+          ],
+          "sourceCrop": [
+            445,
+            384,
+            640,
+            688
+          ],
+          "x": 15,
+          "y": 35,
+          "flightLift": 7,
+          "scale": 0.7890482782718172
+        },
+        {
+          "key": "v50-F01-run6",
+          "actualAlphaBounds": [
+            22,
+            35,
+            152,
+            282
+          ],
+          "sourceCrop": [
+            816,
+            384,
+            981,
+            697
+          ],
+          "x": 22,
+          "y": 35,
+          "flightLift": 0,
+          "scale": 0.7890482782718172
+        },
+        {
+          "key": "v50-F01-run7",
+          "actualAlphaBounds": [
+            29,
+            34,
+            147,
+            282
+          ],
+          "sourceCrop": [
+            1186,
+            384,
+            1336,
+            698
+          ],
+          "x": 29,
+          "y": 34,
+          "flightLift": 0,
+          "scale": 0.7890482782718172
+        },
+        {
+          "key": "v50-F01-run8",
+          "actualAlphaBounds": [
+            31,
+            31,
+            146,
+            282
+          ],
+          "sourceCrop": [
+            104,
+            747,
+            250,
+            1065
+          ],
+          "x": 31,
+          "y": 31,
+          "flightLift": 0,
+          "scale": 0.7890482782718172
+        },
+        {
+          "key": "v50-F01-run9",
+          "actualAlphaBounds": [
+            23,
+            35,
+            148,
+            280
+          ],
+          "sourceCrop": [
+            456,
+            748,
+            614,
+            1058
+          ],
+          "x": 23,
+          "y": 35,
+          "flightLift": 2,
+          "scale": 0.7890482782718172
+        },
+        {
+          "key": "v50-F01-run10",
+          "actualAlphaBounds": [
+            6,
+            35,
+            186,
+            258
+          ],
+          "sourceCrop": [
+            799,
+            748,
+            1027,
+            1031
+          ],
+          "x": 6,
+          "y": 35,
+          "flightLift": 24,
+          "scale": 0.7890482782718172
+        },
+        {
+          "key": "v50-F01-run11",
+          "actualAlphaBounds": [
+            7,
+            32,
+            167,
+            282
+          ],
+          "sourceCrop": [
+            1159,
+            748,
+            1362,
+            1065
+          ],
+          "x": 7,
+          "y": 32,
+          "flightLift": 0,
+          "scale": 0.7890482782718172
+        }
+      ]
+    },
+    "M02": {
+      "name": "Ethan",
+      "sourceFile": "/assets/v50/motion-a/sources/M02-master.png",
+      "sourceSha256": "3013e2b722f05d83635621382890582c062a60a77e41ce8544c82b54a0fac9e2",
+      "sharedScale": 0.756287923913826,
+      "nativeBodyHeight": 241.2558477285105,
+      "standingReferenceFile": "/assets/characters/char-M02-front.png",
+      "standingReferenceHeightAt192": 270.0,
+      "renderScaleCorrection": 1.119144,
+      "baseline": 282,
+      "headAnchorX": 107.48935794035236,
+      "frames": [
+        {
+          "key": "v50-M02-run0",
+          "actualAlphaBounds": [
+            22,
+            41,
+            159,
+            282
+          ],
+          "sourceCrop": [
+            85,
+            19,
+            266,
+            338
+          ],
+          "x": 22,
+          "y": 41,
+          "flightLift": 0,
+          "scale": 0.756287923913826
+        },
+        {
+          "key": "v50-M02-run1",
+          "actualAlphaBounds": [
+            43,
+            41,
+            138,
+            282
+          ],
+          "sourceCrop": [
+            475,
+            20,
+            600,
+            339
+          ],
+          "x": 43,
+          "y": 41,
+          "flightLift": 0,
+          "scale": 0.756287923913826
+        },
+        {
+          "key": "v50-M02-run2",
+          "actualAlphaBounds": [
+            46,
+            40,
+            137,
+            282
+          ],
+          "sourceCrop": [
+            841,
+            19,
+            963,
+            339
+          ],
+          "x": 46,
+          "y": 40,
+          "flightLift": 0,
+          "scale": 0.756287923913826
+        },
+        {
+          "key": "v50-M02-run3",
+          "actualAlphaBounds": [
+            24,
+            41,
+            144,
+            281
+          ],
+          "sourceCrop": [
+            1174,
+            20,
+            1333,
+            338
+          ],
+          "x": 24,
+          "y": 41,
+          "flightLift": 1,
+          "scale": 0.756287923913826
+        },
+        {
+          "key": "v50-M02-run4",
+          "actualAlphaBounds": [
+            11,
+            41,
+            186,
+            266
+          ],
+          "sourceCrop": [
+            71,
+            383,
+            303,
+            680
+          ],
+          "x": 11,
+          "y": 41,
+          "flightLift": 16,
+          "scale": 0.756287923913826
+        },
+        {
+          "key": "v50-M02-run5",
+          "actualAlphaBounds": [
+            24,
+            41,
+            164,
+            273
+          ],
+          "sourceCrop": [
+            450,
+            382,
+            635,
+            689
+          ],
+          "x": 24,
+          "y": 41,
+          "flightLift": 9,
+          "scale": 0.756287923913826
+        },
+        {
+          "key": "v50-M02-run6",
+          "actualAlphaBounds": [
+            38,
+            45,
+            138,
+            282
+          ],
+          "sourceCrop": [
+            831,
+            382,
+            963,
+            696
+          ],
+          "x": 38,
+          "y": 45,
+          "flightLift": 0,
+          "scale": 0.756287923913826
+        },
+        {
+          "key": "v50-M02-run7",
+          "actualAlphaBounds": [
+            42,
+            40,
+            137,
+            282
+          ],
+          "sourceCrop": [
+            1199,
+            382,
+            1325,
+            702
+          ],
+          "x": 42,
+          "y": 40,
+          "flightLift": 0,
+          "scale": 0.756287923913826
+        },
+        {
+          "key": "v50-M02-run8",
+          "actualAlphaBounds": [
+            30,
+            41,
+            137,
+            281
+          ],
+          "sourceCrop": [
+            97,
+            744,
+            239,
+            1062
+          ],
+          "x": 30,
+          "y": 41,
+          "flightLift": 1,
+          "scale": 0.756287923913826
+        },
+        {
+          "key": "v50-M02-run9",
+          "actualAlphaBounds": [
+            22,
+            39,
+            139,
+            282
+          ],
+          "sourceCrop": [
+            447,
+            744,
+            602,
+            1065
+          ],
+          "x": 22,
+          "y": 39,
+          "flightLift": 0,
+          "scale": 0.756287923913826
+        },
+        {
+          "key": "v50-M02-run10",
+          "actualAlphaBounds": [
+            6,
+            42,
+            181,
+            266
+          ],
+          "sourceCrop": [
+            789,
+            744,
+            1021,
+            1042
+          ],
+          "x": 6,
+          "y": 41,
+          "flightLift": 16,
+          "scale": 0.756287923913826
+        },
+        {
+          "key": "v50-M02-run11",
+          "actualAlphaBounds": [
+            26,
+            39,
+            149,
+            282
+          ],
+          "sourceCrop": [
+            1178,
+            745,
+            1341,
+            1066
+          ],
+          "x": 26,
+          "y": 39,
+          "flightLift": 0,
+          "scale": 0.756287923913826
+        }
+      ]
+    },
+    "F02": {
+      "name": "Iris",
+      "sourceFile": "/assets/v50/motion-a/sources/F02-master.png",
+      "sourceSha256": "9b1cbaa075d3e3b4d0afe0595387fd20fb38885e8b31e44478353bd0b6b6a0db",
+      "sharedScale": 0.8626198083067093,
+      "nativeBodyHeight": 265.6869009584664,
+      "standingReferenceFile": "/assets/characters/char-F02-front.png",
+      "standingReferenceHeightAt192": 271.20000000000005,
+      "renderScaleCorrection": 1.02075,
+      "baseline": 282,
+      "headAnchorX": 93.24971625850198,
+      "frames": [
+        {
+          "key": "v50-F02-run0",
+          "actualAlphaBounds": [
+            10,
+            16,
+            169,
+            282
+          ],
+          "sourceCrop": [
+            87,
+            21,
+            271,
+            329
+          ],
+          "x": 10,
+          "y": 16,
+          "flightLift": 0,
+          "scale": 0.8626198083067093
+        },
+        {
+          "key": "v50-F02-run1",
+          "actualAlphaBounds": [
+            31,
+            16,
+            145,
+            282
+          ],
+          "sourceCrop": [
+            474,
+            21,
+            606,
+            329
+          ],
+          "x": 31,
+          "y": 16,
+          "flightLift": 0,
+          "scale": 0.8626198083067093
+        },
+        {
+          "key": "v50-F02-run2",
+          "actualAlphaBounds": [
+            37,
+            16,
+            143,
+            277
+          ],
+          "sourceCrop": [
+            843,
+            21,
+            966,
+            324
+          ],
+          "x": 37,
+          "y": 16,
+          "flightLift": 5,
+          "scale": 0.8626198083067093
+        },
+        {
+          "key": "v50-F02-run3",
+          "actualAlphaBounds": [
+            28,
+            16,
+            149,
+            275
+          ],
+          "sourceCrop": [
+            1194,
+            21,
+            1334,
+            321
+          ],
+          "x": 28,
+          "y": 16,
+          "flightLift": 7,
+          "scale": 0.8626198083067093
+        },
+        {
+          "key": "v50-F02-run4",
+          "actualAlphaBounds": [
+            8,
+            16,
+            169,
+            260
+          ],
+          "sourceCrop": [
+            85,
+            384,
+            272,
+            667
+          ],
+          "x": 8,
+          "y": 16,
+          "flightLift": 22,
+          "scale": 0.8626198083067093
+        },
+        {
+          "key": "v50-F02-run5",
+          "actualAlphaBounds": [
+            22,
+            16,
+            158,
+            277
+          ],
+          "sourceCrop": [
+            463,
+            386,
+            621,
+            689
+          ],
+          "x": 22,
+          "y": 16,
+          "flightLift": 5,
+          "scale": 0.8626198083067093
+        },
+        {
+          "key": "v50-F02-run6",
+          "actualAlphaBounds": [
+            16,
+            16,
+            150,
+            282
+          ],
+          "sourceCrop": [
+            819,
+            386,
+            974,
+            694
+          ],
+          "x": 16,
+          "y": 16,
+          "flightLift": 0,
+          "scale": 0.8626198083067093
+        },
+        {
+          "key": "v50-F02-run7",
+          "actualAlphaBounds": [
+            32,
+            14,
+            141,
+            282
+          ],
+          "sourceCrop": [
+            1199,
+            384,
+            1325,
+            695
+          ],
+          "x": 32,
+          "y": 14,
+          "flightLift": 0,
+          "scale": 0.8626198083067093
+        },
+        {
+          "key": "v50-F02-run8",
+          "actualAlphaBounds": [
+            37,
+            12,
+            139,
+            282
+          ],
+          "sourceCrop": [
+            119,
+            748,
+            237,
+            1061
+          ],
+          "x": 37,
+          "y": 12,
+          "flightLift": 0,
+          "scale": 0.8626198083067093
+        },
+        {
+          "key": "v50-F02-run9",
+          "actualAlphaBounds": [
+            21,
+            16,
+            150,
+            279
+          ],
+          "sourceCrop": [
+            462,
+            749,
+            611,
+            1054
+          ],
+          "x": 21,
+          "y": 16,
+          "flightLift": 3,
+          "scale": 0.8626198083067093
+        },
+        {
+          "key": "v50-F02-run10",
+          "actualAlphaBounds": [
+            12,
+            16,
+            174,
+            266
+          ],
+          "sourceCrop": [
+            814,
+            748,
+            1002,
+            1038
+          ],
+          "x": 12,
+          "y": 16,
+          "flightLift": 16,
+          "scale": 0.8626198083067093
+        },
+        {
+          "key": "v50-F02-run11",
+          "actualAlphaBounds": [
+            6,
+            15,
+            167,
+            282
+          ],
+          "sourceCrop": [
+            1169,
+            747,
+            1356,
+            1056
+          ],
+          "x": 6,
+          "y": 15,
+          "flightLift": 0,
+          "scale": 0.8626198083067093
+        }
+      ]
+    },
+    "U01": {
+      "name": "Aurora",
+      "sourceFile": "/assets/v50/motion-a/sources/U01-master.png",
+      "sourceSha256": "e54f13b6596b1e48e5924b99b1ab06e824f11b68bd2d6c727a4c7f9a16d0beff",
+      "sharedScale": 0.8780487804878049,
+      "nativeBodyHeight": 266.4878048780488,
+      "standingReferenceFile": "/assets/v47/cast-a/char-U01-front.png",
+      "standingReferenceHeightAt192": 270.0,
+      "renderScaleCorrection": 1.01318,
+      "baseline": 282,
+      "headAnchorX": 95.84102137396641,
+      "frames": [
+        {
+          "key": "v50-U01-run0",
+          "actualAlphaBounds": [
+            13,
+            13,
+            166,
+            282
+          ],
+          "sourceCrop": [
+            90,
+            28,
+            264,
+            334
+          ],
+          "x": 13,
+          "y": 13,
+          "flightLift": 0,
+          "scale": 0.8780487804878049
+        },
+        {
+          "key": "v50-U01-run1",
+          "actualAlphaBounds": [
+            14,
+            17,
+            148,
+            282
+          ],
+          "sourceCrop": [
+            453,
+            32,
+            606,
+            334
+          ],
+          "x": 14,
+          "y": 17,
+          "flightLift": 0,
+          "scale": 0.8780487804878049
+        },
+        {
+          "key": "v50-U01-run2",
+          "actualAlphaBounds": [
+            17,
+            16,
+            150,
+            279
+          ],
+          "sourceCrop": [
+            818,
+            33,
+            969,
+            333
+          ],
+          "x": 17,
+          "y": 16,
+          "flightLift": 3,
+          "scale": 0.8780487804878049
+        },
+        {
+          "key": "v50-U01-run3",
+          "actualAlphaBounds": [
+            15,
+            16,
+            153,
+            272
+          ],
+          "sourceCrop": [
+            1179,
+            28,
+            1336,
+            320
+          ],
+          "x": 15,
+          "y": 16,
+          "flightLift": 10,
+          "scale": 0.8780487804878049
+        },
+        {
+          "key": "v50-U01-run4",
+          "actualAlphaBounds": [
+            12,
+            16,
+            183,
+            257
+          ],
+          "sourceCrop": [
+            91,
+            388,
+            286,
+            662
+          ],
+          "x": 12,
+          "y": 16,
+          "flightLift": 25,
+          "scale": 0.8780487804878049
+        },
+        {
+          "key": "v50-U01-run5",
+          "actualAlphaBounds": [
+            14,
+            16,
+            174,
+            277
+          ],
+          "sourceCrop": [
+            455,
+            391,
+            637,
+            688
+          ],
+          "x": 14,
+          "y": 16,
+          "flightLift": 5,
+          "scale": 0.8780487804878049
+        },
+        {
+          "key": "v50-U01-run6",
+          "actualAlphaBounds": [
+            15,
+            15,
+            165,
+            282
+          ],
+          "sourceCrop": [
+            817,
+            392,
+            988,
+            696
+          ],
+          "x": 15,
+          "y": 15,
+          "flightLift": 0,
+          "scale": 0.8780487804878049
+        },
+        {
+          "key": "v50-U01-run7",
+          "actualAlphaBounds": [
+            16,
+            16,
+            144,
+            282
+          ],
+          "sourceCrop": [
+            1182,
+            393,
+            1328,
+            696
+          ],
+          "x": 16,
+          "y": 16,
+          "flightLift": 0,
+          "scale": 0.8780487804878049
+        },
+        {
+          "key": "v50-U01-run8",
+          "actualAlphaBounds": [
+            14,
+            16,
+            141,
+            281
+          ],
+          "sourceCrop": [
+            94,
+            758,
+            239,
+            1060
+          ],
+          "x": 14,
+          "y": 16,
+          "flightLift": 1,
+          "scale": 0.8780487804878049
+        },
+        {
+          "key": "v50-U01-run9",
+          "actualAlphaBounds": [
+            14,
+            16,
+            150,
+            275
+          ],
+          "sourceCrop": [
+            456,
+            759,
+            611,
+            1054
+          ],
+          "x": 14,
+          "y": 16,
+          "flightLift": 7,
+          "scale": 0.8780487804878049
+        },
+        {
+          "key": "v50-U01-run10",
+          "actualAlphaBounds": [
+            6,
+            16,
+            186,
+            255
+          ],
+          "sourceCrop": [
+            810,
+            757,
+            1015,
+            1029
+          ],
+          "x": 6,
+          "y": 16,
+          "flightLift": 27,
+          "scale": 0.8780487804878049
+        },
+        {
+          "key": "v50-U01-run11",
+          "actualAlphaBounds": [
+            16,
+            16,
+            175,
+            279
+          ],
+          "sourceCrop": [
+            1179,
+            759,
+            1360,
+            1059
+          ],
+          "x": 16,
+          "y": 16,
+          "flightLift": 3,
+          "scale": 0.8780487804878049
+        }
+      ]
+    },
+    "U02": {
+      "name": "Celine",
+      "sourceFile": "/assets/v50/motion-a/sources/U02-master.png",
+      "sourceSha256": "b8fcb555191607d5642bc313fbafb497e9a28b866edd667679456db01380ff1d",
+      "sharedScale": 0.8359133126934984,
+      "nativeBodyHeight": 268.328173374613,
+      "standingReferenceFile": "/assets/v47/cast-a/char-U02-front.png",
+      "standingReferenceHeightAt192": 270.0,
+      "renderScaleCorrection": 1.006231,
+      "baseline": 282,
+      "headAnchorX": 104.03292305368875,
+      "frames": [
+        {
+          "key": "v50-U02-run0",
+          "actualAlphaBounds": [
+            14,
+            14,
+            168,
+            282
+          ],
+          "sourceCrop": [
+            82,
+            12,
+            266,
+            333
+          ],
+          "x": 14,
+          "y": 14,
+          "flightLift": 0,
+          "scale": 0.8359133126934984
+        },
+        {
+          "key": "v50-U02-run1",
+          "actualAlphaBounds": [
+            33,
+            14,
+            152,
+            282
+          ],
+          "sourceCrop": [
+            468,
+            12,
+            610,
+            333
+          ],
+          "x": 33,
+          "y": 14,
+          "flightLift": 0,
+          "scale": 0.8359133126934984
+        },
+        {
+          "key": "v50-U02-run2",
+          "actualAlphaBounds": [
+            33,
+            14,
+            148,
+            281
+          ],
+          "sourceCrop": [
+            830,
+            12,
+            967,
+            332
+          ],
+          "x": 33,
+          "y": 14,
+          "flightLift": 1,
+          "scale": 0.8359133126934984
+        },
+        {
+          "key": "v50-U02-run3",
+          "actualAlphaBounds": [
+            25,
+            14,
+            150,
+            276
+          ],
+          "sourceCrop": [
+            1182,
+            12,
+            1331,
+            326
+          ],
+          "x": 25,
+          "y": 14,
+          "flightLift": 6,
+          "scale": 0.8359133126934984
+        },
+        {
+          "key": "v50-U02-run4",
+          "actualAlphaBounds": [
+            6,
+            14,
+            172,
+            252
+          ],
+          "sourceCrop": [
+            75,
+            374,
+            273,
+            659
+          ],
+          "x": 6,
+          "y": 14,
+          "flightLift": 30,
+          "scale": 0.8359133126934984
+        },
+        {
+          "key": "v50-U02-run5",
+          "actualAlphaBounds": [
+            19,
+            14,
+            169,
+            272
+          ],
+          "sourceCrop": [
+            451,
+            375,
+            631,
+            684
+          ],
+          "x": 19,
+          "y": 14,
+          "flightLift": 10,
+          "scale": 0.8359133126934984
+        },
+        {
+          "key": "v50-U02-run6",
+          "actualAlphaBounds": [
+            22,
+            15,
+            158,
+            282
+          ],
+          "sourceCrop": [
+            816,
+            375,
+            979,
+            695
+          ],
+          "x": 22,
+          "y": 15,
+          "flightLift": 0,
+          "scale": 0.8359133126934984
+        },
+        {
+          "key": "v50-U02-run7",
+          "actualAlphaBounds": [
+            21,
+            14,
+            151,
+            282
+          ],
+          "sourceCrop": [
+            1177,
+            375,
+            1333,
+            696
+          ],
+          "x": 21,
+          "y": 14,
+          "flightLift": 0,
+          "scale": 0.8359133126934984
+        },
+        {
+          "key": "v50-U02-run8",
+          "actualAlphaBounds": [
+            18,
+            14,
+            150,
+            282
+          ],
+          "sourceCrop": [
+            88,
+            739,
+            246,
+            1060
+          ],
+          "x": 18,
+          "y": 14,
+          "flightLift": 0,
+          "scale": 0.8359133126934984
+        },
+        {
+          "key": "v50-U02-run9",
+          "actualAlphaBounds": [
+            21,
+            14,
+            152,
+            281
+          ],
+          "sourceCrop": [
+            453,
+            739,
+            610,
+            1059
+          ],
+          "x": 21,
+          "y": 14,
+          "flightLift": 1,
+          "scale": 0.8359133126934984
+        },
+        {
+          "key": "v50-U02-run10",
+          "actualAlphaBounds": [
+            11,
+            14,
+            173,
+            257
+          ],
+          "sourceCrop": [
+            804,
+            738,
+            998,
+            1029
+          ],
+          "x": 11,
+          "y": 14,
+          "flightLift": 25,
+          "scale": 0.8359133126934984
+        },
+        {
+          "key": "v50-U02-run11",
+          "actualAlphaBounds": [
+            20,
+            12,
+            163,
+            282
+          ],
+          "sourceCrop": [
+            1177,
+            738,
+            1348,
+            1061
+          ],
+          "x": 20,
+          "y": 12,
+          "flightLift": 0,
+          "scale": 0.8359133126934984
+        }
+      ]
+    },
+    "U03": {
+      "name": "Nico",
+      "sourceFile": "/assets/v50/motion-a/sources/U03-master.png",
+      "sourceSha256": "444f4e4e96d585aae1a031489c6786ccc33b7f253f2d8378796cadd51540d385",
+      "sharedScale": 0.8053970587572941,
+      "nativeBodyHeight": 255.71356615544087,
+      "standingReferenceFile": "/assets/v47/cast-a/char-U03-front.png",
+      "standingReferenceHeightAt192": 270.0,
+      "renderScaleCorrection": 1.055869,
+      "baseline": 282,
+      "headAnchorX": 113.46052761786994,
+      "frames": [
+        {
+          "key": "v50-U03-run0",
+          "actualAlphaBounds": [
+            6,
+            24,
+            178,
+            282
+          ],
+          "sourceCrop": [
+            60,
+            18,
+            273,
+            338
+          ],
+          "x": 6,
+          "y": 24,
+          "flightLift": 0,
+          "scale": 0.8053970587572941
+        },
+        {
+          "key": "v50-U03-run1",
+          "actualAlphaBounds": [
+            42,
+            23,
+            148,
+            282
+          ],
+          "sourceCrop": [
+            465,
+            18,
+            597,
+            340
+          ],
+          "x": 42,
+          "y": 23,
+          "flightLift": 0,
+          "scale": 0.8053970587572941
+        },
+        {
+          "key": "v50-U03-run2",
+          "actualAlphaBounds": [
+            45,
+            26,
+            152,
+            275
+          ],
+          "sourceCrop": [
+            832,
+            18,
+            965,
+            327
+          ],
+          "x": 45,
+          "y": 26,
+          "flightLift": 7,
+          "scale": 0.8053970587572941
+        },
+        {
+          "key": "v50-U03-run3",
+          "actualAlphaBounds": [
+            25,
+            26,
+            153,
+            280
+          ],
+          "sourceCrop": [
+            1170,
+            18,
+            1329,
+            333
+          ],
+          "x": 25,
+          "y": 26,
+          "flightLift": 2,
+          "scale": 0.8053970587572941
+        },
+        {
+          "key": "v50-U03-run4",
+          "actualAlphaBounds": [
+            8,
+            26,
+            157,
+            262
+          ],
+          "sourceCrop": [
+            64,
+            380,
+            249,
+            673
+          ],
+          "x": 8,
+          "y": 26,
+          "flightLift": 20,
+          "scale": 0.8053970587572941
+        },
+        {
+          "key": "v50-U03-run5",
+          "actualAlphaBounds": [
+            18,
+            26,
+            174,
+            279
+          ],
+          "sourceCrop": [
+            438,
+            380,
+            632,
+            694
+          ],
+          "x": 18,
+          "y": 26,
+          "flightLift": 3,
+          "scale": 0.8053970587572941
+        },
+        {
+          "key": "v50-U03-run6",
+          "actualAlphaBounds": [
+            22,
+            29,
+            157,
+            282
+          ],
+          "sourceCrop": [
+            805,
+            380,
+            972,
+            694
+          ],
+          "x": 22,
+          "y": 29,
+          "flightLift": 0,
+          "scale": 0.8053970587572941
+        },
+        {
+          "key": "v50-U03-run7",
+          "actualAlphaBounds": [
+            40,
+            28,
+            148,
+            282
+          ],
+          "sourceCrop": [
+            1189,
+            380,
+            1323,
+            695
+          ],
+          "x": 40,
+          "y": 28,
+          "flightLift": 0,
+          "scale": 0.8053970587572941
+        },
+        {
+          "key": "v50-U03-run8",
+          "actualAlphaBounds": [
+            36,
+            21,
+            149,
+            282
+          ],
+          "sourceCrop": [
+            99,
+            743,
+            239,
+            1067
+          ],
+          "x": 36,
+          "y": 21,
+          "flightLift": 0,
+          "scale": 0.8053970587572941
+        },
+        {
+          "key": "v50-U03-run9",
+          "actualAlphaBounds": [
+            19,
+            23,
+            154,
+            282
+          ],
+          "sourceCrop": [
+            440,
+            743,
+            608,
+            1065
+          ],
+          "x": 19,
+          "y": 23,
+          "flightLift": 0,
+          "scale": 0.8053970587572941
+        },
+        {
+          "key": "v50-U03-run10",
+          "actualAlphaBounds": [
+            9,
+            26,
+            185,
+            264
+          ],
+          "sourceCrop": [
+            790,
+            743,
+            1010,
+            1038
+          ],
+          "x": 9,
+          "y": 26,
+          "flightLift": 18,
+          "scale": 0.8053970587572941
+        },
+        {
+          "key": "v50-U03-run11",
+          "actualAlphaBounds": [
+            10,
+            23,
+            178,
+            282
+          ],
+          "sourceCrop": [
+            1151,
+            743,
+            1359,
+            1064
+          ],
+          "x": 10,
+          "y": 23,
+          "flightLift": 0,
+          "scale": 0.8053970587572941
+        }
+      ]
+    }
+  }
+}

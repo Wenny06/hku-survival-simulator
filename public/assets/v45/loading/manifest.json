@@ -1,0 +1,385 @@
+[
+  {
+    "key": "v45-loading-cover",
+    "url": "/assets/v45/loading/cover.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "v45-gen-loading-cover",
+    "sourceFile": "/assets/v45/loading/sources/cover-generated.png",
+    "sourceSha256": "56e0ee482dbf76861c63b6bbd933087c9b8bf988f0d4a4c5120f639c75267fca",
+    "transparent": false,
+    "status": "generated-and-normalized"
+  },
+  {
+    "key": "v45-pack-M01-0",
+    "url": "/assets/v45/loading/M01-pack-0.png",
+    "width": 384,
+    "height": 384,
+    "baseline": 365,
+    "sourceId": "v45-gen-M01-packing-sheet",
+    "characterId": "M01",
+    "bag": "navy backpack",
+    "frame": 0,
+    "pose": "hold-book",
+    "sourceFile": "/assets/v45/loading/sources/M01-three-poses-generated.png",
+    "sourceCrop": [
+      212,
+      16,
+      807,
+      526
+    ],
+    "sourceSha256": "ff2f13346c82b6433ed52795c7b478982dc554ded32f8f8119d369b74c3d5f89",
+    "reference": "/assets/characters/char-M01-class_idle.png",
+    "uniformScale": 0.6050420168067226,
+    "contentPlacement": [
+      12,
+      57,
+      360,
+      309
+    ],
+    "transparent": true,
+    "alphaHazeMaxCleared": 8,
+    "status": "generated-and-normalized"
+  },
+  {
+    "key": "v45-pack-M01-1",
+    "url": "/assets/v45/loading/M01-pack-1.png",
+    "width": 384,
+    "height": 384,
+    "baseline": 365,
+    "sourceId": "v45-gen-M01-packing-sheet",
+    "characterId": "M01",
+    "bag": "navy backpack",
+    "frame": 1,
+    "pose": "lower-book-into-open-bag",
+    "sourceFile": "/assets/v45/loading/sources/M01-three-poses-generated.png",
+    "sourceCrop": [
+      212,
+      544,
+      807,
+      1008
+    ],
+    "sourceSha256": "ff2f13346c82b6433ed52795c7b478982dc554ded32f8f8119d369b74c3d5f89",
+    "reference": "/assets/characters/char-M01-class_idle.png",
+    "uniformScale": 0.6050420168067226,
+    "contentPlacement": [
+      12,
+      85,
+      360,
+      281
+    ],
+    "transparent": true,
+    "alphaHazeMaxCleared": 8,
+    "status": "generated-and-normalized"
+  },
+  {
+    "key": "v45-pack-M01-2",
+    "url": "/assets/v45/loading/M01-pack-2.png",
+    "width": 384,
+    "height": 384,
+    "baseline": 365,
+    "sourceId": "v45-gen-M01-packing-sheet",
+    "characterId": "M01",
+    "bag": "navy backpack",
+    "frame": 2,
+    "pose": "close-bag",
+    "sourceFile": "/assets/v45/loading/sources/M01-three-poses-generated.png",
+    "sourceCrop": [
+      212,
+      1021,
+      807,
+      1521
+    ],
+    "sourceSha256": "ff2f13346c82b6433ed52795c7b478982dc554ded32f8f8119d369b74c3d5f89",
+    "reference": "/assets/characters/char-M01-class_idle.png",
+    "uniformScale": 0.6050420168067226,
+    "contentPlacement": [
+      12,
+      63,
+      360,
+      303
+    ],
+    "transparent": true,
+    "alphaHazeMaxCleared": 8,
+    "status": "generated-and-normalized"
+  },
+  {
+    "key": "v45-pack-F01-0",
+    "url": "/assets/v45/loading/F01-pack-0.png",
+    "width": 384,
+    "height": 384,
+    "baseline": 365,
+    "sourceId": "v45-gen-F01-packing-sheet",
+    "characterId": "F01",
+    "bag": "burgundy shoulder bag",
+    "frame": 0,
+    "pose": "hold-book",
+    "sourceFile": "/assets/v45/loading/sources/F01-three-poses-generated.png",
+    "sourceCrop": [
+      240,
+      12,
+      782,
+      503
+    ],
+    "sourceSha256": "56aa3a3177564ea15444507f18da4c21daca4d150d1506d185de775b2f99cf6c",
+    "reference": "/assets/characters/char-F01-class_idle.png",
+    "uniformScale": 0.6629834254143646,
+    "contentPlacement": [
+      12,
+      40,
+      359,
+      326
+    ],
+    "transparent": true,
+    "alphaHazeMaxCleared": 8,
+    "status": "generated-and-normalized"
+  },
+  {
+    "key": "v45-pack-F01-1",
+    "url": "/assets/v45/loading/F01-pack-1.png",
+    "width": 384,
+    "height": 384,
+    "baseline": 365,
+    "sourceId": "v45-gen-F01-packing-sheet",
+    "characterId": "F01",
+    "bag": "burgundy shoulder bag",
+    "frame": 1,
+    "pose": "lower-book-into-open-bag",
+    "sourceFile": "/assets/v45/loading/sources/F01-three-poses-generated.png",
+    "sourceCrop": [
+      240,
+      526,
+      783,
+      990
+    ],
+    "sourceSha256": "56aa3a3177564ea15444507f18da4c21daca4d150d1506d185de775b2f99cf6c",
+    "reference": "/assets/characters/char-F01-class_idle.png",
+    "uniformScale": 0.6629834254143646,
+    "contentPlacement": [
+      12,
+      58,
+      360,
+      308
+    ],
+    "transparent": true,
+    "alphaHazeMaxCleared": 8,
+    "status": "generated-and-normalized"
+  },
+  {
+    "key": "v45-pack-F01-2",
+    "url": "/assets/v45/loading/F01-pack-2.png",
+    "width": 384,
+    "height": 384,
+    "baseline": 365,
+    "sourceId": "v45-gen-F01-packing-sheet",
+    "characterId": "F01",
+    "bag": "burgundy shoulder bag",
+    "frame": 2,
+    "pose": "close-bag",
+    "sourceFile": "/assets/v45/loading/sources/F01-three-poses-generated.png",
+    "sourceCrop": [
+      241,
+      1017,
+      783,
+      1509
+    ],
+    "sourceSha256": "56aa3a3177564ea15444507f18da4c21daca4d150d1506d185de775b2f99cf6c",
+    "reference": "/assets/characters/char-F01-class_idle.png",
+    "uniformScale": 0.6629834254143646,
+    "contentPlacement": [
+      12,
+      40,
+      359,
+      326
+    ],
+    "transparent": true,
+    "alphaHazeMaxCleared": 8,
+    "status": "generated-and-normalized"
+  },
+  {
+    "key": "v45-pack-M02-0",
+    "url": "/assets/v45/loading/M02-pack-0.png",
+    "width": 384,
+    "height": 384,
+    "baseline": 365,
+    "sourceId": "v45-gen-M02-packing-sheet",
+    "characterId": "M02",
+    "bag": "dark-gray crossbody bag",
+    "frame": 0,
+    "pose": "hold-book",
+    "sourceFile": "/assets/v45/loading/sources/M02-three-poses-generated.png",
+    "sourceCrop": [
+      218,
+      12,
+      806,
+      514
+    ],
+    "sourceSha256": "f0e352b62939b4f16650995232090adaffc8f7d8f54050601abe680014be32ea",
+    "reference": "/assets/characters/char-M02-class_idle.png",
+    "uniformScale": 0.6122448979591837,
+    "contentPlacement": [
+      12,
+      59,
+      360,
+      307
+    ],
+    "transparent": true,
+    "alphaHazeMaxCleared": 8,
+    "status": "generated-and-normalized"
+  },
+  {
+    "key": "v45-pack-M02-1",
+    "url": "/assets/v45/loading/M02-pack-1.png",
+    "width": 384,
+    "height": 384,
+    "baseline": 365,
+    "sourceId": "v45-gen-M02-packing-sheet",
+    "characterId": "M02",
+    "bag": "dark-gray crossbody bag",
+    "frame": 1,
+    "pose": "lower-book-into-open-bag",
+    "sourceFile": "/assets/v45/loading/sources/M02-three-poses-generated.png",
+    "sourceCrop": [
+      218,
+      524,
+      806,
+      1011
+    ],
+    "sourceSha256": "f0e352b62939b4f16650995232090adaffc8f7d8f54050601abe680014be32ea",
+    "reference": "/assets/characters/char-M02-class_idle.png",
+    "uniformScale": 0.6122448979591837,
+    "contentPlacement": [
+      12,
+      68,
+      360,
+      298
+    ],
+    "transparent": true,
+    "alphaHazeMaxCleared": 8,
+    "status": "generated-and-normalized"
+  },
+  {
+    "key": "v45-pack-M02-2",
+    "url": "/assets/v45/loading/M02-pack-2.png",
+    "width": 384,
+    "height": 384,
+    "baseline": 365,
+    "sourceId": "v45-gen-M02-packing-sheet",
+    "characterId": "M02",
+    "bag": "dark-gray crossbody bag",
+    "frame": 2,
+    "pose": "close-bag",
+    "sourceFile": "/assets/v45/loading/sources/M02-three-poses-generated.png",
+    "sourceCrop": [
+      218,
+      1026,
+      806,
+      1535
+    ],
+    "sourceSha256": "f0e352b62939b4f16650995232090adaffc8f7d8f54050601abe680014be32ea",
+    "reference": "/assets/characters/char-M02-class_idle.png",
+    "uniformScale": 0.6122448979591837,
+    "contentPlacement": [
+      12,
+      54,
+      360,
+      312
+    ],
+    "transparent": true,
+    "alphaHazeMaxCleared": 8,
+    "status": "generated-and-normalized"
+  },
+  {
+    "key": "v45-pack-F02-0",
+    "url": "/assets/v45/loading/F02-pack-0.png",
+    "width": 384,
+    "height": 384,
+    "baseline": 365,
+    "sourceId": "v45-gen-F02-packing-sheet",
+    "characterId": "F02",
+    "bag": "yellow backpack",
+    "frame": 0,
+    "pose": "hold-book",
+    "sourceFile": "/assets/v45/loading/sources/F02-three-poses-generated.png",
+    "sourceCrop": [
+      209,
+      23,
+      815,
+      512
+    ],
+    "sourceSha256": "501c707e925f75691db5993b5a4acd29c3baf5840d3e16af05324f3334b52e96",
+    "reference": "/assets/characters/char-F02-class_idle.png",
+    "uniformScale": 0.5930807248764415,
+    "contentPlacement": [
+      12,
+      76,
+      359,
+      290
+    ],
+    "transparent": true,
+    "alphaHazeMaxCleared": 8,
+    "status": "generated-and-normalized"
+  },
+  {
+    "key": "v45-pack-F02-1",
+    "url": "/assets/v45/loading/F02-pack-1.png",
+    "width": 384,
+    "height": 384,
+    "baseline": 365,
+    "sourceId": "v45-gen-F02-packing-sheet",
+    "characterId": "F02",
+    "bag": "yellow backpack",
+    "frame": 1,
+    "pose": "lower-book-into-open-bag",
+    "sourceFile": "/assets/v45/loading/sources/F02-three-poses-generated.png",
+    "sourceCrop": [
+      209,
+      529,
+      815,
+      1013
+    ],
+    "sourceSha256": "501c707e925f75691db5993b5a4acd29c3baf5840d3e16af05324f3334b52e96",
+    "reference": "/assets/characters/char-F02-class_idle.png",
+    "uniformScale": 0.5930807248764415,
+    "contentPlacement": [
+      12,
+      79,
+      359,
+      287
+    ],
+    "transparent": true,
+    "alphaHazeMaxCleared": 8,
+    "status": "generated-and-normalized"
+  },
+  {
+    "key": "v45-pack-F02-2",
+    "url": "/assets/v45/loading/F02-pack-2.png",
+    "width": 384,
+    "height": 384,
+    "baseline": 365,
+    "sourceId": "v45-gen-F02-packing-sheet",
+    "characterId": "F02",
+    "bag": "yellow backpack",
+    "frame": 2,
+    "pose": "close-bag",
+    "sourceFile": "/assets/v45/loading/sources/F02-three-poses-generated.png",
+    "sourceCrop": [
+      209,
+      1035,
+      816,
+      1527
+    ],
+    "sourceSha256": "501c707e925f75691db5993b5a4acd29c3baf5840d3e16af05324f3334b52e96",
+    "reference": "/assets/characters/char-F02-class_idle.png",
+    "uniformScale": 0.5930807248764415,
+    "contentPlacement": [
+      12,
+      74,
+      360,
+      292
+    ],
+    "transparent": true,
+    "alphaHazeMaxCleared": 8,
+    "status": "generated-and-normalized"
+  }
+]

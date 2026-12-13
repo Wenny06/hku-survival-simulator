@@ -1,0 +1,6 @@
+/* The circular aperture is a persistent app sibling, never part of a UI redraw. */
+.scene-iris60{position:absolute;inset:0;z-index:1000;pointer-events:none;visibility:hidden;overflow:hidden;contain:paint;isolation:isolate}
+.scene-iris60.is-active{visibility:visible;pointer-events:auto;touch-action:none;cursor:wait}
+/* A pause freezes the aperture but leaves the normal Resume controls reachable. */
+.scene-iris60.is-paused{visibility:hidden;pointer-events:none}
+.scene-iris60>svg{display:block;position:absolute;inset:0;width:100%;height:100%;overflow:hidden}

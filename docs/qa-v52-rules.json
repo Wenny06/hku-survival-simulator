@@ -1,0 +1,1044 @@
+{
+  "scope": "V5.2 rules model audit only: ordinary action methods, not browser/manual play. Asset audit covers the existing 1282-image manifest set, not new V5.2 portraits.",
+  "parameters": {
+    "timingWindow": [
+      0.43,
+      0.57
+    ],
+    "timingWindowWidth": 0.14,
+    "encounterOutcomeSeconds": 4.8,
+    "classroomDecisionStandardSeconds": 3.8,
+    "classroomDecisionAssistedSeconds": 5.8,
+    "memoryPreviewSeconds": 2,
+    "memoryInputHasSeparateDeadline": false,
+    "keyPromptSeconds": 3,
+    "mathOrIPWrongPenaltySeconds": 1,
+    "normalRaceSeconds": 120,
+    "normalMazeSeconds": 25
+  },
+  "focusedTests": {
+    "runnerAndClassroom": 52,
+    "rulesAndExistingAssistance": 16,
+    "failed": 0
+  },
+  "flowCount": 56,
+  "allFiveChaptersWon": true,
+  "incidentGames": [
+    "balance",
+    "keys",
+    "match",
+    "memory",
+    "rps",
+    "timing"
+  ],
+  "runs": [
+    {
+      "student": "M01",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 7025,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.3916666666689,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "keys",
+        "balance"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "M01",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 7025,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 100.3916666666689,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "keys",
+        "balance"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "M01",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 7056,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 69.8833333333356,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "keys",
+        "balance",
+        "timing"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "M01",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 7056,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 99.8833333333356,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "keys",
+        "balance",
+        "timing"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "F01",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 7122,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 67.62500000000239,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "memory",
+        "rps",
+        "timing"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "F01",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 7122,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 97.62500000000239,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "memory",
+        "rps",
+        "timing"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "F01",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 7153,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 69.45833333333562,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "balance",
+        "timing"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "F01",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 7153,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 99.45833333333562,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "balance",
+        "timing"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "M02",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 7219,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.03333333333559,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "memory",
+        "keys",
+        "balance"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "M02",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 7219,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 100.03333333333559,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "memory",
+        "keys",
+        "balance"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "M02",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 7250,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 67.5250000000024,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "memory",
+        "balance",
+        "timing"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "M02",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 7250,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 97.5250000000024,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "memory",
+        "balance",
+        "timing"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "F02",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 7316,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 69.65000000000228,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "memory",
+        "timing",
+        "keys"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "F02",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 7316,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 99.65000000000228,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "memory",
+        "timing",
+        "keys"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "F02",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 7347,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 67.05000000000243,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "balance",
+        "timing"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "F02",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 7347,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 97.05000000000243,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "balance",
+        "timing"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U01",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 7413,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.02500000000225,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "keys",
+        "match"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U01",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 7413,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 100.02500000000225,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "keys",
+        "match"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U01",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 7444,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 67.51666666666907,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "balance",
+        "memory"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U01",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 7444,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 97.51666666666907,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "balance",
+        "memory"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U02",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 7510,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 66.92500000000243,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "keys",
+        "memory",
+        "rps"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U02",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 7510,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 96.92500000000243,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "keys",
+        "memory",
+        "rps"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U02",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 7541,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 59.616666666669516,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "memory",
+        "rps"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U02",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 7541,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 89.61666666666952,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "memory",
+        "rps"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U03",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 7607,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 71.80000000000214,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "keys",
+        "match",
+        "memory"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U03",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 7607,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 101.80000000000214,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "keys",
+        "match",
+        "memory"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U03",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 7638,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 68.91666666666899,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "timing",
+        "memory"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U03",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 7638,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 98.91666666666899,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "timing",
+        "memory"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U04",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 7704,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 72.34166666666879,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "match",
+        "keys",
+        "memory"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U04",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 7704,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 102.34166666666879,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "match",
+        "keys",
+        "memory"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U04",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 7735,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 67.85833333333571,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "balance",
+        "rps"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U04",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 7735,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 97.85833333333571,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "balance",
+        "rps"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U05",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 7801,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 67.85000000000238,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "timing",
+        "balance"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U05",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 7801,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 97.85000000000238,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "timing",
+        "balance"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U05",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 7832,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.11666666666892,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "timing",
+        "match"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U05",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 7832,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 100.11666666666892,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "timing",
+        "match"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U06",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 7898,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 69.6583333333356,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "memory",
+        "keys"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U06",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 7898,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 99.6583333333356,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "memory",
+        "keys"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U06",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 7929,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 69.60000000000228,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "memory",
+        "balance",
+        "rps"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U06",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 7929,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 99.60000000000228,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "memory",
+        "balance",
+        "rps"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U07",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 7995,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.15833333333558,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "memory",
+        "keys"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U07",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 7995,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 100.15833333333558,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "memory",
+        "keys"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U07",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 8026,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 69.79166666666893,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "match",
+        "memory"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U07",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 8026,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 99.79166666666893,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "match",
+        "memory"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U08",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 8092,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.8000000000022,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "balance",
+        "match"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U08",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 8092,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 100.8000000000022,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "balance",
+        "match"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U08",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 8123,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.00000000000226,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "balance",
+        "match"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U08",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 8123,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 100.00000000000226,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "rps",
+        "balance",
+        "match"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U09",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 8189,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.02500000000225,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "match",
+        "balance"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U09",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 8189,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 100.02500000000225,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "match",
+        "balance"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U09",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 8220,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 71.15833333333552,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "keys",
+        "match"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U09",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 8220,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 101.15833333333552,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "timing",
+        "keys",
+        "match"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U10",
+      "route": "admiralty",
+      "assisted": false,
+      "runnerSeed": 8286,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 69.29166666666896,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "match",
+        "memory",
+        "timing"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U10",
+      "route": "admiralty",
+      "assisted": true,
+      "runnerSeed": 8286,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 99.29166666666896,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "match",
+        "memory",
+        "timing"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U10",
+      "route": "hku",
+      "assisted": false,
+      "runnerSeed": 8317,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 71.80000000000214,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "keys",
+        "memory",
+        "match"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    },
+    {
+      "student": "U10",
+      "route": "hku",
+      "assisted": true,
+      "runnerSeed": 8317,
+      "metroRemaining": 19.566666666666904,
+      "runnerRemaining": 101.80000000000214,
+      "runnerHits": 0,
+      "wrongAnswers": 0,
+      "stairPenalty": 0,
+      "incidentGames": [
+        "keys",
+        "memory",
+        "match"
+      ],
+      "classroomSeconds": 60,
+      "bossSeconds": 30
+    }
+  ]
+}

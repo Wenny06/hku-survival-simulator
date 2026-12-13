@@ -1,0 +1,722 @@
+[
+  {
+    "key": "v2-bedroom-M01-0",
+    "url": "/assets/v2/v2-bedroom-M01-0.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "bedroom",
+    "student": "M01",
+    "frame": 0,
+    "sourceId": "generated-bedroom-M01",
+    "sourceFile": "/assets/v2/sources/bedroom-M01-sheet.png",
+    "sourceCrop": [
+      0,
+      0,
+      1182,
+      665
+    ],
+    "integratedCharacter": true,
+    "note": "Complete generated room and student; mechanical split/crop only. No actor overlay.",
+    "anchors": {
+      "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+      "bedBounds": [
+        22,
+        320,
+        974,
+        604
+      ],
+      "tableTopY": 604,
+      "alarmDragBounds": [
+        175,
+        630,
+        850,
+        695
+      ],
+      "ctaSafeBounds": [
+        1000,
+        375,
+        1240,
+        555
+      ],
+      "rightHandOrigin": [
+        418,
+        493
+      ],
+      "rightArm": {
+        "shoulder": [
+          408,
+          390
+        ],
+        "elbow": [
+          476,
+          452
+        ],
+        "wrist": [
+          418,
+          493
+        ],
+        "handCenter": [
+          382,
+          514
+        ],
+        "fingertip": [
+          354,
+          542
+        ]
+      }
+    }
+  },
+  {
+    "key": "v2-bedroom-M01-1",
+    "url": "/assets/v2/v2-bedroom-M01-1.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "bedroom",
+    "student": "M01",
+    "frame": 1,
+    "sourceId": "generated-bedroom-M01",
+    "sourceFile": "/assets/v2/sources/bedroom-M01-sheet.png",
+    "sourceCrop": [
+      0,
+      665,
+      1182,
+      1330
+    ],
+    "integratedCharacter": true,
+    "note": "Complete generated room and student; mechanical split/crop only. No actor overlay.",
+    "anchors": {
+      "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+      "bedBounds": [
+        22,
+        320,
+        974,
+        604
+      ],
+      "tableTopY": 604,
+      "alarmDragBounds": [
+        175,
+        630,
+        850,
+        695
+      ],
+      "ctaSafeBounds": [
+        1000,
+        375,
+        1240,
+        555
+      ],
+      "rightHandOrigin": [
+        415,
+        506
+      ],
+      "rightArm": {
+        "shoulder": [
+          409,
+          384
+        ],
+        "elbow": [
+          460,
+          457
+        ],
+        "wrist": [
+          415,
+          506
+        ],
+        "handCenter": [
+          381,
+          538
+        ],
+        "fingertip": [
+          340,
+          570
+        ]
+      }
+    }
+  },
+  {
+    "key": "v2-bedroom-F01-0",
+    "url": "/assets/v2/v2-bedroom-F01-0.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "bedroom",
+    "student": "F01",
+    "frame": 0,
+    "sourceId": "generated-bedroom-F01",
+    "sourceFile": "/assets/v2/sources/bedroom-F01-sheet.png",
+    "sourceCrop": [
+      0,
+      0,
+      1182,
+      665
+    ],
+    "integratedCharacter": true,
+    "note": "Complete generated room and student; mechanical split/crop only. No actor overlay.",
+    "anchors": {
+      "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+      "bedBounds": [
+        64,
+        350,
+        1088,
+        698
+      ],
+      "tableTopY": 608,
+      "alarmDragBounds": [
+        175,
+        630,
+        850,
+        695
+      ],
+      "ctaSafeBounds": [
+        1000,
+        375,
+        1240,
+        555
+      ],
+      "rightHandOrigin": [
+        482,
+        528
+      ],
+      "rightArm": {
+        "shoulder": [
+          459,
+          402
+        ],
+        "elbow": [
+          560,
+          481
+        ],
+        "wrist": [
+          482,
+          528
+        ],
+        "handCenter": [
+          448,
+          543
+        ],
+        "fingertip": [
+          421,
+          562
+        ]
+      }
+    }
+  },
+  {
+    "key": "v2-bedroom-F01-1",
+    "url": "/assets/v2/v2-bedroom-F01-1.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "bedroom",
+    "student": "F01",
+    "frame": 1,
+    "sourceId": "generated-bedroom-F01",
+    "sourceFile": "/assets/v2/sources/bedroom-F01-sheet.png",
+    "sourceCrop": [
+      0,
+      665,
+      1182,
+      1330
+    ],
+    "integratedCharacter": true,
+    "note": "Complete generated room and student; mechanical split/crop only. No actor overlay.",
+    "anchors": {
+      "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+      "bedBounds": [
+        64,
+        350,
+        1088,
+        698
+      ],
+      "tableTopY": 608,
+      "alarmDragBounds": [
+        175,
+        630,
+        850,
+        695
+      ],
+      "ctaSafeBounds": [
+        1000,
+        375,
+        1240,
+        555
+      ],
+      "rightHandOrigin": [
+        465,
+        554
+      ],
+      "rightArm": {
+        "shoulder": [
+          457,
+          426
+        ],
+        "elbow": [
+          500,
+          496
+        ],
+        "wrist": [
+          465,
+          554
+        ],
+        "handCenter": [
+          421,
+          575
+        ],
+        "fingertip": [
+          385,
+          608
+        ]
+      }
+    }
+  },
+  {
+    "key": "v2-bedroom-M02-0",
+    "url": "/assets/v2/v2-bedroom-M02-0.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "bedroom",
+    "student": "M02",
+    "frame": 0,
+    "sourceId": "generated-bedroom-M02",
+    "sourceFile": "/assets/v2/sources/bedroom-M02-sheet.png",
+    "sourceCrop": [
+      0,
+      271,
+      965,
+      814
+    ],
+    "integratedCharacter": true,
+    "note": "Complete generated room and student; mechanical split/crop only. No actor overlay.",
+    "anchors": {
+      "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+      "bedBounds": [
+        10,
+        160,
+        1010,
+        572
+      ],
+      "tableTopY": 571,
+      "alarmDragBounds": [
+        175,
+        630,
+        850,
+        695
+      ],
+      "ctaSafeBounds": [
+        1000,
+        375,
+        1240,
+        555
+      ],
+      "rightHandOrigin": [
+        470,
+        399
+      ],
+      "rightArm": {
+        "shoulder": [
+          423,
+          274
+        ],
+        "elbow": [
+          541,
+          340
+        ],
+        "wrist": [
+          470,
+          399
+        ],
+        "handCenter": [
+          438,
+          425
+        ],
+        "fingertip": [
+          412,
+          463
+        ]
+      }
+    }
+  },
+  {
+    "key": "v2-bedroom-M02-1",
+    "url": "/assets/v2/v2-bedroom-M02-1.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "bedroom",
+    "student": "M02",
+    "frame": 1,
+    "sourceId": "generated-bedroom-M02",
+    "sourceFile": "/assets/v2/sources/bedroom-M02-sheet.png",
+    "sourceCrop": [
+      0,
+      1086,
+      965,
+      1629
+    ],
+    "integratedCharacter": true,
+    "note": "Complete generated room and student; mechanical split/crop only. No actor overlay.",
+    "anchors": {
+      "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+      "bedBounds": [
+        10,
+        160,
+        1010,
+        572
+      ],
+      "tableTopY": 571,
+      "alarmDragBounds": [
+        175,
+        630,
+        850,
+        695
+      ],
+      "ctaSafeBounds": [
+        1000,
+        375,
+        1240,
+        555
+      ],
+      "rightHandOrigin": [
+        455,
+        481
+      ],
+      "rightArm": {
+        "shoulder": [
+          445,
+          292
+        ],
+        "elbow": [
+          478,
+          392
+        ],
+        "wrist": [
+          455,
+          481
+        ],
+        "handCenter": [
+          409,
+          507
+        ],
+        "fingertip": [
+          379,
+          567
+        ]
+      }
+    }
+  },
+  {
+    "key": "v2-bedroom-F02-0",
+    "url": "/assets/v2/v2-bedroom-F02-0.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "bedroom",
+    "student": "F02",
+    "frame": 0,
+    "sourceId": "generated-bedroom-F02",
+    "sourceFile": "/assets/v2/sources/bedroom-F02-sheet.png",
+    "sourceCrop": [
+      0,
+      0,
+      1182,
+      665
+    ],
+    "integratedCharacter": true,
+    "note": "Complete generated room and student; mechanical split/crop only. No actor overlay.",
+    "anchors": {
+      "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+      "bedBounds": [
+        45,
+        374,
+        983,
+        613
+      ],
+      "tableTopY": 612,
+      "alarmDragBounds": [
+        175,
+        630,
+        850,
+        695
+      ],
+      "ctaSafeBounds": [
+        1000,
+        375,
+        1240,
+        555
+      ],
+      "rightHandOrigin": [
+        479,
+        545
+      ],
+      "rightArm": {
+        "shoulder": [
+          429,
+          443
+        ],
+        "elbow": [
+          421,
+          551
+        ],
+        "wrist": [
+          479,
+          545
+        ],
+        "handCenter": [
+          527,
+          545
+        ],
+        "fingertip": [
+          559,
+          562
+        ]
+      }
+    }
+  },
+  {
+    "key": "v2-bedroom-F02-1",
+    "url": "/assets/v2/v2-bedroom-F02-1.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "bedroom",
+    "student": "F02",
+    "frame": 1,
+    "sourceId": "generated-bedroom-F02",
+    "sourceFile": "/assets/v2/sources/bedroom-F02-sheet.png",
+    "sourceCrop": [
+      0,
+      665,
+      1182,
+      1330
+    ],
+    "integratedCharacter": true,
+    "note": "Complete generated room and student; mechanical split/crop only. No actor overlay.",
+    "anchors": {
+      "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+      "bedBounds": [
+        45,
+        374,
+        983,
+        613
+      ],
+      "tableTopY": 612,
+      "alarmDragBounds": [
+        175,
+        630,
+        850,
+        695
+      ],
+      "ctaSafeBounds": [
+        1000,
+        375,
+        1240,
+        555
+      ],
+      "rightHandOrigin": [
+        499,
+        551
+      ],
+      "rightArm": {
+        "shoulder": [
+          439,
+          444
+        ],
+        "elbow": [
+          484,
+          523
+        ],
+        "wrist": [
+          499,
+          551
+        ],
+        "handCenter": [
+          550,
+          576
+        ],
+        "fingertip": [
+          586,
+          606
+        ]
+      }
+    }
+  },
+  {
+    "key": "v2-train-M01",
+    "url": "/assets/v2/v2-train-M01.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "train",
+    "student": "M01",
+    "sourceId": "generated-train-M01",
+    "sourceFile": "/assets/v2/sources/train-M01-source.png",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      940
+    ],
+    "integratedCharacter": true,
+    "note": "New cohesive carriage, seated student and rush-hour crowd; no actor overlay.",
+    "anchors": {
+      "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+      "heroFace": [
+        450,
+        302
+      ],
+      "heroSeat": [
+        437,
+        466
+      ],
+      "heroBounds": [
+        355,
+        244,
+        591,
+        659
+      ],
+      "heroFeet": [
+        [
+          422,
+          641
+        ],
+        [
+          562,
+          625
+        ]
+      ],
+      "integratedHero": true
+    }
+  },
+  {
+    "key": "v2-train-F01",
+    "url": "/assets/v2/v2-train-F01.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "train",
+    "student": "F01",
+    "sourceId": "generated-train-F01",
+    "sourceFile": "/assets/v2/sources/train-F01-source.png",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      940
+    ],
+    "integratedCharacter": true,
+    "note": "New cohesive carriage, seated student and rush-hour crowd; no actor overlay.",
+    "anchors": {
+      "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+      "heroFace": [
+        461,
+        276
+      ],
+      "heroSeat": [
+        457,
+        489
+      ],
+      "heroBounds": [
+        377,
+        223,
+        596,
+        666
+      ],
+      "heroFeet": [
+        [
+          517,
+          654
+        ],
+        [
+          567,
+          646
+        ]
+      ],
+      "integratedHero": true
+    }
+  },
+  {
+    "key": "v2-train-M02",
+    "url": "/assets/v2/v2-train-M02.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "train",
+    "student": "M02",
+    "sourceId": "generated-train-M02",
+    "sourceFile": "/assets/v2/sources/train-M02-source.png",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      940
+    ],
+    "integratedCharacter": true,
+    "note": "New cohesive carriage, seated student and rush-hour crowd; no actor overlay.",
+    "anchors": {
+      "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+      "heroFace": [
+        454,
+        277
+      ],
+      "heroSeat": [
+        491,
+        478
+      ],
+      "heroBounds": [
+        389,
+        230,
+        633,
+        678
+      ],
+      "heroFeet": [
+        [
+          514,
+          660
+        ],
+        [
+          596,
+          641
+        ]
+      ],
+      "integratedHero": true
+    }
+  },
+  {
+    "key": "v2-train-F02",
+    "url": "/assets/v2/v2-train-F02.webp",
+    "width": 1280,
+    "height": 720,
+    "scene": "train",
+    "student": "F02",
+    "sourceId": "generated-train-F02",
+    "sourceFile": "/assets/v2/sources/train-F02-source.png",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      940
+    ],
+    "integratedCharacter": true,
+    "note": "New cohesive carriage, seated student and rush-hour crowd; no actor overlay.",
+    "anchors": {
+      "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+      "heroFace": [
+        439,
+        302
+      ],
+      "heroSeat": [
+        472,
+        489
+      ],
+      "heroBounds": [
+        377,
+        253,
+        596,
+        667
+      ],
+      "heroFeet": [
+        [
+          535,
+          653
+        ],
+        [
+          573,
+          643
+        ]
+      ],
+      "integratedHero": true
+    }
+  }
+]

@@ -1,0 +1,242 @@
+{
+  "voice_close_recorded": {
+    "subtitle": {
+      "en": "Please stand back from the platform doors.",
+      "zh": "请不要靠近幕门。"
+    },
+    "languageOrder": [
+      "yue",
+      "zh",
+      "en"
+    ],
+    "verification": "Machine-assisted timing: faster-whisper small multilingual word timestamps, targeted English/Chinese passes, Silero VAD and 10 ms energy-boundary review. No manual listening verification was possible because this model did not receive the Video Tool audio payload.",
+    "cues": [
+      {
+        "start": 3.34,
+        "end": 4.95,
+        "en": "Please stand back from the platform doors.",
+        "zh": "请勿靠近幕门。",
+        "language": "yue"
+      },
+      {
+        "start": 5.37,
+        "end": 7.0,
+        "en": "Please stand back from the platform doors.",
+        "zh": "请不要靠近幕门。",
+        "language": "zh"
+      },
+      {
+        "start": 7.34,
+        "end": 10.1,
+        "en": "Please stand back from the platform doors.",
+        "zh": "请勿靠近幕门。",
+        "language": "en"
+      }
+    ]
+  },
+  "voice_arrival_admiralty": {
+    "subtitle": {
+      "en": "Next station: Admiralty. Interchange station for the Island Line, Tsuen Wan Line and South Island Line. Doors will open on the right. Admiralty. End of the East Rail Line. Thank you for travelling on the MTR! Please exit from the train.",
+      "zh": "下一站：金钟，乘客可以转乘港岛线、荃湾线或南港岛线。右边的车门将会打开。金钟，这是东铁线的终点站。谢谢乘搭港铁！请所有乘客下车。"
+    },
+    "languageOrder": [
+      "yue",
+      "zh",
+      "en",
+      "yue",
+      "zh",
+      "en",
+      "yue",
+      "zh",
+      "en",
+      "yue",
+      "zh",
+      "en"
+    ],
+    "verification": "Machine-assisted timing: faster-whisper small multilingual word timestamps, targeted English/Chinese passes, Silero VAD and 10 ms energy-boundary review. No manual listening verification was possible because this model did not receive the Video Tool audio payload.",
+    "cues": [
+      {
+        "start": 2.16,
+        "end": 3.49,
+        "en": "Next station: Admiralty.",
+        "zh": "下一站：金钟。",
+        "language": "yue"
+      },
+      {
+        "start": 3.78,
+        "end": 5.87,
+        "en": "Interchange station for the Island Line,",
+        "zh": "乘客可以转乘港岛线、",
+        "language": "yue"
+      },
+      {
+        "start": 6.08,
+        "end": 8.63,
+        "en": "Tsuen Wan Line and South Island Line.",
+        "zh": "荃湾线或南港岛线。",
+        "language": "yue"
+      },
+      {
+        "start": 9.03,
+        "end": 11.08,
+        "en": "Doors will open on the right.",
+        "zh": "右边的车门将会打开。",
+        "language": "yue"
+      },
+      {
+        "start": 12.0,
+        "end": 13.82,
+        "en": "Next station: Admiralty.",
+        "zh": "下一站：金钟。",
+        "language": "zh"
+      },
+      {
+        "start": 14.4,
+        "end": 17.1,
+        "en": "Interchange station for the Island Line,",
+        "zh": "乘客可以转乘港岛线、",
+        "language": "zh"
+      },
+      {
+        "start": 17.4,
+        "end": 20.45,
+        "en": "Tsuen Wan Line and South Island Line.",
+        "zh": "荃湾线或南港岛线。",
+        "language": "zh"
+      },
+      {
+        "start": 20.82,
+        "end": 23.13,
+        "en": "Doors will open on the right.",
+        "zh": "右边的车门将会打开。",
+        "language": "zh"
+      },
+      {
+        "start": 24.04,
+        "end": 26.03,
+        "en": "Next station: Admiralty.",
+        "zh": "下一站：金钟。",
+        "language": "en"
+      },
+      {
+        "start": 26.36,
+        "end": 28.74,
+        "en": "Interchange station for the Island Line,",
+        "zh": "乘客可以转乘港岛线、",
+        "language": "en"
+      },
+      {
+        "start": 28.9,
+        "end": 31.54,
+        "en": "Tsuen Wan Line and South Island Line.",
+        "zh": "荃湾线或南港岛线。",
+        "language": "en"
+      },
+      {
+        "start": 31.62,
+        "end": 33.5,
+        "en": "Doors will open on the right.",
+        "zh": "右边的车门将会打开。",
+        "language": "en"
+      },
+      {
+        "start": 37.24,
+        "end": 39.99,
+        "en": "Admiralty. End of the East Rail Line.",
+        "zh": "金钟，这是东铁线的终点站。",
+        "language": "yue"
+      },
+      {
+        "start": 40.9,
+        "end": 44.83,
+        "en": "Admiralty. End of the East Rail Line.",
+        "zh": "金钟，这是东铁线的终点站。",
+        "language": "zh"
+      },
+      {
+        "start": 45.68,
+        "end": 48.15,
+        "en": "Admiralty. End of the East Rail Line.",
+        "zh": "金钟，这是东铁线的终点站。",
+        "language": "en"
+      },
+      {
+        "start": 48.67,
+        "end": 50.19,
+        "en": "Thank you for travelling on the MTR.",
+        "zh": "谢谢乘搭港铁！",
+        "language": "yue"
+      },
+      {
+        "start": 50.91,
+        "end": 52.6,
+        "en": "Thank you for travelling on the MTR.",
+        "zh": "谢谢乘搭港铁！",
+        "language": "zh"
+      },
+      {
+        "start": 53.32,
+        "end": 55.6,
+        "en": "Thank you for travelling on the MTR.",
+        "zh": "谢谢乘搭港铁！",
+        "language": "en"
+      },
+      {
+        "start": 55.98,
+        "end": 57.66,
+        "en": "Please exit from the train.",
+        "zh": "请所有乘客下车。",
+        "language": "yue"
+      },
+      {
+        "start": 58.4,
+        "end": 60.73,
+        "en": "Please exit from the train.",
+        "zh": "请所有乘客下车。",
+        "language": "zh"
+      },
+      {
+        "start": 61.5,
+        "end": 63.19,
+        "en": "Please exit from the train.",
+        "zh": "请所有乘客下车。",
+        "language": "en"
+      }
+    ]
+  },
+  "voice_arrival_hku": {
+    "subtitle": {
+      "en": "Next station: HKU.",
+      "zh": "下一站，香港大学。"
+    },
+    "languageOrder": [
+      "yue",
+      "zh",
+      "en"
+    ],
+    "verification": "Machine-assisted timing: faster-whisper small multilingual word timestamps, targeted English/Chinese passes, Silero VAD and 10 ms energy-boundary review. No manual listening verification was possible because this model did not receive the Video Tool audio payload.",
+    "cues": [
+      {
+        "start": 1.68,
+        "end": 3.46,
+        "en": "Next station: HKU.",
+        "zh": "下一站，香港大学。",
+        "language": "yue"
+      },
+      {
+        "start": 4.12,
+        "end": 6.92,
+        "en": "Next station: HKU.",
+        "zh": "下一站，香港大学。",
+        "language": "zh"
+      },
+      {
+        "start": 7.7,
+        "end": 10.15,
+        "en": "Next station: HKU.",
+        "zh": "下一站，香港大学。",
+        "language": "en"
+      }
+    ]
+  }
+}

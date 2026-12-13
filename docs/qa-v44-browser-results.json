@@ -1,0 +1,82 @@
+{
+  "revision": "V4.4",
+  "date": "2026-12-12 Asia/Hong_Kong",
+  "scope": "Desktop Chrome managed preview. Full routes use accelerated development-only ordinary-input pilot (300 simulation steps per rendered frame), not human manual play or a new normal-speed playthrough. Titles earned by actual ordered chapter clears, not by seeding browser storage. Manual UI actions then exercise saved histories and practice controls.",
+  "gameOriginConsoleErrors": [],
+  "routes": [
+    {
+      "character": "M01",
+      "route": "admiralty",
+      "language": "en",
+      "failures": 0,
+      "retries": 0,
+      "runnerHits": 0,
+      "energy": 100,
+      "stamina": 83.19999999999112,
+      "foodsEaten": 4,
+      "classroomSeconds": 60,
+      "bossSeconds": 30,
+      "missingImages": []
+    },
+    {
+      "character": "F02",
+      "route": "hku",
+      "language": "zh",
+      "failures": 0,
+      "retries": 0,
+      "runnerHits": 0,
+      "energy": 100,
+      "stamina": 83.20000000000002,
+      "foodsEaten": 4,
+      "classroomSeconds": 60,
+      "bossSeconds": 30,
+      "missingImages": []
+    }
+  ],
+  "interactionChecks": {
+    "freshUnclearedStudentRepeatedClickDoesNotUnlock": true,
+    "fullClearSavesOneEarnedTitleAndUnlocksFiveChapters": true,
+    "freshNavigationAndReloadPreserveTitle": true,
+    "allFiveChapterButtonsLaunchedCorrectChapterCharacterAndHKURoute": true,
+    "practiceClassroomWonAndFullDayCounterStayedOne": true,
+    "otherUnclearedStudentRemainedLocked": true,
+    "englishAndChineseSavedTitleObserved": true,
+    "secondStudentClearRetainedFirstStudentRecord": true,
+    "escapeClosedDialogAndRestoredFocus": true,
+    "profileFooterWithinVisibleGameCanvas": true,
+    "newBurgerAndColaGrippingSpritesVisuallyInspectedInClassroom": true,
+    "all24FoodFramesInspectedInSourceContactProof": true
+  },
+  "chapterLaunches": [
+    {
+      "character": "M01",
+      "route": "hku",
+      "phase": "alarm",
+      "practice": "alarm"
+    },
+    {
+      "character": "M01",
+      "route": "hku",
+      "phase": "metro",
+      "practice": "metro"
+    },
+    {
+      "character": "M01",
+      "route": "hku",
+      "phase": "runner",
+      "practice": "runner"
+    },
+    {
+      "character": "M01",
+      "route": "hku",
+      "phase": "classroom",
+      "practice": "classroom"
+    },
+    {
+      "character": "M01",
+      "route": "hku",
+      "phase": "boss",
+      "practice": "boss"
+    }
+  ]
+}

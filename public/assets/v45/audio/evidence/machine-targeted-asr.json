@@ -1,0 +1,676 @@
+[
+  {
+    "recording": "close",
+    "window": [
+      0,
+      3.2
+    ],
+    "language": "zh",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 2.54,
+        "text": "字幕by索兰娅",
+        "no_speech_probability": 0.7085279226303101,
+        "words": [
+          {
+            "start": 0.0,
+            "end": 1.26,
+            "word": "字",
+            "probability": 0.011021186597645283
+          },
+          {
+            "start": 1.26,
+            "end": 2.5,
+            "word": "幕",
+            "probability": 0.9974493384361267
+          },
+          {
+            "start": 2.5,
+            "end": 2.5,
+            "word": "by",
+            "probability": 0.08890662342309952
+          },
+          {
+            "start": 2.5,
+            "end": 2.5,
+            "word": "索",
+            "probability": 0.6442816108465195
+          },
+          {
+            "start": 2.5,
+            "end": 2.5,
+            "word": "兰",
+            "probability": 0.8286549746990204
+          },
+          {
+            "start": 2.5,
+            "end": 2.54,
+            "word": "娅",
+            "probability": 0.8200401663780212
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "recording": "close",
+    "window": [
+      3.0,
+      5.15
+    ],
+    "language": "zh",
+    "segments": [
+      {
+        "start": 3.0,
+        "end": 4.74,
+        "text": "請密靠近莫門。",
+        "no_speech_probability": 0.1012306958436966,
+        "words": [
+          {
+            "start": 3.0,
+            "end": 3.52,
+            "word": "請",
+            "probability": 0.9555630683898926
+          },
+          {
+            "start": 3.52,
+            "end": 3.7,
+            "word": "密",
+            "probability": 0.767040491104126
+          },
+          {
+            "start": 3.7,
+            "end": 4.0600000000000005,
+            "word": "靠",
+            "probability": 0.7130756229162216
+          },
+          {
+            "start": 4.0600000000000005,
+            "end": 4.24,
+            "word": "近",
+            "probability": 0.9850717782974243
+          },
+          {
+            "start": 4.24,
+            "end": 4.46,
+            "word": "莫",
+            "probability": 0.6522264033555984
+          },
+          {
+            "start": 4.46,
+            "end": 4.74,
+            "word": "門。",
+            "probability": 0.9301654696464539
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "recording": "close",
+    "window": [
+      5.05,
+      7.2
+    ],
+    "language": "zh",
+    "segments": [
+      {
+        "start": 5.05,
+        "end": 6.79,
+        "text": "請不要靠近木門。",
+        "no_speech_probability": 0.008000875823199749,
+        "words": [
+          {
+            "start": 5.05,
+            "end": 5.529999999999999,
+            "word": "請",
+            "probability": 0.9817627668380737
+          },
+          {
+            "start": 5.529999999999999,
+            "end": 5.83,
+            "word": "不要",
+            "probability": 0.9913554787635803
+          },
+          {
+            "start": 5.83,
+            "end": 6.17,
+            "word": "靠",
+            "probability": 0.9871738851070404
+          },
+          {
+            "start": 6.17,
+            "end": 6.35,
+            "word": "近",
+            "probability": 0.9992832541465759
+          },
+          {
+            "start": 6.35,
+            "end": 6.57,
+            "word": "木",
+            "probability": 0.853348433971405
+          },
+          {
+            "start": 6.57,
+            "end": 6.79,
+            "word": "門。",
+            "probability": 0.9963788390159607
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "recording": "close",
+    "window": [
+      7.05,
+      10.3
+    ],
+    "language": "en",
+    "segments": [
+      {
+        "start": 7.05,
+        "end": 9.71,
+        "text": " Please stand back from the platform doors.",
+        "no_speech_probability": 0.006963971070945263,
+        "words": [
+          {
+            "start": 7.05,
+            "end": 7.57,
+            "word": " Please",
+            "probability": 0.8045124411582947
+          },
+          {
+            "start": 7.57,
+            "end": 7.99,
+            "word": " stand",
+            "probability": 0.9524974822998047
+          },
+          {
+            "start": 7.99,
+            "end": 8.39,
+            "word": " back",
+            "probability": 0.9957386255264282
+          },
+          {
+            "start": 8.39,
+            "end": 8.65,
+            "word": " from",
+            "probability": 0.9979568719863892
+          },
+          {
+            "start": 8.65,
+            "end": 8.83,
+            "word": " the",
+            "probability": 0.9775823950767517
+          },
+          {
+            "start": 8.83,
+            "end": 9.23,
+            "word": " platform",
+            "probability": 0.9623215794563293
+          },
+          {
+            "start": 9.23,
+            "end": 9.71,
+            "word": " doors.",
+            "probability": 0.9944618344306946
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "recording": "hku",
+    "window": [
+      0,
+      3.65
+    ],
+    "language": "zh",
+    "segments": [
+      {
+        "start": 1.1800000000000002,
+        "end": 3.28,
+        "text": "下一站香港大學",
+        "no_speech_probability": 0.2843315899372101,
+        "words": [
+          {
+            "start": 1.1800000000000002,
+            "end": 1.94,
+            "word": "下一",
+            "probability": 0.9697773456573486
+          },
+          {
+            "start": 1.94,
+            "end": 2.26,
+            "word": "站",
+            "probability": 0.9980893731117249
+          },
+          {
+            "start": 2.26,
+            "end": 2.64,
+            "word": "香港",
+            "probability": 0.7677621841430664
+          },
+          {
+            "start": 2.64,
+            "end": 3.02,
+            "word": "大",
+            "probability": 0.9983457326889038
+          },
+          {
+            "start": 3.02,
+            "end": 3.28,
+            "word": "學",
+            "probability": 0.7839586734771729
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "recording": "hku",
+    "window": [
+      3.6,
+      7.15
+    ],
+    "language": "zh",
+    "segments": [
+      {
+        "start": 3.6,
+        "end": 6.54,
+        "text": "下一站,香港大學",
+        "no_speech_probability": 0.05966112017631531,
+        "words": [
+          {
+            "start": 3.6,
+            "end": 4.5200000000000005,
+            "word": "下一",
+            "probability": 0.9929136633872986
+          },
+          {
+            "start": 4.5200000000000005,
+            "end": 4.94,
+            "word": "站,",
+            "probability": 0.9944548010826111
+          },
+          {
+            "start": 5.38,
+            "end": 5.800000000000001,
+            "word": "香港",
+            "probability": 0.9800588488578796
+          },
+          {
+            "start": 5.800000000000001,
+            "end": 6.220000000000001,
+            "word": "大",
+            "probability": 0.997452437877655
+          },
+          {
+            "start": 6.220000000000001,
+            "end": 6.54,
+            "word": "學",
+            "probability": 0.9235739707946777
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "recording": "hku",
+    "window": [
+      7.1,
+      12.408
+    ],
+    "language": "en",
+    "segments": [
+      {
+        "start": 7.1,
+        "end": 10.02,
+        "text": " Next station, HKU.",
+        "no_speech_probability": 0.3273363709449768,
+        "words": [
+          {
+            "start": 7.1,
+            "end": 8.1,
+            "word": " Next",
+            "probability": 0.8340252637863159
+          },
+          {
+            "start": 8.1,
+            "end": 8.68,
+            "word": " station,",
+            "probability": 0.4831596314907074
+          },
+          {
+            "start": 9.14,
+            "end": 10.02,
+            "word": " HKU.",
+            "probability": 0.6776212851206461
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "recording": "adm",
+    "window": [
+      23.4,
+      34.6
+    ],
+    "language": "en",
+    "segments": [
+      {
+        "start": 23.4,
+        "end": 31.32,
+        "text": " Next station, Admiralty. Interchange station for the island line, Chinwuan line and South Island line.",
+        "no_speech_probability": 0.27386191487312317,
+        "words": [
+          {
+            "start": 23.4,
+            "end": 24.38,
+            "word": " Next",
+            "probability": 0.8579275608062744
+          },
+          {
+            "start": 24.38,
+            "end": 24.88,
+            "word": " station,",
+            "probability": 0.8196737766265869
+          },
+          {
+            "start": 25.16,
+            "end": 25.86,
+            "word": " Admiralty.",
+            "probability": 0.6978116482496262
+          },
+          {
+            "start": 26.38,
+            "end": 26.979999999999997,
+            "word": " Interchange",
+            "probability": 0.9857169687747955
+          },
+          {
+            "start": 26.979999999999997,
+            "end": 27.419999999999998,
+            "word": " station",
+            "probability": 0.9601485729217529
+          },
+          {
+            "start": 27.419999999999998,
+            "end": 27.74,
+            "word": " for",
+            "probability": 0.9811217784881592
+          },
+          {
+            "start": 27.74,
+            "end": 27.84,
+            "word": " the",
+            "probability": 0.9909406900405884
+          },
+          {
+            "start": 27.84,
+            "end": 28.159999999999997,
+            "word": " island",
+            "probability": 0.667949378490448
+          },
+          {
+            "start": 28.159999999999997,
+            "end": 28.599999999999998,
+            "word": " line,",
+            "probability": 0.8652997016906738
+          },
+          {
+            "start": 28.919999999999998,
+            "end": 29.299999999999997,
+            "word": " Chinwuan",
+            "probability": 0.38480589787165326
+          },
+          {
+            "start": 29.299999999999997,
+            "end": 29.619999999999997,
+            "word": " line",
+            "probability": 0.5280506014823914
+          },
+          {
+            "start": 29.619999999999997,
+            "end": 30.119999999999997,
+            "word": " and",
+            "probability": 0.5608046054840088
+          },
+          {
+            "start": 30.119999999999997,
+            "end": 30.459999999999997,
+            "word": " South",
+            "probability": 0.8754768967628479
+          },
+          {
+            "start": 30.459999999999997,
+            "end": 30.86,
+            "word": " Island",
+            "probability": 0.7497261762619019
+          },
+          {
+            "start": 30.86,
+            "end": 31.32,
+            "word": " line.",
+            "probability": 0.895203173160553
+          }
+        ]
+      },
+      {
+        "start": 31.599999999999998,
+        "end": 33.3,
+        "text": " Doors were open on the right.",
+        "no_speech_probability": 0.27386191487312317,
+        "words": [
+          {
+            "start": 31.599999999999998,
+            "end": 32.18,
+            "word": " Doors",
+            "probability": 0.9868923723697662
+          },
+          {
+            "start": 32.18,
+            "end": 32.32,
+            "word": " were",
+            "probability": 0.8202955722808838
+          },
+          {
+            "start": 32.32,
+            "end": 32.66,
+            "word": " open",
+            "probability": 0.9617454409599304
+          },
+          {
+            "start": 32.66,
+            "end": 32.9,
+            "word": " on",
+            "probability": 0.9962474703788757
+          },
+          {
+            "start": 32.9,
+            "end": 33.019999999999996,
+            "word": " the",
+            "probability": 0.9986268281936646
+          },
+          {
+            "start": 33.019999999999996,
+            "end": 33.3,
+            "word": " right.",
+            "probability": 0.9953130483627319
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "recording": "adm",
+    "window": [
+      45.15,
+      48.5
+    ],
+    "language": "en",
+    "segments": [
+      {
+        "start": 45.15,
+        "end": 47.91,
+        "text": " Ash Malti, end of the Israel line.",
+        "no_speech_probability": 0.1771584451198578,
+        "words": [
+          {
+            "start": 45.15,
+            "end": 45.93,
+            "word": " Ash",
+            "probability": 0.6740421056747437
+          },
+          {
+            "start": 45.93,
+            "end": 46.49,
+            "word": " Malti,",
+            "probability": 0.48262711614370346
+          },
+          {
+            "start": 46.65,
+            "end": 46.809999999999995,
+            "word": " end",
+            "probability": 0.8798683881759644
+          },
+          {
+            "start": 46.809999999999995,
+            "end": 46.99,
+            "word": " of",
+            "probability": 0.9966046810150146
+          },
+          {
+            "start": 46.99,
+            "end": 47.089999999999996,
+            "word": " the",
+            "probability": 0.9799501895904541
+          },
+          {
+            "start": 47.089999999999996,
+            "end": 47.47,
+            "word": " Israel",
+            "probability": 0.9324209690093994
+          },
+          {
+            "start": 47.47,
+            "end": 47.91,
+            "word": " line.",
+            "probability": 0.6569572687149048
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "recording": "adm",
+    "window": [
+      52.8,
+      55.35
+    ],
+    "language": "en",
+    "segments": [
+      {
+        "start": 52.8,
+        "end": 55.059999999999995,
+        "text": " Thank you for traveling on the MTR.",
+        "no_speech_probability": 0.241938054561615,
+        "words": [
+          {
+            "start": 52.8,
+            "end": 53.48,
+            "word": " Thank",
+            "probability": 0.8643931746482849
+          },
+          {
+            "start": 53.48,
+            "end": 53.699999999999996,
+            "word": " you",
+            "probability": 0.9501944184303284
+          },
+          {
+            "start": 53.699999999999996,
+            "end": 53.86,
+            "word": " for",
+            "probability": 0.9887968301773071
+          },
+          {
+            "start": 53.86,
+            "end": 54.26,
+            "word": " traveling",
+            "probability": 0.7584320902824402
+          },
+          {
+            "start": 54.26,
+            "end": 54.559999999999995,
+            "word": " on",
+            "probability": 0.991817057132721
+          },
+          {
+            "start": 54.559999999999995,
+            "end": 54.699999999999996,
+            "word": " the",
+            "probability": 0.9909934401512146
+          },
+          {
+            "start": 54.699999999999996,
+            "end": 55.059999999999995,
+            "word": " MTR.",
+            "probability": 0.9683841466903687
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "recording": "adm",
+    "window": [
+      60.8,
+      64.776
+    ],
+    "language": "en",
+    "segments": [
+      {
+        "start": 60.8,
+        "end": 62.919999999999995,
+        "text": " Please exit from the train.",
+        "no_speech_probability": 0.21325995028018951,
+        "words": [
+          {
+            "start": 60.8,
+            "end": 61.72,
+            "word": " Please",
+            "probability": 0.774188220500946
+          },
+          {
+            "start": 61.72,
+            "end": 62.14,
+            "word": " exit",
+            "probability": 0.9970892071723938
+          },
+          {
+            "start": 62.14,
+            "end": 62.48,
+            "word": " from",
+            "probability": 0.9827594757080078
+          },
+          {
+            "start": 62.48,
+            "end": 62.62,
+            "word": " the",
+            "probability": 0.997819185256958
+          },
+          {
+            "start": 62.62,
+            "end": 62.919999999999995,
+            "word": " train.",
+            "probability": 0.9943180680274963
+          }
+        ]
+      }
+    ]
+  }
+]

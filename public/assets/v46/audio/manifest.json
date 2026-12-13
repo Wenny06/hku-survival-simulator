@@ -1,0 +1,130 @@
+[
+  {
+    "key": "voice_arrival_admiralty",
+    "url": "/assets/v46/audio/voice_arrival_admiralty-short.mp3",
+    "oggUrl": "/assets/v46/audio/voice_arrival_admiralty-short.ogg",
+    "masterUrl": "/assets/v46/audio/masters/voice_arrival_admiralty-short.wav",
+    "kind": "voice",
+    "origin": "user-supplied recording 金钟.mp3 · V4.6 phrase edit; original speed; no new speech",
+    "duration": 26.31,
+    "masterDuration": 26.31,
+    "oggDuration": 26.31,
+    "subtitle": {
+      "en": "Next station: Admiralty. Interchange station for the Island Line, Tsuen Wan Line and South Island Line.",
+      "zh": "下一站：金钟，乘客可以转乘港岛线、荃湾线或南港岛线。"
+    },
+    "cues": [
+      {
+        "start": 2.16,
+        "end": 3.49,
+        "en": "Next station: Admiralty.",
+        "zh": "下一站：金钟。",
+        "language": "yue"
+      },
+      {
+        "start": 3.78,
+        "end": 5.87,
+        "en": "Interchange station for the Island Line,",
+        "zh": "乘客可以转乘港岛线、",
+        "language": "yue"
+      },
+      {
+        "start": 6.08,
+        "end": 8.63,
+        "en": "Tsuen Wan Line and South Island Line.",
+        "zh": "荃湾线或南港岛线。",
+        "language": "yue"
+      },
+      {
+        "start": 9.42,
+        "end": 11.24,
+        "en": "Next station: Admiralty.",
+        "zh": "下一站：金钟。",
+        "language": "zh"
+      },
+      {
+        "start": 11.82,
+        "end": 14.52,
+        "en": "Interchange station for the Island Line,",
+        "zh": "乘客可以转乘港岛线、",
+        "language": "zh"
+      },
+      {
+        "start": 14.82,
+        "end": 17.87,
+        "en": "Tsuen Wan Line and South Island Line.",
+        "zh": "荃湾线或南港岛线。",
+        "language": "zh"
+      },
+      {
+        "start": 18.63,
+        "end": 20.62,
+        "en": "Next station: Admiralty.",
+        "zh": "下一站：金钟。",
+        "language": "en"
+      },
+      {
+        "start": 20.95,
+        "end": 23.33,
+        "en": "Interchange station for the Island Line,",
+        "zh": "乘客可以转乘港岛线、",
+        "language": "en"
+      },
+      {
+        "start": 23.49,
+        "end": 26.13,
+        "en": "Tsuen Wan Line and South Island Line.",
+        "zh": "荃湾线或南港岛线。",
+        "language": "en"
+      }
+    ],
+    "sourceMaster": "/assets/v45/audio/masters/voice_arrival_admiralty.wav",
+    "sourceMasterSha256": "8c799713c8ec320ba2beed2a93ebb2c0d9c132256d0d7d8c382cc5c463539cfd",
+    "sourceSegments": [
+      {
+        "language": "yue",
+        "sourceStart": 0.0,
+        "sourceEnd": 8.8,
+        "outputStart": 0.0,
+        "outputEnd": 8.8
+      },
+      {
+        "language": "zh",
+        "sourceStart": 11.7,
+        "sourceEnd": 20.65,
+        "outputStart": 9.12,
+        "outputEnd": 18.07
+      },
+      {
+        "language": "en",
+        "sourceStart": 23.8,
+        "sourceEnd": 31.72,
+        "outputStart": 18.39,
+        "outputEnd": 26.31
+      }
+    ],
+    "insertedSilenceBetweenLanguages": 0.32,
+    "edgeFadeSeconds": 0.008,
+    "removedSourceIntervals": [
+      [
+        8.8,
+        11.7
+      ],
+      [
+        20.65,
+        23.8
+      ],
+      [
+        31.72,
+        64.776
+      ]
+    ],
+    "speed": 1,
+    "languageOrder": [
+      "yue",
+      "zh",
+      "en"
+    ],
+    "cueVerification": "Rebased existing V4.5 ASR/VAD/10ms RMS cue evidence after sample-accurate sentence edits. Cuts fall in inter-sentence low-energy intervals. Not manually listened/native-speaker verified."
+  }
+]

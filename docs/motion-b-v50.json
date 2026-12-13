@@ -1,0 +1,1010 @@
+{
+  "U04": {
+    "name": "Jade",
+    "atlas": "public/assets/v50/motion-b/sources/U04-master.png",
+    "atlasSha256": "c9998190c7c202e5a94c0eda8ec626c95bf9b917cd473f199222913df15ae78a",
+    "sharedScale": 0.8359133126934984,
+    "baseline": 282,
+    "contactBodyHeight": 267,
+    "runRenderCorrection": 1.0112359550561798,
+    "fps": 16,
+    "poses": {
+      "run0": {
+        "bounds": [
+          82,
+          16,
+          268,
+          335
+        ],
+        "scale": 0.8359133126934984,
+        "flightLift": 5,
+        "sha256": "c300d18aad4f30d29cc55bba099082b800af03acc6ac742d15b50ba045a83948"
+      },
+      "run1": {
+        "bounds": [
+          480,
+          16,
+          615,
+          332
+        ],
+        "scale": 0.8359133126934984,
+        "flightLift": 7,
+        "sha256": "75ffc1294c90589bbf677e3f6053b77937913916e0e550e2eef4c92f5bbdd8bb"
+      },
+      "run2": {
+        "bounds": [
+          844,
+          16,
+          974,
+          330
+        ],
+        "scale": 0.8359133126934984,
+        "flightLift": 9,
+        "sha256": "fa06377fe2bf67ed51abe9256d27db911915fa5696fce036e0b92903f019137d"
+      },
+      "run3": {
+        "bounds": [
+          1189,
+          16,
+          1347,
+          327
+        ],
+        "scale": 0.8359133126934984,
+        "flightLift": 12,
+        "sha256": "56fa7b27d0fbe34e746cd3d30c844ffcfcce583d64f91896e9cb46c3d3fef749"
+      },
+      "run4": {
+        "bounds": [
+          89,
+          377,
+          273,
+          691
+        ],
+        "scale": 0.8359133126934984,
+        "flightLift": 11,
+        "sha256": "1e86c674b292e0fe88544da2f7d155c9341ea1e1f1e6858533251b513149cff2"
+      },
+      "run5": {
+        "bounds": [
+          440,
+          377,
+          648,
+          662
+        ],
+        "scale": 0.8359133126934984,
+        "flightLift": 35,
+        "sha256": "e7e8bfef68d03c39ae8f6ece4d4d2528dc5caac4c14e9bd38556f932de738839"
+      },
+      "run6": {
+        "bounds": [
+          813,
+          377,
+          982,
+          696
+        ],
+        "scale": 0.8359133126934984,
+        "flightLift": 5,
+        "sha256": "c8bad107e6c5589ea17b932c80e8a2bb7ff73111450a4744ef767a026d69e9c3"
+      },
+      "run7": {
+        "bounds": [
+          1206,
+          377,
+          1336,
+          696
+        ],
+        "scale": 0.8359133126934984,
+        "flightLift": 4,
+        "sha256": "fe570c55d4d115f64ca8df02e8acd72c3b70517a01534c96111620c834372dc0"
+      },
+      "run8": {
+        "bounds": [
+          108,
+          739,
+          250,
+          1062
+        ],
+        "scale": 0.8359133126934984,
+        "flightLift": 1,
+        "sha256": "158dae9ca14135045165b493a60a0ba9b5710fec825408cee303111aee8ee2de"
+      },
+      "run9": {
+        "bounds": [
+          453,
+          739,
+          622,
+          1058
+        ],
+        "scale": 0.8359133126934984,
+        "flightLift": 5,
+        "sha256": "243299057026c4d864d31d0a44ff28bcd4f3e02f8a844a78fb128d8fd049fca0"
+      },
+      "run10": {
+        "bounds": [
+          799,
+          740,
+          1010,
+          1051
+        ],
+        "scale": 0.8359133126934984,
+        "flightLift": 13,
+        "sha256": "431c967e3795bfa2afaa93d267b79f20899317262e477cb1bad912fe2a17aea5"
+      },
+      "run11": {
+        "bounds": [
+          1172,
+          739,
+          1372,
+          1029
+        ],
+        "scale": 0.8359133126934984,
+        "flightLift": 31,
+        "sha256": "f576e6d8d250a50fa6f6eef29f8dc15c5c2a3e5bf4516fe06ac855cc3bacca3a"
+      }
+    }
+  },
+  "U05": {
+    "name": "Felix",
+    "atlas": "public/assets/v50/motion-b/sources/U05-master.png",
+    "atlasSha256": "1532d107fce44d46019192131bc900193b981151f8e68a0c21584072515cc0bc",
+    "sharedScale": 0.8083832335329342,
+    "baseline": 282,
+    "contactBodyHeight": 268,
+    "runRenderCorrection": 1.007462686567164,
+    "fps": 16,
+    "poses": {
+      "run0": {
+        "bounds": [
+          85,
+          12,
+          275,
+          344
+        ],
+        "scale": 0.8083832335329342,
+        "flightLift": 4,
+        "sha256": "f7d9813e5da17400f8da67d0489f99185670a55057f65e5eb39bb3f61e7fbf1b"
+      },
+      "run1": {
+        "bounds": [
+          482,
+          12,
+          622,
+          346
+        ],
+        "scale": 0.8083832335329342,
+        "flightLift": 1,
+        "sha256": "b74982ca567fdce35052905d48bc8e5007426ae3d9d249450338dd31ea464e54"
+      },
+      "run2": {
+        "bounds": [
+          846,
+          12,
+          986,
+          342
+        ],
+        "scale": 0.8083832335329342,
+        "flightLift": 4,
+        "sha256": "fb351b4522e0f28fc7390d47394a953aae99b161791b0deb24c6f7ddfd2bed54"
+      },
+      "run3": {
+        "bounds": [
+          1168,
+          12,
+          1356,
+          339
+        ],
+        "scale": 0.8083832335329342,
+        "flightLift": 8,
+        "sha256": "6c24cb11b8e16e69ad27e8c33a627aece0c826006f51e33559f5eb08e2ed50a4"
+      },
+      "run4": {
+        "bounds": [
+          71,
+          375,
+          289,
+          687
+        ],
+        "scale": 0.8083832335329342,
+        "flightLift": 21,
+        "sha256": "9b0580a3eabb177475cc45287de858efc6dbe5f7c4268bf4d5453f7778458b92"
+      },
+      "run5": {
+        "bounds": [
+          440,
+          375,
+          652,
+          663
+        ],
+        "scale": 0.8083832335329342,
+        "flightLift": 40,
+        "sha256": "ea1a7360b601cd9582d432ef709155c8d83fdf83757130f3f4f1e3ee33fdefda"
+      },
+      "run6": {
+        "bounds": [
+          812,
+          375,
+          986,
+          707
+        ],
+        "scale": 0.8083832335329342,
+        "flightLift": 4,
+        "sha256": "3e826a8ca09b298266439d998a077f8758e7fe169b320f58e32a9059f9cef339"
+      },
+      "run7": {
+        "bounds": [
+          1193,
+          375,
+          1347,
+          705
+        ],
+        "scale": 0.8083832335329342,
+        "flightLift": 4,
+        "sha256": "fd98cbe6ae6015e841065d09be464f33721036c5bbac87f9ff5c82be32dca9a2"
+      },
+      "run8": {
+        "bounds": [
+          91,
+          737,
+          261,
+          1069
+        ],
+        "scale": 0.8083832335329342,
+        "flightLift": 3,
+        "sha256": "ed338ff9ea48c1d1ffd1364deee1ce8b944a4d56e970fd2d0b36f181e0a83f48"
+      },
+      "run9": {
+        "bounds": [
+          454,
+          737,
+          628,
+          1069
+        ],
+        "scale": 0.8083832335329342,
+        "flightLift": 4,
+        "sha256": "b9a3a74069cc900276a31ea8f9ba227f9d4a56b74a9b196d0ec72a6f2e4f1b84"
+      },
+      "run10": {
+        "bounds": [
+          803,
+          737,
+          1009,
+          1058
+        ],
+        "scale": 0.8083832335329342,
+        "flightLift": 14,
+        "sha256": "14ea99bcb5e50644891679a93639fc705bd9b9a3a674ed1c95614f9d721d3551"
+      },
+      "run11": {
+        "bounds": [
+          1159,
+          737,
+          1379,
+          1035
+        ],
+        "scale": 0.8083832335329342,
+        "flightLift": 32,
+        "sha256": "82be70f468c33ee37e7363531e700bc2f8a58a13d794501546a79f6f91f42e4a"
+      }
+    }
+  },
+  "U06": {
+    "name": "Sienna",
+    "atlas": "public/assets/v50/motion-b/sources/U06-master.png",
+    "atlasSha256": "57e7d506f600e0de5b02bbad5f8bc7a84df08a3bf96b483679a6eb4a8c7654e4",
+    "sharedScale": 0.7346938775510204,
+    "baseline": 282,
+    "contactBodyHeight": 242,
+    "runRenderCorrection": 1.115702479338843,
+    "fps": 16,
+    "poses": {
+      "run0": {
+        "bounds": [
+          80,
+          14,
+          288,
+          344
+        ],
+        "scale": 0.7346938775510204,
+        "flightLift": 2,
+        "sha256": "5ab13a3b60ca78456f9a504b7a769866d95c2c60918c5a5007b2b797671fd8a5"
+      },
+      "run1": {
+        "bounds": [
+          473,
+          17,
+          624,
+          345
+        ],
+        "scale": 0.7346938775510204,
+        "flightLift": 2,
+        "sha256": "2caa0f62b183f7f449d0c6677a0405e576ede6abb631eb1e2dabf31db6d64324"
+      },
+      "run2": {
+        "bounds": [
+          835,
+          17,
+          977,
+          345
+        ],
+        "scale": 0.7346938775510204,
+        "flightLift": 2,
+        "sha256": "bb577677f2394e8cdae845431ce3a9fa9db5444988e7478f0c637c94012ba6ac"
+      },
+      "run3": {
+        "bounds": [
+          1187,
+          17,
+          1349,
+          345
+        ],
+        "scale": 0.7346938775510204,
+        "flightLift": 3,
+        "sha256": "44901a5372c5747d6a115ff8e04ca89136c7315fd4a86ce3cfee3524eb7c1cb2"
+      },
+      "run4": {
+        "bounds": [
+          74,
+          378,
+          298,
+          703
+        ],
+        "scale": 0.7346938775510204,
+        "flightLift": 6,
+        "sha256": "2b9b13d338236416216a8b0b7d5c2ea9a5eed6afb47cdc19d59b95a9019d74d3"
+      },
+      "run5": {
+        "bounds": [
+          430,
+          378,
+          675,
+          662
+        ],
+        "scale": 0.7346938775510204,
+        "flightLift": 36,
+        "sha256": "6b587d307c1f34fea9d5945131fb2ed15db7bc62f8a1a84d002da2de303c6191"
+      },
+      "run6": {
+        "bounds": [
+          814,
+          378,
+          1004,
+          708
+        ],
+        "scale": 0.7346938775510204,
+        "flightLift": 2,
+        "sha256": "77f51f61a2aa6c9346853ddec05517436d0c48455bcf8804ecc09abacb3883f4"
+      },
+      "run7": {
+        "bounds": [
+          1197,
+          379,
+          1344,
+          709
+        ],
+        "scale": 0.7346938775510204,
+        "flightLift": 1,
+        "sha256": "9ab527f519e1c0c2ec858da0e2acafca7f5314fb19142fb3f361c39b3f6b55ca"
+      },
+      "run8": {
+        "bounds": [
+          113,
+          741,
+          254,
+          1071
+        ],
+        "scale": 0.7346938775510204,
+        "flightLift": 1,
+        "sha256": "9589e5405f18de27e4b7d6525936ce51b81ceead43f1640d398d9fc08bf294a4"
+      },
+      "run9": {
+        "bounds": [
+          466,
+          741,
+          621,
+          1071
+        ],
+        "scale": 0.7346938775510204,
+        "flightLift": 2,
+        "sha256": "cd7086a92625626fbff9163493f32298769703a7efbbf169861be7056ea994ab"
+      },
+      "run10": {
+        "bounds": [
+          802,
+          741,
+          1017,
+          1063
+        ],
+        "scale": 0.7346938775510204,
+        "flightLift": 8,
+        "sha256": "9f6d2cb03de4efdec3e7edd1960bc884d655464fefa40ddf0eb10dedb514d513"
+      },
+      "run11": {
+        "bounds": [
+          1164,
+          741,
+          1390,
+          1037
+        ],
+        "scale": 0.7346938775510204,
+        "flightLift": 28,
+        "sha256": "52615b398dd4e7397d1885e8b6244a604eb7f6454d4a80f1ecf9399c72ea88a7"
+      }
+    }
+  },
+  "U07": {
+    "name": "Rowan",
+    "atlas": "public/assets/v50/motion-b/sources/U07-master.png",
+    "atlasSha256": "24213ece13455191e22d108acc794b664cc24e9ee002a6344d9b5bbd56e6e4cc",
+    "sharedScale": 0.7627118644067796,
+    "baseline": 282,
+    "contactBodyHeight": 243,
+    "runRenderCorrection": 1.1111111111111112,
+    "fps": 16,
+    "poses": {
+      "run0": {
+        "bounds": [
+          83,
+          16,
+          259,
+          335
+        ],
+        "scale": 0.7627118644067796,
+        "flightLift": 5,
+        "sha256": "b68deaeaed11cc8e19ad969aa61774429f7b881ddcdf0fbff1e4ef49f2a05b1c"
+      },
+      "run1": {
+        "bounds": [
+          462,
+          18,
+          602,
+          334
+        ],
+        "scale": 0.7627118644067796,
+        "flightLift": 6,
+        "sha256": "47cae9c33571a33ba299623d9c6fca8e299ce11c2528eb2acb03611f8f1199e7"
+      },
+      "run2": {
+        "bounds": [
+          839,
+          16,
+          966,
+          335
+        ],
+        "scale": 0.7627118644067796,
+        "flightLift": 4,
+        "sha256": "2e53b5f8f1059a2cb129f34bfa5b8f3d41a358bd09cb5a0893186f071b7f8c88"
+      },
+      "run3": {
+        "bounds": [
+          1173,
+          16,
+          1337,
+          335
+        ],
+        "scale": 0.7627118644067796,
+        "flightLift": 5,
+        "sha256": "12dfc6b6e0b5a1db917c8f1936c122374bc3d440fc852e4b284d02987bd056af"
+      },
+      "run4": {
+        "bounds": [
+          71,
+          373,
+          285,
+          694
+        ],
+        "scale": 0.7627118644067796,
+        "flightLift": 4,
+        "sha256": "d4b3881cbb7868891e02959dc81f9c7f9f158f7eb0fbd982adaf79e16d6e65e3"
+      },
+      "run5": {
+        "bounds": [
+          421,
+          373,
+          657,
+          660
+        ],
+        "scale": 0.7627118644067796,
+        "flightLift": 30,
+        "sha256": "fd2efd2eb313c8d192d70107f1091c9d2716a8dc648cb4e15f320e72f28155fd"
+      },
+      "run6": {
+        "bounds": [
+          803,
+          377,
+          994,
+          694
+        ],
+        "scale": 0.7627118644067796,
+        "flightLift": 6,
+        "sha256": "ccf6133d8ae8b487874f4324bd04d2817bc7f5b8d6c7c72f72be78fab3848703"
+      },
+      "run7": {
+        "bounds": [
+          1200,
+          382,
+          1329,
+          694
+        ],
+        "scale": 0.7627118644067796,
+        "flightLift": 9,
+        "sha256": "13f1b9ef97aec4fb45fc7a8ca672e9dcf91715a6542ff1bc44db664b4e643204"
+      },
+      "run8": {
+        "bounds": [
+          115,
+          745,
+          242,
+          1064
+        ],
+        "scale": 0.7627118644067796,
+        "flightLift": 4,
+        "sha256": "977b1d54f36cb18bee12f3b3f7ff59f39c66cdb7a70fa6f2ce7312fe7ed3e995"
+      },
+      "run9": {
+        "bounds": [
+          449,
+          741,
+          609,
+          1063
+        ],
+        "scale": 0.7627118644067796,
+        "flightLift": 2,
+        "sha256": "552be72f8e3f6ae16f5b8102ebd69fdb52d197fc343b3709ae3d19b8de8d303d"
+      },
+      "run10": {
+        "bounds": [
+          787,
+          741,
+          996,
+          1056
+        ],
+        "scale": 0.7627118644067796,
+        "flightLift": 9,
+        "sha256": "871355c64cd8c3bef3e03e7624ac483d2dec2093539af031a690e487699c91d6"
+      },
+      "run11": {
+        "bounds": [
+          1165,
+          740,
+          1360,
+          1043
+        ],
+        "scale": 0.7627118644067796,
+        "flightLift": 18,
+        "sha256": "529e171f5e1fdc2acbfc908dc7c55d24fc548ed016ecbef7e3bde49bcb2e94eb"
+      }
+    }
+  },
+  "U08": {
+    "name": "Aria",
+    "atlas": "public/assets/v50/motion-b/sources/U08-master.png",
+    "atlasSha256": "74accbc3bd374d7a22520e853d904668e4c216d270d849a0f46f031f62de900a",
+    "sharedScale": 0.8108108108108109,
+    "baseline": 282,
+    "contactBodyHeight": 254,
+    "runRenderCorrection": 1.062992125984252,
+    "fps": 16,
+    "poses": {
+      "run0": {
+        "bounds": [
+          77,
+          13,
+          271,
+          327
+        ],
+        "scale": 0.8108108108108109,
+        "flightLift": 10,
+        "sha256": "cc31710190625707a871a45f9eaf1f76d55363a616185e4be15e8267c8e24c8c"
+      },
+      "run1": {
+        "bounds": [
+          475,
+          14,
+          604,
+          327
+        ],
+        "scale": 0.8108108108108109,
+        "flightLift": 10,
+        "sha256": "fb3bfc9c0a84f71d534e29021a955d54ff3c92d02b4f81c51a1e593a224ebe0e"
+      },
+      "run2": {
+        "bounds": [
+          842,
+          14,
+          971,
+          327
+        ],
+        "scale": 0.8108108108108109,
+        "flightLift": 10,
+        "sha256": "e220214902dd1b99095f97e02fbae594c517bcb62a7cc638f199ad702f119144"
+      },
+      "run3": {
+        "bounds": [
+          1184,
+          10,
+          1336,
+          327
+        ],
+        "scale": 0.8108108108108109,
+        "flightLift": 8,
+        "sha256": "e3388900d9ff78e3cb13dcd4d5b410c7993c2a4bd4f4600bbed424f60a5eb31a"
+      },
+      "run4": {
+        "bounds": [
+          78,
+          374,
+          280,
+          675
+        ],
+        "scale": 0.8108108108108109,
+        "flightLift": 22,
+        "sha256": "0abb484baf1def87887b0c414150793337e21d16c2f68dc454a231b0716de4c6"
+      },
+      "run5": {
+        "bounds": [
+          438,
+          372,
+          660,
+          637
+        ],
+        "scale": 0.8108108108108109,
+        "flightLift": 51,
+        "sha256": "2eee4ad0c05b9eb0b19e0afac38f2c6fd71ae711d43646ae6d7e4df8b33ac7d9"
+      },
+      "run6": {
+        "bounds": [
+          832,
+          374,
+          970,
+          690
+        ],
+        "scale": 0.8108108108108109,
+        "flightLift": 9,
+        "sha256": "9415c936bfa6cc964bae1b469daf08200c0dbe459edd10b60bf6d17794efd4b5"
+      },
+      "run7": {
+        "bounds": [
+          1202,
+          377,
+          1330,
+          690
+        ],
+        "scale": 0.8108108108108109,
+        "flightLift": 10,
+        "sha256": "42db5f46f94eeb24b88c861f1afb5fa5363d0fa9eda22d7a8fc553c373363921"
+      },
+      "run8": {
+        "bounds": [
+          113,
+          740,
+          241,
+          1064
+        ],
+        "scale": 0.8108108108108109,
+        "flightLift": 1,
+        "sha256": "9a9689c8e863fe8b3fba5f1d7b3895d0c4c3b9e71fe85f8bb770a13305324584"
+      },
+      "run9": {
+        "bounds": [
+          456,
+          740,
+          611,
+          1063
+        ],
+        "scale": 0.8108108108108109,
+        "flightLift": 3,
+        "sha256": "d7afff4d88128d12e3181ba0d45f0eaeed23f9f9bbf7a5721ac14b2edd43e05a"
+      },
+      "run10": {
+        "bounds": [
+          803,
+          740,
+          1011,
+          1048
+        ],
+        "scale": 0.8108108108108109,
+        "flightLift": 16,
+        "sha256": "98a0651d7a670ae93ff7833a60357adb6b06db2ba0eedfa4b79df298aa9f49f5"
+      },
+      "run11": {
+        "bounds": [
+          1170,
+          740,
+          1374,
+          1023
+        ],
+        "scale": 0.8108108108108109,
+        "flightLift": 37,
+        "sha256": "2851dd0bf88399fb9df27f8e9fe223a26d5ac430a2ebae49fa11153c12f7f944"
+      }
+    }
+  },
+  "U09": {
+    "name": "Hugo",
+    "atlas": "public/assets/v50/motion-b/sources/U09-master.png",
+    "atlasSha256": "827b4a7ab09e8be31dccc3b451bf81cf611ae5e35682d2d092a43c0442b01834",
+    "sharedScale": 0.8307692307692308,
+    "baseline": 282,
+    "contactBodyHeight": 267,
+    "runRenderCorrection": 1.0112359550561798,
+    "fps": 16,
+    "poses": {
+      "run0": {
+        "bounds": [
+          82,
+          13,
+          277,
+          338
+        ],
+        "scale": 0.8307692307692308,
+        "flightLift": 2,
+        "sha256": "87d9f14a646c3dd2d423ea317dfbf8f546e400ea0b42d3cc3a55ff14b5636c79"
+      },
+      "run1": {
+        "bounds": [
+          471,
+          16,
+          607,
+          338
+        ],
+        "scale": 0.8307692307692308,
+        "flightLift": 3,
+        "sha256": "2681898138b2fd5458c634ec2cd780d98a976564bf362bed6dfa3d3612c9e224"
+      },
+      "run2": {
+        "bounds": [
+          836,
+          18,
+          973,
+          338
+        ],
+        "scale": 0.8307692307692308,
+        "flightLift": 5,
+        "sha256": "2c1601c79fd8761fd8d1f65fa79ba798d687e50344326c7e4e05cb88978e1161"
+      },
+      "run3": {
+        "bounds": [
+          1178,
+          14,
+          1346,
+          338
+        ],
+        "scale": 0.8307692307692308,
+        "flightLift": 3,
+        "sha256": "17a02bc7e6989898169d472cff47e11f070f99d2a035466c438fb05eacf69899"
+      },
+      "run4": {
+        "bounds": [
+          78,
+          378,
+          286,
+          683
+        ],
+        "scale": 0.8307692307692308,
+        "flightLift": 20,
+        "sha256": "5c331f1aaf484dc80377c5ead421e09e15e656335f7bf9f5d5774c2f56f7fba7"
+      },
+      "run5": {
+        "bounds": [
+          447,
+          376,
+          651,
+          659
+        ],
+        "scale": 0.8307692307692308,
+        "flightLift": 38,
+        "sha256": "2aaf3fba7e5d2ff650d387e65dce15915ba4cef2a48ec65cffc79234175ca77d"
+      },
+      "run6": {
+        "bounds": [
+          816,
+          379,
+          980,
+          701
+        ],
+        "scale": 0.8307692307692308,
+        "flightLift": 4,
+        "sha256": "9029cd07d4dca608e0182484689b22d9886ee2d4f3eadf5e988f01b9f5cedf1e"
+      },
+      "run7": {
+        "bounds": [
+          1206,
+          383,
+          1330,
+          697
+        ],
+        "scale": 0.8307692307692308,
+        "flightLift": 10,
+        "sha256": "8201a3bbf927d8b071560e3de912031b37925735695de63ee0c9af03ce2da4c7"
+      },
+      "run8": {
+        "bounds": [
+          120,
+          746,
+          245,
+          1065
+        ],
+        "scale": 0.8307692307692308,
+        "flightLift": 6,
+        "sha256": "9a0409fe5b038dd6df03d4a1fb004b8205899881de257c50052b8e970347b0f5"
+      },
+      "run9": {
+        "bounds": [
+          444,
+          740,
+          623,
+          1064
+        ],
+        "scale": 0.8307692307692308,
+        "flightLift": 3,
+        "sha256": "d58371f76e36ad1981bc1a8518ce513c857b1490fd417349e89ef8194ea54fec"
+      },
+      "run10": {
+        "bounds": [
+          800,
+          745,
+          1016,
+          1058
+        ],
+        "scale": 0.8307692307692308,
+        "flightLift": 13,
+        "sha256": "336a4b1b79c29fd1dd2c50bf424c05857e114890926434e89708c5c5efc0584e"
+      },
+      "run11": {
+        "bounds": [
+          1165,
+          744,
+          1367,
+          1036
+        ],
+        "scale": 0.8307692307692308,
+        "flightLift": 30,
+        "sha256": "a94fadfad04fbbb79139a25542e864df674fdff4f37faa96153c0219d0091eeb"
+      }
+    }
+  },
+  "U10": {
+    "name": "Luna",
+    "atlas": "public/assets/v50/motion-b/sources/U10-master.png",
+    "atlasSha256": "5cfb61643ef6f92629dfb4b706b38bd1bc9e902150c10cc543959cf84af8762c",
+    "sharedScale": 0.8181818181818182,
+    "baseline": 282,
+    "contactBodyHeight": 263,
+    "runRenderCorrection": 1.026615969581749,
+    "fps": 16,
+    "poses": {
+      "run0": {
+        "bounds": [
+          91,
+          7,
+          269,
+          337
+        ],
+        "scale": 0.8181818181818182,
+        "flightLift": 2,
+        "sha256": "453900ae5f094d033e2aa6fca545b1ae3276ee0e6d78baf1fbac7e217c64737c"
+      },
+      "run1": {
+        "bounds": [
+          458,
+          14,
+          628,
+          335
+        ],
+        "scale": 0.8181818181818182,
+        "flightLift": 8,
+        "sha256": "1ab3418d9ae25f57e50ef0bfa0c31a9bc8daddb706a3ef5d4716023b89677ef9"
+      },
+      "run2": {
+        "bounds": [
+          824,
+          13,
+          990,
+          335
+        ],
+        "scale": 0.8181818181818182,
+        "flightLift": 8,
+        "sha256": "7d4a158a9a1b1943950f7a38a02e4e2287e7b676a0d3ab33bb2b1f5cbce5c34f"
+      },
+      "run3": {
+        "bounds": [
+          1187,
+          10,
+          1350,
+          334
+        ],
+        "scale": 0.8181818181818182,
+        "flightLift": 7,
+        "sha256": "985c4cb49f964195041a7afb198d6846c111f48ac826b2ed43133c712f100da4"
+      },
+      "run4": {
+        "bounds": [
+          79,
+          371,
+          291,
+          680
+        ],
+        "scale": 0.8181818181818182,
+        "flightLift": 20,
+        "sha256": "f5a81a43d735bc7ce09bee3f73a3efe9426dd7894197b1de9bd828998d933e5e"
+      },
+      "run5": {
+        "bounds": [
+          443,
+          370,
+          656,
+          648
+        ],
+        "scale": 0.8181818181818182,
+        "flightLift": 46,
+        "sha256": "2315add4d54e8fe00905e5267742357a22a997fd7303de9a21cda720ae49e45f"
+      },
+      "run6": {
+        "bounds": [
+          808,
+          384,
+          991,
+          697
+        ],
+        "scale": 0.8181818181818182,
+        "flightLift": 16,
+        "sha256": "a82333790b60f748f2c4023c05e5c3711e43689338140f33b7ff3e69012f2e33"
+      },
+      "run7": {
+        "bounds": [
+          1182,
+          389,
+          1352,
+          697
+        ],
+        "scale": 0.8181818181818182,
+        "flightLift": 19,
+        "sha256": "36866fed6911e17681b32d6ea7be1a1675c78e5ca2d82f22e84f328082e79b60"
+      },
+      "run8": {
+        "bounds": [
+          93,
+          748,
+          266,
+          1069
+        ],
+        "scale": 0.8181818181818182,
+        "flightLift": 8,
+        "sha256": "69f805ba4daee022270e6233910c3e9b3a16206b0923719add959c466489cce1"
+      },
+      "run9": {
+        "bounds": [
+          455,
+          741,
+          628,
+          1069
+        ],
+        "scale": 0.8181818181818182,
+        "flightLift": 4,
+        "sha256": "2a8f46feb8ca2543836ca5f30d930f4fe27cd8be3c769e01390e65abf85f611d"
+      },
+      "run10": {
+        "bounds": [
+          804,
+          742,
+          1014,
+          1058
+        ],
+        "scale": 0.8181818181818182,
+        "flightLift": 14,
+        "sha256": "f70b85e9bf96a0a9a38f2dd85672595bcf449212758f86f54267b08de663d808"
+      },
+      "run11": {
+        "bounds": [
+          1176,
+          742,
+          1378,
+          1025
+        ],
+        "scale": 0.8181818181818182,
+        "flightLift": 41,
+        "sha256": "915bc92c50a742a5c1d1cf06f88c3aebae85603b2b63094afa1b956c7c362042"
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "key": "sfx_v49_unlock",
+    "url": "/assets/v49/audio/sfx_v49_unlock.wav",
+    "kind": "sfx",
+    "origin": "Original game-synthesized tones/noise; no human voice or official recording",
+    "duration": 1.15
+  },
+  {
+    "key": "sfx_v49_equip",
+    "url": "/assets/v49/audio/sfx_v49_equip.wav",
+    "kind": "sfx",
+    "origin": "Original game-synthesized tones/noise; no human voice or official recording",
+    "duration": 1.15
+  },
+  {
+    "key": "sfx_v49_assist",
+    "url": "/assets/v49/audio/sfx_v49_assist.wav",
+    "kind": "sfx",
+    "origin": "Original game-synthesized tones/noise; no human voice or official recording",
+    "duration": 1.15
+  },
+  {
+    "key": "sfx_v49_victory",
+    "url": "/assets/v49/audio/sfx_v49_victory.wav",
+    "kind": "sfx",
+    "origin": "Original game-synthesized tones/noise; no human voice or official recording",
+    "duration": 1.15
+  },
+  {
+    "key": "sfx_v49_page",
+    "url": "/assets/v49/audio/sfx_v49_page.wav",
+    "kind": "sfx",
+    "origin": "Original game-synthesized tones/noise; no human voice or official recording",
+    "duration": 0.32
+  },
+  {
+    "key": "sfx_v49_stamp",
+    "url": "/assets/v49/audio/sfx_v49_stamp.wav",
+    "kind": "sfx",
+    "origin": "Original game-synthesized tones/noise; no human voice or official recording",
+    "duration": 0.22
+  },
+  {
+    "key": "sfx_v49_callout",
+    "url": "/assets/v49/audio/sfx_v49_callout.wav",
+    "kind": "sfx",
+    "origin": "Original game-synthesized tones/noise; no human voice or official recording",
+    "duration": 0.72
+  },
+  {
+    "key": "sfx_v49_caught",
+    "url": "/assets/v49/audio/sfx_v49_caught.wav",
+    "kind": "sfx",
+    "origin": "Original game-synthesized tones/noise; no human voice or official recording",
+    "duration": 1.05
+  },
+  {
+    "key": "sfx_v49_expire",
+    "url": "/assets/v49/audio/sfx_v49_expire.wav",
+    "kind": "sfx",
+    "origin": "Original game-synthesized tones/noise; no human voice or official recording",
+    "duration": 0.16
+  },
+  {
+    "key": "sfx_v49_notify",
+    "url": "/assets/v49/audio/sfx_v49_notify.wav",
+    "kind": "sfx",
+    "origin": "Original game-synthesized tones/noise; no human voice or official recording",
+    "duration": 0.22
+  },
+  {
+    "key": "bgm_journal",
+    "url": "/assets/v49/audio/bgm_journal.wav",
+    "kind": "loop",
+    "origin": "Original game-synthesized tones/noise; no human voice or official recording",
+    "duration": 19.2
+  }
+]

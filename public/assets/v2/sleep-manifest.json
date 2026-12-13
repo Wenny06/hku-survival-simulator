@@ -1,0 +1,106 @@
+[
+  {
+    "key": "v2-sleep-M01",
+    "url": "/assets/v2/v2-sleep-M01.png",
+    "width": 384,
+    "height": 320,
+    "baseline": 312,
+    "student": "M01",
+    "action": "class_sleep",
+    "transparent": true,
+    "sourceId": "generated-classroom-sleep-atlas",
+    "sourceFile": "/assets/v2/sources/classroom-sleep-atlas.png",
+    "sourceCrop": [
+      5,
+      87,
+      669,
+      542
+    ],
+    "contentPlacement": [
+      10,
+      63,
+      363,
+      249
+    ],
+    "uniformScale": 0.5468053491827637,
+    "note": "New generated classroom sleep pose, head on folded forearms, three-quarter right. Student, chair and narrow desk edge included."
+  },
+  {
+    "key": "v2-sleep-F01",
+    "url": "/assets/v2/v2-sleep-F01.png",
+    "width": 384,
+    "height": 320,
+    "baseline": 312,
+    "student": "F01",
+    "action": "class_sleep",
+    "transparent": true,
+    "sourceId": "generated-classroom-sleep-atlas",
+    "sourceFile": "/assets/v2/sources/classroom-sleep-atlas.png",
+    "sourceCrop": [
+      696,
+      105,
+      1369,
+      542
+    ],
+    "contentPlacement": [
+      8,
+      73,
+      368,
+      239
+    ],
+    "uniformScale": 0.5468053491827637,
+    "note": "New generated classroom sleep pose, head on folded forearms, three-quarter right. Student, chair and narrow desk edge included."
+  },
+  {
+    "key": "v2-sleep-M02",
+    "url": "/assets/v2/v2-sleep-M02.png",
+    "width": 384,
+    "height": 320,
+    "baseline": 312,
+    "student": "M02",
+    "action": "class_sleep",
+    "transparent": true,
+    "sourceId": "generated-classroom-sleep-atlas",
+    "sourceFile": "/assets/v2/sources/classroom-sleep-atlas.png",
+    "sourceCrop": [
+      5,
+      644,
+      669,
+      1129
+    ],
+    "contentPlacement": [
+      10,
+      47,
+      363,
+      265
+    ],
+    "uniformScale": 0.5468053491827637,
+    "note": "New generated classroom sleep pose, head on folded forearms, three-quarter right. Student, chair and narrow desk edge included."
+  },
+  {
+    "key": "v2-sleep-F02",
+    "url": "/assets/v2/v2-sleep-F02.png",
+    "width": 384,
+    "height": 320,
+    "baseline": 312,
+    "student": "F02",
+    "action": "class_sleep",
+    "transparent": true,
+    "sourceId": "generated-classroom-sleep-atlas",
+    "sourceFile": "/assets/v2/sources/classroom-sleep-atlas.png",
+    "sourceCrop": [
+      695,
+      676,
+      1366,
+      1129
+    ],
+    "contentPlacement": [
+      8,
+      64,
+      367,
+      248
+    ],
+    "uniformScale": 0.5468053491827637,
+    "note": "New generated classroom sleep pose, head on folded forearms, three-quarter right. Student, chair and narrow desk edge included."
+  }
+]

@@ -1,0 +1,458 @@
+[
+  {
+    "key": "v49-U01-run0",
+    "url": "/assets/v49/motion-a/U01-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U01-run1",
+    "url": "/assets/v49/motion-a/U01-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U01-run2",
+    "url": "/assets/v49/motion-a/U01-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U01-run3",
+    "url": "/assets/v49/motion-a/U01-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U01-run4",
+    "url": "/assets/v49/motion-a/U01-run4.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U01-run5",
+    "url": "/assets/v49/motion-a/U01-run5.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U01-peace",
+    "url": "/assets/v49/motion-a/U01-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U01-hug",
+    "url": "/assets/v49/motion-a/U01-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U01-called",
+    "url": "/assets/v49/motion-a/U01-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U02-run0",
+    "url": "/assets/v49/motion-a/U02-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U02-run1",
+    "url": "/assets/v49/motion-a/U02-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U02-run2",
+    "url": "/assets/v49/motion-a/U02-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U02-run3",
+    "url": "/assets/v49/motion-a/U02-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U02-run4",
+    "url": "/assets/v49/motion-a/U02-run4.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U02-run5",
+    "url": "/assets/v49/motion-a/U02-run5.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U02-peace",
+    "url": "/assets/v49/motion-a/U02-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U02-hug",
+    "url": "/assets/v49/motion-a/U02-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U02-called",
+    "url": "/assets/v49/motion-a/U02-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U03-run0",
+    "url": "/assets/v49/motion-a/U03-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U03-run1",
+    "url": "/assets/v49/motion-a/U03-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U03-run2",
+    "url": "/assets/v49/motion-a/U03-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U03-run3",
+    "url": "/assets/v49/motion-a/U03-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U03-run4",
+    "url": "/assets/v49/motion-a/U03-run4.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U03-run5",
+    "url": "/assets/v49/motion-a/U03-run5.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U03-peace",
+    "url": "/assets/v49/motion-a/U03-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U03-hug",
+    "url": "/assets/v49/motion-a/U03-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U03-called",
+    "url": "/assets/v49/motion-a/U03-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U04-run0",
+    "url": "/assets/v49/motion-a/U04-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U04-run1",
+    "url": "/assets/v49/motion-a/U04-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U04-run2",
+    "url": "/assets/v49/motion-a/U04-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U04-run3",
+    "url": "/assets/v49/motion-a/U04-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U04-run4",
+    "url": "/assets/v49/motion-a/U04-run4.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U04-run5",
+    "url": "/assets/v49/motion-a/U04-run5.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U04-peace",
+    "url": "/assets/v49/motion-a/U04-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U04-hug",
+    "url": "/assets/v49/motion-a/U04-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U04-called",
+    "url": "/assets/v49/motion-a/U04-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U05-run0",
+    "url": "/assets/v49/motion-a/U05-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U05-run1",
+    "url": "/assets/v49/motion-a/U05-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U05-run2",
+    "url": "/assets/v49/motion-a/U05-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U05-run3",
+    "url": "/assets/v49/motion-a/U05-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U05-run4",
+    "url": "/assets/v49/motion-a/U05-run4.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U05-run5",
+    "url": "/assets/v49/motion-a/U05-run5.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U05-peace",
+    "url": "/assets/v49/motion-a/U05-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U05-hug",
+    "url": "/assets/v49/motion-a/U05-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-U05-called",
+    "url": "/assets/v49/motion-a/U05-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-M01-peace",
+    "url": "/assets/v49/motion-a/M01-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-M01-hug",
+    "url": "/assets/v49/motion-a/M01-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-M01-called",
+    "url": "/assets/v49/motion-a/M01-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-F01-peace",
+    "url": "/assets/v49/motion-a/F01-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-F01-hug",
+    "url": "/assets/v49/motion-a/F01-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-F01-called",
+    "url": "/assets/v49/motion-a/F01-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-M02-peace",
+    "url": "/assets/v49/motion-a/M02-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-M02-hug",
+    "url": "/assets/v49/motion-a/M02-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-M02-called",
+    "url": "/assets/v49/motion-a/M02-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-F02-peace",
+    "url": "/assets/v49/motion-a/F02-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-F02-hug",
+    "url": "/assets/v49/motion-a/F02-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  },
+  {
+    "key": "v49-F02-called",
+    "url": "/assets/v49/motion-a/F02-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-a-v49",
+    "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop."
+  }
+]

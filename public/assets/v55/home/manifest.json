@@ -1,0 +1,50 @@
+[
+  {
+    "key": "v55-home-rain",
+    "url": "/assets/v55/home/rain.webp",
+    "width": 1280,
+    "height": 720,
+    "source_file": "public/assets/v55/home/sources/rain-master.png",
+    "source_dimensions": [
+      1672,
+      941
+    ],
+    "source_sha256": "8c8f905c520c520e7f37ab4074beafee39c8e43719b5a0a309d5f7a7bae35cc4",
+    "sha256": "7bb7f0b75c7373fd6666e8f4da57fe9f1ff97043d3c87e2220ae2a07c22bdb6a",
+    "source_kind": "original built-in image_gen lighting-weather edit",
+    "reference": "public/assets/backgrounds/bg-B13.webp",
+    "use": "Actual equipable homepage background and exact matching shop preview; runtime weather is drawn separately"
+  },
+  {
+    "key": "v55-home-sunset",
+    "url": "/assets/v55/home/sunset.webp",
+    "width": 1280,
+    "height": 720,
+    "source_file": "public/assets/v55/home/sources/sunset-master.png",
+    "source_dimensions": [
+      1672,
+      941
+    ],
+    "source_sha256": "da3d5fc65cf0cc0a6bf935d7271fce9016db4c7e3fcb878b6ebb00e34db14aa2",
+    "sha256": "d26e9facb52e4f4c85bcfcde6dd29694be112d474ae0ce8f14b43659a8ba0fd3",
+    "source_kind": "original built-in image_gen lighting-weather edit",
+    "reference": "public/assets/backgrounds/bg-B13.webp",
+    "use": "Actual equipable homepage background and exact matching shop preview; runtime weather is drawn separately"
+  },
+  {
+    "key": "v55-home-night",
+    "url": "/assets/v55/home/night.webp",
+    "width": 1280,
+    "height": 720,
+    "source_file": "public/assets/v55/home/sources/night-master.png",
+    "source_dimensions": [
+      1672,
+      941
+    ],
+    "source_sha256": "b367cad95f11e4524b2ac2d132309e28a92255c48aea48af7106acfe8a905738",
+    "sha256": "8e75d826a585b5dd34ca39ff1a5b0dafc34abc8148097088b62ef5f7671fbc8e",
+    "source_kind": "original built-in image_gen lighting-weather edit",
+    "reference": "public/assets/backgrounds/bg-B13.webp",
+    "use": "Actual equipable homepage background and exact matching shop preview; runtime weather is drawn separately"
+  }
+]

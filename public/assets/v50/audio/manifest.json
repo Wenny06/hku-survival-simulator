@@ -1,0 +1,240 @@
+[
+  {
+    "key": "sfx_v50_babble_prof_0",
+    "url": "/assets/v50/audio/sfx_v50_babble_prof_0.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_prof_1",
+    "url": "/assets/v50/audio/sfx_v50_babble_prof_1.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_prof_2",
+    "url": "/assets/v50/audio/sfx_v50_babble_prof_2.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_prof_3",
+    "url": "/assets/v50/audio/sfx_v50_babble_prof_3.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_prof_4",
+    "url": "/assets/v50/audio/sfx_v50_babble_prof_4.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_prof_5",
+    "url": "/assets/v50/audio/sfx_v50_babble_prof_5.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_M01_0",
+    "url": "/assets/v50/audio/sfx_v50_babble_M01_0.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_M01_1",
+    "url": "/assets/v50/audio/sfx_v50_babble_M01_1.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_M01_2",
+    "url": "/assets/v50/audio/sfx_v50_babble_M01_2.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_M01_3",
+    "url": "/assets/v50/audio/sfx_v50_babble_M01_3.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_M01_4",
+    "url": "/assets/v50/audio/sfx_v50_babble_M01_4.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_M01_5",
+    "url": "/assets/v50/audio/sfx_v50_babble_M01_5.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_F01_0",
+    "url": "/assets/v50/audio/sfx_v50_babble_F01_0.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_F01_1",
+    "url": "/assets/v50/audio/sfx_v50_babble_F01_1.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_F01_2",
+    "url": "/assets/v50/audio/sfx_v50_babble_F01_2.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_F01_3",
+    "url": "/assets/v50/audio/sfx_v50_babble_F01_3.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_F01_4",
+    "url": "/assets/v50/audio/sfx_v50_babble_F01_4.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_F01_5",
+    "url": "/assets/v50/audio/sfx_v50_babble_F01_5.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_M02_0",
+    "url": "/assets/v50/audio/sfx_v50_babble_M02_0.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_M02_1",
+    "url": "/assets/v50/audio/sfx_v50_babble_M02_1.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_M02_2",
+    "url": "/assets/v50/audio/sfx_v50_babble_M02_2.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_M02_3",
+    "url": "/assets/v50/audio/sfx_v50_babble_M02_3.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_M02_4",
+    "url": "/assets/v50/audio/sfx_v50_babble_M02_4.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_M02_5",
+    "url": "/assets/v50/audio/sfx_v50_babble_M02_5.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_F02_0",
+    "url": "/assets/v50/audio/sfx_v50_babble_F02_0.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_F02_1",
+    "url": "/assets/v50/audio/sfx_v50_babble_F02_1.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_F02_2",
+    "url": "/assets/v50/audio/sfx_v50_babble_F02_2.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_F02_3",
+    "url": "/assets/v50/audio/sfx_v50_babble_F02_3.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_F02_4",
+    "url": "/assets/v50/audio/sfx_v50_babble_F02_4.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_babble_F02_5",
+    "url": "/assets/v50/audio/sfx_v50_babble_F02_5.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_match",
+    "url": "/assets/v50/audio/sfx_v50_match.wav",
+    "kind": "sfx",
+    "duration": 0.3,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_balance",
+    "url": "/assets/v50/audio/sfx_v50_balance.wav",
+    "kind": "sfx",
+    "duration": 0.3,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_timing",
+    "url": "/assets/v50/audio/sfx_v50_timing.wav",
+    "kind": "sfx",
+    "duration": 0.3,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  },
+  {
+    "key": "sfx_v50_thought",
+    "url": "/assets/v50/audio/sfx_v50_thought.wav",
+    "kind": "sfx",
+    "duration": 0.3,
+    "origin": "Original formant/harmonic game synthesis; no human or Nintendo recording"
+  }
+]

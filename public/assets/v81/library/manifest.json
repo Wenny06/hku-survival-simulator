@@ -1,0 +1,82 @@
+{
+  "version": 81,
+  "description": "Actual gameplay captures for Games & Chapters thumbnails",
+  "images": [
+    {
+      "url": "/assets/v81/library/chapter-alarm.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/chapter-boss.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/chapter-classroom.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/chapter-metro.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/chapter-runner.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/face.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/incident-balance.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/incident-dalgona.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/incident-keys.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/incident-match.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/incident-memory.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/incident-needle.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/incident-pairs.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/incident-rps.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/incident-timing.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/run.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/stair-football.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/stair-ip.jpg",
+      "kind": "actual-gameplay-capture"
+    },
+    {
+      "url": "/assets/v81/library/stair-sort.jpg",
+      "kind": "actual-gameplay-capture"
+    }
+  ]
+}

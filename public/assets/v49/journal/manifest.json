@@ -1,0 +1,128 @@
+[
+  {
+    "key": "v49-journal-day",
+    "url": "/assets/v49/journal/journal-day.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-journal-v49",
+    "sourceFile": "/assets/v49/journal/sources/journal-day-master.png",
+    "sourceSha256": "3522378fb64f1aeea3d29f859743d2831bd5a8ea1b267ca3275734805bfc37ae",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "note": "Full generated pixel-art desk scene. Blank journal pages for real DOM UI; no people or baked UI. Nearest-neighbour normalization."
+  },
+  {
+    "key": "v49-journal-rain",
+    "url": "/assets/v49/journal/journal-rain.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-journal-v49",
+    "sourceFile": "/assets/v49/journal/sources/journal-rain-master.png",
+    "sourceSha256": "acff05ee44b3ab2d921081fba45ed1f5bfa08418a341b4bb846dec2e0dbce151",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "note": "Full generated pixel-art desk scene. Blank journal pages for real DOM UI; no people or baked UI. Nearest-neighbour normalization."
+  },
+  {
+    "key": "v49-journal-sunset",
+    "url": "/assets/v49/journal/journal-sunset.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-journal-v49",
+    "sourceFile": "/assets/v49/journal/sources/journal-sunset-master.png",
+    "sourceSha256": "8dc0a17c8036e191aa3b680d540fba19509fc8a9484db0bf80b5c4c893d0050f",
+    "sourceDimensions": [
+      1672,
+      941
+    ],
+    "note": "Full generated pixel-art desk scene. Blank journal pages for real DOM UI; no people or baked UI. Nearest-neighbour normalization."
+  },
+  {
+    "key": "v49-prof-close",
+    "url": "/assets/v49/journal/prof-close.png",
+    "width": 384,
+    "height": 480,
+    "sourceId": "generated-professor-story-v49",
+    "sourceFile": "/assets/v49/journal/sources/professor-story-master.png",
+    "sourceSha256": "d168cd05781bc7380ebf65576147a8e7f6dfb0e057ec1ab634853c8bef89ee5e",
+    "sourceDimensions": [
+      1920,
+      819
+    ],
+    "sourceCrop": [
+      57,
+      31,
+      575,
+      799
+    ],
+    "normalization": {
+      "scale": 0.5844155844155844,
+      "bottomBaseline": 472,
+      "offset": [
+        40,
+        23
+      ]
+    },
+    "note": "True-alpha professor bust. Same approved glasses, black hair, navy suit and striped tie; microphone storytelling pose."
+  },
+  {
+    "key": "v49-prof-ask",
+    "url": "/assets/v49/journal/prof-ask.png",
+    "width": 384,
+    "height": 480,
+    "sourceId": "generated-professor-story-v49",
+    "sourceFile": "/assets/v49/journal/sources/professor-story-master.png",
+    "sourceSha256": "d168cd05781bc7380ebf65576147a8e7f6dfb0e057ec1ab634853c8bef89ee5e",
+    "sourceDimensions": [
+      1920,
+      819
+    ],
+    "sourceCrop": [
+      655,
+      27,
+      1271,
+      799
+    ],
+    "normalization": {
+      "scale": 0.5844155844155844,
+      "bottomBaseline": 472,
+      "offset": [
+        12,
+        21
+      ]
+    },
+    "note": "True-alpha professor bust. Same approved glasses, black hair, navy suit and striped tie; microphone storytelling pose."
+  },
+  {
+    "key": "v49-prof-caught",
+    "url": "/assets/v49/journal/prof-caught.png",
+    "width": 384,
+    "height": 480,
+    "sourceId": "generated-professor-story-v49",
+    "sourceFile": "/assets/v49/journal/sources/professor-story-master.png",
+    "sourceSha256": "d168cd05781bc7380ebf65576147a8e7f6dfb0e057ec1ab634853c8bef89ee5e",
+    "sourceDimensions": [
+      1920,
+      819
+    ],
+    "sourceCrop": [
+      1322,
+      27,
+      1882,
+      799
+    ],
+    "normalization": {
+      "scale": 0.5844155844155844,
+      "bottomBaseline": 472,
+      "offset": [
+        28,
+        21
+      ]
+    },
+    "note": "True-alpha professor bust. Same approved glasses, black hair, navy suit and striped tie; microphone storytelling pose."
+  }
+]

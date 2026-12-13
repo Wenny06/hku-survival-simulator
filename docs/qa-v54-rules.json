@@ -1,0 +1,1430 @@
+{
+  "version": "5.4",
+  "scope": "Ordinary-input MODEL regression only. No browser, manual play, pixel-layout or audible-output verification claimed. No prior audit file rewritten.",
+  "step": 0.008333333333333333,
+  "flowCount": 56,
+  "allFiveChaptersWon": true,
+  "standard": 28,
+  "assisted": 28,
+  "parameters": {
+    "timingWindow": {
+      "start": 0.445,
+      "end": 0.555
+    },
+    "timingWindowWidth": 0.11000000000000004,
+    "timingSpeeds": [
+      0.72,
+      0.95,
+      1.18
+    ],
+    "assistedTimingSpeeds": [
+      0.5616,
+      0.741,
+      0.9204
+    ],
+    "balance": {
+      "steadyLimit": 0.24,
+      "target": 3.5,
+      "steering": 2.3,
+      "damping": 1.45,
+      "wind": 0.85,
+      "gust": 0.25,
+      "bias": 0.45,
+      "decay": 1.1
+    },
+    "assistedBalance": {
+      "steadyLimit": 0.32,
+      "target": 2.8,
+      "steering": 2.3,
+      "damping": 2,
+      "wind": 0.52,
+      "gust": 0.15,
+      "bias": 0.18,
+      "decay": 0.6
+    },
+    "raceSeconds": 120,
+    "openingSeconds": 4,
+    "instructionSeconds": 3.75
+  },
+  "sampledGames": [
+    "balance",
+    "keys",
+    "match",
+    "memory",
+    "rps",
+    "timing"
+  ],
+  "sampledStories": [
+    "assignment",
+    "books",
+    "classmate",
+    "grandmother",
+    "janitor",
+    "lost-kitten",
+    "travel-card",
+    "vendor",
+    "visitor"
+  ],
+  "demonstrations": [
+    {
+      "kind": "balance",
+      "completeAt": 3.4999999999999902,
+      "failures": 0,
+      "clipSeconds": 9,
+      "resolutionSeconds": 4.8
+    },
+    {
+      "kind": "timing",
+      "completeAt": 2.4666666666666606,
+      "failures": 0,
+      "clipSeconds": 10,
+      "resolutionSeconds": 4.8
+    }
+  ],
+  "runs": [
+    {
+      "student": "M01",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 7025,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 63.80833333333595,
+      "runnerHits": 0,
+      "stories": [
+        "janitor",
+        "visitor",
+        "classmate"
+      ],
+      "games": [
+        "rps",
+        "timing",
+        "balance"
+      ]
+    },
+    {
+      "student": "M01",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 7025,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 93.82500000000262,
+      "runnerHits": 0,
+      "stories": [
+        "janitor",
+        "visitor",
+        "classmate"
+      ],
+      "games": [
+        "rps",
+        "timing",
+        "balance"
+      ]
+    },
+    {
+      "student": "M01",
+      "route": "hku",
+      "assisted": false,
+      "seed": 7056,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 72.10000000000215,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "janitor",
+        "books"
+      ],
+      "games": [
+        "timing",
+        "keys",
+        "match"
+      ]
+    },
+    {
+      "student": "M01",
+      "route": "hku",
+      "assisted": true,
+      "seed": 7056,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 101.41666666666885,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "janitor",
+        "books"
+      ],
+      "games": [
+        "timing",
+        "keys",
+        "match"
+      ]
+    },
+    {
+      "student": "F01",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 7122,
+      "skill": "laser",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 71.14166666666887,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "visitor",
+        "classmate"
+      ],
+      "games": [
+        "rps",
+        "balance",
+        "match"
+      ]
+    },
+    {
+      "student": "F01",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 7122,
+      "skill": "laser",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 101.84166666666883,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "visitor",
+        "classmate"
+      ],
+      "games": [
+        "rps",
+        "balance",
+        "match"
+      ]
+    },
+    {
+      "student": "F01",
+      "route": "hku",
+      "assisted": false,
+      "seed": 7153,
+      "skill": "laser",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 71.79166666666883,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "janitor",
+        "classmate"
+      ],
+      "games": [
+        "memory",
+        "match",
+        "keys"
+      ]
+    },
+    {
+      "student": "F01",
+      "route": "hku",
+      "assisted": true,
+      "seed": 7153,
+      "skill": "laser",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 101.79166666666883,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "janitor",
+        "classmate"
+      ],
+      "games": [
+        "memory",
+        "match",
+        "keys"
+      ]
+    },
+    {
+      "student": "M02",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 7219,
+      "skill": "slow",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 69.03333333333565,
+      "runnerHits": 0,
+      "stories": [
+        "janitor",
+        "books",
+        "assignment"
+      ],
+      "games": [
+        "keys",
+        "memory",
+        "balance"
+      ]
+    },
+    {
+      "student": "M02",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 7219,
+      "skill": "slow",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 99.73333333333561,
+      "runnerHits": 0,
+      "stories": [
+        "janitor",
+        "books",
+        "assignment"
+      ],
+      "games": [
+        "keys",
+        "memory",
+        "balance"
+      ]
+    },
+    {
+      "student": "M02",
+      "route": "hku",
+      "assisted": false,
+      "seed": 7250,
+      "skill": "slow",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 71.80000000000217,
+      "runnerHits": 0,
+      "stories": [
+        "travel-card",
+        "visitor",
+        "assignment"
+      ],
+      "games": [
+        "memory",
+        "keys",
+        "match"
+      ]
+    },
+    {
+      "student": "M02",
+      "route": "hku",
+      "assisted": true,
+      "seed": 7250,
+      "skill": "slow",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 101.80000000000217,
+      "runnerHits": 0,
+      "stories": [
+        "travel-card",
+        "visitor",
+        "assignment"
+      ],
+      "games": [
+        "memory",
+        "keys",
+        "match"
+      ]
+    },
+    {
+      "student": "F02",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 7316,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 71.0250000000022,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "grandmother",
+        "classmate"
+      ],
+      "games": [
+        "match",
+        "balance",
+        "keys"
+      ]
+    },
+    {
+      "student": "F02",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 7316,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 101.72500000000215,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "grandmother",
+        "classmate"
+      ],
+      "games": [
+        "match",
+        "balance",
+        "keys"
+      ]
+    },
+    {
+      "student": "F02",
+      "route": "hku",
+      "assisted": false,
+      "seed": 7347,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 70.56666666666891,
+      "runnerHits": 0,
+      "stories": [
+        "travel-card",
+        "janitor",
+        "assignment"
+      ],
+      "games": [
+        "memory",
+        "rps",
+        "match"
+      ]
+    },
+    {
+      "student": "F02",
+      "route": "hku",
+      "assisted": true,
+      "seed": 7347,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 100.56666666666891,
+      "runnerHits": 0,
+      "stories": [
+        "travel-card",
+        "janitor",
+        "assignment"
+      ],
+      "games": [
+        "memory",
+        "rps",
+        "match"
+      ]
+    },
+    {
+      "student": "U01",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 7413,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 67.06666666666911,
+      "runnerHits": 0,
+      "stories": [
+        "books",
+        "classmate",
+        "visitor"
+      ],
+      "games": [
+        "memory",
+        "match",
+        "rps"
+      ]
+    },
+    {
+      "student": "U01",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 7413,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 97.06666666666911,
+      "runnerHits": 0,
+      "stories": [
+        "books",
+        "classmate",
+        "visitor"
+      ],
+      "games": [
+        "memory",
+        "match",
+        "rps"
+      ]
+    },
+    {
+      "student": "U01",
+      "route": "hku",
+      "assisted": false,
+      "seed": 7444,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 69.75000000000227,
+      "runnerHits": 0,
+      "stories": [
+        "janitor",
+        "grandmother",
+        "assignment"
+      ],
+      "games": [
+        "match",
+        "memory",
+        "timing"
+      ]
+    },
+    {
+      "student": "U01",
+      "route": "hku",
+      "assisted": true,
+      "seed": 7444,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 99.06666666666898,
+      "runnerHits": 0,
+      "stories": [
+        "janitor",
+        "grandmother",
+        "assignment"
+      ],
+      "games": [
+        "match",
+        "memory",
+        "timing"
+      ]
+    },
+    {
+      "student": "U02",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 7510,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 70.9250000000022,
+      "runnerHits": 0,
+      "stories": [
+        "assignment",
+        "travel-card",
+        "grandmother"
+      ],
+      "games": [
+        "keys",
+        "rps",
+        "memory"
+      ]
+    },
+    {
+      "student": "U02",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 7510,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 100.9250000000022,
+      "runnerHits": 0,
+      "stories": [
+        "assignment",
+        "travel-card",
+        "grandmother"
+      ],
+      "games": [
+        "keys",
+        "rps",
+        "memory"
+      ]
+    },
+    {
+      "student": "U02",
+      "route": "hku",
+      "assisted": false,
+      "seed": 7541,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 64.02500000000259,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "travel-card",
+        "assignment"
+      ],
+      "games": [
+        "keys",
+        "memory",
+        "rps"
+      ]
+    },
+    {
+      "student": "U02",
+      "route": "hku",
+      "assisted": true,
+      "seed": 7541,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 94.02500000000259,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "travel-card",
+        "assignment"
+      ],
+      "games": [
+        "keys",
+        "memory",
+        "rps"
+      ]
+    },
+    {
+      "student": "U03",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 7607,
+      "skill": "laser",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 71.74166666666883,
+      "runnerHits": 0,
+      "stories": [
+        "janitor",
+        "grandmother",
+        "visitor"
+      ],
+      "games": [
+        "timing",
+        "keys",
+        "rps"
+      ]
+    },
+    {
+      "student": "U03",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 7607,
+      "skill": "laser",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 101.05833333333554,
+      "runnerHits": 0,
+      "stories": [
+        "janitor",
+        "grandmother",
+        "visitor"
+      ],
+      "games": [
+        "timing",
+        "keys",
+        "rps"
+      ]
+    },
+    {
+      "student": "U03",
+      "route": "hku",
+      "assisted": false,
+      "seed": 7638,
+      "skill": "laser",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 70.1083333333356,
+      "runnerHits": 0,
+      "stories": [
+        "books",
+        "visitor",
+        "assignment"
+      ],
+      "games": [
+        "timing",
+        "keys",
+        "memory"
+      ]
+    },
+    {
+      "student": "U03",
+      "route": "hku",
+      "assisted": true,
+      "seed": 7638,
+      "skill": "laser",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 99.4250000000023,
+      "runnerHits": 0,
+      "stories": [
+        "books",
+        "visitor",
+        "assignment"
+      ],
+      "games": [
+        "timing",
+        "keys",
+        "memory"
+      ]
+    },
+    {
+      "student": "U04",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 7704,
+      "skill": "slow",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 69.74166666666895,
+      "runnerHits": 0,
+      "stories": [
+        "grandmother",
+        "assignment",
+        "travel-card"
+      ],
+      "games": [
+        "match",
+        "timing",
+        "memory"
+      ]
+    },
+    {
+      "student": "U04",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 7704,
+      "skill": "slow",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 99.05833333333564,
+      "runnerHits": 0,
+      "stories": [
+        "grandmother",
+        "assignment",
+        "travel-card"
+      ],
+      "games": [
+        "match",
+        "timing",
+        "memory"
+      ]
+    },
+    {
+      "student": "U04",
+      "route": "hku",
+      "assisted": false,
+      "seed": 7735,
+      "skill": "slow",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 67.81666666666905,
+      "runnerHits": 0,
+      "stories": [
+        "classmate",
+        "visitor",
+        "grandmother"
+      ],
+      "games": [
+        "balance",
+        "rps",
+        "timing"
+      ]
+    },
+    {
+      "student": "U04",
+      "route": "hku",
+      "assisted": true,
+      "seed": 7735,
+      "skill": "slow",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 97.83333333333573,
+      "runnerHits": 0,
+      "stories": [
+        "classmate",
+        "visitor",
+        "grandmother"
+      ],
+      "games": [
+        "balance",
+        "rps",
+        "timing"
+      ]
+    },
+    {
+      "student": "U05",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 7801,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 71.80000000000217,
+      "runnerHits": 0,
+      "stories": [
+        "travel-card",
+        "vendor",
+        "grandmother"
+      ],
+      "games": [
+        "memory",
+        "match",
+        "keys"
+      ]
+    },
+    {
+      "student": "U05",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 7801,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 101.80000000000217,
+      "runnerHits": 0,
+      "stories": [
+        "travel-card",
+        "vendor",
+        "grandmother"
+      ],
+      "games": [
+        "memory",
+        "match",
+        "keys"
+      ]
+    },
+    {
+      "student": "U05",
+      "route": "hku",
+      "assisted": false,
+      "seed": 7832,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 70.17500000000226,
+      "runnerHits": 0,
+      "stories": [
+        "books",
+        "grandmother",
+        "travel-card"
+      ],
+      "games": [
+        "rps",
+        "timing",
+        "memory"
+      ]
+    },
+    {
+      "student": "U05",
+      "route": "hku",
+      "assisted": true,
+      "seed": 7832,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 99.49166666666895,
+      "runnerHits": 0,
+      "stories": [
+        "books",
+        "grandmother",
+        "travel-card"
+      ],
+      "games": [
+        "rps",
+        "timing",
+        "memory"
+      ]
+    },
+    {
+      "student": "U06",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 7898,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 70.25000000000225,
+      "runnerHits": 0,
+      "stories": [
+        "travel-card",
+        "visitor",
+        "classmate"
+      ],
+      "games": [
+        "memory",
+        "match",
+        "timing"
+      ]
+    },
+    {
+      "student": "U06",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 7898,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 99.56666666666897,
+      "runnerHits": 0,
+      "stories": [
+        "travel-card",
+        "visitor",
+        "classmate"
+      ],
+      "games": [
+        "memory",
+        "match",
+        "timing"
+      ]
+    },
+    {
+      "student": "U06",
+      "route": "hku",
+      "assisted": false,
+      "seed": 7929,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 69.48333333333562,
+      "runnerHits": 0,
+      "stories": [
+        "janitor",
+        "books",
+        "lost-kitten"
+      ],
+      "games": [
+        "match",
+        "balance",
+        "timing"
+      ]
+    },
+    {
+      "student": "U06",
+      "route": "hku",
+      "assisted": true,
+      "seed": 7929,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 99.50000000000229,
+      "runnerHits": 0,
+      "stories": [
+        "janitor",
+        "books",
+        "lost-kitten"
+      ],
+      "games": [
+        "match",
+        "balance",
+        "timing"
+      ]
+    },
+    {
+      "student": "U07",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 7995,
+      "skill": "slow",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 68.47500000000235,
+      "runnerHits": 0,
+      "stories": [
+        "janitor",
+        "visitor",
+        "vendor"
+      ],
+      "games": [
+        "match",
+        "timing",
+        "rps"
+      ]
+    },
+    {
+      "student": "U07",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 7995,
+      "skill": "slow",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 97.79166666666904,
+      "runnerHits": 0,
+      "stories": [
+        "janitor",
+        "visitor",
+        "vendor"
+      ],
+      "games": [
+        "match",
+        "timing",
+        "rps"
+      ]
+    },
+    {
+      "student": "U07",
+      "route": "hku",
+      "assisted": false,
+      "seed": 8026,
+      "skill": "slow",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 70.60833333333557,
+      "runnerHits": 0,
+      "stories": [
+        "grandmother",
+        "travel-card",
+        "janitor"
+      ],
+      "games": [
+        "memory",
+        "timing",
+        "keys"
+      ]
+    },
+    {
+      "student": "U07",
+      "route": "hku",
+      "assisted": true,
+      "seed": 8026,
+      "skill": "slow",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 99.92500000000227,
+      "runnerHits": 0,
+      "stories": [
+        "grandmother",
+        "travel-card",
+        "janitor"
+      ],
+      "games": [
+        "memory",
+        "timing",
+        "keys"
+      ]
+    },
+    {
+      "student": "U08",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 8092,
+      "skill": "laser",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 69.6000000000023,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "assignment",
+        "lost-kitten"
+      ],
+      "games": [
+        "memory",
+        "timing",
+        "keys"
+      ]
+    },
+    {
+      "student": "U08",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 8092,
+      "skill": "laser",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 98.91666666666899,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "assignment",
+        "lost-kitten"
+      ],
+      "games": [
+        "memory",
+        "timing",
+        "keys"
+      ]
+    },
+    {
+      "student": "U08",
+      "route": "hku",
+      "assisted": false,
+      "seed": 8123,
+      "skill": "laser",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 68.66666666666902,
+      "runnerHits": 0,
+      "stories": [
+        "travel-card",
+        "visitor",
+        "assignment"
+      ],
+      "games": [
+        "memory",
+        "balance",
+        "match"
+      ]
+    },
+    {
+      "student": "U08",
+      "route": "hku",
+      "assisted": true,
+      "seed": 8123,
+      "skill": "laser",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 99.36666666666898,
+      "runnerHits": 0,
+      "stories": [
+        "travel-card",
+        "visitor",
+        "assignment"
+      ],
+      "games": [
+        "memory",
+        "balance",
+        "match"
+      ]
+    },
+    {
+      "student": "U09",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 8189,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 69.48333333333562,
+      "runnerHits": 0,
+      "stories": [
+        "classmate",
+        "janitor",
+        "travel-card"
+      ],
+      "games": [
+        "match",
+        "balance",
+        "timing"
+      ]
+    },
+    {
+      "student": "U09",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 8189,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 99.50000000000229,
+      "runnerHits": 0,
+      "stories": [
+        "classmate",
+        "janitor",
+        "travel-card"
+      ],
+      "games": [
+        "match",
+        "balance",
+        "timing"
+      ]
+    },
+    {
+      "student": "U09",
+      "route": "hku",
+      "assisted": false,
+      "seed": 8220,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 70.52500000000222,
+      "runnerHits": 0,
+      "stories": [
+        "assignment",
+        "vendor",
+        "classmate"
+      ],
+      "games": [
+        "match",
+        "keys",
+        "balance"
+      ]
+    },
+    {
+      "student": "U09",
+      "route": "hku",
+      "assisted": true,
+      "seed": 8220,
+      "skill": "shield",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 101.22500000000218,
+      "runnerHits": 0,
+      "stories": [
+        "assignment",
+        "vendor",
+        "classmate"
+      ],
+      "games": [
+        "match",
+        "keys",
+        "balance"
+      ]
+    },
+    {
+      "student": "U10",
+      "route": "admiralty",
+      "assisted": false,
+      "seed": 8286,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 69.74166666666895,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "classmate",
+        "lost-kitten"
+      ],
+      "games": [
+        "match",
+        "memory",
+        "timing"
+      ]
+    },
+    {
+      "student": "U10",
+      "route": "admiralty",
+      "assisted": true,
+      "seed": 8286,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 99.05833333333564,
+      "runnerHits": 0,
+      "stories": [
+        "vendor",
+        "classmate",
+        "lost-kitten"
+      ],
+      "games": [
+        "match",
+        "memory",
+        "timing"
+      ]
+    },
+    {
+      "student": "U10",
+      "route": "hku",
+      "assisted": false,
+      "seed": 8317,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 69.84166666666894,
+      "runnerHits": 0,
+      "stories": [
+        "grandmother",
+        "lost-kitten",
+        "books"
+      ],
+      "games": [
+        "keys",
+        "timing",
+        "balance"
+      ]
+    },
+    {
+      "student": "U10",
+      "route": "hku",
+      "assisted": true,
+      "seed": 8317,
+      "skill": "pulse",
+      "alarm": "won",
+      "metro": "won",
+      "runner": "won",
+      "classroom": "won",
+      "boss": "won",
+      "runnerRemaining": 99.8583333333356,
+      "runnerHits": 0,
+      "stories": [
+        "grandmother",
+        "lost-kitten",
+        "books"
+      ],
+      "games": [
+        "keys",
+        "timing",
+        "balance"
+      ]
+    }
+  ]
+}

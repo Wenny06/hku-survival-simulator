@@ -1,0 +1,427 @@
+{
+  "retrieved_on": "2026-12-12 (Hong Kong)",
+  "runtime_count": 12,
+  "cards": [
+    {
+      "id": "labubu",
+      "names": {
+        "en": "Labubu",
+        "zh": "拉布布"
+      },
+      "category": {
+        "en": "Designer toys",
+        "zh": "潮玩"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v3/ip/labubu-silhouette.png",
+      "revealUrl": "/assets/v3/ip/labubu-reveal.png",
+      "source_url": "https://prod-america-res.popmart.com/default/20240703_182402_236712____the-monsters-flip-with-me-vinyl-plush-doll-plush-toys-pop-mart-us-1_____1200x1200.jpg",
+      "source_page": "https://www.popmart.com/us/products/1371",
+      "source_file": "/assets/v3/ip/sources/labubu.jpg",
+      "source_sha256": "3766186a25c502c3eab466ccadf9869250d96762a869f410a2f8a98da8136214",
+      "source_crop": [
+        360,
+        132,
+        848,
+        1069
+      ],
+      "content_bounds": [
+        73,
+        32,
+        247,
+        366
+      ],
+      "processing": "edge-white; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; silhouette uses foreground alpha only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "cinnamoroll",
+      "names": {
+        "en": "Cinnamoroll",
+        "zh": "大耳狗"
+      },
+      "category": {
+        "en": "Sanrio",
+        "zh": "三丽鸥"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v3/ip/cinnamoroll-silhouette.png",
+      "revealUrl": "/assets/v3/ip/cinnamoroll-reveal.png",
+      "source_url": "https://www.sanrio.co.jp/wp-content/uploads/2022/06/list-cinnamon.png",
+      "source_page": "https://www.sanrio.co.jp/characters/cinnamon/",
+      "source_file": "/assets/v3/ip/sources/cinnamoroll.png",
+      "source_sha256": "82de5dabe8b8898d80191d9fcb493aa6ca6414f610487562228a8a391ea5a8f6",
+      "source_crop": [
+        3,
+        148,
+        556,
+        412
+      ],
+      "content_bounds": [
+        24,
+        236,
+        296,
+        366
+      ],
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; silhouette uses foreground alpha only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "kuromi",
+      "names": {
+        "en": "Kuromi",
+        "zh": "酷洛米"
+      },
+      "category": {
+        "en": "Sanrio",
+        "zh": "三丽鸥"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v3/ip/kuromi-silhouette.png",
+      "revealUrl": "/assets/v3/ip/kuromi-reveal.png",
+      "source_url": "https://www.sanrio.co.jp/wp-content/uploads/2022/06/list-kuromi.png",
+      "source_page": "https://www.sanrio.co.jp/characters/kuromi/",
+      "source_file": "/assets/v3/ip/sources/kuromi-0.png",
+      "source_sha256": "3dc52aac57897374436c3394c434de26090482a8c11e6bdf4bd7f3dce581d4d0",
+      "source_crop": [
+        56,
+        16,
+        497,
+        550
+      ],
+      "content_bounds": [
+        24,
+        37,
+        296,
+        366
+      ],
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; silhouette uses foreground alpha only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "hello-kitty",
+      "names": {
+        "en": "Hello Kitty",
+        "zh": "凯蒂猫"
+      },
+      "category": {
+        "en": "Sanrio",
+        "zh": "三丽鸥"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v3/ip/hello-kitty-silhouette.png",
+      "revealUrl": "/assets/v3/ip/hello-kitty-reveal.png",
+      "source_url": "https://www.sanrio.co.jp/wp-content/uploads/2022/06/list-hellokitty.png",
+      "source_page": "https://www.sanrio.co.jp/characters/hellokitty/",
+      "source_file": "/assets/v3/ip/sources/hello-kitty.png",
+      "source_sha256": "a8a2211f9967bce23a2b696be7a7b3065a062082e6efa74ab917e3d4906a071d",
+      "source_crop": [
+        45,
+        52,
+        504,
+        531
+      ],
+      "content_bounds": [
+        24,
+        82,
+        296,
+        366
+      ],
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; silhouette uses foreground alpha only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "pompompurin",
+      "names": {
+        "en": "Pompompurin",
+        "zh": "布丁狗"
+      },
+      "category": {
+        "en": "Sanrio",
+        "zh": "三丽鸥"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v3/ip/pompompurin-silhouette.png",
+      "revealUrl": "/assets/v3/ip/pompompurin-reveal.png",
+      "source_url": "https://www.sanrio.co.jp/wp-content/uploads/2022/06/list-pompompurin.png",
+      "source_page": "https://www.sanrio.co.jp/characters/pompompurin/",
+      "source_file": "/assets/v3/ip/sources/pompompurin-0.png",
+      "source_sha256": "88c5a9f17886159de250607cb9cb5ca7dcee436dfb2789c3f0a19e434c7b7de1",
+      "source_crop": [
+        16,
+        19,
+        530,
+        557
+      ],
+      "content_bounds": [
+        24,
+        81,
+        296,
+        366
+      ],
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; silhouette uses foreground alpha only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "my-melody",
+      "names": {
+        "en": "My Melody",
+        "zh": "美乐蒂"
+      },
+      "category": {
+        "en": "Sanrio",
+        "zh": "三丽鸥"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v3/ip/my-melody-silhouette.png",
+      "revealUrl": "/assets/v3/ip/my-melody-reveal.png",
+      "source_url": "https://www.sanrio.co.jp/wp-content/uploads/2022/06/list-mymelody.png",
+      "source_page": "https://www.sanrio.co.jp/characters/mymelody/",
+      "source_file": "/assets/v3/ip/sources/mymelody-0.png",
+      "source_sha256": "6c53bd64e8f601c0709c69daee863f282eaa763affa2f4f96ce77b5aa2b0b41c",
+      "source_crop": [
+        5,
+        13,
+        468,
+        546
+      ],
+      "content_bounds": [
+        24,
+        53,
+        296,
+        366
+      ],
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; silhouette uses foreground alpha only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "pikachu",
+      "names": {
+        "en": "Pikachu",
+        "zh": "皮卡丘"
+      },
+      "category": {
+        "en": "Pokémon",
+        "zh": "宝可梦"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v3/ip/pikachu-silhouette.png",
+      "revealUrl": "/assets/v3/ip/pikachu-reveal.png",
+      "source_url": "https://www.pokemon.com/static-assets/content-assets/cms2/img/pokedex/full/025.png",
+      "source_page": "https://www.pokemon.com/us/pokedex/pikachu",
+      "source_file": "/assets/v3/ip/sources/pikachu.png",
+      "source_sha256": "759ceafdb4b8d637dfcfe673cf672bc3c472354a3b2e7e0835d9cdcacd8d195d",
+      "source_crop": [
+        22,
+        35,
+        453,
+        440
+      ],
+      "content_bounds": [
+        24,
+        110,
+        296,
+        366
+      ],
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; silhouette uses foreground alpha only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "pooh",
+      "names": {
+        "en": "Winnie the Pooh",
+        "zh": "维尼熊"
+      },
+      "category": {
+        "en": "Disney",
+        "zh": "迪士尼"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v3/ip/pooh-silhouette.png",
+      "revealUrl": "/assets/v3/ip/pooh-reveal.png",
+      "source_url": "https://pngimg.com/uploads/winnie_pooh/winnie_pooh_PNG37627.png",
+      "source_page": "https://pngimg.com/images/heroes/winnie_pooh",
+      "source_file": "/assets/v3/ip/sources/pooh.png",
+      "source_sha256": "e13678e7723ce52414133fecf227374b3edaf867a7941ead323d5dc39012d7a9",
+      "source_crop": [
+        9,
+        6,
+        386,
+        652
+      ],
+      "content_bounds": [
+        62,
+        32,
+        257,
+        366
+      ],
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; silhouette uses foreground alpha only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "spider-man",
+      "names": {
+        "en": "Spider-Man",
+        "zh": "蜘蛛侠"
+      },
+      "category": {
+        "en": "Marvel",
+        "zh": "漫威"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v3/ip/spider-man-silhouette.png",
+      "revealUrl": "/assets/v3/ip/spider-man-reveal.png",
+      "source_url": "https://pngimg.com/uploads/spider_man/spider_man_PNG1.png",
+      "source_page": "https://pngimg.com/image/28883",
+      "source_file": "/assets/v3/ip/sources/spider-man.png",
+      "source_sha256": "00dead0ed5a5394af1545e5dbf51ece4255356075e12cba6d7d1cb8d7c207b48",
+      "source_crop": [
+        0,
+        0,
+        911,
+        1261
+      ],
+      "content_bounds": [
+        39,
+        32,
+        280,
+        366
+      ],
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; silhouette uses foreground alpha only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "stitch",
+      "names": {
+        "en": "Stitch",
+        "zh": "史迪仔"
+      },
+      "category": {
+        "en": "Disney",
+        "zh": "迪士尼"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v3/ip/stitch-silhouette.png",
+      "revealUrl": "/assets/v3/ip/stitch-reveal.png",
+      "source_url": "https://pngimg.com/uploads/stitch/stitch_PNG71.png",
+      "source_page": "https://pngimg.com/images/disney/stitch",
+      "source_file": "/assets/v3/ip/sources/stitch.png",
+      "source_sha256": "28360a5b739776f3f85c79ae67502f1a9ae16e58f24d7e3d735a64e547500e42",
+      "source_crop": [
+        4,
+        4,
+        523,
+        558
+      ],
+      "content_bounds": [
+        24,
+        76,
+        296,
+        366
+      ],
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; silhouette uses foreground alpha only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "milk-frog",
+      "names": {
+        "en": "Milk Frog (Naiwa)",
+        "zh": "奶蛙"
+      },
+      "category": {
+        "en": "Internet memes",
+        "zh": "网络热梗"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v3/ip/milk-frog-silhouette.png",
+      "revealUrl": "/assets/v3/ip/milk-frog-reveal.png",
+      "source_url": "https://cdn.naiwa.meme/thumbs/stickers/s033.webp",
+      "source_page": "https://naiwa.meme/wiki/naiwa/",
+      "source_file": "/assets/v3/ip/sources/s033.webp",
+      "source_sha256": "22dd8abd84a1ccc16317c6670d50d03dbbbf2a2033aaa0c6a276b582aeb5f05d",
+      "source_crop": [
+        33,
+        5,
+        159,
+        203
+      ],
+      "content_bounds": [
+        53,
+        32,
+        266,
+        366
+      ],
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; silhouette uses foreground alpha only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "capylulu",
+      "names": {
+        "en": "CapyLulu",
+        "zh": "水豚噜噜"
+      },
+      "category": {
+        "en": "Internet memes",
+        "zh": "网络热梗"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v3/ip/capylulu-silhouette.png",
+      "revealUrl": "/assets/v3/ip/capylulu-reveal.png",
+      "source_url": "https://pbs.twimg.com/profile_images/1986076137269919744/h_WvdPRC.jpg",
+      "source_page": "https://x.com/Capy_LuLu",
+      "source_file": "/assets/v3/ip/sources/capylulu-x.jpeg",
+      "source_sha256": "610a8a4dc5736057b330a96a99b926f1941bad0f9e6390d10c578d61e217c93f",
+      "source_crop": [
+        78,
+        39,
+        362,
+        368
+      ],
+      "content_bounds": [
+        24,
+        51,
+        296,
+        366
+      ],
+      "processing": "yellow-foreground; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; silhouette uses foreground alpha only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Character copyright retained by its respective owner; no redistribution license was independently verified."
+    }
+  ],
+  "identity_references": {
+    "milk-frog": [
+      "https://m.dutenews.com/n/article/60130922",
+      "https://news.southcn.com/node_08203b6b14/5c38574ae9.shtml",
+      "https://naiwa.meme/wiki/naiwa/"
+    ],
+    "capylulu": [
+      "https://www.chinalicensingexpo.com/cn/product/Cartoon-Animation-1849",
+      "https://www.ip365x.com/ip/info/1849"
+    ],
+    "current_sanrio_ranking": "https://corporate.sanrio.co.jp/en/news/20260628_03.html"
+  },
+  "note": "Mixed official and third-party web imagery, not generated replacement IP drawings. No remote runtime requests."
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "key": "v3-obstacle-fries",
+    "url": "/assets/v3/props/obstacle-fries.png",
+    "width": 192,
+    "height": 184,
+    "baseline": 176,
+    "sourceId": "generated-obstacle-atlas-v3",
+    "sourceFile": "/assets/v3/props/sources/obstacles-master.png",
+    "sourceCrop": [
+      68,
+      207,
+      338,
+      549
+    ],
+    "contentPlacement": [
+      29,
+      8,
+      133,
+      168
+    ],
+    "transparent": true,
+    "note": "Generated illustrated game prop. Brand-style colors only; no official logo or source recording claimed. Original alpha retained."
+  },
+  {
+    "key": "v3-obstacle-coffee",
+    "url": "/assets/v3/props/obstacle-coffee.png",
+    "width": 192,
+    "height": 184,
+    "baseline": 176,
+    "sourceId": "generated-obstacle-atlas-v3",
+    "sourceFile": "/assets/v3/props/sources/obstacles-master.png",
+    "sourceCrop": [
+      399,
+      314,
+      779,
+      560
+    ],
+    "contentPlacement": [
+      8,
+      62,
+      176,
+      114
+    ],
+    "transparent": true,
+    "note": "Generated illustrated game prop. Brand-style colors only; no official logo or source recording claimed. Original alpha retained."
+  },
+  {
+    "key": "v3-obstacle-dog",
+    "url": "/assets/v3/props/obstacle-dog.png",
+    "width": 192,
+    "height": 184,
+    "baseline": 176,
+    "sourceId": "generated-obstacle-atlas-v3",
+    "sourceFile": "/assets/v3/props/sources/obstacles-master.png",
+    "sourceCrop": [
+      866,
+      204,
+      1278,
+      548
+    ],
+    "contentPlacement": [
+      8,
+      29,
+      176,
+      147
+    ],
+    "transparent": true,
+    "note": "Generated illustrated game prop. Brand-style colors only; no official logo or source recording claimed. Original alpha retained."
+  },
+  {
+    "key": "v3-obstacle-cone",
+    "url": "/assets/v3/props/obstacle-cone.png",
+    "width": 192,
+    "height": 184,
+    "baseline": 176,
+    "sourceId": "generated-obstacle-atlas-v3",
+    "sourceFile": "/assets/v3/props/sources/obstacles-master.png",
+    "sourceCrop": [
+      1363,
+      228,
+      1698,
+      566
+    ],
+    "contentPlacement": [
+      12,
+      8,
+      167,
+      168
+    ],
+    "transparent": true,
+    "note": "Generated illustrated game prop. Brand-style colors only; no official logo or source recording claimed. Original alpha retained."
+  },
+  {
+    "key": "v3-obstacle-bag",
+    "url": "/assets/v3/props/obstacle-bag.png",
+    "width": 192,
+    "height": 184,
+    "baseline": 176,
+    "sourceId": "generated-obstacle-atlas-v3",
+    "sourceFile": "/assets/v3/props/sources/obstacles-master.png",
+    "sourceCrop": [
+      1791,
+      240,
+      2132,
+      552
+    ],
+    "contentPlacement": [
+      8,
+      15,
+      176,
+      161
+    ],
+    "transparent": true,
+    "note": "Generated illustrated game prop. Brand-style colors only; no official logo or source recording claimed. Original alpha retained."
+  },
+  {
+    "key": "v3-grandmother-helped",
+    "url": "/assets/v3/props/grandmother-helped.png",
+    "width": 240,
+    "height": 320,
+    "baseline": 312,
+    "sourceId": "generated-grandmother-helped-v3",
+    "sourceFile": "/assets/v3/props/sources/grandmother-helped-master.png",
+    "sourceCrop": [
+      124,
+      27,
+      972,
+      1407
+    ],
+    "contentPlacement": [
+      28,
+      12,
+      184,
+      300
+    ],
+    "transparent": true,
+    "note": "Grandmother now safely upright holding her walking stick, supported at elbow by a student. New generated success pose preserving the v2 grandmother identity."
+  }
+]

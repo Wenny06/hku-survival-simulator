@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "tool": "built-in image_gen reference edit",
+  "purpose": "Character-specific held launcher poses; no runtime manifest or game code changes",
+  "assets": [
+    {
+      "id": "U04",
+      "name": "Jade",
+      "key": "v78-held-U04",
+      "url": "/assets/v78/held/U04.png",
+      "width": 512,
+      "height": 768,
+      "footBaseline": 744,
+      "originY": 0.96875,
+      "visibleBBoxAlpha128": [
+        133,
+        90,
+        404,
+        745
+      ],
+      "muzzle": {
+        "x": 377.72,
+        "y": 182.31
+      },
+      "muzzleNormalized": {
+        "x": 0.737734,
+        "y": 0.237383
+      },
+      "muzzleMethod": "Visually located center of the open brass muzzle in generated master, transformed by the same resize/padding.",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sourceFile": "docs/v78/held-sources/U04-master.png",
+      "sourceSha256": "d250611a845c7e3cae666dcd1730f8e0a4bdddead34fda49eeb4bde035ca0e8b",
+      "referenceFile": "public/assets/v47/cast-a/char-U04-front.png",
+      "referenceSha256": "882d6d6210b0eb371f9fe5efc066bd1396f0c7074f6691d464b137b9f379bf6b",
+      "sha256": "d63142018a6b5c99e2d8ba46df21027e045652897fc552d4822b505fd7678c98",
+      "normalization": {
+        "method": "noncreative nearest-neighbour scaling and transparent canvas padding; generated alpha preserved",
+        "scale": 0.4564459930313589,
+        "resizedWidth": 467,
+        "resizedHeight": 701,
+        "offsetX": 22,
+        "offsetY": 60
+      },
+      "review": {
+        "fullBody": true,
+        "faceClear": true,
+        "arms": 2,
+        "hands": 2,
+        "handsGripLauncher": true,
+        "nearVerticalLauncher": true,
+        "noGroundMount": true,
+        "noProjectile": true
+      }
+    },
+    {
+      "id": "U05",
+      "name": "Felix",
+      "key": "v78-held-U05",
+      "url": "/assets/v78/held/U05.png",
+      "width": 512,
+      "height": 768,
+      "footBaseline": 744,
+      "originY": 0.96875,
+      "visibleBBoxAlpha128": [
+        133,
+        90,
+        408,
+        745
+      ],
+      "muzzle": {
+        "x": 381.55,
+        "y": 207.36
+      },
+      "muzzleNormalized": {
+        "x": 0.745215,
+        "y": 0.27
+      },
+      "muzzleMethod": "Visually located center of the open brass muzzle in generated master, transformed by the same resize/padding.",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sourceFile": "docs/v78/held-sources/U05-master.png",
+      "sourceSha256": "a72e6210ae86038ee92ba1977446cf549e84e979b664f881a4f2afa9c9475fe1",
+      "referenceFile": "public/assets/v47/cast-a/char-U05-front.png",
+      "referenceSha256": "6d98d8a054f02587eeb6430632c776a2ff67fd21b8c09744c046b92801348fc3",
+      "sha256": "aecd21cb68d300ebf849623625166060fa7e66045c12986307b40b4d79d24618",
+      "normalization": {
+        "method": "noncreative nearest-neighbour scaling and transparent canvas padding; generated alpha preserved",
+        "scale": 0.4715622750179986,
+        "resizedWidth": 483,
+        "resizedHeight": 724,
+        "offsetX": 16,
+        "offsetY": 57
+      },
+      "review": {
+        "fullBody": true,
+        "faceClear": true,
+        "arms": 2,
+        "hands": 2,
+        "handsGripLauncher": true,
+        "nearVerticalLauncher": true,
+        "noGroundMount": true,
+        "noProjectile": true
+      }
+    },
+    {
+      "id": "U06",
+      "name": "Sienna",
+      "key": "v78-held-U06",
+      "url": "/assets/v78/held/U06.png",
+      "width": 512,
+      "height": 768,
+      "footBaseline": 744,
+      "originY": 0.96875,
+      "visibleBBoxAlpha128": [
+        112,
+        90,
+        411,
+        745
+      ],
+      "muzzle": {
+        "x": 382.88,
+        "y": 176.12
+      },
+      "muzzleNormalized": {
+        "x": 0.747812,
+        "y": 0.229323
+      },
+      "muzzleMethod": "Visually located center of the open brass muzzle in generated master, transformed by the same resize/padding.",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sourceFile": "docs/v78/held-sources/U06-master.png",
+      "sourceSha256": "7eed7d7027713e190c024e6a2c5bb4c7b5aa36221fa6781e318f2d3f91f967d4",
+      "referenceFile": "public/assets/v47/cast-b/U06-front.png",
+      "referenceSha256": "b066d29664ce622f62dcd54d49e62aa7d9c2ba7a0d4174de38a994a78f6b4240",
+      "sha256": "4c203778dda69241df19e030fb90d5b2e541e81845486e0fda385ac8c6b5606b",
+      "normalization": {
+        "method": "noncreative nearest-neighbour scaling and transparent canvas padding; generated alpha preserved",
+        "scale": 0.4548611111111111,
+        "resizedWidth": 466,
+        "resizedHeight": 699,
+        "offsetX": 22,
+        "offsetY": 71
+      },
+      "review": {
+        "fullBody": true,
+        "faceClear": true,
+        "arms": 2,
+        "hands": 2,
+        "handsGripLauncher": true,
+        "nearVerticalLauncher": true,
+        "noGroundMount": true,
+        "noProjectile": true
+      }
+    },
+    {
+      "id": "U07",
+      "name": "Rowan",
+      "key": "v78-held-U07",
+      "url": "/assets/v78/held/U07.png",
+      "width": 512,
+      "height": 768,
+      "footBaseline": 744,
+      "originY": 0.96875,
+      "visibleBBoxAlpha128": [
+        140,
+        90,
+        392,
+        745
+      ],
+      "muzzle": {
+        "x": 367.74,
+        "y": 179.77
+      },
+      "muzzleNormalized": {
+        "x": 0.718242,
+        "y": 0.234076
+      },
+      "muzzleMethod": "Visually located center of the open brass muzzle in generated master, transformed by the same resize/padding.",
+      "alphaExtrema": [
+        0,
+        254
+      ],
+      "sourceFile": "docs/v78/held-sources/U07-master.png",
+      "sourceSha256": "dea73d533ffd9a01785483b0f1bab6b2013be45c27dcdb52cc4f454eac8c0b36",
+      "referenceFile": "public/assets/v47/cast-b/U07-front.png",
+      "referenceSha256": "7d47abeeae6644e8456ae5455d21320dda7a3b997f5e70df11123834cd13e0b8",
+      "sha256": "3fdf99261e5a3d2e482f16cc8e09dd26341a6545b338f66048e228afc8fe4f5c",
+      "normalization": {
+        "method": "noncreative nearest-neighbour scaling and transparent canvas padding; generated alpha preserved",
+        "scale": 0.45676429567642957,
+        "resizedWidth": 468,
+        "resizedHeight": 702,
+        "offsetX": 14,
+        "offsetY": 71
+      },
+      "review": {
+        "fullBody": true,
+        "faceClear": true,
+        "arms": 2,
+        "hands": 2,
+        "handsGripLauncher": true,
+        "nearVerticalLauncher": true,
+        "noGroundMount": true,
+        "noProjectile": true
+      }
+    }
+  ]
+}

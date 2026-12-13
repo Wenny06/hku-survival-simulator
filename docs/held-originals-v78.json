@@ -1,0 +1,151 @@
+{
+  "method": "Built-in image_gen edits of approved front references",
+  "processing": "Original alpha preserved for masters. Canonical runtime mechanically thresholds alpha at180 to remove generated ambient halo; alpha-crops, aspect-preserving resizes to654px high; centers on512x768 with foot bottomy744. No artwork drawn procedurally.",
+  "characters": [
+    {
+      "id": "M01",
+      "url": "/assets/v78/held/M01.png",
+      "width": 512,
+      "height": 768,
+      "footBaseline": 744,
+      "alphaBounds": [
+        129,
+        91,
+        383,
+        745
+      ],
+      "reference": "public/assets/v45/loading/sources/M01-approved-front.png",
+      "master": "docs/artwork/v78/held-originals/M01-master.png",
+      "sha256": "d8a0b284dc848682bc8b9a95a90193133392af00a137e287b51b9b38b23b2d84",
+      "transform": {
+        "cropBounds": [
+          258,
+          141,
+          754,
+          1418
+        ],
+        "scale": 0.5121378230227095,
+        "pasteX": 129,
+        "pasteY": 91
+      },
+      "qa": "One full standing character; two arms and two hands physically hold upward launcher; face clear; no tripod or ground cannon.",
+      "muzzle": {
+        "x": 354,
+        "y": 189,
+        "normalizedX": 0.69140625,
+        "normalizedY": 0.24609375
+      },
+      "normalizedFootBaseline": 0.96875,
+      "masterSha256": "b43b8fb0904cbf2253f6e775395e5f6e886f3e919a5a0e2fc3651488e26e0e04"
+    },
+    {
+      "id": "F01",
+      "url": "/assets/v78/held/F01.png",
+      "width": 512,
+      "height": 768,
+      "footBaseline": 744,
+      "alphaBounds": [
+        125,
+        91,
+        387,
+        745
+      ],
+      "reference": "public/assets/v45/loading/sources/F01-approved-front.png",
+      "master": "docs/artwork/v78/held-originals/F01-master.png",
+      "sha256": "efbf1fefe21dab769e7f589c39f1a564fbe2d020fa5f2766d2795ef4d1397c6c",
+      "transform": {
+        "cropBounds": [
+          235,
+          102,
+          783,
+          1470
+        ],
+        "scale": 0.4780701754385965,
+        "pasteX": 125,
+        "pasteY": 91
+      },
+      "qa": "One full standing character; two arms and two hands physically hold upward launcher; face clear; no tripod or ground cannon.",
+      "muzzle": {
+        "x": 353,
+        "y": 192,
+        "normalizedX": 0.689453125,
+        "normalizedY": 0.25
+      },
+      "normalizedFootBaseline": 0.96875,
+      "masterSha256": "2d7033904e7b2d97b047e10a9b9bb41d94af3eda76cb80add60d45d673c19dcf"
+    },
+    {
+      "id": "M02",
+      "url": "/assets/v78/held/M02.png",
+      "width": 512,
+      "height": 768,
+      "footBaseline": 744,
+      "alphaBounds": [
+        127,
+        91,
+        384,
+        745
+      ],
+      "reference": "public/assets/v45/loading/sources/M02-approved-front.png",
+      "master": "docs/artwork/v78/held-originals/M02-master.png",
+      "sha256": "f9cc6e4b38ebbb4b114b38e9992393cfb2d69fdc9618e34190c46ce9c46a440b",
+      "transform": {
+        "cropBounds": [
+          257,
+          83,
+          796,
+          1453
+        ],
+        "scale": 0.47737226277372263,
+        "pasteX": 127,
+        "pasteY": 91
+      },
+      "qa": "One full standing character; two arms and two hands physically hold upward launcher; face clear; no tripod or ground cannon.",
+      "muzzle": {
+        "x": 338,
+        "y": 174,
+        "normalizedX": 0.66015625,
+        "normalizedY": 0.2265625
+      },
+      "normalizedFootBaseline": 0.96875,
+      "masterSha256": "7582e04e8728f01c934b3b73e77c0ccc8d460b53e1b2419741bcb73abb7ff062"
+    },
+    {
+      "id": "F02",
+      "url": "/assets/v78/held/F02.png",
+      "width": 512,
+      "height": 768,
+      "footBaseline": 744,
+      "alphaBounds": [
+        123,
+        91,
+        388,
+        745
+      ],
+      "reference": "public/assets/v45/loading/sources/F02-approved-front.png",
+      "master": "docs/artwork/v78/held-originals/F02-master.png",
+      "sha256": "a8eaae725055700b6b3ee12a53d4bd19ed8e1e463c009e36c48ac7766e128d5b",
+      "transform": {
+        "cropBounds": [
+          270,
+          137,
+          789,
+          1419
+        ],
+        "scale": 0.5101404056162246,
+        "pasteX": 123,
+        "pasteY": 91
+      },
+      "qa": "One full standing character; two arms and two hands physically hold upward launcher; face clear; no tripod or ground cannon.",
+      "muzzle": {
+        "x": 359,
+        "y": 177,
+        "normalizedX": 0.701171875,
+        "normalizedY": 0.23046875
+      },
+      "normalizedFootBaseline": 0.96875,
+      "masterSha256": "aafdc05c47c10766ffa283d4ddbaedf9f75c18f8d4c6da674c3779ba459710be"
+    }
+  ],
+  "review": "Reviewed all four final transparent sprites individually. Full hair and both shoes intact; two plausible arms and hands; weapon gripped by both hands and aimed almost vertically up; face unobstructed; all original outfits and bags retained."
+}

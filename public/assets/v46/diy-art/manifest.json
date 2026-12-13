@@ -1,0 +1,22 @@
+[
+  {
+    "key": "v46-room-neutral",
+    "url": "/assets/v46/diy-art/room-neutral.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-neutral-scene-v46",
+    "sourceFile": "/assets/v46/diy-art/sources/room-neutral-master.png",
+    "sourceSha256": "4467cddf3dddb7593ca932b52f91317d0957c5dbbcf7f99cda027712612a3aae",
+    "usage": "DIY integrated bedroom"
+  },
+  {
+    "key": "v46-train-neutral",
+    "url": "/assets/v46/diy-art/train-neutral.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-neutral-scene-v46",
+    "sourceFile": "/assets/v46/diy-art/sources/train-neutral-master.png",
+    "sourceSha256": "d26f27f4ec6362db7756f39d0c1694a62b0dd06534a525f4c4dde6516f1ba95f",
+    "usage": "DIY integrated crowded train with reserved bench seat"
+  }
+]

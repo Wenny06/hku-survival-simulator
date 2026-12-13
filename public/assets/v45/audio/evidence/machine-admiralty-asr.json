@@ -1,0 +1,993 @@
+{
+  "file": "金钟.mp3",
+  "decodedDuration": 64.776,
+  "language": "zh",
+  "probability": 0.7766445875167847,
+  "method": "faster-whisper small multilingual, CPU int8, beam=5, word_timestamps=true; machine transcript, not a human listening check",
+  "segments": [
+    {
+      "start": 1.9200000000000004,
+      "end": 10.88,
+      "text": "下一站金鐘,乘客可以轉乘港島線,全灣線或南港島線,右邊的車門將會打開",
+      "words": [
+        {
+          "start": 1.9200000000000004,
+          "end": 2.48,
+          "word": "下一",
+          "probability": 0.7465689778327942
+        },
+        {
+          "start": 2.48,
+          "end": 2.7,
+          "word": "站",
+          "probability": 0.9973645806312561
+        },
+        {
+          "start": 2.7,
+          "end": 3.02,
+          "word": "金",
+          "probability": 0.6218492388725281
+        },
+        {
+          "start": 3.02,
+          "end": 3.3,
+          "word": "鐘,",
+          "probability": 0.5234313011169434
+        },
+        {
+          "start": 3.66,
+          "end": 3.9,
+          "word": "乘",
+          "probability": 0.8687527775764465
+        },
+        {
+          "start": 3.9,
+          "end": 4.12,
+          "word": "客",
+          "probability": 0.998724639415741
+        },
+        {
+          "start": 4.12,
+          "end": 4.4,
+          "word": "可以",
+          "probability": 0.9745930433273315
+        },
+        {
+          "start": 4.4,
+          "end": 4.58,
+          "word": "轉",
+          "probability": 0.9817009568214417
+        },
+        {
+          "start": 4.58,
+          "end": 4.78,
+          "word": "乘",
+          "probability": 0.7707903385162354
+        },
+        {
+          "start": 4.78,
+          "end": 5.12,
+          "word": "港",
+          "probability": 0.7270764708518982
+        },
+        {
+          "start": 5.12,
+          "end": 5.32,
+          "word": "島",
+          "probability": 0.9932898879051208
+        },
+        {
+          "start": 5.32,
+          "end": 5.7,
+          "word": "線,",
+          "probability": 0.9755350351333618
+        },
+        {
+          "start": 6.1,
+          "end": 6.24,
+          "word": "全",
+          "probability": 0.5313546061515808
+        },
+        {
+          "start": 6.24,
+          "end": 6.46,
+          "word": "灣",
+          "probability": 0.8430439233779907
+        },
+        {
+          "start": 6.46,
+          "end": 6.88,
+          "word": "線",
+          "probability": 0.9895268678665161
+        },
+        {
+          "start": 6.88,
+          "end": 7.3,
+          "word": "或",
+          "probability": 0.7941045165061951
+        },
+        {
+          "start": 7.3,
+          "end": 7.6,
+          "word": "南",
+          "probability": 0.9722514748573303
+        },
+        {
+          "start": 7.6,
+          "end": 7.8,
+          "word": "港",
+          "probability": 0.9826250076293945
+        },
+        {
+          "start": 7.8,
+          "end": 8.02,
+          "word": "島",
+          "probability": 0.9970338344573975
+        },
+        {
+          "start": 8.02,
+          "end": 8.46,
+          "word": "線,",
+          "probability": 0.9982686042785645
+        },
+        {
+          "start": 9.06,
+          "end": 9.18,
+          "word": "右",
+          "probability": 0.9577789306640625
+        },
+        {
+          "start": 9.18,
+          "end": 9.34,
+          "word": "邊",
+          "probability": 0.9892626404762268
+        },
+        {
+          "start": 9.34,
+          "end": 9.46,
+          "word": "的",
+          "probability": 0.9652256369590759
+        },
+        {
+          "start": 9.46,
+          "end": 9.66,
+          "word": "車",
+          "probability": 0.7592952847480774
+        },
+        {
+          "start": 9.66,
+          "end": 9.86,
+          "word": "門",
+          "probability": 0.9976831674575806
+        },
+        {
+          "start": 9.86,
+          "end": 10.12,
+          "word": "將",
+          "probability": 0.9343205094337463
+        },
+        {
+          "start": 10.12,
+          "end": 10.34,
+          "word": "會",
+          "probability": 0.9874098896980286
+        },
+        {
+          "start": 10.34,
+          "end": 10.54,
+          "word": "打",
+          "probability": 0.9757567644119263
+        },
+        {
+          "start": 10.54,
+          "end": 10.88,
+          "word": "開",
+          "probability": 0.9996250867843628
+        }
+      ]
+    },
+    {
+      "start": 11.64,
+      "end": 23.02,
+      "text": "下一站,金鐘,乘客可以換成港島線,全灣線或南港島線,右邊的車門將會打開",
+      "words": [
+        {
+          "start": 11.64,
+          "end": 12.2,
+          "word": "下一",
+          "probability": 0.641880214214325
+        },
+        {
+          "start": 12.2,
+          "end": 12.68,
+          "word": "站,",
+          "probability": 0.999901533126831
+        },
+        {
+          "start": 13.04,
+          "end": 13.26,
+          "word": "金",
+          "probability": 0.7938051819801331
+        },
+        {
+          "start": 13.26,
+          "end": 13.62,
+          "word": "鐘,",
+          "probability": 0.9991238713264465
+        },
+        {
+          "start": 14.26,
+          "end": 14.5,
+          "word": "乘",
+          "probability": 0.9902361929416656
+        },
+        {
+          "start": 14.5,
+          "end": 14.82,
+          "word": "客",
+          "probability": 0.9990894794464111
+        },
+        {
+          "start": 14.82,
+          "end": 15.24,
+          "word": "可以",
+          "probability": 0.9946809411048889
+        },
+        {
+          "start": 15.24,
+          "end": 15.52,
+          "word": "換",
+          "probability": 0.9961180686950684
+        },
+        {
+          "start": 15.52,
+          "end": 15.84,
+          "word": "成",
+          "probability": 0.7333078384399414
+        },
+        {
+          "start": 15.84,
+          "end": 16.24,
+          "word": "港",
+          "probability": 0.9834648370742798
+        },
+        {
+          "start": 16.24,
+          "end": 16.5,
+          "word": "島",
+          "probability": 0.9927309155464172
+        },
+        {
+          "start": 16.5,
+          "end": 16.94,
+          "word": "線,",
+          "probability": 0.9593188166618347
+        },
+        {
+          "start": 17.42,
+          "end": 17.6,
+          "word": "全",
+          "probability": 0.9292436838150024
+        },
+        {
+          "start": 17.6,
+          "end": 17.88,
+          "word": "灣",
+          "probability": 0.9792883992195129
+        },
+        {
+          "start": 17.88,
+          "end": 18.46,
+          "word": "線",
+          "probability": 0.9977481961250305
+        },
+        {
+          "start": 18.46,
+          "end": 18.84,
+          "word": "或",
+          "probability": 0.8554335236549377
+        },
+        {
+          "start": 18.84,
+          "end": 19.32,
+          "word": "南",
+          "probability": 0.9986251592636108
+        },
+        {
+          "start": 19.32,
+          "end": 19.62,
+          "word": "港",
+          "probability": 0.9986502528190613
+        },
+        {
+          "start": 19.62,
+          "end": 19.9,
+          "word": "島",
+          "probability": 0.9961830973625183
+        },
+        {
+          "start": 19.9,
+          "end": 20.38,
+          "word": "線,",
+          "probability": 0.9994565844535828
+        },
+        {
+          "start": 20.84,
+          "end": 20.94,
+          "word": "右",
+          "probability": 0.9927076697349548
+        },
+        {
+          "start": 20.94,
+          "end": 21.18,
+          "word": "邊",
+          "probability": 0.9925798773765564
+        },
+        {
+          "start": 21.18,
+          "end": 21.28,
+          "word": "的",
+          "probability": 0.9903929829597473
+        },
+        {
+          "start": 21.28,
+          "end": 21.46,
+          "word": "車",
+          "probability": 0.9949021339416504
+        },
+        {
+          "start": 21.46,
+          "end": 21.74,
+          "word": "門",
+          "probability": 0.9986876845359802
+        },
+        {
+          "start": 21.74,
+          "end": 22.16,
+          "word": "將",
+          "probability": 0.9924456477165222
+        },
+        {
+          "start": 22.16,
+          "end": 22.38,
+          "word": "會",
+          "probability": 0.9983976483345032
+        },
+        {
+          "start": 22.38,
+          "end": 22.6,
+          "word": "打",
+          "probability": 0.9511117935180664
+        },
+        {
+          "start": 22.6,
+          "end": 23.02,
+          "word": "開",
+          "probability": 0.9998005032539368
+        }
+      ]
+    },
+    {
+      "start": 23.02,
+      "end": 25.88,
+      "text": "next station, Ashmalti",
+      "words": [
+        {
+          "start": 23.02,
+          "end": 23.58,
+          "word": "ne",
+          "probability": 0.0024204521905630827
+        },
+        {
+          "start": 23.58,
+          "end": 24.44,
+          "word": "xt",
+          "probability": 0.9979833364486694
+        },
+        {
+          "start": 24.44,
+          "end": 24.88,
+          "word": " station,",
+          "probability": 0.9728211760520935
+        },
+        {
+          "start": 25.2,
+          "end": 25.36,
+          "word": " Ash",
+          "probability": 0.1871686577796936
+        },
+        {
+          "start": 25.36,
+          "end": 25.52,
+          "word": "m",
+          "probability": 0.6325606107711792
+        },
+        {
+          "start": 25.52,
+          "end": 25.58,
+          "word": "alt",
+          "probability": 0.2804069519042969
+        },
+        {
+          "start": 25.58,
+          "end": 25.88,
+          "word": "i",
+          "probability": 0.9826933145523071
+        }
+      ]
+    },
+    {
+      "start": 25.88,
+      "end": 31.4,
+      "text": "interchange station for the island line, Chinwan Line, and South Island Line",
+      "words": [
+        {
+          "start": 25.88,
+          "end": 26.66,
+          "word": "inter",
+          "probability": 0.02573310397565365
+        },
+        {
+          "start": 26.66,
+          "end": 27.0,
+          "word": "change",
+          "probability": 0.9803024530410767
+        },
+        {
+          "start": 27.0,
+          "end": 27.42,
+          "word": " station",
+          "probability": 0.9879945516586304
+        },
+        {
+          "start": 27.42,
+          "end": 27.74,
+          "word": " for",
+          "probability": 0.8421602249145508
+        },
+        {
+          "start": 27.74,
+          "end": 27.84,
+          "word": " the",
+          "probability": 0.9022480845451355
+        },
+        {
+          "start": 27.84,
+          "end": 28.16,
+          "word": " island",
+          "probability": 0.917855978012085
+        },
+        {
+          "start": 28.16,
+          "end": 28.7,
+          "word": " line,",
+          "probability": 0.7831546664237976
+        },
+        {
+          "start": 28.94,
+          "end": 29.04,
+          "word": " Chin",
+          "probability": 0.1413821578025818
+        },
+        {
+          "start": 29.04,
+          "end": 29.22,
+          "word": "wan",
+          "probability": 0.343691885471344
+        },
+        {
+          "start": 29.22,
+          "end": 29.7,
+          "word": " Line,",
+          "probability": 0.5650424361228943
+        },
+        {
+          "start": 29.86,
+          "end": 30.14,
+          "word": " and",
+          "probability": 0.5381565093994141
+        },
+        {
+          "start": 30.14,
+          "end": 30.44,
+          "word": " South",
+          "probability": 0.7449193000793457
+        },
+        {
+          "start": 30.44,
+          "end": 30.88,
+          "word": " Island",
+          "probability": 0.9232406616210938
+        },
+        {
+          "start": 30.88,
+          "end": 31.4,
+          "word": " Line",
+          "probability": 0.8654325008392334
+        }
+      ]
+    },
+    {
+      "start": 31.4,
+      "end": 34.16,
+      "text": "doors were open on the right",
+      "words": [
+        {
+          "start": 31.4,
+          "end": 32.04,
+          "word": "doors",
+          "probability": 0.11220282316207886
+        },
+        {
+          "start": 32.04,
+          "end": 32.3,
+          "word": " were",
+          "probability": 0.6332055330276489
+        },
+        {
+          "start": 32.3,
+          "end": 32.66,
+          "word": " open",
+          "probability": 0.34863561391830444
+        },
+        {
+          "start": 32.66,
+          "end": 32.9,
+          "word": " on",
+          "probability": 0.9949173927307129
+        },
+        {
+          "start": 32.9,
+          "end": 33.02,
+          "word": " the",
+          "probability": 0.9968307614326477
+        },
+        {
+          "start": 33.02,
+          "end": 34.16,
+          "word": " right",
+          "probability": 0.9926159381866455
+        }
+      ]
+    },
+    {
+      "start": 36.839999999999996,
+      "end": 39.74,
+      "text": "今中,那個是東鐵線的美站",
+      "words": [
+        {
+          "start": 36.839999999999996,
+          "end": 37.44,
+          "word": "今",
+          "probability": 0.08823500573635101
+        },
+        {
+          "start": 37.44,
+          "end": 37.78,
+          "word": "中,",
+          "probability": 0.9602198004722595
+        },
+        {
+          "start": 38.1,
+          "end": 38.3,
+          "word": "那個",
+          "probability": 0.16266809403896332
+        },
+        {
+          "start": 38.3,
+          "end": 38.54,
+          "word": "是",
+          "probability": 0.4498835504055023
+        },
+        {
+          "start": 38.54,
+          "end": 38.76,
+          "word": "東",
+          "probability": 0.7844739556312561
+        },
+        {
+          "start": 38.76,
+          "end": 38.94,
+          "word": "鐵",
+          "probability": 0.9940607249736786
+        },
+        {
+          "start": 38.94,
+          "end": 39.12,
+          "word": "線",
+          "probability": 0.9611842632293701
+        },
+        {
+          "start": 39.12,
+          "end": 39.32,
+          "word": "的",
+          "probability": 0.9709767699241638
+        },
+        {
+          "start": 39.32,
+          "end": 39.5,
+          "word": "美",
+          "probability": 0.9253372550010681
+        },
+        {
+          "start": 39.5,
+          "end": 39.74,
+          "word": "站",
+          "probability": 0.9397003054618835
+        }
+      ]
+    },
+    {
+      "start": 40.46,
+      "end": 44.9,
+      "text": "今中,這是東鐵線的終點站",
+      "words": [
+        {
+          "start": 40.46,
+          "end": 41.06,
+          "word": "今",
+          "probability": 0.49454307556152344
+        },
+        {
+          "start": 41.06,
+          "end": 41.48,
+          "word": "中,",
+          "probability": 0.9961440563201904
+        },
+        {
+          "start": 42.12,
+          "end": 42.34,
+          "word": "這是",
+          "probability": 0.951447069644928
+        },
+        {
+          "start": 42.34,
+          "end": 42.88,
+          "word": "東",
+          "probability": 0.9806939363479614
+        },
+        {
+          "start": 42.88,
+          "end": 43.2,
+          "word": "鐵",
+          "probability": 0.9996686577796936
+        },
+        {
+          "start": 43.2,
+          "end": 43.4,
+          "word": "線",
+          "probability": 0.9836475253105164
+        },
+        {
+          "start": 43.4,
+          "end": 43.66,
+          "word": "的",
+          "probability": 0.9941527247428894
+        },
+        {
+          "start": 43.66,
+          "end": 44.02,
+          "word": "終",
+          "probability": 0.9526148438453674
+        },
+        {
+          "start": 44.02,
+          "end": 44.32,
+          "word": "點",
+          "probability": 0.9984281063079834
+        },
+        {
+          "start": 44.32,
+          "end": 44.9,
+          "word": "站",
+          "probability": 0.9973813891410828
+        }
+      ]
+    },
+    {
+      "start": 44.9,
+      "end": 48.08,
+      "text": "Ashmalti, end of the Israel Line",
+      "words": [
+        {
+          "start": 44.9,
+          "end": 45.9,
+          "word": "Ash",
+          "probability": 0.08802326023578644
+        },
+        {
+          "start": 45.9,
+          "end": 46.08,
+          "word": "m",
+          "probability": 0.9947307109832764
+        },
+        {
+          "start": 46.08,
+          "end": 46.16,
+          "word": "alt",
+          "probability": 0.9915636777877808
+        },
+        {
+          "start": 46.16,
+          "end": 46.54,
+          "word": "i,",
+          "probability": 0.999407172203064
+        },
+        {
+          "start": 46.58,
+          "end": 46.84,
+          "word": " end",
+          "probability": 0.9106315970420837
+        },
+        {
+          "start": 46.84,
+          "end": 46.98,
+          "word": " of",
+          "probability": 0.9959404468536377
+        },
+        {
+          "start": 46.98,
+          "end": 47.1,
+          "word": " the",
+          "probability": 0.9440427422523499
+        },
+        {
+          "start": 47.1,
+          "end": 47.42,
+          "word": " Israel",
+          "probability": 0.8457316756248474
+        },
+        {
+          "start": 47.42,
+          "end": 48.08,
+          "word": " Line",
+          "probability": 0.7444450259208679
+        }
+      ]
+    },
+    {
+      "start": 48.08,
+      "end": 50.02,
+      "text": "多謝乘搭港鐵",
+      "words": [
+        {
+          "start": 48.08,
+          "end": 48.86,
+          "word": "多",
+          "probability": 0.5294729471206665
+        },
+        {
+          "start": 48.86,
+          "end": 49.06,
+          "word": "謝",
+          "probability": 0.9974073767662048
+        },
+        {
+          "start": 49.06,
+          "end": 49.28,
+          "word": "乘",
+          "probability": 0.9415813088417053
+        },
+        {
+          "start": 49.28,
+          "end": 49.48,
+          "word": "搭",
+          "probability": 0.990156501531601
+        },
+        {
+          "start": 49.48,
+          "end": 49.74,
+          "word": "港",
+          "probability": 0.9699544906616211
+        },
+        {
+          "start": 49.74,
+          "end": 50.02,
+          "word": "鐵",
+          "probability": 0.9950690567493439
+        }
+      ]
+    },
+    {
+      "start": 50.02,
+      "end": 52.38,
+      "text": "謝謝乘搭港鐵",
+      "words": [
+        {
+          "start": 50.02,
+          "end": 51.14,
+          "word": "謝謝",
+          "probability": 0.9104079604148865
+        },
+        {
+          "start": 51.14,
+          "end": 51.52,
+          "word": "乘",
+          "probability": 0.9992530047893524
+        },
+        {
+          "start": 51.52,
+          "end": 51.78,
+          "word": "搭",
+          "probability": 0.9999082684516907
+        },
+        {
+          "start": 51.78,
+          "end": 52.04,
+          "word": "港",
+          "probability": 0.9996635913848877
+        },
+        {
+          "start": 52.04,
+          "end": 52.38,
+          "word": "鐵",
+          "probability": 0.9998666942119598
+        }
+      ]
+    },
+    {
+      "start": 53.02,
+      "end": 57.44,
+      "text": "Thank you for traveling on the MTR,請所有乘客落車。",
+      "words": [
+        {
+          "start": 53.02,
+          "end": 53.48,
+          "word": "Thank",
+          "probability": 0.18054001033306122
+        },
+        {
+          "start": 53.48,
+          "end": 53.7,
+          "word": " you",
+          "probability": 0.8944050669670105
+        },
+        {
+          "start": 53.7,
+          "end": 53.86,
+          "word": " for",
+          "probability": 0.9678416848182678
+        },
+        {
+          "start": 53.86,
+          "end": 54.24,
+          "word": " traveling",
+          "probability": 0.6720611453056335
+        },
+        {
+          "start": 54.24,
+          "end": 54.58,
+          "word": " on",
+          "probability": 0.9755200147628784
+        },
+        {
+          "start": 54.58,
+          "end": 54.7,
+          "word": " the",
+          "probability": 0.9713022112846375
+        },
+        {
+          "start": 54.7,
+          "end": 54.9,
+          "word": " M",
+          "probability": 0.8609964847564697
+        },
+        {
+          "start": 54.9,
+          "end": 55.12,
+          "word": "TR,",
+          "probability": 0.9920250177383423
+        },
+        {
+          "start": 55.54,
+          "end": 56.14,
+          "word": "請",
+          "probability": 0.6664037108421326
+        },
+        {
+          "start": 56.14,
+          "end": 56.46,
+          "word": "所有",
+          "probability": 0.9955087900161743
+        },
+        {
+          "start": 56.46,
+          "end": 56.74,
+          "word": "乘",
+          "probability": 0.9961805641651154
+        },
+        {
+          "start": 56.74,
+          "end": 56.98,
+          "word": "客",
+          "probability": 0.9996127486228943
+        },
+        {
+          "start": 56.98,
+          "end": 57.16,
+          "word": "落",
+          "probability": 0.7838760018348694
+        },
+        {
+          "start": 57.16,
+          "end": 57.44,
+          "word": "車。",
+          "probability": 0.96994948387146
+        }
+      ]
+    },
+    {
+      "start": 58.0,
+      "end": 62.92,
+      "text": "請所有乘客下車。 Please exit from the train.",
+      "words": [
+        {
+          "start": 58.0,
+          "end": 58.64,
+          "word": "請",
+          "probability": 0.9464498162269592
+        },
+        {
+          "start": 58.64,
+          "end": 59.06,
+          "word": "所有",
+          "probability": 0.9970722198486328
+        },
+        {
+          "start": 59.06,
+          "end": 59.42,
+          "word": "乘",
+          "probability": 0.9984651207923889
+        },
+        {
+          "start": 59.42,
+          "end": 59.74,
+          "word": "客",
+          "probability": 0.9982964396476746
+        },
+        {
+          "start": 59.74,
+          "end": 60.06,
+          "word": "下",
+          "probability": 0.9899999499320984
+        },
+        {
+          "start": 60.06,
+          "end": 60.42,
+          "word": "車。",
+          "probability": 0.9946605563163757
+        },
+        {
+          "start": 61.18,
+          "end": 61.72,
+          "word": " Please",
+          "probability": 0.09608582407236099
+        },
+        {
+          "start": 61.72,
+          "end": 62.16,
+          "word": " exit",
+          "probability": 0.9903380274772644
+        },
+        {
+          "start": 62.16,
+          "end": 62.48,
+          "word": " from",
+          "probability": 0.9645793437957764
+        },
+        {
+          "start": 62.48,
+          "end": 62.62,
+          "word": " the",
+          "probability": 0.9867877960205078
+        },
+        {
+          "start": 62.62,
+          "end": 62.92,
+          "word": " train.",
+          "probability": 0.9935293793678284
+        }
+      ]
+    }
+  ]
+}

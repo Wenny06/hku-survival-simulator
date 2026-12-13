@@ -1,0 +1,35 @@
+/* Only repeated-mistake asides use this anchored bubble. Other thoughts keep
+   their existing treatment and timing. Values are in the logical game plane. */
+.thought-bubble.runner-penalty-thought55.near-hero57{
+ left:calc(var(--thought-x)*var(--u))!important;
+ top:calc(var(--thought-y)*var(--u))!important;
+ width:calc(var(--thought-width,260)*var(--u));
+ max-width:calc(var(--thought-width,260)*var(--u));
+ min-height:calc(var(--thought-height,90)*var(--u));
+ box-sizing:border-box;
+ padding:calc(10*var(--u)) calc(13*var(--u));
+ font-size:calc(16*var(--u));line-height:1.375;
+ border:calc(1.3*var(--u)) solid #bba26f;
+ border-radius:calc(16*var(--u));background:#fff9ea;
+ box-shadow:0 calc(3*var(--u)) calc(9*var(--u)) #38695f28;
+ transform:none;z-index:14;overflow:visible;
+}
+.thought-bubble.runner-penalty-thought55.near-hero57::before{
+ content:'';position:absolute;
+ left:calc(var(--thought-tail-x)*var(--u));
+ top:calc(var(--thought-tail-y)*var(--u));
+ bottom:auto;width:calc(var(--thought-tail-length,18)*var(--u));height:calc(13*var(--u));
+ border-radius:0;background:#bba26f;
+ clip-path:polygon(0 0,100% 50%,0 100%);
+ transform:translateY(-50%) rotate(calc(var(--thought-tail-angle,90)*1deg));
+ transform-origin:0 50%;
+}
+.thought-bubble.runner-penalty-thought55.near-hero57::after{
+ content:'';position:absolute;
+ left:calc(var(--thought-tail-x)*var(--u));
+ top:calc(var(--thought-tail-y)*var(--u));
+ width:calc((var(--thought-tail-length,18) - 2)*var(--u));height:calc(9*var(--u));
+ background:#fff9ea;clip-path:polygon(0 0,100% 50%,0 100%);
+ transform:translateY(-50%) rotate(calc(var(--thought-tail-angle,90)*1deg));
+ transform-origin:0 50%;
+}

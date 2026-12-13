@@ -1,0 +1,62 @@
+[
+  {
+    "id": "tung-tung-tung-sahur",
+    "width": 320,
+    "height": 400,
+    "sourceFile": "assets/v76/ip/sources/tung-tung-tung-sahur-master.png",
+    "sourceDimensions": [
+      1122,
+      1402
+    ],
+    "sourceSha256": "30c669b4b5846601855893600aa8ebfce2c1f0d25b949f19171dbbc06d49d119",
+    "sourceAlphaCrop": [
+      147,
+      14,
+      767,
+      1384
+    ],
+    "contentBounds": [
+      84,
+      32,
+      235,
+      366
+    ],
+    "processing": "Remove alpha <=8 fringe, alpha-bounds crop, aspect-preserving LANCZOS fit within 272×334, centered at x160 with baseline366 in a transparent320×400 PNG. Silhouette uses exactly the reveal alpha with black RGB. Generated master retained unmodified.",
+    "revealUrl": "/assets/v76/ip/tung-tung-tung-sahur-reveal.png",
+    "silhouetteUrl": "/assets/v76/ip/tung-tung-tung-sahur-silhouette.png",
+    "revealSha256": "10c63cd611755b507bc560c7336ae90f7549ee4e5af21c5d8bfeaa043cade538",
+    "silhouetteSha256": "ed3f015a99a6f4ff5d4376ae367a6f86b509fd10ae6c51594802962c0e548703",
+    "revealBytes": 64172,
+    "silhouetteBytes": 12615
+  },
+  {
+    "id": "tralalero-tralala",
+    "width": 320,
+    "height": 400,
+    "sourceFile": "assets/v76/ip/sources/tralalero-tralala-master.png",
+    "sourceDimensions": [
+      1122,
+      1402
+    ],
+    "sourceSha256": "7a69fd980c56d4bb15ff229068abf20fc6aa488f01ff11ee4324756037207e58",
+    "sourceAlphaCrop": [
+      12,
+      283,
+      1110,
+      1125
+    ],
+    "contentBounds": [
+      24,
+      157,
+      296,
+      366
+    ],
+    "processing": "Remove alpha <=8 fringe, alpha-bounds crop, aspect-preserving LANCZOS fit within 272×334, centered at x160 with baseline366 in a transparent320×400 PNG. Silhouette uses exactly the reveal alpha with black RGB. Generated master retained unmodified.",
+    "revealUrl": "/assets/v76/ip/tralalero-tralala-reveal.png",
+    "silhouetteUrl": "/assets/v76/ip/tralalero-tralala-silhouette.png",
+    "revealSha256": "5a4d78c93c965f928d5672e089ed9bc3c203e42e49052f3c5a9ac5c25c2801cb",
+    "silhouetteSha256": "d907a51754d1cdb7be74c1014cb811f305d7f32a5f6ee2012918d4b1311591f1",
+    "revealBytes": 77616,
+    "silhouetteBytes": 15971
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "asset": "/assets/v74/ant-icon.png",
+  "key": "v50-icon-ant",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "source_file": "generated_images/exec-708df77c-130a-47b5-a0b2-eec066d32b15.png",
+  "source_sha256": "f4ece374da853a95fd02183c3f51ec337559bce31f48ed1648e5d5e6eef068c4",
+  "size": [
+    1254,
+    1254
+  ],
+  "postprocessing": "None. Original generated RGBA PNG copied into project without raster modification.",
+  "prompt": "Use case: stylized-concept. Asset type: one premium skill icon for a bright, cozy campus pixel game. Primary request: a confident, adorable tiny ant student surrounded by shrinking-energy rings, a magical skill called Ant. Create one isolated complete icon with generous transparent padding, centered and fitting comfortably inside the square. A single ant with one head, two antennae and six total limbs, warm charcoal-teal body, expressive friendly eyes, a little amber-gold campus backpack and one small lilac notebook. Four rear limbs stand while its two front limbs confidently hold the notebook. Two mint-cyan and antique-gold elliptical energy rings encircle the tiny ant to communicate shrinking, with a few tiny gold and lavender sparkles. Style: polished hand-painted pixel-art RPG skill emblem, crisp stepped pixel edges and fine dark pixel outlines, rich soft highlights, detailed but easily readable at small 160px icon size. Palette: mint/teal, pale golden amber, lilac, cream highlights. Strong silhouette, charming and premium, matching a magical jeweled shield or violet starburst icon family. All antennae, limbs, backpack and rings fully visible, no cropping. Truly transparent background; no opaque rectangle, scenery, floor or drop-shadow panel. No words, letters, numbers, logos, watermark, UI, costume trademarks or Marvel imagery. Do not add any other character or duplicate ant."
+}

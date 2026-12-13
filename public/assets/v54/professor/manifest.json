@@ -1,0 +1,126 @@
+[
+  {
+    "key": "v54-prof-mic-0",
+    "url": "/assets/v54/professor/prof-mic-0.png",
+    "width": 256,
+    "height": 320,
+    "baseline": 310,
+    "sourceId": "v54-professor-microphone",
+    "expression": "absurdly-polite",
+    "portraitKind": "bust",
+    "origin": "Original builtin image_gen identity-preserve generation",
+    "sourceFile": "public/assets/v54/professor/sources/prof-mic-0-master.png",
+    "sourceSha256": "e0863b943b1f8f8b2a1f82ea8f1f8fddefeb3d4d99255dba85b7230bc7a95d16",
+    "sourceCrop": [
+      0,
+      0,
+      1278,
+      1199
+    ],
+    "scale": 0.18292682926829268,
+    "runtimeSha256": "8f64b538c6da407dcffe1ed73a2175d7a7a728f21689aee3045af175926835ac",
+    "anchor": [
+      11,
+      91
+    ],
+    "alphaBounds": [
+      16,
+      91,
+      243,
+      310
+    ]
+  },
+  {
+    "key": "v54-prof-mic-1",
+    "url": "/assets/v54/professor/prof-mic-1.png",
+    "width": 256,
+    "height": 320,
+    "baseline": 310,
+    "sourceId": "v54-professor-microphone",
+    "expression": "knowing-grin",
+    "portraitKind": "bust",
+    "origin": "Original builtin image_gen identity-preserve generation",
+    "sourceFile": "public/assets/v54/professor/sources/prof-mic-1-master.png",
+    "sourceSha256": "27027f4f9e55149cf81a7eee33e59c830d5871259fb8f2b1d8a5ca68bfa174d6",
+    "sourceCrop": [
+      0,
+      5,
+      1208,
+      1293
+    ],
+    "scale": 0.18292682926829268,
+    "runtimeSha256": "5d62cd26efbab9ad7c3685c073e749eb2dea2115eda71364e99f3fb15ad037db",
+    "anchor": [
+      17,
+      74
+    ],
+    "alphaBounds": [
+      17,
+      74,
+      238,
+      310
+    ]
+  },
+  {
+    "key": "v54-prof-mic-2",
+    "url": "/assets/v54/professor/prof-mic-2.png",
+    "width": 256,
+    "height": 320,
+    "baseline": 310,
+    "sourceId": "v54-professor-microphone",
+    "expression": "game-show-host",
+    "portraitKind": "bust",
+    "origin": "Original builtin image_gen identity-preserve generation",
+    "sourceFile": "public/assets/v54/professor/sources/prof-mic-2-master.png",
+    "sourceSha256": "c39648f68547384ecb728a0fab07af01f17ad3cc19f032ef10a45de8ff0523f8",
+    "sourceCrop": [
+      0,
+      1,
+      1312,
+      1199
+    ],
+    "scale": 0.18292682926829268,
+    "runtimeSha256": "0f0757c077b10e935b3a11adc0cf918bab67cbf569e6f135443b057e3aa6e813",
+    "anchor": [
+      8,
+      91
+    ],
+    "alphaBounds": [
+      8,
+      91,
+      248,
+      310
+    ]
+  },
+  {
+    "key": "v54-prof-mic-3",
+    "url": "/assets/v54/professor/prof-mic-3.png",
+    "width": 256,
+    "height": 320,
+    "baseline": 310,
+    "sourceId": "v54-professor-microphone",
+    "expression": "deadpan-pressure",
+    "portraitKind": "bust",
+    "origin": "Original builtin image_gen identity-preserve generation",
+    "sourceFile": "public/assets/v54/professor/sources/prof-mic-3-master.png",
+    "sourceSha256": "620e79d1fd7a6af197f5594d175fb6991e54d858ca375bb91179dcf8d45e2c06",
+    "sourceCrop": [
+      0,
+      0,
+      1299,
+      1199
+    ],
+    "scale": 0.18292682926829268,
+    "runtimeSha256": "8a924e29c022ac978529399c7fa5b8debc8a5ca60c81ebbf126eaae91e95d34c",
+    "anchor": [
+      9,
+      91
+    ],
+    "alphaBounds": [
+      12,
+      91,
+      247,
+      310
+    ]
+  }
+]

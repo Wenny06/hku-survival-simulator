@@ -1,0 +1,88 @@
+[
+  {
+    "id": "football-shooter",
+    "runtimeUrl": "/assets/v78/football-shooter.png",
+    "width": 128,
+    "height": 192,
+    "footBaseline": 184,
+    "contentBounds": [
+      32,
+      8,
+      96,
+      184
+    ],
+    "approxHeadBounds": [
+      37.6,
+      8.0,
+      90.0,
+      57.6
+    ],
+    "sourceDimensions": [
+      1024,
+      1536
+    ],
+    "sourceAlphaCrop": [
+      252,
+      85,
+      753,
+      1469
+    ],
+    "runtimeContentSize": [
+      64,
+      176
+    ],
+    "runtimeOffset": [
+      32,
+      8
+    ],
+    "runtimeSha256": "0b0d2adbf17608baa4667f9b550f0f2c63c38cfac5a84e93356c194257644593",
+    "runtimeBytes": 23430,
+    "masterFile": "asset-sources/v78/football/football-shooter-master.png",
+    "masterSha256": "27191270e7720ef82eb7342994833dc6d89966f6e2356016a269ce2ada65d34e",
+    "generatedOriginal": "/workspace/scratch/f0d0931a00af/generated_images/exec-77025152-28e2-43db-8f0a-19e976f5487f.png",
+    "processing": "Generated original retained outside public runtime. Mechanical canonical normalization only: alpha<=8 fringe removal, alpha-bounds crop, preserve aspect fit within112×176, centered in128×192, bottom baseline184. No visual retouching."
+  },
+  {
+    "id": "football-keeper",
+    "runtimeUrl": "/assets/v78/football-keeper.png",
+    "width": 128,
+    "height": 192,
+    "footBaseline": 184,
+    "contentBounds": [
+      8,
+      13,
+      120,
+      184
+    ],
+    "approxHeadBounds": [
+      34.5,
+      13.0,
+      90.0,
+      63.6
+    ],
+    "sourceDimensions": [
+      1024,
+      1536
+    ],
+    "sourceAlphaCrop": [
+      83,
+      103,
+      941,
+      1413
+    ],
+    "runtimeContentSize": [
+      112,
+      171
+    ],
+    "runtimeOffset": [
+      8,
+      13
+    ],
+    "runtimeSha256": "1a7b6f417138e9aecfdede5dd0cea6b05ea1a074408d1bd07e5e418c0d771ecd",
+    "runtimeBytes": 30497,
+    "masterFile": "asset-sources/v78/football/football-keeper-master.png",
+    "masterSha256": "64ce0f04f5e542245cd6f3885356189c152929898a7935ca85a0a446ee297085",
+    "generatedOriginal": "/workspace/scratch/f0d0931a00af/generated_images/exec-18eee1b7-8de4-4caf-8201-359d4273bd53.png",
+    "processing": "Generated original retained outside public runtime. Mechanical canonical normalization only: alpha<=8 fringe removal, alpha-bounds crop, preserve aspect fit within112×176, centered in128×192, bottom baseline184. No visual retouching."
+  }
+]

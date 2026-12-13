@@ -1,0 +1,110 @@
+{
+  "coordinateSystem": {
+    "width": 1280,
+    "height": 720
+  },
+  "loading": {
+    "sharedTitleSafe": {
+      "x": 110,
+      "y": 155,
+      "w": 480,
+      "h": 250
+    },
+    "sharedProgressSafe": {
+      "x": 110,
+      "y": 430,
+      "w": 450,
+      "h": 55
+    },
+    "packingSprite": {
+      "centerX": 1040,
+      "feetY": 720,
+      "w": 340,
+      "h": 365
+    },
+    "rainClip": {
+      "x": 745,
+      "y": 70,
+      "w": 535,
+      "h": 570
+    },
+    "windLeafClip": {
+      "x": 0,
+      "y": 0,
+      "w": 1280,
+      "h": 150
+    },
+    "notes": "Boards stay blank for real type. Keep decorative particles out of title/progress regions. Rain belongs beyond the shelter/window; its animation is a runtime effect."
+  },
+  "reports": {
+    "journal": {
+      "contentSafe": {
+        "x": 95,
+        "y": 85,
+        "w": 1080,
+        "h": 545
+      },
+      "portraitFrame": {
+        "x": 111,
+        "y": 120,
+        "w": 150,
+        "h": 166
+      },
+      "busyDecorations": [
+        {
+          "x": 1060,
+          "y": 65,
+          "w": 140,
+          "h": 140
+        },
+        {
+          "x": 40,
+          "y": 485,
+          "w": 115,
+          "h": 140
+        }
+      ]
+    },
+    "ticket": {
+      "contentSafe": {
+        "x": 70,
+        "y": 100,
+        "w": 1095,
+        "h": 530
+      },
+      "portraitFrame": {
+        "x": 71,
+        "y": 136,
+        "w": 160,
+        "h": 185
+      },
+      "stub": {
+        "x": 1184,
+        "y": 0,
+        "w": 96,
+        "h": 720
+      }
+    },
+    "student": {
+      "contentSafe": {
+        "x": 75,
+        "y": 150,
+        "w": 1130,
+        "h": 435
+      },
+      "portraitFrame": {
+        "x": 105,
+        "y": 197,
+        "w": 185,
+        "h": 214
+      },
+      "lanyardArea": {
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 125
+      }
+    },
+    "notes": "Physical skins are distinct, primarily cream paper. All data, labels, stars and controls must be real DOM. Portrait frames are empty outlines; align the live student within each theme-specific zone, or use the skin purely as an outer frame with a clean inner viewport."
+  }
+}

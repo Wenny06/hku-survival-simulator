@@ -1,0 +1,123 @@
+/* Default and collected students share one250-unit card and reading order. */
+.menu .student-card.student-card56{
+ height:calc(250*var(--u));
+ padding:0;
+ min-width:0;
+ display:block;
+ overflow:visible;
+}
+.student-card56 .card-select56{
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:flex-start;
+ width:100%;
+ height:100%;
+ min-width:0;
+ margin:0;
+ border:0;
+ border-radius:calc(10*var(--u));
+ padding:calc(5*var(--u)) calc(12*var(--u)) calc(36*var(--u));
+ color:inherit;
+ background:transparent;
+ text-align:center;
+ position:relative;
+}
+.menu .student-card56 .card-select56 .student-image{
+ flex:none;
+ width:calc(113*var(--u));
+ height:calc(145*var(--u));
+ margin:0 0 calc(2*var(--u));
+ object-fit:contain;
+}
+.student-card56 .card-select56>b{
+ flex:none;
+ font-size:calc(15*var(--u));
+ line-height:1.3;
+ font-weight:900;
+}
+.menu .student-card56 .card-select56 .student-quote56{
+ flex:none;
+ display:block;
+ width:100%;
+ max-width:calc(230*var(--u));
+ height:calc(34*var(--u));
+ min-height:0;
+ margin:calc(3*var(--u)) auto 0;
+ font-size:calc(12*var(--u));
+ line-height:1.35;
+ font-weight:500;
+ font-style:italic;
+ color:#64797c;
+}
+.student-card56 .student-skill{
+ position:absolute;
+ left:calc(13*var(--u));
+ right:calc(83*var(--u));
+ bottom:calc(13*var(--u));
+ margin:0;
+ text-align:left;
+ font-size:calc(10*var(--u));
+ line-height:1.25;
+ font-weight:800;
+ color:#3b897d;
+}
+.student-card56 .card-gear56{
+ position:absolute;
+ right:calc(11*var(--u));
+ bottom:calc(9*var(--u));
+ display:inline-flex;
+ align-items:center;
+ justify-content:center;
+ height:calc(27*var(--u));
+ min-width:calc(59*var(--u));
+ padding:calc(3*var(--u)) calc(9*var(--u));
+ border:calc(1.3*var(--u)) solid #6f9d92;
+ border-radius:calc(7*var(--u));
+ box-shadow:0 calc(2*var(--u)) #c4d9ca;
+ background:#f7faed;
+ color:#326a61;
+ font-size:calc(11*var(--u));
+ line-height:1.2;
+ font-weight:900;
+ z-index:2;
+}
+.student-card56 .card-gear56:hover{background:#e2f0d9;border-color:#357d72}
+.student-card56 .card-gear56:active{transform:translateY(calc(1*var(--u)));box-shadow:none}
+.menu .fixed-cast-grid{
+ height:calc(262*var(--u));
+ grid-template-columns:repeat(4,minmax(0,1fr));
+ grid-auto-rows:calc(250*var(--u));
+ align-content:start;
+ gap:calc(16*var(--u));
+ padding:calc(4*var(--u)) calc(5*var(--u)) calc(8*var(--u)) 0;
+ margin-top:calc(-4*var(--u));
+ margin-bottom:calc(-8*var(--u));
+ overflow-y:auto;
+ overflow-x:hidden;
+ scroll-padding-top:calc(4*var(--u));
+}
+.menu .fixed-cast-grid>.student-card56{
+ min-width:0;
+ align-self:start;
+}
+/* A quiet caption stays inside the card, between its quote and footer controls. */
+.menu .student-card56>.card-clear-hint67{
+ position:absolute;
+ bottom:calc(31*var(--u));
+ left:calc(13*var(--u));
+ right:calc(13*var(--u));
+ display:block;
+ width:auto;
+ max-width:none;
+ height:auto;
+ min-height:0;
+ margin:0;
+ text-align:center;
+ font-size:calc(9*var(--u));
+ line-height:1.15;
+ font-weight:400;
+ font-style:normal;
+ color:#899493;
+ pointer-events:none;
+}

@@ -1,0 +1,35 @@
+/* Failure uses each student's actual authored worried portrait. The one-time
+   shoulder drop settles; no face changes or repeated wobble during a line. */
+.failure-avatar62{
+ position:relative;flex:none;
+ width:calc(270*var(--u));height:calc(330*var(--u));
+ overflow:visible;
+}
+.failure-avatar62 .failure-portrait62{
+ position:absolute;left:calc(15*var(--u));bottom:calc(12*var(--u));
+ width:calc(238*var(--u));height:calc(298*var(--u));
+ object-fit:contain;object-position:center bottom;image-rendering:pixelated;
+ transform-origin:50% 92%;
+ transform:translateY(calc(7*var(--u))) rotate(-3deg);
+ filter:drop-shadow(0 calc(5*var(--u)) calc(5*var(--u)) #496c662d);
+ animation:failure-shoulder-drop62 .65s ease-out both;
+}
+.failure-cloud62{
+ position:absolute;z-index:1;left:calc(3*var(--u));top:calc(-2*var(--u));
+ width:calc(75*var(--u));height:calc(43*var(--u));
+ fill:#b6c9ca;stroke:#6f9296;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;
+}
+.failure-cloud62 .failure-rain62{fill:none;stroke:#769da4;stroke-width:3}
+.failure-slump-lines62{position:absolute;right:calc(6*var(--u));top:calc(53*var(--u));width:calc(26*var(--u));height:calc(43*var(--u));transform:rotate(12deg)}
+.failure-slump-lines62 i{display:block;width:calc(3*var(--u));height:calc(14*var(--u));background:#7f9ea3;border-radius:calc(2*var(--u));position:absolute;left:calc(3*var(--u));top:0}
+.failure-slump-lines62 i:nth-child(2){left:calc(12*var(--u));top:calc(6*var(--u));height:calc(20*var(--u))}
+.failure-slump-lines62 i:nth-child(3){left:calc(21*var(--u));top:calc(13*var(--u));height:calc(13*var(--u))}
+.chapter-outcome.is-loss .outcome-art>i{display:none}
+.chapter-outcome.is-loss .outcome-art{overflow:visible}
+.failure-avatar62-compact{position:absolute;left:calc(115*var(--u));bottom:0;width:calc(150*var(--u));height:calc(150*var(--u))}
+.failure-avatar62-compact .failure-portrait62{left:calc(21*var(--u));bottom:calc(6*var(--u));width:calc(112*var(--u));height:calc(140*var(--u))}
+.failure-avatar62-compact .failure-cloud62{left:0;top:calc(4*var(--u));width:calc(44*var(--u));height:calc(26*var(--u))}
+.failure-avatar62-compact .failure-slump-lines62{display:none}
+@keyframes failure-shoulder-drop62{from{transform:translateY(0) rotate(0)}to{transform:translateY(calc(7*var(--u))) rotate(-3deg)}}
+.game-paused .failure-avatar62 *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){.failure-avatar62 .failure-portrait62{animation:none!important}}

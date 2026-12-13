@@ -1,0 +1,42 @@
+{
+  "student": "U08",
+  "asset": "/assets/v78/held/U08.png",
+  "width": 512,
+  "height": 768,
+  "footBaseline": 744,
+  "muzzle": {
+    "x": 364.51,
+    "y": 144.05
+  },
+  "reference": "/assets/v47/cast-b/U08-front.png",
+  "master": "docs/held-launcher-v78/sources/U08-master.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparentBackground": true,
+  "sourceDimensions": [
+    1024,
+    1536
+  ],
+  "cropBox": [
+    246,
+    41,
+    866,
+    1505
+  ],
+  "normalization": {
+    "method": "Mechanical alpha-bounds crop at32/255, aspect-preserving downscale and transparent padding only; no drawing, weapon compositing or pose reconstruction.",
+    "visibleBodyTop": 90,
+    "visibleBodyBottom": 744,
+    "scaledSize": [
+      277,
+      654
+    ],
+    "paste": [
+      117,
+      90
+    ],
+    "resample": "LANCZOS"
+  },
+  "sourceSha256": "bd32c0106cd85ef63fe1a7f9e395819b440f6dbac9de07e0e9c075b858534372",
+  "canonicalSha256": "a8789531f270e68c907c1a690e49662ae54ca1bdb856439622f33da306058ba0",
+  "promptFile": "docs/held-launcher-v78/U08-prompt.txt"
+}

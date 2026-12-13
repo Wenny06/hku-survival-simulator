@@ -1,0 +1,30 @@
+﻿asset_id,runtime_file,source_id,source_file,purpose,status
+v2-prof-teach,/assets/v2/professor-teach.png,generated-professor-v2,/assets/v2/sources/professor-master.png,Full-body professor state,loaded reserve; board/scan/question poses are drawn in V2
+v2-prof-scan,/assets/v2/professor-scan.png,generated-professor-v2,/assets/v2/sources/professor-master.png,Full-body professor state,loaded and used in current V2 flow
+v2-prof-question,/assets/v2/professor-question.png,generated-professor-v2,/assets/v2/sources/professor-master.png,Full-body professor state,loaded and used in current V2 flow
+v2-prof-board,/assets/v2/professor-board.png,generated-professor-v2,/assets/v2/sources/professor-master.png,Full-body professor state,loaded and used in current V2 flow
+v2-gate-wide,/assets/v2/gate-wide.webp,generated-gate-v2,/assets/v2/sources/gate-master.png,Wide turnstile transition,loaded and used in current V2 flow
+v2-event-grandmother,/assets/v2/encounter-grandmother.png,generated-encounters-v2,/assets/v2/sources/encounters-master.png,Physical encounter NPC,loaded and used in current V2 flow
+v2-event-vendor,/assets/v2/encounter-vendor.png,generated-encounters-v2,/assets/v2/sources/encounters-master.png,Physical encounter NPC,loaded and used in current V2 flow
+v2-event-classmate,/assets/v2/encounter-classmate.png,generated-encounters-v2,/assets/v2/sources/encounters-master.png,Physical encounter NPC,loaded and used in current V2 flow
+v2-event-assignment,/assets/v2/encounter-assignment.png,generated-encounters-v2,/assets/v2/sources/encounters-master.png,Physical encounter NPC,loaded and used in current V2 flow
+v2-event-books,/assets/v2/encounter-books.png,generated-encounters-v2,/assets/v2/sources/encounters-master.png,Physical encounter NPC,loaded and used in current V2 flow
+v2-event-visitor,/assets/v2/encounter-visitor.png,generated-encounters-v2,/assets/v2/sources/encounters-master.png,Physical encounter NPC,loaded and used in current V2 flow
+v2-bedroom-M01-0,/assets/v2/v2-bedroom-M01-0.webp,generated-bedroom-M01,/assets/v2/sources/bedroom-M01-sheet.png,Integrated sleeping room / alarm reach,loaded and used in current V2 flow
+v2-bedroom-M01-1,/assets/v2/v2-bedroom-M01-1.webp,generated-bedroom-M01,/assets/v2/sources/bedroom-M01-sheet.png,Integrated sleeping room / alarm reach,loaded and used in current V2 flow
+v2-bedroom-F01-0,/assets/v2/v2-bedroom-F01-0.webp,generated-bedroom-F01,/assets/v2/sources/bedroom-F01-sheet.png,Integrated sleeping room / alarm reach,loaded and used in current V2 flow
+v2-bedroom-F01-1,/assets/v2/v2-bedroom-F01-1.webp,generated-bedroom-F01,/assets/v2/sources/bedroom-F01-sheet.png,Integrated sleeping room / alarm reach,loaded and used in current V2 flow
+v2-bedroom-M02-0,/assets/v2/v2-bedroom-M02-0.webp,generated-bedroom-M02,/assets/v2/sources/bedroom-M02-sheet.png,Integrated sleeping room / alarm reach,loaded and used in current V2 flow
+v2-bedroom-M02-1,/assets/v2/v2-bedroom-M02-1.webp,generated-bedroom-M02,/assets/v2/sources/bedroom-M02-sheet.png,Integrated sleeping room / alarm reach,loaded and used in current V2 flow
+v2-bedroom-F02-0,/assets/v2/v2-bedroom-F02-0.webp,generated-bedroom-F02,/assets/v2/sources/bedroom-F02-sheet.png,Integrated sleeping room / alarm reach,loaded and used in current V2 flow
+v2-bedroom-F02-1,/assets/v2/v2-bedroom-F02-1.webp,generated-bedroom-F02,/assets/v2/sources/bedroom-F02-sheet.png,Integrated sleeping room / alarm reach,loaded and used in current V2 flow
+v2-train-M01,/assets/v2/v2-train-M01.webp,generated-train-M01,/assets/v2/sources/train-M01-source.png,Integrated seated crowded train,loaded and used in current V2 flow
+v2-train-F01,/assets/v2/v2-train-F01.webp,generated-train-F01,/assets/v2/sources/train-F01-source.png,Integrated seated crowded train,loaded and used in current V2 flow
+v2-train-M02,/assets/v2/v2-train-M02.webp,generated-train-M02,/assets/v2/sources/train-M02-source.png,Integrated seated crowded train,loaded and used in current V2 flow
+v2-train-F02,/assets/v2/v2-train-F02.webp,generated-train-F02,/assets/v2/sources/train-F02-source.png,Integrated seated crowded train,loaded and used in current V2 flow
+v2-sleep-M01,/assets/v2/v2-sleep-M01.png,generated-classroom-sleep-atlas,/assets/v2/sources/classroom-sleep-atlas.png,Seated classroom sleep pose,loaded and used in current V2 flow
+v2-sleep-F01,/assets/v2/v2-sleep-F01.png,generated-classroom-sleep-atlas,/assets/v2/sources/classroom-sleep-atlas.png,Seated classroom sleep pose,loaded and used in current V2 flow
+v2-sleep-M02,/assets/v2/v2-sleep-M02.png,generated-classroom-sleep-atlas,/assets/v2/sources/classroom-sleep-atlas.png,Seated classroom sleep pose,loaded and used in current V2 flow
+v2-sleep-F02,/assets/v2/v2-sleep-F02.png,generated-classroom-sleep-atlas,/assets/v2/sources/classroom-sleep-atlas.png,Seated classroom sleep pose,loaded and used in current V2 flow
+v2-gate-open,/assets/v2/gate-open.webp,generated-gate-open-v2,/assets/v2/sources/gate-open-master.png,Open turnstile after card beep,loaded and used in current V2 flow
+v2-alarm-hand,/assets/v2/alarm-hand.png,generated-alarm-hand-v2,/assets/v2/sources/alarm-hand-master.png,Connected alarm slap palm,loaded and used in current V2 flow

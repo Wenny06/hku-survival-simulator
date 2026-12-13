@@ -1,0 +1,1672 @@
+[
+  {
+    "key": "char-U06-front",
+    "url": "/assets/v47/cast-b/U06-front.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-idle_right",
+    "url": "/assets/v47/cast-b/U06-idle_right.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-run0",
+    "url": "/assets/v47/cast-b/U06-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-run1",
+    "url": "/assets/v47/cast-b/U06-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-run2",
+    "url": "/assets/v47/cast-b/U06-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-run3",
+    "url": "/assets/v47/cast-b/U06-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-jump",
+    "url": "/assets/v47/cast-b/U06-jump.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-back",
+    "url": "/assets/v47/cast-b/U06-back.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-stumble",
+    "url": "/assets/v47/cast-b/U06-stumble.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-victory",
+    "url": "/assets/v47/cast-b/U06-victory.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-idle_left",
+    "url": "/assets/v47/cast-b/U06-idle_left.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-portrait",
+    "url": "/assets/v47/cast-b/U06-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-top_down0",
+    "url": "/assets/v47/cast-b/U06-top_down0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-top_down1",
+    "url": "/assets/v47/cast-b/U06-top_down1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-top_up0",
+    "url": "/assets/v47/cast-b/U06-top_up0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-top_up1",
+    "url": "/assets/v47/cast-b/U06-top_up1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-top_left0",
+    "url": "/assets/v47/cast-b/U06-top_left0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-top_left1",
+    "url": "/assets/v47/cast-b/U06-top_left1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-top_right0",
+    "url": "/assets/v47/cast-b/U06-top_right0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-top_right1",
+    "url": "/assets/v47/cast-b/U06-top_right1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_idle",
+    "url": "/assets/v47/cast-b/U06-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_notes",
+    "url": "/assets/v47/cast-b/U06-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_water",
+    "url": "/assets/v47/cast-b/U06-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_thinking",
+    "url": "/assets/v47/cast-b/U06-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_laptop",
+    "url": "/assets/v47/cast-b/U06-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_book",
+    "url": "/assets/v47/cast-b/U06-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_bend",
+    "url": "/assets/v63/poses/U06-class_bend.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-correct-bend-U06-v63",
+    "note": "New generated awake pencil-reach pose; preserves original character identity. Replaces the incorrect sleeping pose only."
+  },
+  {
+    "key": "char-U06-class_called",
+    "url": "/assets/v47/cast-b/U06-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_sleep",
+    "url": "/assets/v47/cast-b/U06-class_sleep.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_tired",
+    "url": "/assets/v47/cast-b/U06-class_tired.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_hungry",
+    "url": "/assets/v47/cast-b/U06-class_hungry.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_eat_burger-0",
+    "url": "/assets/v47/cast-b/U06-class_eat_burger-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_eat_burger-1",
+    "url": "/assets/v47/cast-b/U06-class_eat_burger-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_eat_fries-0",
+    "url": "/assets/v47/cast-b/U06-class_eat_fries-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_eat_fries-1",
+    "url": "/assets/v47/cast-b/U06-class_eat_fries-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_eat_cola-0",
+    "url": "/assets/v47/cast-b/U06-class_eat_cola-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-class_eat_cola-1",
+    "url": "/assets/v47/cast-b/U06-class_eat_cola-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-packing0",
+    "url": "/assets/v47/cast-b/U06-packing0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-packing1",
+    "url": "/assets/v47/cast-b/U06-packing1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-packing2",
+    "url": "/assets/v47/cast-b/U06-packing2.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U06-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U06-lying_sleep",
+    "url": "/assets/v47/cast-b/U06-lying_sleep.png",
+    "width": 256,
+    "height": 135,
+    "sourceId": "generated-fixed-cast-U06-v47"
+  },
+  {
+    "key": "char-U06-lying_reach",
+    "url": "/assets/v47/cast-b/U06-lying_reach.png",
+    "width": 248,
+    "height": 151,
+    "sourceId": "generated-fixed-cast-U06-v47"
+  },
+  {
+    "key": "char-U07-front",
+    "url": "/assets/v47/cast-b/U07-front.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-idle_right",
+    "url": "/assets/v47/cast-b/U07-idle_right.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-run0",
+    "url": "/assets/v47/cast-b/U07-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-run1",
+    "url": "/assets/v47/cast-b/U07-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-run2",
+    "url": "/assets/v47/cast-b/U07-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-run3",
+    "url": "/assets/v47/cast-b/U07-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-jump",
+    "url": "/assets/v47/cast-b/U07-jump.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-back",
+    "url": "/assets/v47/cast-b/U07-back.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-stumble",
+    "url": "/assets/v47/cast-b/U07-stumble.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-victory",
+    "url": "/assets/v47/cast-b/U07-victory.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-idle_left",
+    "url": "/assets/v47/cast-b/U07-idle_left.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-portrait",
+    "url": "/assets/v47/cast-b/U07-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-top_down0",
+    "url": "/assets/v47/cast-b/U07-top_down0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-top_down1",
+    "url": "/assets/v47/cast-b/U07-top_down1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-top_up0",
+    "url": "/assets/v47/cast-b/U07-top_up0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-top_up1",
+    "url": "/assets/v47/cast-b/U07-top_up1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-top_left0",
+    "url": "/assets/v47/cast-b/U07-top_left0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-top_left1",
+    "url": "/assets/v47/cast-b/U07-top_left1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-top_right0",
+    "url": "/assets/v47/cast-b/U07-top_right0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-top_right1",
+    "url": "/assets/v47/cast-b/U07-top_right1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_idle",
+    "url": "/assets/v47/cast-b/U07-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_notes",
+    "url": "/assets/v47/cast-b/U07-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_water",
+    "url": "/assets/v47/cast-b/U07-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_thinking",
+    "url": "/assets/v47/cast-b/U07-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_laptop",
+    "url": "/assets/v47/cast-b/U07-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_book",
+    "url": "/assets/v47/cast-b/U07-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_bend",
+    "url": "/assets/v63/poses/U07-class_bend.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-correct-bend-U07-v63",
+    "note": "New generated awake pencil-reach pose; preserves original character identity. Replaces the incorrect sleeping pose only."
+  },
+  {
+    "key": "char-U07-class_called",
+    "url": "/assets/v47/cast-b/U07-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_sleep",
+    "url": "/assets/v47/cast-b/U07-class_sleep.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_tired",
+    "url": "/assets/v47/cast-b/U07-class_tired.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_hungry",
+    "url": "/assets/v47/cast-b/U07-class_hungry.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_eat_burger-0",
+    "url": "/assets/v47/cast-b/U07-class_eat_burger-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_eat_burger-1",
+    "url": "/assets/v47/cast-b/U07-class_eat_burger-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_eat_fries-0",
+    "url": "/assets/v47/cast-b/U07-class_eat_fries-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_eat_fries-1",
+    "url": "/assets/v47/cast-b/U07-class_eat_fries-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_eat_cola-0",
+    "url": "/assets/v47/cast-b/U07-class_eat_cola-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-class_eat_cola-1",
+    "url": "/assets/v47/cast-b/U07-class_eat_cola-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-packing0",
+    "url": "/assets/v47/cast-b/U07-packing0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-packing1",
+    "url": "/assets/v47/cast-b/U07-packing1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-packing2",
+    "url": "/assets/v47/cast-b/U07-packing2.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U07-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U07-lying_sleep",
+    "url": "/assets/v47/cast-b/U07-lying_sleep.png",
+    "width": 256,
+    "height": 144,
+    "sourceId": "generated-fixed-cast-U07-v47"
+  },
+  {
+    "key": "char-U07-lying_reach",
+    "url": "/assets/v47/cast-b/U07-lying_reach.png",
+    "width": 244,
+    "height": 146,
+    "sourceId": "generated-fixed-cast-U07-v47"
+  },
+  {
+    "key": "char-U08-front",
+    "url": "/assets/v47/cast-b/U08-front.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-idle_right",
+    "url": "/assets/v47/cast-b/U08-idle_right.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-run0",
+    "url": "/assets/v47/cast-b/U08-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-run1",
+    "url": "/assets/v47/cast-b/U08-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-run2",
+    "url": "/assets/v47/cast-b/U08-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-run3",
+    "url": "/assets/v47/cast-b/U08-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-jump",
+    "url": "/assets/v47/cast-b/U08-jump.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-back",
+    "url": "/assets/v47/cast-b/U08-back.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-stumble",
+    "url": "/assets/v47/cast-b/U08-stumble.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-victory",
+    "url": "/assets/v47/cast-b/U08-victory.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-idle_left",
+    "url": "/assets/v47/cast-b/U08-idle_left.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-portrait",
+    "url": "/assets/v47/cast-b/U08-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-top_down0",
+    "url": "/assets/v47/cast-b/U08-top_down0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-top_down1",
+    "url": "/assets/v47/cast-b/U08-top_down1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-top_up0",
+    "url": "/assets/v47/cast-b/U08-top_up0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-top_up1",
+    "url": "/assets/v47/cast-b/U08-top_up1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-top_left0",
+    "url": "/assets/v47/cast-b/U08-top_left0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-top_left1",
+    "url": "/assets/v47/cast-b/U08-top_left1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-top_right0",
+    "url": "/assets/v47/cast-b/U08-top_right0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-top_right1",
+    "url": "/assets/v47/cast-b/U08-top_right1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_idle",
+    "url": "/assets/v47/cast-b/U08-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_notes",
+    "url": "/assets/v47/cast-b/U08-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_water",
+    "url": "/assets/v47/cast-b/U08-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_thinking",
+    "url": "/assets/v47/cast-b/U08-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_laptop",
+    "url": "/assets/v47/cast-b/U08-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_book",
+    "url": "/assets/v47/cast-b/U08-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_bend",
+    "url": "/assets/v63/poses/U08-class_bend.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-correct-bend-U08-v63",
+    "note": "New generated awake pencil-reach pose; preserves original character identity. Replaces the incorrect sleeping pose only."
+  },
+  {
+    "key": "char-U08-class_called",
+    "url": "/assets/v47/cast-b/U08-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_sleep",
+    "url": "/assets/v47/cast-b/U08-class_sleep.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_tired",
+    "url": "/assets/v47/cast-b/U08-class_tired.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_hungry",
+    "url": "/assets/v47/cast-b/U08-class_hungry.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_eat_burger-0",
+    "url": "/assets/v47/cast-b/U08-class_eat_burger-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_eat_burger-1",
+    "url": "/assets/v47/cast-b/U08-class_eat_burger-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_eat_fries-0",
+    "url": "/assets/v47/cast-b/U08-class_eat_fries-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_eat_fries-1",
+    "url": "/assets/v47/cast-b/U08-class_eat_fries-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_eat_cola-0",
+    "url": "/assets/v47/cast-b/U08-class_eat_cola-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-class_eat_cola-1",
+    "url": "/assets/v47/cast-b/U08-class_eat_cola-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-packing0",
+    "url": "/assets/v47/cast-b/U08-packing0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-packing1",
+    "url": "/assets/v47/cast-b/U08-packing1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-packing2",
+    "url": "/assets/v47/cast-b/U08-packing2.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U08-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U08-lying_sleep",
+    "url": "/assets/v47/cast-b/U08-lying_sleep.png",
+    "width": 256,
+    "height": 139,
+    "sourceId": "generated-fixed-cast-U08-v47"
+  },
+  {
+    "key": "char-U08-lying_reach",
+    "url": "/assets/v47/cast-b/U08-lying_reach.png",
+    "width": 239,
+    "height": 146,
+    "sourceId": "generated-fixed-cast-U08-v47"
+  },
+  {
+    "key": "char-U09-front",
+    "url": "/assets/v47/cast-b/U09-front.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-idle_right",
+    "url": "/assets/v47/cast-b/U09-idle_right.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-run0",
+    "url": "/assets/v47/cast-b/U09-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-run1",
+    "url": "/assets/v47/cast-b/U09-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-run2",
+    "url": "/assets/v47/cast-b/U09-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-run3",
+    "url": "/assets/v47/cast-b/U09-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-jump",
+    "url": "/assets/v47/cast-b/U09-jump.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-back",
+    "url": "/assets/v47/cast-b/U09-back.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-stumble",
+    "url": "/assets/v47/cast-b/U09-stumble.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-victory",
+    "url": "/assets/v47/cast-b/U09-victory.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-idle_left",
+    "url": "/assets/v47/cast-b/U09-idle_left.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-portrait",
+    "url": "/assets/v47/cast-b/U09-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-top_down0",
+    "url": "/assets/v47/cast-b/U09-top_down0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-top_down1",
+    "url": "/assets/v47/cast-b/U09-top_down1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-top_up0",
+    "url": "/assets/v47/cast-b/U09-top_up0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-top_up1",
+    "url": "/assets/v47/cast-b/U09-top_up1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-top_left0",
+    "url": "/assets/v47/cast-b/U09-top_left0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-top_left1",
+    "url": "/assets/v47/cast-b/U09-top_left1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-top_right0",
+    "url": "/assets/v47/cast-b/U09-top_right0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-top_right1",
+    "url": "/assets/v47/cast-b/U09-top_right1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_idle",
+    "url": "/assets/v47/cast-b/U09-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_notes",
+    "url": "/assets/v47/cast-b/U09-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_water",
+    "url": "/assets/v47/cast-b/U09-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_thinking",
+    "url": "/assets/v47/cast-b/U09-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_laptop",
+    "url": "/assets/v47/cast-b/U09-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_book",
+    "url": "/assets/v47/cast-b/U09-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_bend",
+    "url": "/assets/v63/poses/U09-class_bend.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-correct-bend-U09-v63",
+    "note": "New generated awake pencil-reach pose; preserves original character identity. Replaces the incorrect sleeping pose only."
+  },
+  {
+    "key": "char-U09-class_called",
+    "url": "/assets/v47/cast-b/U09-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_sleep",
+    "url": "/assets/v47/cast-b/U09-class_sleep.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_tired",
+    "url": "/assets/v47/cast-b/U09-class_tired.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_hungry",
+    "url": "/assets/v47/cast-b/U09-class_hungry.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_eat_burger-0",
+    "url": "/assets/v47/cast-b/U09-class_eat_burger-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_eat_burger-1",
+    "url": "/assets/v47/cast-b/U09-class_eat_burger-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_eat_fries-0",
+    "url": "/assets/v47/cast-b/U09-class_eat_fries-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_eat_fries-1",
+    "url": "/assets/v47/cast-b/U09-class_eat_fries-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_eat_cola-0",
+    "url": "/assets/v47/cast-b/U09-class_eat_cola-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-class_eat_cola-1",
+    "url": "/assets/v47/cast-b/U09-class_eat_cola-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-packing0",
+    "url": "/assets/v47/cast-b/U09-packing0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-packing1",
+    "url": "/assets/v47/cast-b/U09-packing1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-packing2",
+    "url": "/assets/v47/cast-b/U09-packing2.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U09-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U09-lying_sleep",
+    "url": "/assets/v47/cast-b/U09-lying_sleep.png",
+    "width": 256,
+    "height": 122,
+    "sourceId": "generated-fixed-cast-U09-v47"
+  },
+  {
+    "key": "char-U09-lying_reach",
+    "url": "/assets/v47/cast-b/U09-lying_reach.png",
+    "width": 242,
+    "height": 135,
+    "sourceId": "generated-fixed-cast-U09-v47"
+  },
+  {
+    "key": "char-U10-front",
+    "url": "/assets/v47/cast-b/U10-front.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-idle_right",
+    "url": "/assets/v47/cast-b/U10-idle_right.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-run0",
+    "url": "/assets/v47/cast-b/U10-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-run1",
+    "url": "/assets/v47/cast-b/U10-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-run2",
+    "url": "/assets/v47/cast-b/U10-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-run3",
+    "url": "/assets/v47/cast-b/U10-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-jump",
+    "url": "/assets/v47/cast-b/U10-jump.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-back",
+    "url": "/assets/v47/cast-b/U10-back.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-stumble",
+    "url": "/assets/v47/cast-b/U10-stumble.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-victory",
+    "url": "/assets/v47/cast-b/U10-victory.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-idle_left",
+    "url": "/assets/v47/cast-b/U10-idle_left.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-portrait",
+    "url": "/assets/v47/cast-b/U10-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-top_down0",
+    "url": "/assets/v47/cast-b/U10-top_down0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-top_down1",
+    "url": "/assets/v47/cast-b/U10-top_down1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-top_up0",
+    "url": "/assets/v47/cast-b/U10-top_up0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-top_up1",
+    "url": "/assets/v47/cast-b/U10-top_up1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-top_left0",
+    "url": "/assets/v47/cast-b/U10-top_left0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-top_left1",
+    "url": "/assets/v47/cast-b/U10-top_left1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-top_right0",
+    "url": "/assets/v47/cast-b/U10-top_right0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-top_right1",
+    "url": "/assets/v47/cast-b/U10-top_right1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_idle",
+    "url": "/assets/v47/cast-b/U10-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_notes",
+    "url": "/assets/v47/cast-b/U10-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_water",
+    "url": "/assets/v47/cast-b/U10-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_thinking",
+    "url": "/assets/v47/cast-b/U10-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_laptop",
+    "url": "/assets/v47/cast-b/U10-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_book",
+    "url": "/assets/v47/cast-b/U10-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_bend",
+    "url": "/assets/v63/poses/U10-class_bend.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-correct-bend-U10-v63",
+    "note": "New generated awake pencil-reach pose; preserves original character identity. Replaces the incorrect sleeping pose only."
+  },
+  {
+    "key": "char-U10-class_called",
+    "url": "/assets/v47/cast-b/U10-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_sleep",
+    "url": "/assets/v47/cast-b/U10-class_sleep.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_tired",
+    "url": "/assets/v47/cast-b/U10-class_tired.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_hungry",
+    "url": "/assets/v47/cast-b/U10-class_hungry.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_eat_burger-0",
+    "url": "/assets/v47/cast-b/U10-class_eat_burger-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_eat_burger-1",
+    "url": "/assets/v47/cast-b/U10-class_eat_burger-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_eat_fries-0",
+    "url": "/assets/v47/cast-b/U10-class_eat_fries-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_eat_fries-1",
+    "url": "/assets/v47/cast-b/U10-class_eat_fries-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_eat_cola-0",
+    "url": "/assets/v47/cast-b/U10-class_eat_cola-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-class_eat_cola-1",
+    "url": "/assets/v47/cast-b/U10-class_eat_cola-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-packing0",
+    "url": "/assets/v47/cast-b/U10-packing0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-packing1",
+    "url": "/assets/v47/cast-b/U10-packing1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-packing2",
+    "url": "/assets/v47/cast-b/U10-packing2.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-U10-v47",
+    "note": "Normalized hand-authored crop of generated raster pose; no DIY rig."
+  },
+  {
+    "key": "char-U10-lying_sleep",
+    "url": "/assets/v47/cast-b/U10-lying_sleep.png",
+    "width": 252,
+    "height": 156,
+    "sourceId": "generated-fixed-cast-U10-v47"
+  },
+  {
+    "key": "char-U10-lying_reach",
+    "url": "/assets/v47/cast-b/U10-lying_reach.png",
+    "width": 248,
+    "height": 159,
+    "sourceId": "generated-fixed-cast-U10-v47"
+  }
+]

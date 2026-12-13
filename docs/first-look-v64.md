@@ -1,0 +1,9 @@
+# First-visit appearance gift — V6.4
+
+A browser with no previous game wallet, progress, fixed roster, scene preferences, homepage guide, language, mute or volume preference receives one free permanent appearance unlock. The four standard students remain free; the gift applies to any one of the ten collectible appearances. It applies only when the player explicitly presses the clearly labelled free-unlock button. Viewing a character, selecting a character, buying/equipping a skill, or buying a cosmetic does not consume it.
+
+The independent `hku-first-look-v64` record stores available / claimed / legacy status and the claimed appearance ID. A claimed gift stays consumed across refreshes and wallet-only resets, and its character entitlement can be recovered from that record. Existing devices keep their data and prices and receive no first-visit gift. Malformed existing markers cannot reissue the gift. Normal browser storage defines the device boundary; deliberately clearing every site-storage key makes a browser indistinguishable from a new visitor.
+
+The existing `Workshop.purchaseFixed` API returns `bought` for a free claim, charges no coins, and records normal permanent ownership. Further appearances use their original catalog prices. All skill and cosmetic prices are untouched. `Workshop.freeLookAvailable` is the display getter; `FIRST_LOOK_COPY` supplies bilingual notice, button, badge, and success copy. The store and character detail buttons support the gift at a zero coin balance.
+
+The focused tests cover every collectible appearance, new versus legacy devices, refreshes, later paid unlocks, stale tabs, invalid/owned purchases, unrelated purchases, wallet-only resets, malformed markers, blocked/full storage, and both localized rendering paths. All 36 focused economy/shop tests passed.

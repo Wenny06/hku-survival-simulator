@@ -1,0 +1,139 @@
+{
+  "method": "Silero VAD via faster-whisper; threshold .5, minimum speech 150ms, silence 200ms, padding 30ms; not a manual listening check",
+  "speech": {
+    "closing_preferred": [
+      {
+        "start": 3.362,
+        "end": 4.926
+      },
+      {
+        "start": 5.41,
+        "end": 6.974
+      },
+      {
+        "start": 7.362,
+        "end": 10.078
+      }
+    ],
+    "admiralty": [
+      {
+        "start": 2.274,
+        "end": 3.486
+      },
+      {
+        "start": 3.81,
+        "end": 5.854
+      },
+      {
+        "start": 6.114,
+        "end": 7.006
+      },
+      {
+        "start": 7.202,
+        "end": 8.606
+      },
+      {
+        "start": 9.058,
+        "end": 11.038
+      },
+      {
+        "start": 12.066,
+        "end": 12.766
+      },
+      {
+        "start": 13.41,
+        "end": 13.726
+      },
+      {
+        "start": 14.466,
+        "end": 17.086
+      },
+      {
+        "start": 17.442,
+        "end": 18.462
+      },
+      {
+        "start": 19.65,
+        "end": 20.414
+      },
+      {
+        "start": 20.994,
+        "end": 23.102
+      },
+      {
+        "start": 24.642,
+        "end": 26.014
+      },
+      {
+        "start": 26.498,
+        "end": 29.822
+      },
+      {
+        "start": 30.05,
+        "end": 31.518
+      },
+      {
+        "start": 31.938,
+        "end": 33.47
+      },
+      {
+        "start": 38.466,
+        "end": 39.966
+      },
+      {
+        "start": 42.402,
+        "end": 42.814
+      },
+      {
+        "start": 43.074,
+        "end": 43.806
+      },
+      {
+        "start": 44.13,
+        "end": 44.798
+      },
+      {
+        "start": 46.05,
+        "end": 48.126
+      },
+      {
+        "start": 48.834,
+        "end": 50.174
+      },
+      {
+        "start": 51.138,
+        "end": 52.574
+      },
+      {
+        "start": 53.41,
+        "end": 55.582
+      },
+      {
+        "start": 56.034,
+        "end": 57.63
+      },
+      {
+        "start": 58.498,
+        "end": 60.702
+      },
+      {
+        "start": 61.634,
+        "end": 63.166
+      }
+    ],
+    "hku": [
+      {
+        "start": 1.762,
+        "end": 3.454
+      },
+      {
+        "start": 4.13,
+        "end": 6.91
+      },
+      {
+        "start": 7.714,
+        "end": 10.142
+      }
+    ]
+  }
+}

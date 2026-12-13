@@ -1,0 +1,1528 @@
+{
+  "generator": "built-in imagegen",
+  "canvas": [
+    384,
+    320
+  ],
+  "baseline": 310,
+  "alphaHazeMaxCleared": 8,
+  "resampling": "nearest-neighbour",
+  "characters": {
+    "M01": {
+      "reference": "public/assets/v44/eating/sources/M01-approved-class_idle.png",
+      "referenceSha256": "9ba2f7d90854463be9fd261d7e895a239f3496465d85cfbd5e11ffc7a04e5a21",
+      "source": "public/assets/v44/eating/sources/M01-six-poses-generated.png",
+      "sourceSha256": "52e88a50d919723ae56935a4c200f775847da928558180cb7d16adef60801b60",
+      "sourceStats": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1536
+        ],
+        "alphaRange": [
+          0,
+          254
+        ],
+        "transparentPixels": 890409,
+        "nonzeroAlphaPixels": 682455,
+        "partiallyTransparentPixels": 682455,
+        "bbox": [
+          0,
+          8,
+          988,
+          1536
+        ],
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "referenceStats": {
+        "mode": "RGBA",
+        "size": [
+          384,
+          320
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixels": 68786,
+        "nonzeroAlphaPixels": 54094,
+        "partiallyTransparentPixels": 54054,
+        "bbox": [
+          33,
+          12,
+          350,
+          311
+        ],
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "detectedMainComponents": [
+        {
+          "bbox": [
+            47,
+            24,
+            419,
+            459
+          ],
+          "pixels": 101510
+        },
+        {
+          "bbox": [
+            560,
+            24,
+            957,
+            458
+          ],
+          "pixels": 109156
+        },
+        {
+          "bbox": [
+            46,
+            542,
+            441,
+            975
+          ],
+          "pixels": 109322
+        },
+        {
+          "bbox": [
+            560,
+            543,
+            957,
+            975
+          ],
+          "pixels": 108987
+        },
+        {
+          "bbox": [
+            47,
+            1066,
+            421,
+            1503
+          ],
+          "pixels": 102683
+        },
+        {
+          "bbox": [
+            561,
+            1070,
+            943,
+            1503
+          ],
+          "pixels": 103938
+        }
+      ],
+      "minorComponentCount": 22,
+      "hazePixelsCleared": 46835,
+      "visiblePixelsOutsideInspectedCrops": 0,
+      "uniformCharacterScale": 0.6897347174163783,
+      "referenceHeadTop": 12,
+      "frames": [
+        {
+          "key": "v44-M01-eat-burger-0",
+          "file": "M01-burger-0.png",
+          "sourceCrop": [
+            47,
+            24,
+            419,
+            459
+          ],
+          "placement": [
+            63,
+            11,
+            257,
+            300
+          ],
+          "sha256": "a5bef084523ae8284882781237adf1bae52044317bade27b8fcafb405fb71b83",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 74502,
+            "nonzeroAlphaPixels": 48378,
+            "partiallyTransparentPixels": 48378,
+            "bbox": [
+              63,
+              11,
+              320,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-M01-eat-burger-1",
+          "file": "M01-burger-1.png",
+          "sourceCrop": [
+            560,
+            24,
+            957,
+            458
+          ],
+          "placement": [
+            54,
+            12,
+            274,
+            299
+          ],
+          "sha256": "33eae8e6696179ac69b383a4b732556d131be284b4cb876b595680b5f65ac796",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 70981,
+            "nonzeroAlphaPixels": 51899,
+            "partiallyTransparentPixels": 51899,
+            "bbox": [
+              54,
+              12,
+              328,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-M01-eat-fries-0",
+          "file": "M01-fries-0.png",
+          "sourceCrop": [
+            46,
+            542,
+            441,
+            975
+          ],
+          "placement": [
+            56,
+            12,
+            272,
+            299
+          ],
+          "sha256": "45da0f7aa93bbf567178eafdf9b4d438e9799a73f413a92f52231371366ae094",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 70910,
+            "nonzeroAlphaPixels": 51970,
+            "partiallyTransparentPixels": 51970,
+            "bbox": [
+              56,
+              12,
+              328,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-M01-eat-fries-1",
+          "file": "M01-fries-1.png",
+          "sourceCrop": [
+            560,
+            543,
+            957,
+            975
+          ],
+          "placement": [
+            54,
+            13,
+            274,
+            298
+          ],
+          "sha256": "23e078dd4235d302bffbe988814e2cd3386b023dba1499bf81f0935c4758323f",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 71000,
+            "nonzeroAlphaPixels": 51880,
+            "partiallyTransparentPixels": 51880,
+            "bbox": [
+              54,
+              13,
+              328,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-M01-eat-cola-0",
+          "file": "M01-cola-0.png",
+          "sourceCrop": [
+            47,
+            1066,
+            421,
+            1503
+          ],
+          "placement": [
+            62,
+            10,
+            258,
+            301
+          ],
+          "sha256": "0a732e6124888e6b7c5e41fbf45df7b18091603a5d25a4c229bfca6da30b237c",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 74120,
+            "nonzeroAlphaPixels": 48760,
+            "partiallyTransparentPixels": 48760,
+            "bbox": [
+              62,
+              10,
+              320,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-M01-eat-cola-1",
+          "file": "M01-cola-1.png",
+          "sourceCrop": [
+            561,
+            1070,
+            943,
+            1503
+          ],
+          "placement": [
+            60,
+            12,
+            263,
+            299
+          ],
+          "sha256": "1fe0162b6052f35f3d019303cfbdad97ca03a454aa71f8c94b7cdb5ee7389b00",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 73472,
+            "nonzeroAlphaPixels": 49408,
+            "partiallyTransparentPixels": 49408,
+            "bbox": [
+              60,
+              12,
+              323,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    "F01": {
+      "reference": "public/assets/v44/eating/sources/F01-approved-class_idle.png",
+      "referenceSha256": "331e81c7ac49057ed6f49bd420590bef91673d07c98f8706657c543e4144adee",
+      "source": "public/assets/v44/eating/sources/F01-six-poses-generated.png",
+      "sourceSha256": "e6dd862ec8c4ee0decbb522cfdbc4cfe6cb736f5076e2248941b82148edede92",
+      "sourceStats": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1536
+        ],
+        "alphaRange": [
+          0,
+          254
+        ],
+        "transparentPixels": 837859,
+        "nonzeroAlphaPixels": 735005,
+        "partiallyTransparentPixels": 735005,
+        "bbox": [
+          0,
+          13,
+          1006,
+          1536
+        ],
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "referenceStats": {
+        "mode": "RGBA",
+        "size": [
+          384,
+          320
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixels": 64715,
+        "nonzeroAlphaPixels": 58165,
+        "partiallyTransparentPixels": 58148,
+        "bbox": [
+          47,
+          9,
+          336,
+          311
+        ],
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "detectedMainComponents": [
+        {
+          "bbox": [
+            46,
+            19,
+            400,
+            432
+          ],
+          "pixels": 108645
+        },
+        {
+          "bbox": [
+            585,
+            19,
+            942,
+            432
+          ],
+          "pixels": 108364
+        },
+        {
+          "bbox": [
+            46,
+            541,
+            415,
+            951
+          ],
+          "pixels": 110284
+        },
+        {
+          "bbox": [
+            585,
+            541,
+            951,
+            951
+          ],
+          "pixels": 107821
+        },
+        {
+          "bbox": [
+            46,
+            1068,
+            398,
+            1486
+          ],
+          "pixels": 111059
+        },
+        {
+          "bbox": [
+            585,
+            1068,
+            934,
+            1486
+          ],
+          "pixels": 109649
+        }
+      ],
+      "minorComponentCount": 31,
+      "hazePixelsCleared": 79149,
+      "visiblePixelsOutsideInspectedCrops": 0,
+      "uniformCharacterScale": 0.7312348668280871,
+      "referenceHeadTop": 9,
+      "frames": [
+        {
+          "key": "v44-F01-eat-burger-0",
+          "file": "F01-burger-0.png",
+          "sourceCrop": [
+            46,
+            19,
+            400,
+            432
+          ],
+          "placement": [
+            62,
+            9,
+            259,
+            302
+          ],
+          "sha256": "3cfcc966c18c957f61eac47ad12f8e333ec2f0713e0e224cea0d80d1c18eab7a",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 64799,
+            "nonzeroAlphaPixels": 58081,
+            "partiallyTransparentPixels": 58081,
+            "bbox": [
+              62,
+              9,
+              321,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-F01-eat-burger-1",
+          "file": "F01-burger-1.png",
+          "sourceCrop": [
+            585,
+            19,
+            942,
+            432
+          ],
+          "placement": [
+            61,
+            9,
+            261,
+            302
+          ],
+          "sha256": "0ffe5dde2ad16b4251d628696c9faecf1bd0e5bc4a42092c9cbd6dee6db36b7f",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 64963,
+            "nonzeroAlphaPixels": 57917,
+            "partiallyTransparentPixels": 57917,
+            "bbox": [
+              61,
+              9,
+              322,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-F01-eat-fries-0",
+          "file": "F01-fries-0.png",
+          "sourceCrop": [
+            46,
+            541,
+            415,
+            951
+          ],
+          "placement": [
+            56,
+            11,
+            270,
+            300
+          ],
+          "sha256": "3ec3d32f4f3259602173f4c8aaba5c106645bff7cbd6f58774c817d5e1bfa614",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 63831,
+            "nonzeroAlphaPixels": 59049,
+            "partiallyTransparentPixels": 59049,
+            "bbox": [
+              56,
+              11,
+              326,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-F01-eat-fries-1",
+          "file": "F01-fries-1.png",
+          "sourceCrop": [
+            585,
+            541,
+            951,
+            951
+          ],
+          "placement": [
+            58,
+            11,
+            268,
+            300
+          ],
+          "sha256": "d9fcb45a089ea27672e00937cd2ca3e8c2655036b5f6c36f1a783188a3f8ca4e",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 65127,
+            "nonzeroAlphaPixels": 57753,
+            "partiallyTransparentPixels": 57753,
+            "bbox": [
+              58,
+              11,
+              326,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-F01-eat-cola-0",
+          "file": "F01-cola-0.png",
+          "sourceCrop": [
+            46,
+            1068,
+            398,
+            1486
+          ],
+          "placement": [
+            63,
+            5,
+            257,
+            306
+          ],
+          "sha256": "68bd31e6038e12c2af4f05a1d199997f9e68428c1a4bbf0296ee6533719a80f4",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 63579,
+            "nonzeroAlphaPixels": 59301,
+            "partiallyTransparentPixels": 59301,
+            "bbox": [
+              63,
+              5,
+              320,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-F01-eat-cola-1",
+          "file": "F01-cola-1.png",
+          "sourceCrop": [
+            585,
+            1068,
+            934,
+            1486
+          ],
+          "placement": [
+            64,
+            5,
+            255,
+            306
+          ],
+          "sha256": "6337b586fc82dc1713cabe54e5bf127ade3ff2a49be23fd6fbc29b9654bfaba1",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 64285,
+            "nonzeroAlphaPixels": 58595,
+            "partiallyTransparentPixels": 58595,
+            "bbox": [
+              64,
+              6,
+              319,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    "M02": {
+      "reference": "public/assets/v44/eating/sources/M02-approved-class_idle.png",
+      "referenceSha256": "907072fd3d88ac65c31b984d814d9015e19dad7b77c3be1021cc284c38901d55",
+      "source": "public/assets/v44/eating/sources/M02-six-poses-generated.png",
+      "sourceSha256": "b8745330bbbe828ed9ed5906614773f529e9977460f20fe37576c452f407ddda",
+      "sourceStats": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1536
+        ],
+        "alphaRange": [
+          0,
+          254
+        ],
+        "transparentPixels": 881061,
+        "nonzeroAlphaPixels": 691803,
+        "partiallyTransparentPixels": 691803,
+        "bbox": [
+          0,
+          5,
+          1008,
+          1524
+        ],
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "referenceStats": {
+        "mode": "RGBA",
+        "size": [
+          384,
+          320
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixels": 70055,
+        "nonzeroAlphaPixels": 52825,
+        "partiallyTransparentPixels": 52752,
+        "bbox": [
+          41,
+          13,
+          344,
+          311
+        ],
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "detectedMainComponents": [
+        {
+          "bbox": [
+            41,
+            17,
+            423,
+            446
+          ],
+          "pixels": 100980
+        },
+        {
+          "bbox": [
+            576,
+            18,
+            962,
+            446
+          ],
+          "pixels": 103483
+        },
+        {
+          "bbox": [
+            40,
+            542,
+            442,
+            975
+          ],
+          "pixels": 110049
+        },
+        {
+          "bbox": [
+            575,
+            542,
+            963,
+            975
+          ],
+          "pixels": 107580
+        },
+        {
+          "bbox": [
+            41,
+            1079,
+            424,
+            1515
+          ],
+          "pixels": 103283
+        },
+        {
+          "bbox": [
+            575,
+            1080,
+            962,
+            1514
+          ],
+          "pixels": 104984
+        }
+      ],
+      "minorComponentCount": 16,
+      "hazePixelsCleared": 61422,
+      "visiblePixelsOutsideInspectedCrops": 0,
+      "uniformCharacterScale": 0.6882217090069284,
+      "referenceHeadTop": 13,
+      "frames": [
+        {
+          "key": "v44-M02-eat-burger-0",
+          "file": "M02-burger-0.png",
+          "sourceCrop": [
+            41,
+            17,
+            423,
+            446
+          ],
+          "placement": [
+            61,
+            16,
+            263,
+            295
+          ],
+          "sha256": "f85257d354a9e2167ad541d52c6a96763eda9c97f5c3b4aac4140c980f4043fc",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 75075,
+            "nonzeroAlphaPixels": 47805,
+            "partiallyTransparentPixels": 47805,
+            "bbox": [
+              61,
+              16,
+              324,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-M02-eat-burger-1",
+          "file": "M02-burger-1.png",
+          "sourceCrop": [
+            576,
+            18,
+            962,
+            446
+          ],
+          "placement": [
+            60,
+            16,
+            266,
+            295
+          ],
+          "sha256": "343ec64d2c61d11e9d61be878016a2d90701d8a8039f7fc493237b21c9eba03d",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 73742,
+            "nonzeroAlphaPixels": 49138,
+            "partiallyTransparentPixels": 49138,
+            "bbox": [
+              60,
+              16,
+              326,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-M02-eat-fries-0",
+          "file": "M02-fries-0.png",
+          "sourceCrop": [
+            40,
+            542,
+            442,
+            975
+          ],
+          "placement": [
+            54,
+            13,
+            277,
+            298
+          ],
+          "sha256": "6fa242bee72ed25093f0b145c4dae9966b755626cc21807ca45ffbc95ffaf709",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 70722,
+            "nonzeroAlphaPixels": 52158,
+            "partiallyTransparentPixels": 52158,
+            "bbox": [
+              54,
+              13,
+              331,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-M02-eat-fries-1",
+          "file": "M02-fries-1.png",
+          "sourceCrop": [
+            575,
+            542,
+            963,
+            975
+          ],
+          "placement": [
+            59,
+            13,
+            267,
+            298
+          ],
+          "sha256": "3044d1edbacbead0ea11a810d91c9608a93e999dc53bf68ca2802afbe572b649",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 71951,
+            "nonzeroAlphaPixels": 50929,
+            "partiallyTransparentPixels": 50929,
+            "bbox": [
+              59,
+              13,
+              326,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-M02-eat-cola-0",
+          "file": "M02-cola-0.png",
+          "sourceCrop": [
+            41,
+            1079,
+            424,
+            1515
+          ],
+          "placement": [
+            60,
+            11,
+            264,
+            300
+          ],
+          "sha256": "2dbf4a834a6f9af66a88bef2ec9741f2e30791468bb3f28fc7de2ef2bfddca43",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 73964,
+            "nonzeroAlphaPixels": 48916,
+            "partiallyTransparentPixels": 48916,
+            "bbox": [
+              60,
+              11,
+              324,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-M02-eat-cola-1",
+          "file": "M02-cola-1.png",
+          "sourceCrop": [
+            575,
+            1080,
+            962,
+            1514
+          ],
+          "placement": [
+            60,
+            12,
+            266,
+            299
+          ],
+          "sha256": "069de0b14b998619c061a81ae342e312b48ec47986315d6181bc67ae14978b20",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 73147,
+            "nonzeroAlphaPixels": 49733,
+            "partiallyTransparentPixels": 49733,
+            "bbox": [
+              60,
+              12,
+              326,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    "F02": {
+      "reference": "public/assets/v44/eating/sources/F02-approved-class_idle.png",
+      "referenceSha256": "2288cad3cca76200e78de1ce9cc7adc6d4c25557d2e48c862f092847afc7c1f0",
+      "source": "public/assets/v44/eating/sources/F02-six-poses-generated.png",
+      "sourceSha256": "6594196dc688bd9d95a1620589f09a391fb19fb527ef86454131440348325e49",
+      "sourceStats": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1536
+        ],
+        "alphaRange": [
+          0,
+          254
+        ],
+        "transparentPixels": 799649,
+        "nonzeroAlphaPixels": 773215,
+        "partiallyTransparentPixels": 773215,
+        "bbox": [
+          0,
+          23,
+          1008,
+          1508
+        ],
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "referenceStats": {
+        "mode": "RGBA",
+        "size": [
+          384,
+          320
+        ],
+        "alphaRange": [
+          0,
+          255
+        ],
+        "transparentPixels": 64439,
+        "nonzeroAlphaPixels": 58441,
+        "partiallyTransparentPixels": 58072,
+        "bbox": [
+          42,
+          11,
+          342,
+          312
+        ],
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "detectedMainComponents": [
+        {
+          "bbox": [
+            81,
+            34,
+            435,
+            464
+          ],
+          "pixels": 115465
+        },
+        {
+          "bbox": [
+            585,
+            35,
+            947,
+            464
+          ],
+          "pixels": 118028
+        },
+        {
+          "bbox": [
+            76,
+            543,
+            446,
+            979
+          ],
+          "pixels": 122541
+        },
+        {
+          "bbox": [
+            581,
+            543,
+            957,
+            979
+          ],
+          "pixels": 122094
+        },
+        {
+          "bbox": [
+            76,
+            1059,
+            440,
+            1502
+          ],
+          "pixels": 120273
+        },
+        {
+          "bbox": [
+            579,
+            1058,
+            944,
+            1501
+          ],
+          "pixels": 121416
+        }
+      ],
+      "minorComponentCount": 10,
+      "hazePixelsCleared": 53386,
+      "visiblePixelsOutsideInspectedCrops": 0,
+      "uniformCharacterScale": 0.6880733944954128,
+      "referenceHeadTop": 11,
+      "frames": [
+        {
+          "key": "v44-F02-eat-burger-0",
+          "file": "F02-burger-0.png",
+          "sourceCrop": [
+            81,
+            34,
+            435,
+            464
+          ],
+          "placement": [
+            70,
+            15,
+            244,
+            296
+          ],
+          "sha256": "b0058785b156a5ecc3f19b7df9e2e0f675c1d8d31c3340c482af10a1d56ad66e",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 68046,
+            "nonzeroAlphaPixels": 54834,
+            "partiallyTransparentPixels": 54834,
+            "bbox": [
+              70,
+              15,
+              314,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-F02-eat-burger-1",
+          "file": "F02-burger-1.png",
+          "sourceCrop": [
+            585,
+            35,
+            947,
+            464
+          ],
+          "placement": [
+            68,
+            16,
+            249,
+            295
+          ],
+          "sha256": "c09e77fd624859d3133935ba294d522038ff43321255fdb9836b7c972612360e",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 67059,
+            "nonzeroAlphaPixels": 55821,
+            "partiallyTransparentPixels": 55821,
+            "bbox": [
+              68,
+              16,
+              317,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-F02-eat-fries-0",
+          "file": "F02-fries-0.png",
+          "sourceCrop": [
+            76,
+            543,
+            446,
+            979
+          ],
+          "placement": [
+            64,
+            11,
+            255,
+            300
+          ],
+          "sha256": "444c95ac7c33d020d2ab69eb34fcfd8097f7f2fcccf2944050ceaf12249ac8c2",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 64819,
+            "nonzeroAlphaPixels": 58061,
+            "partiallyTransparentPixels": 58061,
+            "bbox": [
+              64,
+              11,
+              319,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-F02-eat-fries-1",
+          "file": "F02-fries-1.png",
+          "sourceCrop": [
+            581,
+            543,
+            957,
+            979
+          ],
+          "placement": [
+            62,
+            11,
+            259,
+            300
+          ],
+          "sha256": "3a617d382088be408bf97707e2e15715fb5dac3ffca93371bb6cbc3ce09fbba1",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 65066,
+            "nonzeroAlphaPixels": 57814,
+            "partiallyTransparentPixels": 57814,
+            "bbox": [
+              62,
+              11,
+              321,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-F02-eat-cola-0",
+          "file": "F02-cola-0.png",
+          "sourceCrop": [
+            76,
+            1059,
+            440,
+            1502
+          ],
+          "placement": [
+            67,
+            6,
+            250,
+            305
+          ],
+          "sha256": "563f9ec7ab4c357e51e82e7454b5c8432198d4a6d1f2adccdd4f7585c849e4b0",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 66109,
+            "nonzeroAlphaPixels": 56771,
+            "partiallyTransparentPixels": 56771,
+            "bbox": [
+              67,
+              6,
+              317,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "key": "v44-F02-eat-cola-1",
+          "file": "F02-cola-1.png",
+          "sourceCrop": [
+            579,
+            1058,
+            944,
+            1501
+          ],
+          "placement": [
+            66,
+            6,
+            251,
+            305
+          ],
+          "sha256": "a9f59eed393cdde9d1281ca990701b4f1ee8fed4b45b16dc79915052b62e6ab9",
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              320
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "transparentPixels": 65437,
+            "nonzeroAlphaPixels": 57443,
+            "partiallyTransparentPixels": 57443,
+            "bbox": [
+              66,
+              6,
+              317,
+              311
+            ],
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

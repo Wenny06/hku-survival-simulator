@@ -1,0 +1,3800 @@
+[
+  {
+    "key": "char-U01-front",
+    "url": "/assets/v47/cast-a/char-U01-front.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      32,
+      16,
+      194,
+      313
+    ]
+  },
+  {
+    "key": "char-U01-idle_right",
+    "url": "/assets/v47/cast-a/char-U01-idle_right.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      238,
+      17,
+      364,
+      314
+    ]
+  },
+  {
+    "key": "char-U01-idle_left",
+    "url": "/assets/v47/cast-a/char-U01-idle_left.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated fixed-identity body pose; foot baseline 282. Mirrored from right-facing pose.",
+    "sourceCrop": [
+      238,
+      17,
+      364,
+      314
+    ]
+  },
+  {
+    "key": "char-U01-back",
+    "url": "/assets/v47/cast-a/char-U01-back.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      1070,
+      19,
+      1225,
+      312
+    ]
+  },
+  {
+    "key": "char-U01-run0",
+    "url": "/assets/v47/cast-a/char-U01-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      435,
+      19,
+      604,
+      312
+    ]
+  },
+  {
+    "key": "char-U01-run1",
+    "url": "/assets/v47/cast-a/char-U01-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      653,
+      17,
+      814,
+      312
+    ]
+  },
+  {
+    "key": "char-U01-run2",
+    "url": "/assets/v47/cast-a/char-U01-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      435,
+      19,
+      604,
+      312
+    ]
+  },
+  {
+    "key": "char-U01-run3",
+    "url": "/assets/v47/cast-a/char-U01-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      653,
+      17,
+      814,
+      312
+    ]
+  },
+  {
+    "key": "char-U01-jump",
+    "url": "/assets/v47/cast-a/char-U01-jump.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      869,
+      4,
+      1031,
+      248
+    ]
+  },
+  {
+    "key": "char-U01-stumble",
+    "url": "/assets/v47/cast-a/char-U01-stumble.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      435,
+      19,
+      604,
+      312
+    ]
+  },
+  {
+    "key": "char-U01-climb",
+    "url": "/assets/v47/cast-a/char-U01-climb.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      435,
+      19,
+      604,
+      312
+    ]
+  },
+  {
+    "key": "char-U01-victory",
+    "url": "/assets/v47/cast-a/char-U01-victory.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      852,
+      318,
+      1031,
+      620
+    ]
+  },
+  {
+    "key": "char-U01-top_down0",
+    "url": "/assets/v47/cast-a/char-U01-top_down0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      15,
+      367,
+      195,
+      585
+    ]
+  },
+  {
+    "key": "char-U01-top_down1",
+    "url": "/assets/v47/cast-a/char-U01-top_down1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      15,
+      367,
+      195,
+      585
+    ]
+  },
+  {
+    "key": "char-U01-top_left0",
+    "url": "/assets/v47/cast-a/char-U01-top_left0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      229,
+      367,
+      382,
+      590
+    ]
+  },
+  {
+    "key": "char-U01-top_left1",
+    "url": "/assets/v47/cast-a/char-U01-top_left1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      229,
+      367,
+      382,
+      590
+    ]
+  },
+  {
+    "key": "char-U01-top_right0",
+    "url": "/assets/v47/cast-a/char-U01-top_right0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      453,
+      367,
+      604,
+      591
+    ]
+  },
+  {
+    "key": "char-U01-top_right1",
+    "url": "/assets/v47/cast-a/char-U01-top_right1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      453,
+      367,
+      604,
+      591
+    ]
+  },
+  {
+    "key": "char-U01-top_up0",
+    "url": "/assets/v47/cast-a/char-U01-top_up0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      645,
+      368,
+      818,
+      582
+    ]
+  },
+  {
+    "key": "char-U01-top_up1",
+    "url": "/assets/v47/cast-a/char-U01-top_up1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      645,
+      368,
+      818,
+      582
+    ]
+  },
+  {
+    "key": "char-U01-class_idle",
+    "url": "/assets/v47/cast-a/char-U01-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      12,
+      675,
+      193,
+      894
+    ]
+  },
+  {
+    "key": "char-U01-class_notes",
+    "url": "/assets/v47/cast-a/char-U01-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      213,
+      674,
+      416,
+      903
+    ]
+  },
+  {
+    "key": "char-U01-class_water",
+    "url": "/assets/v47/cast-a/char-U01-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      426,
+      673,
+      612,
+      897
+    ]
+  },
+  {
+    "key": "char-U01-class_thinking",
+    "url": "/assets/v47/cast-a/char-U01-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      633,
+      673,
+      836,
+      896
+    ]
+  },
+  {
+    "key": "char-U01-class_laptop",
+    "url": "/assets/v47/cast-a/char-U01-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      836,
+      673,
+      1040,
+      898
+    ]
+  },
+  {
+    "key": "char-U01-class_book",
+    "url": "/assets/v47/cast-a/char-U01-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      1047,
+      674,
+      1241,
+      897
+    ]
+  },
+  {
+    "key": "char-U01-class_bend",
+    "url": "/assets/v68/poses/U01-class_bend.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-complete-bend-U01-v68",
+    "note": "Full crouch with complete legs and shoes. Repairs the old truncated pencil-reach image and its packing alias only.",
+    "provenanceFile": "/assets/v68/poses/provenance.json"
+  },
+  {
+    "key": "char-U01-class_called",
+    "url": "/assets/v47/cast-a/char-U01-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      12,
+      675,
+      193,
+      894
+    ]
+  },
+  {
+    "key": "char-U01-class_sleep",
+    "url": "/assets/v47/cast-a/char-U01-class_sleep.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      211,
+      1033,
+      418,
+      1188
+    ]
+  },
+  {
+    "key": "char-U01-class_tired",
+    "url": "/assets/v47/cast-a/char-U01-class_tired.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      211,
+      1033,
+      418,
+      1188
+    ]
+  },
+  {
+    "key": "char-U01-class_hungry",
+    "url": "/assets/v47/cast-a/char-U01-class_hungry.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      12,
+      675,
+      193,
+      894
+    ]
+  },
+  {
+    "key": "char-U01-class_eye",
+    "url": "/assets/v47/cast-a/char-U01-class_eye.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      12,
+      675,
+      193,
+      894
+    ]
+  },
+  {
+    "key": "char-U01-class_eat_burger-0",
+    "url": "/assets/v47/cast-a/char-U01-class_eat_burger-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      418,
+      978,
+      622,
+      1195
+    ]
+  },
+  {
+    "key": "char-U01-class_eat_burger-1",
+    "url": "/assets/v47/cast-a/char-U01-class_eat_burger-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      418,
+      978,
+      622,
+      1195
+    ]
+  },
+  {
+    "key": "char-U01-class_eat_fries-0",
+    "url": "/assets/v47/cast-a/char-U01-class_eat_fries-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      632,
+      976,
+      825,
+      1197
+    ]
+  },
+  {
+    "key": "char-U01-class_eat_fries-1",
+    "url": "/assets/v47/cast-a/char-U01-class_eat_fries-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      632,
+      976,
+      825,
+      1197
+    ]
+  },
+  {
+    "key": "char-U01-class_eat_cola-0",
+    "url": "/assets/v47/cast-a/char-U01-class_eat_cola-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      838,
+      977,
+      1045,
+      1195
+    ]
+  },
+  {
+    "key": "char-U01-class_eat_cola-1",
+    "url": "/assets/v47/cast-a/char-U01-class_eat_cola-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      838,
+      977,
+      1045,
+      1195
+    ]
+  },
+  {
+    "key": "char-U01-packing0",
+    "url": "/assets/v47/cast-a/char-U01-packing0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Book/check/reach packing pantomime from generated poses; animated by game.",
+    "sourceCrop": [
+      1047,
+      674,
+      1241,
+      897
+    ]
+  },
+  {
+    "key": "char-U01-packing1",
+    "url": "/assets/v47/cast-a/char-U01-packing1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Book/check/reach packing pantomime from generated poses; animated by game.",
+    "sourceCrop": [
+      213,
+      674,
+      416,
+      903
+    ]
+  },
+  {
+    "key": "char-U01-packing2",
+    "url": "/assets/v68/poses/U01-class_bend.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-complete-bend-U01-v68",
+    "note": "Full crouch with complete legs and shoes. Repairs the old truncated pencil-reach image and its packing alias only.",
+    "provenanceFile": "/assets/v68/poses/provenance.json"
+  },
+  {
+    "key": "char-U01-portrait",
+    "url": "/assets/v47/cast-a/char-U01-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-poses-master.png",
+    "sourceSha256": "e4b81bbcf659ef805d073f6e193829185ec9b54f10060c13133e4e929fbd1936",
+    "note": "Head-and-shoulder portrait cropped from generated classroom idle pose.",
+    "sourceCrop": [
+      12,
+      675,
+      193,
+      894
+    ]
+  },
+  {
+    "key": "v47-bedroom-U01-sleep-0",
+    "url": "/assets/v47/cast-a/v47-bedroom-U01-sleep-0.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-scenes-master.png",
+    "sourceSha256": "f05c53e1bf50ef488d6db5d784ff0f44c9475403c0648785a0436417056612b0",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      0,
+      0,
+      836,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U01-sleep-1",
+    "url": "/assets/v47/cast-a/v47-bedroom-U01-sleep-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-scenes-master.png",
+    "sourceSha256": "f05c53e1bf50ef488d6db5d784ff0f44c9475403c0648785a0436417056612b0",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      0,
+      0,
+      836,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U01-reach-0",
+    "url": "/assets/v47/cast-a/v47-bedroom-U01-reach-0.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-scenes-master.png",
+    "sourceSha256": "f05c53e1bf50ef488d6db5d784ff0f44c9475403c0648785a0436417056612b0",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      836,
+      0,
+      1672,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U01-reach-1",
+    "url": "/assets/v47/cast-a/v47-bedroom-U01-reach-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-scenes-master.png",
+    "sourceSha256": "f05c53e1bf50ef488d6db5d784ff0f44c9475403c0648785a0436417056612b0",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      836,
+      0,
+      1672,
+      470
+    ]
+  },
+  {
+    "key": "v47-train-U01",
+    "url": "/assets/v47/cast-a/v47-train-U01.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-scenes-master.png",
+    "sourceSha256": "f05c53e1bf50ef488d6db5d784ff0f44c9475403c0648785a0436417056612b0",
+    "note": "Fully generated crowded train with student seated at human scale.",
+    "sourceCrop": [
+      0,
+      470,
+      836,
+      941
+    ]
+  },
+  {
+    "key": "v47-train-U01-1",
+    "url": "/assets/v47/cast-a/v47-train-U01-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U01-scenes-master.png",
+    "sourceSha256": "f05c53e1bf50ef488d6db5d784ff0f44c9475403c0648785a0436417056612b0",
+    "note": "Fully generated crowded train with student seated at human scale; blink variant.",
+    "sourceCrop": [
+      836,
+      470,
+      1672,
+      941
+    ]
+  },
+  {
+    "key": "char-U02-front",
+    "url": "/assets/v47/cast-a/char-U02-front.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      54,
+      18,
+      172,
+      309
+    ]
+  },
+  {
+    "key": "char-U02-idle_right",
+    "url": "/assets/v47/cast-a/char-U02-idle_right.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      262,
+      20,
+      370,
+      309
+    ]
+  },
+  {
+    "key": "char-U02-idle_left",
+    "url": "/assets/v47/cast-a/char-U02-idle_left.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated fixed-identity body pose; foot baseline 282. Mirrored from right-facing pose.",
+    "sourceCrop": [
+      262,
+      20,
+      370,
+      309
+    ]
+  },
+  {
+    "key": "char-U02-back",
+    "url": "/assets/v47/cast-a/char-U02-back.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      1090,
+      17,
+      1203,
+      309
+    ]
+  },
+  {
+    "key": "char-U02-run0",
+    "url": "/assets/v47/cast-a/char-U02-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      441,
+      34,
+      609,
+      306
+    ]
+  },
+  {
+    "key": "char-U02-run1",
+    "url": "/assets/v47/cast-a/char-U02-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      640,
+      34,
+      832,
+      304
+    ]
+  },
+  {
+    "key": "char-U02-run2",
+    "url": "/assets/v47/cast-a/char-U02-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      441,
+      34,
+      609,
+      306
+    ]
+  },
+  {
+    "key": "char-U02-run3",
+    "url": "/assets/v47/cast-a/char-U02-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      640,
+      34,
+      832,
+      304
+    ]
+  },
+  {
+    "key": "char-U02-jump",
+    "url": "/assets/v47/cast-a/char-U02-jump.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      881,
+      15,
+      1042,
+      260
+    ]
+  },
+  {
+    "key": "char-U02-stumble",
+    "url": "/assets/v47/cast-a/char-U02-stumble.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      441,
+      34,
+      609,
+      306
+    ]
+  },
+  {
+    "key": "char-U02-climb",
+    "url": "/assets/v47/cast-a/char-U02-climb.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      441,
+      34,
+      609,
+      306
+    ]
+  },
+  {
+    "key": "char-U02-victory",
+    "url": "/assets/v47/cast-a/char-U02-victory.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      868,
+      329,
+      1003,
+      619
+    ]
+  },
+  {
+    "key": "char-U02-top_down0",
+    "url": "/assets/v47/cast-a/char-U02-top_down0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      38,
+      353,
+      185,
+      598
+    ]
+  },
+  {
+    "key": "char-U02-top_down1",
+    "url": "/assets/v47/cast-a/char-U02-top_down1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      38,
+      353,
+      185,
+      598
+    ]
+  },
+  {
+    "key": "char-U02-top_left0",
+    "url": "/assets/v47/cast-a/char-U02-top_left0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      244,
+      353,
+      377,
+      597
+    ]
+  },
+  {
+    "key": "char-U02-top_left1",
+    "url": "/assets/v47/cast-a/char-U02-top_left1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      244,
+      353,
+      377,
+      597
+    ]
+  },
+  {
+    "key": "char-U02-top_right0",
+    "url": "/assets/v47/cast-a/char-U02-top_right0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      466,
+      354,
+      595,
+      592
+    ]
+  },
+  {
+    "key": "char-U02-top_right1",
+    "url": "/assets/v47/cast-a/char-U02-top_right1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      466,
+      354,
+      595,
+      592
+    ]
+  },
+  {
+    "key": "char-U02-top_up0",
+    "url": "/assets/v47/cast-a/char-U02-top_up0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      659,
+      353,
+      796,
+      596
+    ]
+  },
+  {
+    "key": "char-U02-top_up1",
+    "url": "/assets/v47/cast-a/char-U02-top_up1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      659,
+      353,
+      796,
+      596
+    ]
+  },
+  {
+    "key": "char-U02-class_idle",
+    "url": "/assets/v47/cast-a/char-U02-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      22,
+      659,
+      201,
+      902
+    ]
+  },
+  {
+    "key": "char-U02-class_notes",
+    "url": "/assets/v47/cast-a/char-U02-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      219,
+      659,
+      410,
+      902
+    ]
+  },
+  {
+    "key": "char-U02-class_water",
+    "url": "/assets/v47/cast-a/char-U02-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      430,
+      661,
+      615,
+      902
+    ]
+  },
+  {
+    "key": "char-U02-class_thinking",
+    "url": "/assets/v47/cast-a/char-U02-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      637,
+      667,
+      836,
+      902
+    ]
+  },
+  {
+    "key": "char-U02-class_laptop",
+    "url": "/assets/v47/cast-a/char-U02-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      836,
+      660,
+      1042,
+      902
+    ]
+  },
+  {
+    "key": "char-U02-class_book",
+    "url": "/assets/v47/cast-a/char-U02-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      1053,
+      659,
+      1240,
+      902
+    ]
+  },
+  {
+    "key": "char-U02-class_bend",
+    "url": "/assets/v68/poses/U02-class_bend.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-complete-bend-U02-v68",
+    "note": "Full crouch with complete legs and shoes. Repairs the old truncated pencil-reach image and its packing alias only.",
+    "provenanceFile": "/assets/v68/poses/provenance.json"
+  },
+  {
+    "key": "char-U02-class_called",
+    "url": "/assets/v47/cast-a/char-U02-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      22,
+      659,
+      201,
+      902
+    ]
+  },
+  {
+    "key": "char-U02-class_sleep",
+    "url": "/assets/v47/cast-a/char-U02-class_sleep.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      213,
+      1029,
+      418,
+      1199
+    ]
+  },
+  {
+    "key": "char-U02-class_tired",
+    "url": "/assets/v47/cast-a/char-U02-class_tired.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      213,
+      1029,
+      418,
+      1199
+    ]
+  },
+  {
+    "key": "char-U02-class_hungry",
+    "url": "/assets/v47/cast-a/char-U02-class_hungry.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      22,
+      659,
+      201,
+      902
+    ]
+  },
+  {
+    "key": "char-U02-class_eye",
+    "url": "/assets/v47/cast-a/char-U02-class_eye.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      22,
+      659,
+      201,
+      902
+    ]
+  },
+  {
+    "key": "char-U02-class_eat_burger-0",
+    "url": "/assets/v47/cast-a/char-U02-class_eat_burger-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      418,
+      969,
+      613,
+      1207
+    ]
+  },
+  {
+    "key": "char-U02-class_eat_burger-1",
+    "url": "/assets/v47/cast-a/char-U02-class_eat_burger-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      418,
+      969,
+      613,
+      1207
+    ]
+  },
+  {
+    "key": "char-U02-class_eat_fries-0",
+    "url": "/assets/v47/cast-a/char-U02-class_eat_fries-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      639,
+      965,
+      822,
+      1207
+    ]
+  },
+  {
+    "key": "char-U02-class_eat_fries-1",
+    "url": "/assets/v47/cast-a/char-U02-class_eat_fries-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      639,
+      965,
+      822,
+      1207
+    ]
+  },
+  {
+    "key": "char-U02-class_eat_cola-0",
+    "url": "/assets/v47/cast-a/char-U02-class_eat_cola-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      842,
+      965,
+      1045,
+      1205
+    ]
+  },
+  {
+    "key": "char-U02-class_eat_cola-1",
+    "url": "/assets/v47/cast-a/char-U02-class_eat_cola-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      842,
+      965,
+      1045,
+      1205
+    ]
+  },
+  {
+    "key": "char-U02-packing0",
+    "url": "/assets/v47/cast-a/char-U02-packing0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Book/check/reach packing pantomime from generated poses; animated by game.",
+    "sourceCrop": [
+      1053,
+      659,
+      1240,
+      902
+    ]
+  },
+  {
+    "key": "char-U02-packing1",
+    "url": "/assets/v47/cast-a/char-U02-packing1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Book/check/reach packing pantomime from generated poses; animated by game.",
+    "sourceCrop": [
+      219,
+      659,
+      410,
+      902
+    ]
+  },
+  {
+    "key": "char-U02-packing2",
+    "url": "/assets/v68/poses/U02-class_bend.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-complete-bend-U02-v68",
+    "note": "Full crouch with complete legs and shoes. Repairs the old truncated pencil-reach image and its packing alias only.",
+    "provenanceFile": "/assets/v68/poses/provenance.json"
+  },
+  {
+    "key": "char-U02-portrait",
+    "url": "/assets/v47/cast-a/char-U02-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-poses-master.png",
+    "sourceSha256": "00149bc85b11c6d633578430126d71ddedab79e04bb84700f151a36d15c62100",
+    "note": "Head-and-shoulder portrait cropped from generated classroom idle pose.",
+    "sourceCrop": [
+      22,
+      659,
+      201,
+      902
+    ]
+  },
+  {
+    "key": "v47-bedroom-U02-sleep-0",
+    "url": "/assets/v47/cast-a/v47-bedroom-U02-sleep-0.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-scenes-master.png",
+    "sourceSha256": "06eb52fe357f7ed5075c9f1ba990ffc7ef96b5275974e2e9f821c302f7043957",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      0,
+      0,
+      836,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U02-sleep-1",
+    "url": "/assets/v47/cast-a/v47-bedroom-U02-sleep-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-scenes-master.png",
+    "sourceSha256": "06eb52fe357f7ed5075c9f1ba990ffc7ef96b5275974e2e9f821c302f7043957",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      0,
+      0,
+      836,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U02-reach-0",
+    "url": "/assets/v47/cast-a/v47-bedroom-U02-reach-0.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-scenes-master.png",
+    "sourceSha256": "06eb52fe357f7ed5075c9f1ba990ffc7ef96b5275974e2e9f821c302f7043957",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      836,
+      0,
+      1672,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U02-reach-1",
+    "url": "/assets/v47/cast-a/v47-bedroom-U02-reach-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-scenes-master.png",
+    "sourceSha256": "06eb52fe357f7ed5075c9f1ba990ffc7ef96b5275974e2e9f821c302f7043957",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      836,
+      0,
+      1672,
+      470
+    ]
+  },
+  {
+    "key": "v47-train-U02",
+    "url": "/assets/v47/cast-a/v47-train-U02.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-scenes-master.png",
+    "sourceSha256": "06eb52fe357f7ed5075c9f1ba990ffc7ef96b5275974e2e9f821c302f7043957",
+    "note": "Fully generated crowded train with student seated at human scale.",
+    "sourceCrop": [
+      0,
+      470,
+      836,
+      941
+    ]
+  },
+  {
+    "key": "v47-train-U02-1",
+    "url": "/assets/v47/cast-a/v47-train-U02-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U02-scenes-master.png",
+    "sourceSha256": "06eb52fe357f7ed5075c9f1ba990ffc7ef96b5275974e2e9f821c302f7043957",
+    "note": "Fully generated crowded train with student seated at human scale; blink variant.",
+    "sourceCrop": [
+      836,
+      470,
+      1672,
+      941
+    ]
+  },
+  {
+    "key": "char-U03-front",
+    "url": "/assets/v47/cast-a/char-U03-front.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      59,
+      18,
+      172,
+      314
+    ]
+  },
+  {
+    "key": "char-U03-idle_right",
+    "url": "/assets/v47/cast-a/char-U03-idle_right.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      266,
+      18,
+      366,
+      314
+    ]
+  },
+  {
+    "key": "char-U03-idle_left",
+    "url": "/assets/v47/cast-a/char-U03-idle_left.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated fixed-identity body pose; foot baseline 282. Mirrored from right-facing pose.",
+    "sourceCrop": [
+      266,
+      18,
+      366,
+      314
+    ]
+  },
+  {
+    "key": "char-U03-back",
+    "url": "/assets/v47/cast-a/char-U03-back.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      1087,
+      18,
+      1196,
+      314
+    ]
+  },
+  {
+    "key": "char-U03-run0",
+    "url": "/assets/v47/cast-a/char-U03-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      431,
+      34,
+      610,
+      312
+    ]
+  },
+  {
+    "key": "char-U03-run1",
+    "url": "/assets/v47/cast-a/char-U03-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      653,
+      31,
+      828,
+      312
+    ]
+  },
+  {
+    "key": "char-U03-run2",
+    "url": "/assets/v47/cast-a/char-U03-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      431,
+      34,
+      610,
+      312
+    ]
+  },
+  {
+    "key": "char-U03-run3",
+    "url": "/assets/v47/cast-a/char-U03-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      653,
+      31,
+      828,
+      312
+    ]
+  },
+  {
+    "key": "char-U03-jump",
+    "url": "/assets/v47/cast-a/char-U03-jump.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      872,
+      14,
+      1029,
+      244
+    ]
+  },
+  {
+    "key": "char-U03-stumble",
+    "url": "/assets/v47/cast-a/char-U03-stumble.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      431,
+      34,
+      610,
+      312
+    ]
+  },
+  {
+    "key": "char-U03-climb",
+    "url": "/assets/v47/cast-a/char-U03-climb.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      431,
+      34,
+      610,
+      312
+    ]
+  },
+  {
+    "key": "char-U03-victory",
+    "url": "/assets/v47/cast-a/char-U03-victory.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      880,
+      335,
+      995,
+      627
+    ]
+  },
+  {
+    "key": "char-U03-top_down0",
+    "url": "/assets/v47/cast-a/char-U03-top_down0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      46,
+      314,
+      187,
+      615
+    ]
+  },
+  {
+    "key": "char-U03-top_down1",
+    "url": "/assets/v47/cast-a/char-U03-top_down1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      46,
+      314,
+      187,
+      615
+    ]
+  },
+  {
+    "key": "char-U03-top_left0",
+    "url": "/assets/v47/cast-a/char-U03-top_left0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      262,
+      314,
+      378,
+      621
+    ]
+  },
+  {
+    "key": "char-U03-top_left1",
+    "url": "/assets/v47/cast-a/char-U03-top_left1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      262,
+      314,
+      378,
+      621
+    ]
+  },
+  {
+    "key": "char-U03-top_right0",
+    "url": "/assets/v47/cast-a/char-U03-top_right0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      458,
+      369,
+      576,
+      618
+    ]
+  },
+  {
+    "key": "char-U03-top_right1",
+    "url": "/assets/v47/cast-a/char-U03-top_right1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      458,
+      369,
+      576,
+      618
+    ]
+  },
+  {
+    "key": "char-U03-top_up0",
+    "url": "/assets/v47/cast-a/char-U03-top_up0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      655,
+      367,
+      790,
+      606
+    ]
+  },
+  {
+    "key": "char-U03-top_up1",
+    "url": "/assets/v47/cast-a/char-U03-top_up1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      655,
+      367,
+      790,
+      606
+    ]
+  },
+  {
+    "key": "char-U03-class_idle",
+    "url": "/assets/v47/cast-a/char-U03-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      17,
+      686,
+      204,
+      906
+    ]
+  },
+  {
+    "key": "char-U03-class_notes",
+    "url": "/assets/v47/cast-a/char-U03-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      219,
+      692,
+      398,
+      909
+    ]
+  },
+  {
+    "key": "char-U03-class_water",
+    "url": "/assets/v47/cast-a/char-U03-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      422,
+      687,
+      616,
+      908
+    ]
+  },
+  {
+    "key": "char-U03-class_thinking",
+    "url": "/assets/v47/cast-a/char-U03-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      635,
+      691,
+      836,
+      909
+    ]
+  },
+  {
+    "key": "char-U03-class_laptop",
+    "url": "/assets/v47/cast-a/char-U03-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      836,
+      627,
+      1033,
+      909
+    ]
+  },
+  {
+    "key": "char-U03-class_book",
+    "url": "/assets/v47/cast-a/char-U03-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      1045,
+      627,
+      1236,
+      907
+    ]
+  },
+  {
+    "key": "char-U03-class_bend",
+    "url": "/assets/v68/poses/U03-class_bend.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-complete-bend-U03-v68",
+    "note": "Full crouch with complete legs and shoes. Repairs the old truncated pencil-reach image and its packing alias only.",
+    "provenanceFile": "/assets/v68/poses/provenance.json"
+  },
+  {
+    "key": "char-U03-class_called",
+    "url": "/assets/v47/cast-a/char-U03-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      17,
+      686,
+      204,
+      906
+    ]
+  },
+  {
+    "key": "char-U03-class_sleep",
+    "url": "/assets/v47/cast-a/char-U03-class_sleep.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      217,
+      1043,
+      415,
+      1193
+    ]
+  },
+  {
+    "key": "char-U03-class_tired",
+    "url": "/assets/v47/cast-a/char-U03-class_tired.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      217,
+      1043,
+      415,
+      1193
+    ]
+  },
+  {
+    "key": "char-U03-class_hungry",
+    "url": "/assets/v47/cast-a/char-U03-class_hungry.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      17,
+      686,
+      204,
+      906
+    ]
+  },
+  {
+    "key": "char-U03-class_eye",
+    "url": "/assets/v47/cast-a/char-U03-class_eye.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      17,
+      686,
+      204,
+      906
+    ]
+  },
+  {
+    "key": "char-U03-class_eat_burger-0",
+    "url": "/assets/v47/cast-a/char-U03-class_eat_burger-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      428,
+      980,
+      625,
+      1196
+    ]
+  },
+  {
+    "key": "char-U03-class_eat_burger-1",
+    "url": "/assets/v47/cast-a/char-U03-class_eat_burger-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      428,
+      980,
+      625,
+      1196
+    ]
+  },
+  {
+    "key": "char-U03-class_eat_fries-0",
+    "url": "/assets/v47/cast-a/char-U03-class_eat_fries-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      633,
+      976,
+      823,
+      1196
+    ]
+  },
+  {
+    "key": "char-U03-class_eat_fries-1",
+    "url": "/assets/v47/cast-a/char-U03-class_eat_fries-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      633,
+      976,
+      823,
+      1196
+    ]
+  },
+  {
+    "key": "char-U03-class_eat_cola-0",
+    "url": "/assets/v47/cast-a/char-U03-class_eat_cola-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      837,
+      974,
+      1045,
+      1198
+    ]
+  },
+  {
+    "key": "char-U03-class_eat_cola-1",
+    "url": "/assets/v47/cast-a/char-U03-class_eat_cola-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      837,
+      974,
+      1045,
+      1198
+    ]
+  },
+  {
+    "key": "char-U03-packing0",
+    "url": "/assets/v47/cast-a/char-U03-packing0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Book/check/reach packing pantomime from generated poses; animated by game.",
+    "sourceCrop": [
+      1045,
+      627,
+      1236,
+      907
+    ]
+  },
+  {
+    "key": "char-U03-packing1",
+    "url": "/assets/v47/cast-a/char-U03-packing1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Book/check/reach packing pantomime from generated poses; animated by game.",
+    "sourceCrop": [
+      219,
+      692,
+      398,
+      909
+    ]
+  },
+  {
+    "key": "char-U03-packing2",
+    "url": "/assets/v68/poses/U03-class_bend.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-complete-bend-U03-v68",
+    "note": "Full crouch with complete legs and shoes. Repairs the old truncated pencil-reach image and its packing alias only.",
+    "provenanceFile": "/assets/v68/poses/provenance.json"
+  },
+  {
+    "key": "char-U03-portrait",
+    "url": "/assets/v47/cast-a/char-U03-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-poses-master.png",
+    "sourceSha256": "f2c0b2f278e8b753664cac88c32300a66f001362d0ee231ec2d299f14c1f1cc3",
+    "note": "Head-and-shoulder portrait cropped from generated classroom idle pose.",
+    "sourceCrop": [
+      17,
+      686,
+      204,
+      906
+    ]
+  },
+  {
+    "key": "v47-bedroom-U03-sleep-0",
+    "url": "/assets/v47/cast-a/v47-bedroom-U03-sleep-0.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-scenes-master.png",
+    "sourceSha256": "56a3a3b306cc9899827572e960f257a987a68d8399a7c8e8c34b0dd2cc3d0503",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      0,
+      0,
+      836,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U03-sleep-1",
+    "url": "/assets/v47/cast-a/v47-bedroom-U03-sleep-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-scenes-master.png",
+    "sourceSha256": "56a3a3b306cc9899827572e960f257a987a68d8399a7c8e8c34b0dd2cc3d0503",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      0,
+      0,
+      836,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U03-reach-0",
+    "url": "/assets/v47/cast-a/v47-bedroom-U03-reach-0.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-scenes-master.png",
+    "sourceSha256": "56a3a3b306cc9899827572e960f257a987a68d8399a7c8e8c34b0dd2cc3d0503",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      836,
+      0,
+      1672,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U03-reach-1",
+    "url": "/assets/v47/cast-a/v47-bedroom-U03-reach-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-scenes-master.png",
+    "sourceSha256": "56a3a3b306cc9899827572e960f257a987a68d8399a7c8e8c34b0dd2cc3d0503",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      836,
+      0,
+      1672,
+      470
+    ]
+  },
+  {
+    "key": "v47-train-U03",
+    "url": "/assets/v47/cast-a/v47-train-U03.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-scenes-master.png",
+    "sourceSha256": "56a3a3b306cc9899827572e960f257a987a68d8399a7c8e8c34b0dd2cc3d0503",
+    "note": "Fully generated crowded train with student seated at human scale.",
+    "sourceCrop": [
+      0,
+      470,
+      836,
+      941
+    ]
+  },
+  {
+    "key": "v47-train-U03-1",
+    "url": "/assets/v47/cast-a/v47-train-U03-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U03-scenes-master.png",
+    "sourceSha256": "56a3a3b306cc9899827572e960f257a987a68d8399a7c8e8c34b0dd2cc3d0503",
+    "note": "Fully generated crowded train with student seated at human scale; blink variant.",
+    "sourceCrop": [
+      836,
+      470,
+      1672,
+      941
+    ]
+  },
+  {
+    "key": "char-U04-front",
+    "url": "/assets/v47/cast-a/char-U04-front.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      63,
+      22,
+      181,
+      314
+    ]
+  },
+  {
+    "key": "char-U04-idle_right",
+    "url": "/assets/v47/cast-a/char-U04-idle_right.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      267,
+      22,
+      375,
+      314
+    ]
+  },
+  {
+    "key": "char-U04-idle_left",
+    "url": "/assets/v47/cast-a/char-U04-idle_left.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated fixed-identity body pose; foot baseline 282. Mirrored from right-facing pose.",
+    "sourceCrop": [
+      267,
+      22,
+      375,
+      314
+    ]
+  },
+  {
+    "key": "char-U04-back",
+    "url": "/assets/v47/cast-a/char-U04-back.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      1086,
+      22,
+      1191,
+      314
+    ]
+  },
+  {
+    "key": "char-U04-run0",
+    "url": "/assets/v47/cast-a/char-U04-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      429,
+      30,
+      612,
+      314
+    ]
+  },
+  {
+    "key": "char-U04-run1",
+    "url": "/assets/v47/cast-a/char-U04-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      643,
+      30,
+      831,
+      314
+    ]
+  },
+  {
+    "key": "char-U04-run2",
+    "url": "/assets/v47/cast-a/char-U04-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      429,
+      30,
+      612,
+      314
+    ]
+  },
+  {
+    "key": "char-U04-run3",
+    "url": "/assets/v47/cast-a/char-U04-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      643,
+      30,
+      831,
+      314
+    ]
+  },
+  {
+    "key": "char-U04-jump",
+    "url": "/assets/v47/cast-a/char-U04-jump.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      860,
+      18,
+      1027,
+      249
+    ]
+  },
+  {
+    "key": "char-U04-stumble",
+    "url": "/assets/v47/cast-a/char-U04-stumble.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      429,
+      30,
+      612,
+      314
+    ]
+  },
+  {
+    "key": "char-U04-climb",
+    "url": "/assets/v47/cast-a/char-U04-climb.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      429,
+      30,
+      612,
+      314
+    ]
+  },
+  {
+    "key": "char-U04-victory",
+    "url": "/assets/v47/cast-a/char-U04-victory.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      853,
+      333,
+      1045,
+      627
+    ]
+  },
+  {
+    "key": "char-U04-top_down0",
+    "url": "/assets/v47/cast-a/char-U04-top_down0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      54,
+      314,
+      189,
+      600
+    ]
+  },
+  {
+    "key": "char-U04-top_down1",
+    "url": "/assets/v47/cast-a/char-U04-top_down1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      54,
+      314,
+      189,
+      600
+    ]
+  },
+  {
+    "key": "char-U04-top_left0",
+    "url": "/assets/v47/cast-a/char-U04-top_left0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      257,
+      314,
+      381,
+      611
+    ]
+  },
+  {
+    "key": "char-U04-top_left1",
+    "url": "/assets/v47/cast-a/char-U04-top_left1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      257,
+      314,
+      381,
+      611
+    ]
+  },
+  {
+    "key": "char-U04-top_right0",
+    "url": "/assets/v47/cast-a/char-U04-top_right0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      460,
+      314,
+      588,
+      602
+    ]
+  },
+  {
+    "key": "char-U04-top_right1",
+    "url": "/assets/v47/cast-a/char-U04-top_right1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      460,
+      314,
+      588,
+      602
+    ]
+  },
+  {
+    "key": "char-U04-top_up0",
+    "url": "/assets/v47/cast-a/char-U04-top_up0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      657,
+      386,
+      784,
+      598
+    ]
+  },
+  {
+    "key": "char-U04-top_up1",
+    "url": "/assets/v47/cast-a/char-U04-top_up1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      657,
+      386,
+      784,
+      598
+    ]
+  },
+  {
+    "key": "char-U04-class_idle",
+    "url": "/assets/v47/cast-a/char-U04-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      39,
+      676,
+      200,
+      901
+    ]
+  },
+  {
+    "key": "char-U04-class_notes",
+    "url": "/assets/v47/cast-a/char-U04-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      225,
+      678,
+      415,
+      909
+    ]
+  },
+  {
+    "key": "char-U04-class_water",
+    "url": "/assets/v47/cast-a/char-U04-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      433,
+      674,
+      609,
+      898
+    ]
+  },
+  {
+    "key": "char-U04-class_thinking",
+    "url": "/assets/v47/cast-a/char-U04-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      636,
+      673,
+      836,
+      901
+    ]
+  },
+  {
+    "key": "char-U04-class_laptop",
+    "url": "/assets/v47/cast-a/char-U04-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      836,
+      627,
+      1032,
+      905
+    ]
+  },
+  {
+    "key": "char-U04-class_book",
+    "url": "/assets/v47/cast-a/char-U04-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      1047,
+      627,
+      1226,
+      905
+    ]
+  },
+  {
+    "key": "char-U04-class_bend",
+    "url": "/assets/v47/cast-a/char-U04-class_bend.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      31,
+      944,
+      209,
+      1203
+    ]
+  },
+  {
+    "key": "char-U04-class_called",
+    "url": "/assets/v47/cast-a/char-U04-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      39,
+      676,
+      200,
+      901
+    ]
+  },
+  {
+    "key": "char-U04-class_sleep",
+    "url": "/assets/v47/cast-a/char-U04-class_sleep.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      209,
+      980,
+      418,
+      1181
+    ]
+  },
+  {
+    "key": "char-U04-class_tired",
+    "url": "/assets/v47/cast-a/char-U04-class_tired.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      209,
+      980,
+      418,
+      1181
+    ]
+  },
+  {
+    "key": "char-U04-class_hungry",
+    "url": "/assets/v47/cast-a/char-U04-class_hungry.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      39,
+      676,
+      200,
+      901
+    ]
+  },
+  {
+    "key": "char-U04-class_eye",
+    "url": "/assets/v47/cast-a/char-U04-class_eye.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      39,
+      676,
+      200,
+      901
+    ]
+  },
+  {
+    "key": "char-U04-class_eat_burger-0",
+    "url": "/assets/v47/cast-a/char-U04-class_eat_burger-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      418,
+      954,
+      609,
+      1183
+    ]
+  },
+  {
+    "key": "char-U04-class_eat_burger-1",
+    "url": "/assets/v47/cast-a/char-U04-class_eat_burger-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      418,
+      954,
+      609,
+      1183
+    ]
+  },
+  {
+    "key": "char-U04-class_eat_fries-0",
+    "url": "/assets/v47/cast-a/char-U04-class_eat_fries-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      633,
+      953,
+      836,
+      1178
+    ]
+  },
+  {
+    "key": "char-U04-class_eat_fries-1",
+    "url": "/assets/v47/cast-a/char-U04-class_eat_fries-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      633,
+      953,
+      836,
+      1178
+    ]
+  },
+  {
+    "key": "char-U04-class_eat_cola-0",
+    "url": "/assets/v47/cast-a/char-U04-class_eat_cola-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      836,
+      955,
+      1045,
+      1181
+    ]
+  },
+  {
+    "key": "char-U04-class_eat_cola-1",
+    "url": "/assets/v47/cast-a/char-U04-class_eat_cola-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      836,
+      955,
+      1045,
+      1181
+    ]
+  },
+  {
+    "key": "char-U04-packing0",
+    "url": "/assets/v47/cast-a/char-U04-packing0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Book/check/reach packing pantomime from generated poses; animated by game.",
+    "sourceCrop": [
+      1047,
+      627,
+      1226,
+      905
+    ]
+  },
+  {
+    "key": "char-U04-packing1",
+    "url": "/assets/v47/cast-a/char-U04-packing1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Book/check/reach packing pantomime from generated poses; animated by game.",
+    "sourceCrop": [
+      225,
+      678,
+      415,
+      909
+    ]
+  },
+  {
+    "key": "char-U04-packing2",
+    "url": "/assets/v47/cast-a/char-U04-packing2.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Book/check/reach packing pantomime from generated poses; animated by game.",
+    "sourceCrop": [
+      31,
+      944,
+      209,
+      1203
+    ]
+  },
+  {
+    "key": "char-U04-portrait",
+    "url": "/assets/v47/cast-a/char-U04-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-poses-master.png",
+    "sourceSha256": "0381b7d8c393e0fda52574769ba286ad4ec22d1b18613440db9a5bad75a42eb1",
+    "note": "Head-and-shoulder portrait cropped from generated classroom idle pose.",
+    "sourceCrop": [
+      39,
+      676,
+      200,
+      901
+    ]
+  },
+  {
+    "key": "v47-bedroom-U04-sleep-0",
+    "url": "/assets/v47/cast-a/v47-bedroom-U04-sleep-0.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-scenes-master.png",
+    "sourceSha256": "e7dc693fff472670248a5730bf5178f60540fd4f1336ad480ee27bdbd9c674f8",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      0,
+      0,
+      836,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U04-sleep-1",
+    "url": "/assets/v47/cast-a/v47-bedroom-U04-sleep-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-scenes-master.png",
+    "sourceSha256": "e7dc693fff472670248a5730bf5178f60540fd4f1336ad480ee27bdbd9c674f8",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      0,
+      0,
+      836,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U04-reach-0",
+    "url": "/assets/v47/cast-a/v47-bedroom-U04-reach-0.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-scenes-master.png",
+    "sourceSha256": "e7dc693fff472670248a5730bf5178f60540fd4f1336ad480ee27bdbd9c674f8",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      836,
+      0,
+      1672,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U04-reach-1",
+    "url": "/assets/v47/cast-a/v47-bedroom-U04-reach-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-scenes-master.png",
+    "sourceSha256": "e7dc693fff472670248a5730bf5178f60540fd4f1336ad480ee27bdbd9c674f8",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      836,
+      0,
+      1672,
+      470
+    ]
+  },
+  {
+    "key": "v47-train-U04",
+    "url": "/assets/v47/cast-a/v47-train-U04.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-scenes-master.png",
+    "sourceSha256": "e7dc693fff472670248a5730bf5178f60540fd4f1336ad480ee27bdbd9c674f8",
+    "note": "Fully generated crowded train with student seated at human scale.",
+    "sourceCrop": [
+      0,
+      470,
+      836,
+      941
+    ]
+  },
+  {
+    "key": "v47-train-U04-1",
+    "url": "/assets/v47/cast-a/v47-train-U04-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U04-scenes-master.png",
+    "sourceSha256": "e7dc693fff472670248a5730bf5178f60540fd4f1336ad480ee27bdbd9c674f8",
+    "note": "Fully generated crowded train with student seated at human scale; blink variant.",
+    "sourceCrop": [
+      836,
+      470,
+      1672,
+      941
+    ]
+  },
+  {
+    "key": "char-U05-front",
+    "url": "/assets/v47/cast-a/char-U05-front.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      59,
+      20,
+      174,
+      308
+    ]
+  },
+  {
+    "key": "char-U05-idle_right",
+    "url": "/assets/v47/cast-a/char-U05-idle_right.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      267,
+      18,
+      364,
+      308
+    ]
+  },
+  {
+    "key": "char-U05-idle_left",
+    "url": "/assets/v47/cast-a/char-U05-idle_left.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated fixed-identity body pose; foot baseline 282. Mirrored from right-facing pose.",
+    "sourceCrop": [
+      267,
+      18,
+      364,
+      308
+    ]
+  },
+  {
+    "key": "char-U05-back",
+    "url": "/assets/v47/cast-a/char-U05-back.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      1092,
+      21,
+      1201,
+      307
+    ]
+  },
+  {
+    "key": "char-U05-run0",
+    "url": "/assets/v47/cast-a/char-U05-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      436,
+      42,
+      600,
+      306
+    ]
+  },
+  {
+    "key": "char-U05-run1",
+    "url": "/assets/v47/cast-a/char-U05-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      663,
+      37,
+      825,
+      304
+    ]
+  },
+  {
+    "key": "char-U05-run2",
+    "url": "/assets/v47/cast-a/char-U05-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      436,
+      42,
+      600,
+      306
+    ]
+  },
+  {
+    "key": "char-U05-run3",
+    "url": "/assets/v47/cast-a/char-U05-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      663,
+      37,
+      825,
+      304
+    ]
+  },
+  {
+    "key": "char-U05-jump",
+    "url": "/assets/v47/cast-a/char-U05-jump.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      870,
+      13,
+      1028,
+      250
+    ]
+  },
+  {
+    "key": "char-U05-stumble",
+    "url": "/assets/v47/cast-a/char-U05-stumble.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      436,
+      42,
+      600,
+      306
+    ]
+  },
+  {
+    "key": "char-U05-climb",
+    "url": "/assets/v47/cast-a/char-U05-climb.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      436,
+      42,
+      600,
+      306
+    ]
+  },
+  {
+    "key": "char-U05-victory",
+    "url": "/assets/v47/cast-a/char-U05-victory.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated fixed-identity body pose; foot baseline 282. ",
+    "sourceCrop": [
+      868,
+      336,
+      1005,
+      611
+    ]
+  },
+  {
+    "key": "char-U05-top_down0",
+    "url": "/assets/v47/cast-a/char-U05-top_down0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      44,
+      370,
+      184,
+      599
+    ]
+  },
+  {
+    "key": "char-U05-top_down1",
+    "url": "/assets/v47/cast-a/char-U05-top_down1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      44,
+      370,
+      184,
+      599
+    ]
+  },
+  {
+    "key": "char-U05-top_left0",
+    "url": "/assets/v47/cast-a/char-U05-top_left0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      247,
+      358,
+      372,
+      594
+    ]
+  },
+  {
+    "key": "char-U05-top_left1",
+    "url": "/assets/v47/cast-a/char-U05-top_left1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      247,
+      358,
+      372,
+      594
+    ]
+  },
+  {
+    "key": "char-U05-top_right0",
+    "url": "/assets/v47/cast-a/char-U05-top_right0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      461,
+      357,
+      593,
+      598
+    ]
+  },
+  {
+    "key": "char-U05-top_right1",
+    "url": "/assets/v47/cast-a/char-U05-top_right1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      461,
+      357,
+      593,
+      598
+    ]
+  },
+  {
+    "key": "char-U05-top_up0",
+    "url": "/assets/v47/cast-a/char-U05-top_up0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      664,
+      359,
+      801,
+      599
+    ]
+  },
+  {
+    "key": "char-U05-top_up1",
+    "url": "/assets/v47/cast-a/char-U05-top_up1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated top-view direction; second frame has one-pixel footstep bob.",
+    "sourceCrop": [
+      664,
+      359,
+      801,
+      599
+    ]
+  },
+  {
+    "key": "char-U05-class_idle",
+    "url": "/assets/v47/cast-a/char-U05-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      12,
+      668,
+      196,
+      899
+    ]
+  },
+  {
+    "key": "char-U05-class_notes",
+    "url": "/assets/v47/cast-a/char-U05-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      209,
+      669,
+      402,
+      903
+    ]
+  },
+  {
+    "key": "char-U05-class_water",
+    "url": "/assets/v47/cast-a/char-U05-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      424,
+      669,
+      621,
+      902
+    ]
+  },
+  {
+    "key": "char-U05-class_thinking",
+    "url": "/assets/v47/cast-a/char-U05-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      645,
+      661,
+      836,
+      903
+    ]
+  },
+  {
+    "key": "char-U05-class_laptop",
+    "url": "/assets/v47/cast-a/char-U05-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      836,
+      670,
+      1045,
+      904
+    ]
+  },
+  {
+    "key": "char-U05-class_book",
+    "url": "/assets/v47/cast-a/char-U05-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      1045,
+      676,
+      1241,
+      904
+    ]
+  },
+  {
+    "key": "char-U05-class_bend",
+    "url": "/assets/v47/cast-a/char-U05-class_bend.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      6,
+      978,
+      209,
+      1222
+    ]
+  },
+  {
+    "key": "char-U05-class_called",
+    "url": "/assets/v47/cast-a/char-U05-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      12,
+      668,
+      196,
+      899
+    ]
+  },
+  {
+    "key": "char-U05-class_sleep",
+    "url": "/assets/v47/cast-a/char-U05-class_sleep.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      209,
+      1042,
+      401,
+      1194
+    ]
+  },
+  {
+    "key": "char-U05-class_tired",
+    "url": "/assets/v47/cast-a/char-U05-class_tired.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      209,
+      1042,
+      401,
+      1194
+    ]
+  },
+  {
+    "key": "char-U05-class_hungry",
+    "url": "/assets/v47/cast-a/char-U05-class_hungry.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      12,
+      668,
+      196,
+      899
+    ]
+  },
+  {
+    "key": "char-U05-class_eye",
+    "url": "/assets/v47/cast-a/char-U05-class_eye.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ",
+    "sourceCrop": [
+      12,
+      668,
+      196,
+      899
+    ]
+  },
+  {
+    "key": "char-U05-class_eat_burger-0",
+    "url": "/assets/v47/cast-a/char-U05-class_eat_burger-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      427,
+      977,
+      627,
+      1208
+    ]
+  },
+  {
+    "key": "char-U05-class_eat_burger-1",
+    "url": "/assets/v47/cast-a/char-U05-class_eat_burger-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      427,
+      977,
+      627,
+      1208
+    ]
+  },
+  {
+    "key": "char-U05-class_eat_fries-0",
+    "url": "/assets/v47/cast-a/char-U05-class_eat_fries-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      627,
+      980,
+      821,
+      1209
+    ]
+  },
+  {
+    "key": "char-U05-class_eat_fries-1",
+    "url": "/assets/v47/cast-a/char-U05-class_eat_fries-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      627,
+      980,
+      821,
+      1209
+    ]
+  },
+  {
+    "key": "char-U05-class_eat_cola-0",
+    "url": "/assets/v47/cast-a/char-U05-class_eat_cola-0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      846,
+      979,
+      1045,
+      1210
+    ]
+  },
+  {
+    "key": "char-U05-class_eat_cola-1",
+    "url": "/assets/v47/cast-a/char-U05-class_eat_cola-1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.",
+    "sourceCrop": [
+      846,
+      979,
+      1045,
+      1210
+    ]
+  },
+  {
+    "key": "char-U05-packing0",
+    "url": "/assets/v47/cast-a/char-U05-packing0.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Book/check/reach packing pantomime from generated poses; animated by game.",
+    "sourceCrop": [
+      1045,
+      676,
+      1241,
+      904
+    ]
+  },
+  {
+    "key": "char-U05-packing1",
+    "url": "/assets/v47/cast-a/char-U05-packing1.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Book/check/reach packing pantomime from generated poses; animated by game.",
+    "sourceCrop": [
+      209,
+      669,
+      402,
+      903
+    ]
+  },
+  {
+    "key": "char-U05-packing2",
+    "url": "/assets/v47/cast-a/char-U05-packing2.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Book/check/reach packing pantomime from generated poses; animated by game.",
+    "sourceCrop": [
+      6,
+      978,
+      209,
+      1222
+    ]
+  },
+  {
+    "key": "char-U05-portrait",
+    "url": "/assets/v47/cast-a/char-U05-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-poses-master.png",
+    "sourceSha256": "81c863b3f7ed5b595cb092a722ab8294867207cd41b1941c1032fa75587db45e",
+    "note": "Head-and-shoulder portrait cropped from generated classroom idle pose.",
+    "sourceCrop": [
+      12,
+      668,
+      196,
+      899
+    ]
+  },
+  {
+    "key": "v47-bedroom-U05-sleep-0",
+    "url": "/assets/v47/cast-a/v47-bedroom-U05-sleep-0.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-scenes-master.png",
+    "sourceSha256": "51de22a46228f1e5102097635df9f98dcf114e746bdecc97223bc4eb86f9806d",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      0,
+      0,
+      836,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U05-sleep-1",
+    "url": "/assets/v47/cast-a/v47-bedroom-U05-sleep-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-scenes-master.png",
+    "sourceSha256": "51de22a46228f1e5102097635df9f98dcf114e746bdecc97223bc4eb86f9806d",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      0,
+      0,
+      836,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U05-reach-0",
+    "url": "/assets/v47/cast-a/v47-bedroom-U05-reach-0.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-scenes-master.png",
+    "sourceSha256": "51de22a46228f1e5102097635df9f98dcf114e746bdecc97223bc4eb86f9806d",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      836,
+      0,
+      1672,
+      470
+    ]
+  },
+  {
+    "key": "v47-bedroom-U05-reach-1",
+    "url": "/assets/v47/cast-a/v47-bedroom-U05-reach-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-scenes-master.png",
+    "sourceSha256": "51de22a46228f1e5102097635df9f98dcf114e746bdecc97223bc4eb86f9806d",
+    "note": "Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.",
+    "sourceCrop": [
+      836,
+      0,
+      1672,
+      470
+    ]
+  },
+  {
+    "key": "v47-train-U05",
+    "url": "/assets/v47/cast-a/v47-train-U05.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-scenes-master.png",
+    "sourceSha256": "51de22a46228f1e5102097635df9f98dcf114e746bdecc97223bc4eb86f9806d",
+    "note": "Fully generated crowded train with student seated at human scale.",
+    "sourceCrop": [
+      0,
+      470,
+      836,
+      941
+    ]
+  },
+  {
+    "key": "v47-train-U05-1",
+    "url": "/assets/v47/cast-a/v47-train-U05-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-fixed-cast-v47",
+    "sourceFile": "/assets/v47/cast-a/sources/U05-scenes-master.png",
+    "sourceSha256": "51de22a46228f1e5102097635df9f98dcf114e746bdecc97223bc4eb86f9806d",
+    "note": "Fully generated crowded train with student seated at human scale; blink variant.",
+    "sourceCrop": [
+      836,
+      470,
+      1672,
+      941
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "key": "v76-event-sausage-vendor",
+    "url": "/assets/v76/npcs/sausage-vendor.png",
+    "width": 1374,
+    "height": 1145,
+    "sourceId": "v76-generated-npc-sausage-vendor",
+    "sourceSha256": "cd150e2e1ffcf92891dac70eb84e2218b51cc51bf7b764511d76ffd754df9c4b",
+    "baseline": 1126,
+    "alphaBounds": [
+      136,
+      6,
+      1123,
+      1126
+    ],
+    "integratedCharacter": true,
+    "note": "Original built-in-generated transparent pixel-art fictional grandfather and compact sausage grill cart as one complete sprite. Two arms and legs, five sausages, complete shoes and wheels. No text or brands."
+  }
+]

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.openai/*.local.json
+*.log
+art-input/
+test-results/
+screenshots/
+.env
+.env.local
+.env.*.local

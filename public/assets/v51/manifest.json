@@ -1,0 +1,35 @@
+[
+  {
+    "key": "v51-loading-day",
+    "url": "/assets/v51/loading-day.webp",
+    "width": 1280,
+    "height": 720,
+    "source_file": "public/assets/v51/sources/loading-day-master.png",
+    "source_sha256": "bcf63a47208a777dd6fb087d0b06c71dba4a4d465cd35abee88c622372346d67",
+    "sha256": "dd2603935b62ca88116d6c7878bfbc5edb2838ba36d68b9c40a10168fd39cdd0",
+    "source_kind": "original built-in image generation",
+    "use": "Morning study room; full loader and exact matching shop product preview"
+  },
+  {
+    "key": "v51-loading-rain",
+    "url": "/assets/v51/loading-rain.webp",
+    "width": 1280,
+    "height": 720,
+    "source_file": "public/assets/v51/sources/loading-rain-master.png",
+    "source_sha256": "dc8fead77a66e82add1aec90e8fa7a574910d7f9966eca04bcaeefa3de2461b6",
+    "sha256": "cd9b7c8d8f6bed266079d4196aa75095c9968ea30975b6c13247d6ca5cdfd80e",
+    "source_kind": "original built-in image generation",
+    "use": "Rainy glazed transit shelter; full loader and exact matching shop product preview"
+  },
+  {
+    "key": "v51-loading-sunset",
+    "url": "/assets/v51/loading-sunset.webp",
+    "width": 1280,
+    "height": 720,
+    "source_file": "public/assets/v51/sources/loading-sunset-master.png",
+    "source_sha256": "4fdb47a10f194df80687dbb4f09ae72c5eb9695de3ce473d687b4b75b28d3215",
+    "sha256": "945b4df3e622cc5fa95c46ecff666e0d571f05c25ee7d0f76f3c622f9df5da36",
+    "source_kind": "original built-in image generation",
+    "use": "Indoor golden-hour library; full loader and exact matching shop product preview"
+  }
+]

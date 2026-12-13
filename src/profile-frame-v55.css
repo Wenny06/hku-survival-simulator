@@ -1,0 +1,28 @@
+/* The passport is a fixed sheet. Reserve room for a second title row and the
+ * complete footer button/shadow instead of letting non-shrinking rows push it
+ * through the rounded panel border. Keep the existing reading order/layout. */
+.profile-scrim .student-profile{
+ gap:calc(6*var(--u));
+}
+.student-profile .profile-achievement{
+ padding-top:calc(10*var(--u));
+ padding-bottom:calc(10*var(--u));
+}
+.student-profile .profile-title-list{
+ max-height:calc(53*var(--u));
+ align-content:flex-start;
+}
+.student-profile>footer{
+ flex:0 0 calc(58*var(--u));
+ height:calc(58*var(--u));
+ min-height:calc(58*var(--u));
+ padding-top:calc(8*var(--u));
+ padding-bottom:calc(6*var(--u));
+}
+.student-profile>footer .button{
+ min-height:calc(43*var(--u));
+ height:calc(43*var(--u));
+ padding:calc(8*var(--u)) calc(18*var(--u));
+ line-height:1.2;
+ flex-shrink:0;
+}

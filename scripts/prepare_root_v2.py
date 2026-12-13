@@ -1,0 +1,14 @@
+from pathlib import Path
+from PIL import Image
+import json,shutil
+out=Path('public/assets/v2');out.mkdir(exist_ok=True);base=Path('public/assets/v2/sources');entries=[]
+prof=base/'professor-master.png';im=Image.open(prof).convert('RGBA');shutil.copyfile(prof,out/'professor-generated-master.png')
+for i,name in enumerate(['teach','scan','question','board']):
+ x=i%2*im.width//2;y=i//2*im.height//2;part=im.crop((x,y,x+im.width//2,y+im.height//2));part=part.crop(part.getchannel('A').point(lambda a:255 if a>60 else 0).getbbox());part.thumbnail((230,440),Image.Resampling.NEAREST);canvas=Image.new('RGBA',(260,460));canvas.alpha_composite(part,((260-part.width)//2,452-part.height));canvas.save(out/f'professor-{name}.png');entries.append(dict(key='v2-prof-'+name,url=f'/assets/v2/professor-{name}.png',width=260,height=460,sourceId='generated-professor-v2'))
+im=Image.open(base/'gate-master.png').convert('RGB');im.resize((1280,720),Image.Resampling.NEAREST).save(out/'gate-wide.webp',quality=94);entries.append(dict(key='v2-gate-wide',url='/assets/v2/gate-wide.webp',width=1280,height=720,sourceId='generated-gate-v2'))
+im=Image.open(base/'encounters-master.png').convert('RGBA');shutil.copyfile(base/'encounters-master.png',out/'encounters-master.png')
+for i,name in enumerate(['grandmother','vendor','classmate','assignment','books','visitor']):
+ cell=im.crop((i%3*im.width//3,i//3*im.height//2,(i%3+1)*im.width//3,(i//3+1)*im.height//2));cell=cell.crop(cell.getchannel('A').point(lambda a:255 if a>70 else 0).getbbox());cell.putalpha(cell.getchannel('A').point(lambda a:0 if a<16 else a));cell.thumbnail((230,300),Image.Resampling.NEAREST);canvas=Image.new('RGBA',(240,320));canvas.alpha_composite(cell,((240-cell.width)//2,312-cell.height));canvas.save(out/f'encounter-{name}.png');entries.append(dict(key='v2-event-'+name,url=f'/assets/v2/encounter-{name}.png',width=240,height=320,sourceId='generated-encounters-v2'))
+im=Image.open(base/'gate-open-master.png').convert('RGB');im.resize((1280,720),Image.Resampling.NEAREST).save(out/'gate-open.webp',quality=94);entries.append(dict(key='v2-gate-open',url='/assets/v2/gate-open.webp',width=1280,height=720,sourceId='generated-gate-open-v2',sourceFile='/assets/v2/sources/gate-open-master.png'))
+im=Image.open(base/'alarm-hand-master.png').convert('RGBA');crop=im.getchannel('A').point(lambda a:255 if a>16 else 0).getbbox();im=im.crop(crop);im.thumbnail((158,202),Image.Resampling.NEAREST);canvas=Image.new('RGBA',(164,208));canvas.alpha_composite(im,((164-im.width)//2,3));canvas.save(out/'alarm-hand.png');entries.append(dict(key='v2-alarm-hand',url='/assets/v2/alarm-hand.png',width=164,height=208,sourceId='generated-alarm-hand-v2',sourceFile='/assets/v2/sources/alarm-hand-master.png',sourceCrop=list(crop)))
+(out/'root-manifest.json').write_text(json.dumps(entries,indent=2))

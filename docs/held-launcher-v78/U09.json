@@ -1,0 +1,42 @@
+{
+  "student": "U09",
+  "asset": "/assets/v78/held/U09.png",
+  "width": 512,
+  "height": 768,
+  "footBaseline": 744,
+  "muzzle": {
+    "x": 368.81,
+    "y": 150.76
+  },
+  "reference": "/assets/v47/cast-b/U09-front.png",
+  "master": "docs/held-launcher-v78/sources/U09-master.png",
+  "generator": "Built-in image_gen.imagegen",
+  "transparentBackground": true,
+  "sourceDimensions": [
+    1024,
+    1536
+  ],
+  "cropBox": [
+    243,
+    38,
+    880,
+    1491
+  ],
+  "normalization": {
+    "method": "Mechanical alpha-bounds crop at32/255, aspect-preserving downscale and transparent padding only; no drawing, weapon compositing or pose reconstruction.",
+    "visibleBodyTop": 90,
+    "visibleBodyBottom": 744,
+    "scaledSize": [
+      287,
+      654
+    ],
+    "paste": [
+      112,
+      90
+    ],
+    "resample": "LANCZOS"
+  },
+  "sourceSha256": "5c8f230a406a550ff7325569bb96ca0e76c705b85be2767f198c17a5dafc141e",
+  "canonicalSha256": "5b16c20731721bb4a487c114fca1f90acd4840ef9ee8fa6cd3db410edb8f4a90",
+  "promptFile": "docs/held-launcher-v78/U09-prompt.txt"
+}

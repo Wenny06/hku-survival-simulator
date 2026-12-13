@@ -1,0 +1,11 @@
+.boss-skill .ant-passive-title74{max-width:calc(240*var(--u));display:flex;flex-direction:column;gap:calc(4*var(--u));padding:calc(8*var(--u)) calc(10*var(--u));border:calc(1.5*var(--u)) solid #74b6a8;border-radius:calc(8*var(--u));background:#eff9e9;color:#285f59;pointer-events:none}
+.ant-passive-title74 small{font-size:calc(10*var(--u));line-height:1.2;letter-spacing:calc(.8*var(--u));font-weight:800;color:#638c68}
+.ant-passive-title74 b{font-size:calc(15*var(--u));line-height:1.3;font-weight:900}
+.skill-passive74{align-self:flex-start;display:inline-block;padding:calc(4*var(--u)) calc(8*var(--u));border:calc(1*var(--u)) solid #b6c995;border-radius:calc(5*var(--u));background:#e5f2d6;color:#49724d;font-size:calc(11*var(--u));line-height:1.3;font-weight:800}
+/* The passive's longer rules need their natural height rather than the compact
+   timed-skill flex card. Every row contributes to this card's scrollable size. */
+.shop-v51 .shop-product[data-product="skill-ant"]{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto auto;align-content:start;align-items:start;gap:calc(8*var(--u));height:auto;min-height:calc(360*var(--u))}
+.shop-v51 .shop-product[data-product="skill-ant"]>.shop-product-art{margin:0;width:calc(79*var(--u));height:calc(79*var(--u))}
+.shop-v51 .shop-product[data-product="skill-ant"]>h3{margin:0;min-width:0;overflow-wrap:anywhere}
+.shop-v51 .shop-product[data-product="skill-ant"]>p{margin:0;min-width:0;min-height:0;overflow-wrap:anywhere}
+.shop-v51 .shop-product[data-product="skill-ant"]>.shop-product-actions{margin-top:calc(4*var(--u));align-self:end;min-width:0}

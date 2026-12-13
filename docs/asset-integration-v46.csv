@@ -1,0 +1,6 @@
+runtime_key,runtime_file_or_generator,source,usage,status
+v46-room-neutral,/assets/v46/diy-art/room-neutral.webp,generated-neutral-scene-v46,DIY integrated bedroom,integrated
+v46-train-neutral,/assets/v46/diy-art/train-neutral.webp,generated-neutral-scene-v46,DIY integrated crowded train with reserved bench seat,integrated
+voice_arrival_admiralty,/assets/v46/audio/voice_arrival_admiralty-short.mp3,user-supplied recording 金钟.mp3 · V4.6 phrase edit; original speed; no new speech,Shorter Admiralty train/captions; override V4.5,integrated
+diy-runtime-*,src/avatar-renderer.ts,Native deterministic pixel rig,40 selected-look character frames,runtime-generated
+diy-room-* / diy-train-*,src/avatar-renderer.ts,Generated neutral backgrounds + composable rig,6 selected-look complete scene frames,runtime-generated

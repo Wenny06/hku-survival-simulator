@@ -1,0 +1,152 @@
+[
+  {
+    "key": "bgm_v52_morning",
+    "url": "/assets/v52/audio/bgm_v52_morning.wav",
+    "kind": "loop",
+    "duration": 19.2,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Menu / bedroom / warm scene transitions",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "17ba1c30aa34dbc618fcabccb21a54d4547c1aac1040a1dab0f0572f7acecb9e"
+  },
+  {
+    "key": "bgm_v52_wakeup",
+    "url": "/assets/v52/audio/bgm_v52_wakeup.wav",
+    "kind": "loop",
+    "duration": 16.0,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Alarm play and its demonstration; low-volume energetic pulse",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "4de97fe1893d37847654203c7e84eb1293cbbdd43e7ba5059378ee20da918c85"
+  },
+  {
+    "key": "bgm_v52_metro",
+    "url": "/assets/v52/audio/bgm_v52_metro.wav",
+    "kind": "loop",
+    "duration": 17.142857,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Maze / metro demonstration; bright commuter rhythm",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "0841e764018fdfdbab3b061b2f8a70f7290defc060b9908289f0ef734a16c536"
+  },
+  {
+    "key": "bgm_v52_train",
+    "url": "/assets/v52/audio/bgm_v52_train.wav",
+    "kind": "loop",
+    "duration": 24.0,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Train ambience underscore; transport speech still ducks the loop",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "91917f5f1bd596d76c982c867f9a751fa8234fd8d2aec5f8b3405d1c8aadb306"
+  },
+  {
+    "key": "bgm_v52_class",
+    "url": "/assets/v52/audio/bgm_v52_class.wav",
+    "kind": "loop",
+    "duration": 20.869569,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Quiet classroom / classroom demonstration, no human speech",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "952aaa6b90ca0af80306dd0d66c28c6df5ccd8f642ba5daad6aabdabd9ca5081"
+  },
+  {
+    "key": "bgm_v52_incident",
+    "url": "/assets/v52/audio/bgm_v52_incident.wav",
+    "kind": "loop",
+    "duration": 13.333333,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Incident challenge tension; moderate volume, no full-volume alarm loop",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "5d349a1b8acd04af86b063cc7c9357b46347fbd63260f6b6647e6a72f4e258c2"
+  },
+  {
+    "key": "amb_v52_incident",
+    "url": "/assets/v52/audio/amb_v52_incident.wav",
+    "kind": "loop",
+    "duration": 4.0,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Soft incident pressure bed",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "5b073983ad93afd39d54922a3995228e265e910bcbe1bdfb9ecf13fe2289d90e"
+  },
+  {
+    "key": "sfx_v52_crisis",
+    "url": "/assets/v52/audio/sfx_v52_crisis.wav",
+    "kind": "sfx",
+    "duration": 1.049977,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Crisis banner slide-in; urgent three-note/riser stinger",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "e5d0e034612274f945ae787f2ffd7260f5f544799851d6e2c48503d2ecc3c836"
+  },
+  {
+    "key": "sfx_v52_resolved",
+    "url": "/assets/v52/audio/sfx_v52_resolved.wav",
+    "kind": "sfx",
+    "duration": 0.849977,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Incident completed; VN dialogue / relief",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "bc82c30aab226d21a572c332ef53124298e169ef7e64d9032126dd1b8b14cbc8"
+  },
+  {
+    "key": "sfx_v52_scene_turn",
+    "url": "/assets/v52/audio/sfx_v52_scene_turn.wav",
+    "kind": "sfx",
+    "duration": 0.4,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Dialogue speaker change / cinematic transition",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "c0239444ce9ff5bac0b71690495a6e3f66201c167786988382b2db1d24db0e36"
+  },
+  {
+    "key": "sfx_v52_breath",
+    "url": "/assets/v52/audio/sfx_v52_breath.wav",
+    "kind": "sfx",
+    "duration": 0.44,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "A soft original nonverbal relief texture",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "d354a417d875a17d02908ee8bfe9c4c2db4b9c328f2ceacec7ce33fcb2dc4b12"
+  },
+  {
+    "key": "sfx_v52_skill_warning",
+    "url": "/assets/v52/audio/sfx_v52_skill_warning.wav",
+    "kind": "sfx",
+    "duration": 0.2,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Ability has 3 / 2 / 1 seconds left; one cue per second",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "62ff15e464f16244a03e3d4a3c6d0713904b5299d916093a5906673c2b5e4e82"
+  },
+  {
+    "key": "sfx_v52_book_flap",
+    "url": "/assets/v52/audio/sfx_v52_book_flap.wav",
+    "kind": "sfx",
+    "duration": 0.4,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Animated book gust / changing journal page",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "a17e359c6fd224132f55150a374aca3e240a006a7ecb2898c1041509262085fa"
+  },
+  {
+    "key": "sfx_v52_clock_release",
+    "url": "/assets/v52/audio/sfx_v52_clock_release.wav",
+    "kind": "sfx",
+    "duration": 0.550023,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Alarm escapes the grip",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "19170cd55d5e0fe3ce1bdfeeb95ad59e4fba6f43cb997d51e7bf03974ec22b86"
+  },
+  {
+    "key": "sfx_v52_return_chapter",
+    "url": "/assets/v52/audio/sfx_v52_return_chapter.wav",
+    "kind": "sfx",
+    "duration": 0.5,
+    "origin": "Original local harmonic/noise game composition; no human voice, sampled song or official recording",
+    "use": "Return to the previous chapter",
+    "source": "scripts/create_audio_v52.py",
+    "sha256": "b5e3a46ca1bb8092f1f2089c522c298119ff25f24c1f71d14426e6ecf40bcaf2"
+  }
+]

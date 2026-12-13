@@ -1,0 +1,857 @@
+[
+  {
+    "key": "v49-U06-run0",
+    "url": "/assets/v49/motion-b/U06-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U06-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U06-master.png",
+    "sourceSha256": "5ff943fe16f1d92eb3140caad1dba4a6141037f8506515cf679c2474b1e72236",
+    "sourceCrop": [
+      64,
+      29,
+      338,
+      454
+    ],
+    "scale": 0.6108597285067874,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U06-run1",
+    "url": "/assets/v49/motion-b/U06-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U06-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U06-master.png",
+    "sourceSha256": "5ff943fe16f1d92eb3140caad1dba4a6141037f8506515cf679c2474b1e72236",
+    "sourceCrop": [
+      489,
+      29,
+      687,
+      455
+    ],
+    "scale": 0.6108597285067874,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U06-run2",
+    "url": "/assets/v49/motion-b/U06-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U06-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U06-master.png",
+    "sourceSha256": "5ff943fe16f1d92eb3140caad1dba4a6141037f8506515cf679c2474b1e72236",
+    "sourceCrop": [
+      814,
+      30,
+      1062,
+      415
+    ],
+    "scale": 0.6108597285067874,
+    "baseline": 282,
+    "flightLift": 27,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U06-run3",
+    "url": "/assets/v49/motion-b/U06-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U06-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U06-master.png",
+    "sourceSha256": "5ff943fe16f1d92eb3140caad1dba4a6141037f8506515cf679c2474b1e72236",
+    "sourceCrop": [
+      1209,
+      30,
+      1472,
+      455
+    ],
+    "scale": 0.6108597285067874,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U06-run4",
+    "url": "/assets/v49/motion-b/U06-run4.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U06-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U06-master.png",
+    "sourceSha256": "5ff943fe16f1d92eb3140caad1dba4a6141037f8506515cf679c2474b1e72236",
+    "sourceCrop": [
+      112,
+      543,
+      291,
+      969
+    ],
+    "scale": 0.6108597285067874,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U06-run5",
+    "url": "/assets/v49/motion-b/U06-run5.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U06-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U06-master.png",
+    "sourceSha256": "5ff943fe16f1d92eb3140caad1dba4a6141037f8506515cf679c2474b1e72236",
+    "sourceCrop": [
+      433,
+      542,
+      687,
+      965
+    ],
+    "scale": 0.6108597285067874,
+    "baseline": 282,
+    "flightLift": 4,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U06-peace",
+    "url": "/assets/v49/motion-b/U06-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U06-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U06-master.png",
+    "sourceSha256": "5ff943fe16f1d92eb3140caad1dba4a6141037f8506515cf679c2474b1e72236",
+    "sourceCrop": [
+      846,
+      533,
+      1053,
+      975
+    ],
+    "scale": 0.6108597285067874,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U06-hug",
+    "url": "/assets/v49/motion-b/U06-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U06-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/hug-corrected-master.png",
+    "sourceSha256": "fca48255f6d02b4864720a6961f0e377bd300d19d2fc41752f07adf8674f9131",
+    "sourceCrop": [
+      142,
+      33,
+      410,
+      688
+    ],
+    "scale": 0.4122137404580153,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated standing pose; real alpha; normalized to common standing height."
+  },
+  {
+    "key": "v49-U06-called",
+    "url": "/assets/v49/motion-b/U06-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U06-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/called-master.png",
+    "sourceSha256": "fd3e5d08df99baf69619e3487a7e7fb1ad88e234da658b923c18075b4a274bdf",
+    "sourceCrop": [
+      119,
+      29,
+      409,
+      705
+    ],
+    "scale": 0.3994082840236686,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated standing pose; real alpha; normalized to common standing height."
+  },
+  {
+    "key": "v49-U07-run0",
+    "url": "/assets/v49/motion-b/U07-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U07-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U07-master.png",
+    "sourceSha256": "4fc09fd5c69e5a33024bd6752a22622ba7428a94bc7a573caf5581c03af7da35",
+    "sourceCrop": [
+      51,
+      21,
+      319,
+      453
+    ],
+    "scale": 0.6013363028953229,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U07-run1",
+    "url": "/assets/v49/motion-b/U07-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U07-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U07-master.png",
+    "sourceSha256": "4fc09fd5c69e5a33024bd6752a22622ba7428a94bc7a573caf5581c03af7da35",
+    "sourceCrop": [
+      492,
+      21,
+      669,
+      453
+    ],
+    "scale": 0.6013363028953229,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U07-run2",
+    "url": "/assets/v49/motion-b/U07-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U07-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U07-master.png",
+    "sourceSha256": "4fc09fd5c69e5a33024bd6752a22622ba7428a94bc7a573caf5581c03af7da35",
+    "sourceCrop": [
+      829,
+      20,
+      1074,
+      419
+    ],
+    "scale": 0.6013363028953229,
+    "baseline": 282,
+    "flightLift": 22,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U07-run3",
+    "url": "/assets/v49/motion-b/U07-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U07-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U07-master.png",
+    "sourceSha256": "4fc09fd5c69e5a33024bd6752a22622ba7428a94bc7a573caf5581c03af7da35",
+    "sourceCrop": [
+      1206,
+      22,
+      1469,
+      453
+    ],
+    "scale": 0.6013363028953229,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U07-run4",
+    "url": "/assets/v49/motion-b/U07-run4.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U07-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U07-master.png",
+    "sourceSha256": "4fc09fd5c69e5a33024bd6752a22622ba7428a94bc7a573caf5581c03af7da35",
+    "sourceCrop": [
+      92,
+      533,
+      285,
+      968
+    ],
+    "scale": 0.6013363028953229,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U07-run5",
+    "url": "/assets/v49/motion-b/U07-run5.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U07-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U07-master.png",
+    "sourceSha256": "4fc09fd5c69e5a33024bd6752a22622ba7428a94bc7a573caf5581c03af7da35",
+    "sourceCrop": [
+      437,
+      532,
+      682,
+      942
+    ],
+    "scale": 0.6013363028953229,
+    "baseline": 282,
+    "flightLift": 15,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U07-peace",
+    "url": "/assets/v49/motion-b/U07-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U07-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U07-master.png",
+    "sourceSha256": "4fc09fd5c69e5a33024bd6752a22622ba7428a94bc7a573caf5581c03af7da35",
+    "sourceCrop": [
+      866,
+      529,
+      1042,
+      978
+    ],
+    "scale": 0.6013363028953229,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U07-hug",
+    "url": "/assets/v49/motion-b/U07-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U07-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/hug-corrected-master.png",
+    "sourceSha256": "fca48255f6d02b4864720a6961f0e377bd300d19d2fc41752f07adf8674f9131",
+    "sourceCrop": [
+      564,
+      25,
+      787,
+      688
+    ],
+    "scale": 0.4072398190045249,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated standing pose; real alpha; normalized to common standing height."
+  },
+  {
+    "key": "v49-U07-called",
+    "url": "/assets/v49/motion-b/U07-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U07-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/called-master.png",
+    "sourceSha256": "fd3e5d08df99baf69619e3487a7e7fb1ad88e234da658b923c18075b4a274bdf",
+    "sourceCrop": [
+      550,
+      18,
+      806,
+      707
+    ],
+    "scale": 0.3918722786647315,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated standing pose; real alpha; normalized to common standing height."
+  },
+  {
+    "key": "v49-U08-run0",
+    "url": "/assets/v49/motion-b/U08-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U08-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U08-master.png",
+    "sourceSha256": "f8e9783ca7248a8b8cc421f246567ca65d5924faebad5b778d68631aa8163bc6",
+    "sourceCrop": [
+      74,
+      25,
+      328,
+      425
+    ],
+    "scale": 0.5986696230598669,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U08-run1",
+    "url": "/assets/v49/motion-b/U08-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U08-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U08-master.png",
+    "sourceSha256": "f8e9783ca7248a8b8cc421f246567ca65d5924faebad5b778d68631aa8163bc6",
+    "sourceCrop": [
+      488,
+      30,
+      670,
+      426
+    ],
+    "scale": 0.5986696230598669,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U08-run2",
+    "url": "/assets/v49/motion-b/U08-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U08-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U08-master.png",
+    "sourceSha256": "f8e9783ca7248a8b8cc421f246567ca65d5924faebad5b778d68631aa8163bc6",
+    "sourceCrop": [
+      825,
+      22,
+      1066,
+      399
+    ],
+    "scale": 0.5986696230598669,
+    "baseline": 282,
+    "flightLift": 14,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U08-run3",
+    "url": "/assets/v49/motion-b/U08-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U08-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U08-master.png",
+    "sourceSha256": "f8e9783ca7248a8b8cc421f246567ca65d5924faebad5b778d68631aa8163bc6",
+    "sourceCrop": [
+      1221,
+      32,
+      1438,
+      426
+    ],
+    "scale": 0.5986696230598669,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U08-run4",
+    "url": "/assets/v49/motion-b/U08-run4.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U08-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U08-master.png",
+    "sourceSha256": "f8e9783ca7248a8b8cc421f246567ca65d5924faebad5b778d68631aa8163bc6",
+    "sourceCrop": [
+      118,
+      544,
+      296,
+      967
+    ],
+    "scale": 0.5986696230598669,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U08-run5",
+    "url": "/assets/v49/motion-b/U08-run5.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U08-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U08-master.png",
+    "sourceSha256": "f8e9783ca7248a8b8cc421f246567ca65d5924faebad5b778d68631aa8163bc6",
+    "sourceCrop": [
+      432,
+      539,
+      686,
+      929
+    ],
+    "scale": 0.5986696230598669,
+    "baseline": 282,
+    "flightLift": 7,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U08-peace",
+    "url": "/assets/v49/motion-b/U08-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U08-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U08-master.png",
+    "sourceSha256": "f8e9783ca7248a8b8cc421f246567ca65d5924faebad5b778d68631aa8163bc6",
+    "sourceCrop": [
+      864,
+      535,
+      1051,
+      986
+    ],
+    "scale": 0.5986696230598669,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U08-hug",
+    "url": "/assets/v49/motion-b/U08-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U08-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/hug-corrected-master.png",
+    "sourceSha256": "fca48255f6d02b4864720a6961f0e377bd300d19d2fc41752f07adf8674f9131",
+    "sourceCrop": [
+      950,
+      35,
+      1180,
+      692
+    ],
+    "scale": 0.410958904109589,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated standing pose; real alpha; normalized to common standing height."
+  },
+  {
+    "key": "v49-U08-called",
+    "url": "/assets/v49/motion-b/U08-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U08-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/called-master.png",
+    "sourceSha256": "fd3e5d08df99baf69619e3487a7e7fb1ad88e234da658b923c18075b4a274bdf",
+    "sourceCrop": [
+      939,
+      31,
+      1204,
+      709
+    ],
+    "scale": 0.39823008849557523,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated standing pose; real alpha; normalized to common standing height."
+  },
+  {
+    "key": "v49-U09-run0",
+    "url": "/assets/v49/motion-b/U09-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U09-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U09-master.png",
+    "sourceSha256": "3a025135aa5126587a826a116760e257c414dea8d8bd06792688c793ad009924",
+    "sourceCrop": [
+      81,
+      27,
+      344,
+      447
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U09-run1",
+    "url": "/assets/v49/motion-b/U09-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U09-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U09-master.png",
+    "sourceSha256": "3a025135aa5126587a826a116760e257c414dea8d8bd06792688c793ad009924",
+    "sourceCrop": [
+      480,
+      26,
+      678,
+      448
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U09-run2",
+    "url": "/assets/v49/motion-b/U09-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U09-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U09-master.png",
+    "sourceSha256": "3a025135aa5126587a826a116760e257c414dea8d8bd06792688c793ad009924",
+    "sourceCrop": [
+      814,
+      24,
+      1069,
+      418
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 17,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U09-run3",
+    "url": "/assets/v49/motion-b/U09-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U09-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U09-master.png",
+    "sourceSha256": "3a025135aa5126587a826a116760e257c414dea8d8bd06792688c793ad009924",
+    "sourceCrop": [
+      1218,
+      29,
+      1435,
+      447
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U09-run4",
+    "url": "/assets/v49/motion-b/U09-run4.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U09-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U09-master.png",
+    "sourceSha256": "3a025135aa5126587a826a116760e257c414dea8d8bd06792688c793ad009924",
+    "sourceCrop": [
+      126,
+      539,
+      313,
+      986
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U09-run5",
+    "url": "/assets/v49/motion-b/U09-run5.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U09-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U09-master.png",
+    "sourceSha256": "3a025135aa5126587a826a116760e257c414dea8d8bd06792688c793ad009924",
+    "sourceCrop": [
+      443,
+      533,
+      694,
+      952
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 3,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U09-peace",
+    "url": "/assets/v49/motion-b/U09-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U09-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U09-master.png",
+    "sourceSha256": "3a025135aa5126587a826a116760e257c414dea8d8bd06792688c793ad009924",
+    "sourceCrop": [
+      862,
+      523,
+      1041,
+      988
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U09-hug",
+    "url": "/assets/v49/motion-b/U09-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U09-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/hug-corrected-master.png",
+    "sourceSha256": "fca48255f6d02b4864720a6961f0e377bd300d19d2fc41752f07adf8674f9131",
+    "sourceCrop": [
+      1336,
+      27,
+      1559,
+      692
+    ],
+    "scale": 0.40601503759398494,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated standing pose; real alpha; normalized to common standing height."
+  },
+  {
+    "key": "v49-U09-called",
+    "url": "/assets/v49/motion-b/U09-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U09-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/called-master.png",
+    "sourceSha256": "fd3e5d08df99baf69619e3487a7e7fb1ad88e234da658b923c18075b4a274bdf",
+    "sourceCrop": [
+      1342,
+      14,
+      1607,
+      709
+    ],
+    "scale": 0.38848920863309355,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated standing pose; real alpha; normalized to common standing height."
+  },
+  {
+    "key": "v49-U10-run0",
+    "url": "/assets/v49/motion-b/U10-run0.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U10-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U10-master.png",
+    "sourceSha256": "e824fb8b1e90f0f075434add62a98267067e0d694ef087bd0a3cce647ae2d32e",
+    "sourceCrop": [
+      58,
+      14,
+      325,
+      456
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U10-run1",
+    "url": "/assets/v49/motion-b/U10-run1.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U10-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U10-master.png",
+    "sourceSha256": "e824fb8b1e90f0f075434add62a98267067e0d694ef087bd0a3cce647ae2d32e",
+    "sourceCrop": [
+      475,
+      15,
+      708,
+      456
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U10-run2",
+    "url": "/assets/v49/motion-b/U10-run2.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U10-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U10-master.png",
+    "sourceSha256": "e824fb8b1e90f0f075434add62a98267067e0d694ef087bd0a3cce647ae2d32e",
+    "sourceCrop": [
+      836,
+      15,
+      1093,
+      424
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 21,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U10-run3",
+    "url": "/assets/v49/motion-b/U10-run3.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U10-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U10-master.png",
+    "sourceSha256": "e824fb8b1e90f0f075434add62a98267067e0d694ef087bd0a3cce647ae2d32e",
+    "sourceCrop": [
+      1234,
+      21,
+      1477,
+      457
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U10-run4",
+    "url": "/assets/v49/motion-b/U10-run4.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U10-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U10-master.png",
+    "sourceSha256": "e824fb8b1e90f0f075434add62a98267067e0d694ef087bd0a3cce647ae2d32e",
+    "sourceCrop": [
+      91,
+      533,
+      326,
+      991
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U10-run5",
+    "url": "/assets/v49/motion-b/U10-run5.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U10-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U10-master.png",
+    "sourceSha256": "e824fb8b1e90f0f075434add62a98267067e0d694ef087bd0a3cce647ae2d32e",
+    "sourceCrop": [
+      436,
+      529,
+      705,
+      958
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 9,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U10-peace",
+    "url": "/assets/v49/motion-b/U10-peace.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U10-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/U10-master.png",
+    "sourceSha256": "e824fb8b1e90f0f075434add62a98267067e0d694ef087bd0a3cce647ae2d32e",
+    "sourceCrop": [
+      854,
+      527,
+      1066,
+      992
+    ],
+    "scale": 0.5806451612903226,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated pose; real subject alpha; one shared scale for the identity atlas; no repeated two-frame substitution."
+  },
+  {
+    "key": "v49-U10-hug",
+    "url": "/assets/v49/motion-b/U10-hug.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U10-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/hug-corrected-master.png",
+    "sourceSha256": "fca48255f6d02b4864720a6961f0e377bd300d19d2fc41752f07adf8674f9131",
+    "sourceCrop": [
+      1693,
+      15,
+      1995,
+      692
+    ],
+    "scale": 0.3988183161004431,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated standing pose; real alpha; normalized to common standing height."
+  },
+  {
+    "key": "v49-U10-called",
+    "url": "/assets/v49/motion-b/U10-called.png",
+    "width": 192,
+    "height": 288,
+    "sourceId": "generated-motion-U10-v49",
+    "sourceFile": "/assets/v49/motion-b/sources/called-master.png",
+    "sourceSha256": "fd3e5d08df99baf69619e3487a7e7fb1ad88e234da658b923c18075b4a274bdf",
+    "sourceCrop": [
+      1747,
+      14,
+      2053,
+      709
+    ],
+    "scale": 0.38848920863309355,
+    "baseline": 282,
+    "flightLift": 0,
+    "note": "Genuine generated standing pose; real alpha; normalized to common standing height."
+  }
+]

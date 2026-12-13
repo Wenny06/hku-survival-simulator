@@ -1,0 +1,161 @@
+{
+  "revision": "4.6",
+  "date": "2026-12-12",
+  "timezone": "Asia/Hong_Kong",
+  "method": "Actual Chrome UI actions plus accelerated development-only ordinary-input full-game pilot. Not human manual full runs.",
+  "customStudents": [
+    {
+      "name": "Nova Li",
+      "gender": "female",
+      "initialSkill": "slow",
+      "initialRoute": "admiralty",
+      "initialCoinsEarned": 335,
+      "stars": [
+        5,
+        3,
+        5,
+        5,
+        5
+      ],
+      "missingImages": [],
+      "failures": 0
+    },
+    {
+      "name": "Kai Wu",
+      "gender": "male",
+      "skill": "slow",
+      "route": "hku",
+      "coinsEarned": 335,
+      "stars": [
+        5,
+        3,
+        5,
+        5,
+        5
+      ],
+      "missingImages": [],
+      "failures": 0
+    },
+    {
+      "name": "Nova Li",
+      "gender": "female",
+      "skill": "laser",
+      "route": "hku",
+      "coinsEarned": 298,
+      "stars": [
+        5,
+        3,
+        5,
+        5,
+        5
+      ],
+      "bossDestroyed": 24,
+      "missingImages": [],
+      "failures": 0
+    }
+  ],
+  "originalRegression": {
+    "student": "Matthew",
+    "route": "admiralty",
+    "skill": "shield",
+    "stars": [
+      5,
+      3,
+      5,
+      5,
+      5
+    ],
+    "missingImages": [],
+    "failures": 0
+  },
+  "purchases": {
+    "before": 855,
+    "steps": [
+      {
+        "item": "female-hair-2",
+        "price": 55,
+        "after": 800
+      },
+      {
+        "item": "female-top-1",
+        "price": 50,
+        "after": 750
+      },
+      {
+        "item": "all-bag-2",
+        "price": 55,
+        "after": 695
+      },
+      {
+        "item": "skill-laser",
+        "price": 240,
+        "after": 455
+      }
+    ],
+    "reloadBalance": 455,
+    "reloadAppearance": {
+      "gender": "female",
+      "hair": 2,
+      "top": 1,
+      "bottom": 0,
+      "onepiece": null,
+      "eyes": 0,
+      "glasses": 0,
+      "hat": 0,
+      "bag": 2
+    },
+    "reloadSkill": "laser",
+    "stableCustomIdAcrossEdit": true
+  },
+  "practice": {
+    "student": "Nova Li",
+    "chapter": "alarm",
+    "payouts": [
+      9,
+      9
+    ],
+    "balances": [
+      1097,
+      1106
+    ],
+    "fullClearCountAfter": 2
+  },
+  "storageUI": [
+    "Locked hair preview disables save and leaves coins unchanged",
+    "A space can be typed into custom name without jumping",
+    "Saved appearance/name/skill survives reload",
+    "Two custom students retain independent histories",
+    "Purchased global accessories and skills remain owned",
+    "Old histories receive one-time catch-up"
+  ],
+  "audio": {
+    "key": "voice_arrival_admiralty",
+    "browserDecodedDuration": 26.31,
+    "fullEndedObserved": true,
+    "transitionWaitedForEnd": true,
+    "cueCount": 9,
+    "content": "next station and interchange only"
+  },
+  "loading": {
+    "observed": [
+      "Chloe",
+      "Matthew",
+      "Iris",
+      "Chloe"
+    ],
+    "noConsecutiveRepeats": true,
+    "note": "Observed window crosses a bag boundary; all four distinct per complete bag verified in unit tests."
+  },
+  "artReview": [
+    "Complete custom bedroom with own hair/head on pillow under duvet",
+    "Neutral crowded train with revised244x450 seated student at430,635 and headscale0.82",
+    "Owned wardrobe previews, six hair choices and skill cards",
+    "Per-student custom portrait, face puzzle, report and album"
+  ],
+  "limits": [
+    "No new human manual full-route run",
+    "No physical mobile-device pass",
+    "No broad Safari/Firefox pass",
+    "No human/native-speaker listening audit"
+  ]
+}

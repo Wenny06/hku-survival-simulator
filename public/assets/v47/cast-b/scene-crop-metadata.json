@@ -1,0 +1,182 @@
+{
+  "U06": {
+    "source": "assets/v47/cast-b/sources/U06-scene-master.png",
+    "sha256": "b40816e1088b49ae995fd737eba60f5ec863360322ec9bc667da57182675a284",
+    "actualCrops": {
+      "sleep0": [
+        0,
+        125,
+        788,
+        568
+      ],
+      "sleep1": [
+        0,
+        125,
+        788,
+        568
+      ],
+      "reach0": [
+        0,
+        790,
+        788,
+        1233
+      ],
+      "reach1": [
+        0,
+        790,
+        788,
+        1233
+      ],
+      "train": [
+        0,
+        1415,
+        788,
+        1858
+      ]
+    }
+  },
+  "U07": {
+    "source": "assets/v47/cast-b/sources/U07-scene-master.png",
+    "sha256": "ffd5681f2a7afbc8699b85e2c10d5cb84638d548074ed5e435f8f35924499544",
+    "actualCrops": {
+      "sleep0": [
+        0,
+        40,
+        768,
+        472
+      ],
+      "sleep1": [
+        0,
+        552,
+        768,
+        984
+      ],
+      "reach0": [
+        768,
+        40,
+        1536,
+        472
+      ],
+      "reach1": [
+        768,
+        40,
+        1536,
+        472
+      ],
+      "train": [
+        768,
+        552,
+        1536,
+        984
+      ]
+    }
+  },
+  "U08": {
+    "source": "assets/v47/cast-b/sources/U08-scene-master.png",
+    "sha256": "86a135fa65c7a6b2f6bddd24f8120ab2cc52de41deec522e78eb451394127004",
+    "actualCrops": {
+      "sleep0": [
+        0,
+        40,
+        768,
+        472
+      ],
+      "sleep1": [
+        0,
+        552,
+        768,
+        984
+      ],
+      "reach0": [
+        768,
+        40,
+        1536,
+        472
+      ],
+      "reach1": [
+        768,
+        40,
+        1536,
+        472
+      ],
+      "train": [
+        768,
+        552,
+        1536,
+        984
+      ]
+    }
+  },
+  "U09": {
+    "source": "assets/v47/cast-b/sources/U09-scene-master.png",
+    "sha256": "e16ff47f983f9dae95a82dfbf562e94f8ec714a57957e8973214867ada32ee31",
+    "actualCrops": {
+      "sleep0": [
+        0,
+        40,
+        768,
+        472
+      ],
+      "sleep1": [
+        0,
+        552,
+        768,
+        984
+      ],
+      "reach0": [
+        768,
+        40,
+        1536,
+        472
+      ],
+      "reach1": [
+        768,
+        40,
+        1536,
+        472
+      ],
+      "train": [
+        768,
+        552,
+        1536,
+        984
+      ]
+    }
+  },
+  "U10": {
+    "source": "assets/v47/cast-b/sources/U10-scene-master.png",
+    "sha256": "c0aa915bfdf538ea3cd666c7ca20b9508a02a28f53f43d8a4eb2af8a4aa906ed",
+    "actualCrops": {
+      "sleep0": [
+        0,
+        40,
+        768,
+        472
+      ],
+      "sleep1": [
+        0,
+        552,
+        768,
+        984
+      ],
+      "reach0": [
+        768,
+        40,
+        1536,
+        472
+      ],
+      "reach1": [
+        768,
+        40,
+        1536,
+        472
+      ],
+      "train": [
+        768,
+        552,
+        1536,
+        984
+      ]
+    }
+  }
+}

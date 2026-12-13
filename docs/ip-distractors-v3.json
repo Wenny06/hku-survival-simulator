@@ -1,0 +1,224 @@
+[
+  {
+    "id": "iron-man",
+    "names": {
+      "en": "Iron Man",
+      "zh": "钢铁侠"
+    },
+    "category": {
+      "en": "Marvel",
+      "zh": "漫威"
+    },
+    "distractorOnly": true,
+    "imageTarget": false,
+    "source_pages": [
+      "https://www.disneylatino.com/novedades/the-avengers-quienes-son-y-cuales-son-sus-poderes"
+    ],
+    "verification": "Disney official Avengers article explicitly identifies these Marvel characters. Names only; no new image source or target.",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "captain-america",
+    "names": {
+      "en": "Captain America",
+      "zh": "美国队长"
+    },
+    "category": {
+      "en": "Marvel",
+      "zh": "漫威"
+    },
+    "distractorOnly": true,
+    "imageTarget": false,
+    "source_pages": [
+      "https://www.disneylatino.com/novedades/the-avengers-quienes-son-y-cuales-son-sus-poderes"
+    ],
+    "verification": "Disney official Avengers article explicitly identifies these Marvel characters. Names only; no new image source or target.",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "hulk",
+    "names": {
+      "en": "Hulk",
+      "zh": "绿巨人"
+    },
+    "category": {
+      "en": "Marvel",
+      "zh": "漫威"
+    },
+    "distractorOnly": true,
+    "imageTarget": false,
+    "source_pages": [
+      "https://www.disneylatino.com/novedades/the-avengers-quienes-son-y-cuales-son-sus-poderes"
+    ],
+    "verification": "Disney official Avengers article explicitly identifies these Marvel characters. Names only; no new image source or target.",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "charmander",
+    "names": {
+      "en": "Charmander",
+      "zh": "小火龙"
+    },
+    "category": {
+      "en": "Pokémon",
+      "zh": "宝可梦"
+    },
+    "distractorOnly": true,
+    "imageTarget": false,
+    "source_pages": [
+      "https://www.pokemon.com/pokedex/"
+    ],
+    "verification": "Official Pokémon Pokédex index lists #4 Charmander, #7 Squirtle and #133 Eevee. Standard Chinese localized character names.",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "squirtle",
+    "names": {
+      "en": "Squirtle",
+      "zh": "杰尼龟"
+    },
+    "category": {
+      "en": "Pokémon",
+      "zh": "宝可梦"
+    },
+    "distractorOnly": true,
+    "imageTarget": false,
+    "source_pages": [
+      "https://www.pokemon.com/pokedex/"
+    ],
+    "verification": "Official Pokémon Pokédex index lists #4 Charmander, #7 Squirtle and #133 Eevee. Standard Chinese localized character names.",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "eevee",
+    "names": {
+      "en": "Eevee",
+      "zh": "伊布"
+    },
+    "category": {
+      "en": "Pokémon",
+      "zh": "宝可梦"
+    },
+    "distractorOnly": true,
+    "imageTarget": false,
+    "source_pages": [
+      "https://www.pokemon.com/pokedex/"
+    ],
+    "verification": "Official Pokémon Pokédex index lists #4 Charmander, #7 Squirtle and #133 Eevee. Standard Chinese localized character names.",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "molly",
+    "names": {
+      "en": "MOLLY",
+      "zh": "MOLLY"
+    },
+    "category": {
+      "en": "Designer toys",
+      "zh": "潮玩"
+    },
+    "distractorOnly": true,
+    "imageTarget": false,
+    "source_pages": [
+      "https://www.popmart.com/us/collection/27",
+      "https://www.popmart.com/us/collection/412"
+    ],
+    "verification": "Current POP MART official catalogs explicitly list the respective IP/product names. Brand spellings retained in both interface languages.",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "dimoo",
+    "names": {
+      "en": "DIMOO",
+      "zh": "DIMOO"
+    },
+    "category": {
+      "en": "Designer toys",
+      "zh": "潮玩"
+    },
+    "distractorOnly": true,
+    "imageTarget": false,
+    "source_pages": [
+      "https://www.popmart.com/us/collection/27",
+      "https://www.popmart.com/us/collection/412"
+    ],
+    "verification": "Current POP MART official catalogs explicitly list the respective IP/product names. Brand spellings retained in both interface languages.",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "crybaby",
+    "names": {
+      "en": "CRYBABY",
+      "zh": "CRYBABY"
+    },
+    "category": {
+      "en": "Designer toys",
+      "zh": "潮玩"
+    },
+    "distractorOnly": true,
+    "imageTarget": false,
+    "source_pages": [
+      "https://www.popmart.com/us/collection/27",
+      "https://www.popmart.com/us/collection/412"
+    ],
+    "verification": "Current POP MART official catalogs explicitly list the respective IP/product names. Brand spellings retained in both interface languages.",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "nailong",
+    "names": {
+      "en": "Nailong",
+      "zh": "奶龙"
+    },
+    "category": {
+      "en": "Internet memes",
+      "zh": "网络热梗"
+    },
+    "distractorOnly": true,
+    "imageTarget": false,
+    "source_pages": [
+      "https://knowyourmeme.com/memes/nailong/",
+      "https://news.southcn.com/node_08203b6b14/5c38574ae9.shtml"
+    ],
+    "verification": "Meme reference entry and recent 南方网 reporting distinguish Nailong from the Milk Frog/Naiwa derivative. It is a separate distractor identity, not an alias of milk-frog.",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "doge",
+    "names": {
+      "en": "Doge",
+      "zh": "Doge（柴犬）"
+    },
+    "category": {
+      "en": "Internet memes",
+      "zh": "网络热梗"
+    },
+    "distractorOnly": true,
+    "imageTarget": false,
+    "source_pages": [
+      "https://knowyourmeme.com/sensitive/memes/doge",
+      "https://www.dictionary.com/culture/memes/doge"
+    ],
+    "verification": "Retrieved search results identify Doge as the recognizable Shiba Inu internet meme. This is the meme identity, not the cryptocurrency.",
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "pepe",
+    "names": {
+      "en": "Pepe the Frog",
+      "zh": "悲伤蛙"
+    },
+    "category": {
+      "en": "Internet memes",
+      "zh": "网络热梗"
+    },
+    "distractorOnly": true,
+    "imageTarget": false,
+    "source_pages": [
+      "https://knowyourmeme.com/memes/pepe-the-frog",
+      "https://www.dictionary.com/culture/memes/pepe-the-frog"
+    ],
+    "verification": "Retrieved reference results identify the original cartoon frog/internet meme. Plain character name only; no political variant or related imagery is supplied.",
+    "verified_on": "2026-12-12"
+  }
+]

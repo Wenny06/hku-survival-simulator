@@ -1,0 +1,34 @@
+/* The scrolling grid sizes rows from content, rather than squeezing nested
+ * cards into the viewport's remaining height. The taller card sets its row. */
+.shop-v51 .shop-products:has(>.shop-product:is([data-product="skill-ant"],[data-product="skill-cannon"])){
+ grid-auto-rows:max-content;
+ align-items:stretch;
+}
+
+/* Natural content height and the parent's shared row align both action rows,
+ * including when the English title or description wraps onto more lines. */
+.shop-v51 .shop-product:is([data-product="skill-ant"],[data-product="skill-cannon"]){
+ display:flex;flex-direction:column;align-items:flex-start;align-self:stretch;
+ height:auto;min-height:min-content;min-width:0;
+ gap:calc(8*var(--u));padding:calc(18*var(--u));
+}
+.shop-v51 .shop-product:is([data-product="skill-ant"],[data-product="skill-cannon"])>.shop-product-art{
+ flex:0 0 auto;width:calc(79*var(--u));height:calc(79*var(--u));max-width:100%;margin:0;
+}
+.shop-v51 .shop-product:is([data-product="skill-ant"],[data-product="skill-cannon"])>h3{
+ flex:0 0 auto;min-width:0;max-width:100%;margin:0;overflow-wrap:anywhere;
+}
+.shop-v51 .shop-product:is([data-product="skill-ant"],[data-product="skill-cannon"])>.skill-passive74{
+ display:none;
+}
+.shop-v51 .shop-product:is([data-product="skill-ant"],[data-product="skill-cannon"])>p{
+ flex:0 0 auto;min-width:0;min-height:0;width:100%;margin:0 0 calc(6*var(--u));overflow-wrap:anywhere;
+}
+.shop-v51 .shop-product:is([data-product="skill-ant"],[data-product="skill-cannon"])>.shop-product-actions{
+ flex:0 0 auto;display:flex;justify-content:space-between;align-items:stretch;
+ width:100%;min-width:0;margin-top:auto;padding-top:calc(4*var(--u));
+}
+.shop-v51 .shop-product:is([data-product="skill-ant"],[data-product="skill-cannon"])>.shop-product-actions>.button{
+ flex:0 1 auto;min-width:0;min-height:calc(34*var(--u));margin:0;
+ display:inline-flex;align-items:center;justify-content:center;white-space:normal;
+}

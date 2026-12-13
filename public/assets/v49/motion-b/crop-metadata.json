@@ -1,0 +1,497 @@
+{
+  "U06": {
+    "name": "Sienna",
+    "atlas": "public/assets/v49/motion-b/sources/U06-master.png",
+    "atlasSha256": "5ff943fe16f1d92eb3140caad1dba4a6141037f8506515cf679c2474b1e72236",
+    "sharedScale": 0.6108597285067874,
+    "poses": {
+      "run0": {
+        "actualAlphaBounds": [
+          64,
+          29,
+          338,
+          454
+        ],
+        "scale": 0.6108597285067874,
+        "flightLift": 0
+      },
+      "run1": {
+        "actualAlphaBounds": [
+          489,
+          29,
+          687,
+          455
+        ],
+        "scale": 0.6108597285067874,
+        "flightLift": 0
+      },
+      "run2": {
+        "actualAlphaBounds": [
+          814,
+          30,
+          1062,
+          415
+        ],
+        "scale": 0.6108597285067874,
+        "flightLift": 27
+      },
+      "run3": {
+        "actualAlphaBounds": [
+          1209,
+          30,
+          1472,
+          455
+        ],
+        "scale": 0.6108597285067874,
+        "flightLift": 0
+      },
+      "run4": {
+        "actualAlphaBounds": [
+          112,
+          543,
+          291,
+          969
+        ],
+        "scale": 0.6108597285067874,
+        "flightLift": 0
+      },
+      "run5": {
+        "actualAlphaBounds": [
+          433,
+          542,
+          687,
+          965
+        ],
+        "scale": 0.6108597285067874,
+        "flightLift": 4
+      },
+      "peace": {
+        "actualAlphaBounds": [
+          846,
+          533,
+          1053,
+          975
+        ],
+        "scale": 0.6108597285067874,
+        "flightLift": 0
+      },
+      "hug": {
+        "actualAlphaBounds": [
+          142,
+          33,
+          410,
+          688
+        ],
+        "scale": 0.4122137404580153,
+        "source": "hug-corrected-master.png",
+        "correction": "Duplicate hip bags removed; exactly one chest-held bag."
+      },
+      "called": {
+        "actualAlphaBounds": [
+          119,
+          29,
+          409,
+          705
+        ],
+        "scale": 0.3994082840236686,
+        "source": "called-master.png"
+      }
+    }
+  },
+  "U07": {
+    "name": "Rowan",
+    "atlas": "public/assets/v49/motion-b/sources/U07-master.png",
+    "atlasSha256": "4fc09fd5c69e5a33024bd6752a22622ba7428a94bc7a573caf5581c03af7da35",
+    "sharedScale": 0.6013363028953229,
+    "poses": {
+      "run0": {
+        "actualAlphaBounds": [
+          51,
+          21,
+          319,
+          453
+        ],
+        "scale": 0.6013363028953229,
+        "flightLift": 0
+      },
+      "run1": {
+        "actualAlphaBounds": [
+          492,
+          21,
+          669,
+          453
+        ],
+        "scale": 0.6013363028953229,
+        "flightLift": 0
+      },
+      "run2": {
+        "actualAlphaBounds": [
+          829,
+          20,
+          1074,
+          419
+        ],
+        "scale": 0.6013363028953229,
+        "flightLift": 22
+      },
+      "run3": {
+        "actualAlphaBounds": [
+          1206,
+          22,
+          1469,
+          453
+        ],
+        "scale": 0.6013363028953229,
+        "flightLift": 0
+      },
+      "run4": {
+        "actualAlphaBounds": [
+          92,
+          533,
+          285,
+          968
+        ],
+        "scale": 0.6013363028953229,
+        "flightLift": 0
+      },
+      "run5": {
+        "actualAlphaBounds": [
+          437,
+          532,
+          682,
+          942
+        ],
+        "scale": 0.6013363028953229,
+        "flightLift": 15
+      },
+      "peace": {
+        "actualAlphaBounds": [
+          866,
+          529,
+          1042,
+          978
+        ],
+        "scale": 0.6013363028953229,
+        "flightLift": 0
+      },
+      "hug": {
+        "actualAlphaBounds": [
+          564,
+          25,
+          787,
+          688
+        ],
+        "scale": 0.4072398190045249,
+        "source": "hug-corrected-master.png",
+        "correction": "Duplicate hip bags removed; exactly one chest-held bag."
+      },
+      "called": {
+        "actualAlphaBounds": [
+          550,
+          18,
+          806,
+          707
+        ],
+        "scale": 0.3918722786647315,
+        "source": "called-master.png"
+      }
+    }
+  },
+  "U08": {
+    "name": "Aria",
+    "atlas": "public/assets/v49/motion-b/sources/U08-master.png",
+    "atlasSha256": "f8e9783ca7248a8b8cc421f246567ca65d5924faebad5b778d68631aa8163bc6",
+    "sharedScale": 0.5986696230598669,
+    "poses": {
+      "run0": {
+        "actualAlphaBounds": [
+          74,
+          25,
+          328,
+          425
+        ],
+        "scale": 0.5986696230598669,
+        "flightLift": 0
+      },
+      "run1": {
+        "actualAlphaBounds": [
+          488,
+          30,
+          670,
+          426
+        ],
+        "scale": 0.5986696230598669,
+        "flightLift": 0
+      },
+      "run2": {
+        "actualAlphaBounds": [
+          825,
+          22,
+          1066,
+          399
+        ],
+        "scale": 0.5986696230598669,
+        "flightLift": 14
+      },
+      "run3": {
+        "actualAlphaBounds": [
+          1221,
+          32,
+          1438,
+          426
+        ],
+        "scale": 0.5986696230598669,
+        "flightLift": 0
+      },
+      "run4": {
+        "actualAlphaBounds": [
+          118,
+          544,
+          296,
+          967
+        ],
+        "scale": 0.5986696230598669,
+        "flightLift": 0
+      },
+      "run5": {
+        "actualAlphaBounds": [
+          432,
+          539,
+          686,
+          929
+        ],
+        "scale": 0.5986696230598669,
+        "flightLift": 7
+      },
+      "peace": {
+        "actualAlphaBounds": [
+          864,
+          535,
+          1051,
+          986
+        ],
+        "scale": 0.5986696230598669,
+        "flightLift": 0
+      },
+      "hug": {
+        "actualAlphaBounds": [
+          950,
+          35,
+          1180,
+          692
+        ],
+        "scale": 0.410958904109589,
+        "source": "hug-corrected-master.png",
+        "correction": "Duplicate hip bags removed; exactly one chest-held bag."
+      },
+      "called": {
+        "actualAlphaBounds": [
+          939,
+          31,
+          1204,
+          709
+        ],
+        "scale": 0.39823008849557523,
+        "source": "called-master.png"
+      }
+    }
+  },
+  "U09": {
+    "name": "Hugo",
+    "atlas": "public/assets/v49/motion-b/sources/U09-master.png",
+    "atlasSha256": "3a025135aa5126587a826a116760e257c414dea8d8bd06792688c793ad009924",
+    "sharedScale": 0.5806451612903226,
+    "poses": {
+      "run0": {
+        "actualAlphaBounds": [
+          81,
+          27,
+          344,
+          447
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 0
+      },
+      "run1": {
+        "actualAlphaBounds": [
+          480,
+          26,
+          678,
+          448
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 0
+      },
+      "run2": {
+        "actualAlphaBounds": [
+          814,
+          24,
+          1069,
+          418
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 17
+      },
+      "run3": {
+        "actualAlphaBounds": [
+          1218,
+          29,
+          1435,
+          447
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 0
+      },
+      "run4": {
+        "actualAlphaBounds": [
+          126,
+          539,
+          313,
+          986
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 0
+      },
+      "run5": {
+        "actualAlphaBounds": [
+          443,
+          533,
+          694,
+          952
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 3
+      },
+      "peace": {
+        "actualAlphaBounds": [
+          862,
+          523,
+          1041,
+          988
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 0
+      },
+      "hug": {
+        "actualAlphaBounds": [
+          1336,
+          27,
+          1559,
+          692
+        ],
+        "scale": 0.40601503759398494,
+        "source": "hug-corrected-master.png",
+        "correction": "Duplicate hip bags removed; exactly one chest-held bag."
+      },
+      "called": {
+        "actualAlphaBounds": [
+          1342,
+          14,
+          1607,
+          709
+        ],
+        "scale": 0.38848920863309355,
+        "source": "called-master.png"
+      }
+    }
+  },
+  "U10": {
+    "name": "Luna",
+    "atlas": "public/assets/v49/motion-b/sources/U10-master.png",
+    "atlasSha256": "e824fb8b1e90f0f075434add62a98267067e0d694ef087bd0a3cce647ae2d32e",
+    "sharedScale": 0.5806451612903226,
+    "poses": {
+      "run0": {
+        "actualAlphaBounds": [
+          58,
+          14,
+          325,
+          456
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 0
+      },
+      "run1": {
+        "actualAlphaBounds": [
+          475,
+          15,
+          708,
+          456
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 0
+      },
+      "run2": {
+        "actualAlphaBounds": [
+          836,
+          15,
+          1093,
+          424
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 21
+      },
+      "run3": {
+        "actualAlphaBounds": [
+          1234,
+          21,
+          1477,
+          457
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 0
+      },
+      "run4": {
+        "actualAlphaBounds": [
+          91,
+          533,
+          326,
+          991
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 0
+      },
+      "run5": {
+        "actualAlphaBounds": [
+          436,
+          529,
+          705,
+          958
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 9
+      },
+      "peace": {
+        "actualAlphaBounds": [
+          854,
+          527,
+          1066,
+          992
+        ],
+        "scale": 0.5806451612903226,
+        "flightLift": 0
+      },
+      "hug": {
+        "actualAlphaBounds": [
+          1693,
+          15,
+          1995,
+          692
+        ],
+        "scale": 0.3988183161004431,
+        "source": "hug-corrected-master.png",
+        "correction": "Duplicate hip bags removed; exactly one chest-held bag."
+      },
+      "called": {
+        "actualAlphaBounds": [
+          1747,
+          14,
+          2053,
+          709
+        ],
+        "scale": 0.38848920863309355,
+        "source": "called-master.png"
+      }
+    }
+  }
+}

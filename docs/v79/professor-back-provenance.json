@@ -1,0 +1,24 @@
+{
+  "asset": "public/assets/v79/professor-back.png",
+  "runtimeKey": "v2-prof-board",
+  "master": "docs/v79/professor-back-master.png",
+  "tool": "built-in image_gen.imagegen",
+  "intent": "strict rear professor lecture sprite",
+  "references": [
+    "public/assets/v2/professor-board.png",
+    "public/assets/v2/professor-teach.png"
+  ],
+  "size": [
+    260,
+    460
+  ],
+  "alphaBounds": [
+    47,
+    12,
+    211,
+    452
+  ],
+  "footBaselineExclusive": 452,
+  "runtimeSha256": "da0b11c59c7c8511f21892992b2e6d2e3319670d0be631db16aac64c58fba12d",
+  "preparation": "Preserved generated artwork; removed alpha<=4 numerical background noise, cropped transparent margins, nearest-neighbour scaled visible height to440px, placed top12px on260x460 transparent canvas. No anatomy repainting."
+}

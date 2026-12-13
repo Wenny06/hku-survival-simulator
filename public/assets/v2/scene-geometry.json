@@ -1,0 +1,498 @@
+{
+  "v2-bedroom-M01-0": {
+    "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+    "bedBounds": [
+      22,
+      320,
+      974,
+      604
+    ],
+    "tableTopY": 604,
+    "alarmDragBounds": [
+      175,
+      630,
+      850,
+      695
+    ],
+    "ctaSafeBounds": [
+      1000,
+      375,
+      1240,
+      555
+    ],
+    "rightHandOrigin": [
+      418,
+      493
+    ],
+    "rightArm": {
+      "shoulder": [
+        408,
+        390
+      ],
+      "elbow": [
+        476,
+        452
+      ],
+      "wrist": [
+        418,
+        493
+      ],
+      "handCenter": [
+        382,
+        514
+      ],
+      "fingertip": [
+        354,
+        542
+      ]
+    }
+  },
+  "v2-bedroom-M01-1": {
+    "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+    "bedBounds": [
+      22,
+      320,
+      974,
+      604
+    ],
+    "tableTopY": 604,
+    "alarmDragBounds": [
+      175,
+      630,
+      850,
+      695
+    ],
+    "ctaSafeBounds": [
+      1000,
+      375,
+      1240,
+      555
+    ],
+    "rightHandOrigin": [
+      415,
+      506
+    ],
+    "rightArm": {
+      "shoulder": [
+        409,
+        384
+      ],
+      "elbow": [
+        460,
+        457
+      ],
+      "wrist": [
+        415,
+        506
+      ],
+      "handCenter": [
+        381,
+        538
+      ],
+      "fingertip": [
+        340,
+        570
+      ]
+    }
+  },
+  "v2-train-M01": {
+    "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+    "heroFace": [
+      450,
+      302
+    ],
+    "heroSeat": [
+      437,
+      466
+    ],
+    "heroBounds": [
+      355,
+      244,
+      591,
+      659
+    ],
+    "heroFeet": [
+      [
+        422,
+        641
+      ],
+      [
+        562,
+        625
+      ]
+    ],
+    "integratedHero": true
+  },
+  "v2-bedroom-F01-0": {
+    "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+    "bedBounds": [
+      64,
+      350,
+      1088,
+      698
+    ],
+    "tableTopY": 608,
+    "alarmDragBounds": [
+      175,
+      630,
+      850,
+      695
+    ],
+    "ctaSafeBounds": [
+      1000,
+      375,
+      1240,
+      555
+    ],
+    "rightHandOrigin": [
+      482,
+      528
+    ],
+    "rightArm": {
+      "shoulder": [
+        459,
+        402
+      ],
+      "elbow": [
+        560,
+        481
+      ],
+      "wrist": [
+        482,
+        528
+      ],
+      "handCenter": [
+        448,
+        543
+      ],
+      "fingertip": [
+        421,
+        562
+      ]
+    }
+  },
+  "v2-bedroom-F01-1": {
+    "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+    "bedBounds": [
+      64,
+      350,
+      1088,
+      698
+    ],
+    "tableTopY": 608,
+    "alarmDragBounds": [
+      175,
+      630,
+      850,
+      695
+    ],
+    "ctaSafeBounds": [
+      1000,
+      375,
+      1240,
+      555
+    ],
+    "rightHandOrigin": [
+      465,
+      554
+    ],
+    "rightArm": {
+      "shoulder": [
+        457,
+        426
+      ],
+      "elbow": [
+        500,
+        496
+      ],
+      "wrist": [
+        465,
+        554
+      ],
+      "handCenter": [
+        421,
+        575
+      ],
+      "fingertip": [
+        385,
+        608
+      ]
+    }
+  },
+  "v2-train-F01": {
+    "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+    "heroFace": [
+      461,
+      276
+    ],
+    "heroSeat": [
+      457,
+      489
+    ],
+    "heroBounds": [
+      377,
+      223,
+      596,
+      666
+    ],
+    "heroFeet": [
+      [
+        517,
+        654
+      ],
+      [
+        567,
+        646
+      ]
+    ],
+    "integratedHero": true
+  },
+  "v2-bedroom-M02-0": {
+    "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+    "bedBounds": [
+      10,
+      160,
+      1010,
+      572
+    ],
+    "tableTopY": 571,
+    "alarmDragBounds": [
+      175,
+      630,
+      850,
+      695
+    ],
+    "ctaSafeBounds": [
+      1000,
+      375,
+      1240,
+      555
+    ],
+    "rightHandOrigin": [
+      470,
+      399
+    ],
+    "rightArm": {
+      "shoulder": [
+        423,
+        274
+      ],
+      "elbow": [
+        541,
+        340
+      ],
+      "wrist": [
+        470,
+        399
+      ],
+      "handCenter": [
+        438,
+        425
+      ],
+      "fingertip": [
+        412,
+        463
+      ]
+    }
+  },
+  "v2-bedroom-M02-1": {
+    "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+    "bedBounds": [
+      10,
+      160,
+      1010,
+      572
+    ],
+    "tableTopY": 571,
+    "alarmDragBounds": [
+      175,
+      630,
+      850,
+      695
+    ],
+    "ctaSafeBounds": [
+      1000,
+      375,
+      1240,
+      555
+    ],
+    "rightHandOrigin": [
+      455,
+      481
+    ],
+    "rightArm": {
+      "shoulder": [
+        445,
+        292
+      ],
+      "elbow": [
+        478,
+        392
+      ],
+      "wrist": [
+        455,
+        481
+      ],
+      "handCenter": [
+        409,
+        507
+      ],
+      "fingertip": [
+        379,
+        567
+      ]
+    }
+  },
+  "v2-train-M02": {
+    "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+    "heroFace": [
+      454,
+      277
+    ],
+    "heroSeat": [
+      491,
+      478
+    ],
+    "heroBounds": [
+      389,
+      230,
+      633,
+      678
+    ],
+    "heroFeet": [
+      [
+        514,
+        660
+      ],
+      [
+        596,
+        641
+      ]
+    ],
+    "integratedHero": true
+  },
+  "v2-bedroom-F02-0": {
+    "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+    "bedBounds": [
+      45,
+      374,
+      983,
+      613
+    ],
+    "tableTopY": 612,
+    "alarmDragBounds": [
+      175,
+      630,
+      850,
+      695
+    ],
+    "ctaSafeBounds": [
+      1000,
+      375,
+      1240,
+      555
+    ],
+    "rightHandOrigin": [
+      479,
+      545
+    ],
+    "rightArm": {
+      "shoulder": [
+        429,
+        443
+      ],
+      "elbow": [
+        421,
+        551
+      ],
+      "wrist": [
+        479,
+        545
+      ],
+      "handCenter": [
+        527,
+        545
+      ],
+      "fingertip": [
+        559,
+        562
+      ]
+    }
+  },
+  "v2-bedroom-F02-1": {
+    "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+    "bedBounds": [
+      45,
+      374,
+      983,
+      613
+    ],
+    "tableTopY": 612,
+    "alarmDragBounds": [
+      175,
+      630,
+      850,
+      695
+    ],
+    "ctaSafeBounds": [
+      1000,
+      375,
+      1240,
+      555
+    ],
+    "rightHandOrigin": [
+      499,
+      551
+    ],
+    "rightArm": {
+      "shoulder": [
+        439,
+        444
+      ],
+      "elbow": [
+        484,
+        523
+      ],
+      "wrist": [
+        499,
+        551
+      ],
+      "handCenter": [
+        550,
+        576
+      ],
+      "fingertip": [
+        586,
+        606
+      ]
+    }
+  },
+  "v2-train-F02": {
+    "coordinateSystem": "1280x720; bounds [left,top,right,bottom]",
+    "heroFace": [
+      439,
+      302
+    ],
+    "heroSeat": [
+      472,
+      489
+    ],
+    "heroBounds": [
+      377,
+      253,
+      596,
+      667
+    ],
+    "heroFeet": [
+      [
+        535,
+        653
+      ],
+      [
+        573,
+        643
+      ]
+    ],
+    "integratedHero": true
+  }
+}

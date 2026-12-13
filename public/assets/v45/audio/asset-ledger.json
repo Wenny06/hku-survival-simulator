@@ -1,0 +1,1210 @@
+[
+  {
+    "key": "bgm_runner_fast",
+    "kind": "loop",
+    "duration_seconds": 14.545458,
+    "master_duration_seconds": 14.545458,
+    "peak_dbfs": -13.25,
+    "rms_dbfs": -27.92,
+    "master": {
+      "duration": 14.545458,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 2792772,
+      "sha256": "d817ffeac376865b6e619a3e239cc55b21f19bcf328dda38797f8a35cb0a2106"
+    },
+    "mp3": {
+      "duration": 14.592,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 233900,
+      "sha256": "0907df0b316fb9c96231e88e57c2f04db47e683a09158f45c52d34721b8905e7",
+      "decoded_duration": 14.545458333333332
+    },
+    "ogg": {
+      "duration": 14.545458,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 173527,
+      "sha256": "154b2453bc83f9d436fd30ed0dcbffbfbcdcd2b2918e878ebccf7aa73a2c4121",
+      "decoded_duration": 14.545458333333332
+    }
+  },
+  {
+    "key": "bgm_boss_tense",
+    "kind": "loop",
+    "duration_seconds": 12.631583,
+    "master_duration_seconds": 12.631583,
+    "peak_dbfs": -14.72,
+    "rms_dbfs": -27.08,
+    "master": {
+      "duration": 12.631583,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 2425308,
+      "sha256": "3c4174205637d5405ff3f08a45dacfbefdd5b1cf380bfb92266a507c5674c9bb"
+    },
+    "mp3": {
+      "duration": 12.672,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 203180,
+      "sha256": "550f728dd2155f72c4ba2e4856218c0a1729888a5caf1e2d4d9450b6f1883a11",
+      "decoded_duration": 12.631583333333333
+    },
+    "ogg": {
+      "duration": 12.631583,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 161130,
+      "sha256": "e58b68d797e6628bafbf9b409b5b44102fe65666c68370620159ab329eb99f6c",
+      "decoded_duration": 12.631583333333333
+    }
+  },
+  {
+    "key": "amb_steps_light",
+    "kind": "loop",
+    "duration_seconds": 7.272979,
+    "master_duration_seconds": 7.272729,
+    "peak_dbfs": -30.04,
+    "rms_dbfs": -49.44,
+    "master": {
+      "duration": 7.272729,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 1396408,
+      "sha256": "bba51e2e4074bae41256d3c7f0fe1209944d24642c23e281acc1d4c0ea091e19"
+    },
+    "mp3": {
+      "duration": 7.32,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 117548,
+      "sha256": "a909e77829f441060f0e6fcb5f2ab878a4a6d7bbc8e502afd7ad152202da9c88",
+      "decoded_duration": 7.2729791666666666
+    },
+    "ogg": {
+      "duration": 7.272729,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 84519,
+      "sha256": "ce676d759a254fa7df93e99d145bfefefbecb655ceebdd3de0f0e3719899bb96",
+      "decoded_duration": 7.272729166666666
+    }
+  },
+  {
+    "key": "amb_alarm_grip",
+    "kind": "loop",
+    "duration_seconds": 4.0,
+    "master_duration_seconds": 4.0,
+    "peak_dbfs": -20.57,
+    "rms_dbfs": -32.11,
+    "master": {
+      "duration": 4.0,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 768044,
+      "sha256": "b96b55c90bc66a77429ab1c50eb8700a65a9ab412bced133f88a394c5ef8ac86"
+    },
+    "mp3": {
+      "duration": 4.032,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 64940,
+      "sha256": "c2a4053f727b0ec51cdedf968730df9d27c3eaa6a83ee146b8230b222f5d0f2a",
+      "decoded_duration": 4.0
+    },
+    "ogg": {
+      "duration": 4.0,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 44589,
+      "sha256": "c6a9016a29941b39f2df3aec2d22bc251263bf8e525c4df0b4d9035045eace8f",
+      "decoded_duration": 4.0
+    }
+  },
+  {
+    "key": "sfx_input",
+    "kind": "sfx",
+    "duration_seconds": 0.11,
+    "master_duration_seconds": 0.11,
+    "peak_dbfs": -20.65,
+    "rms_dbfs": -31.0,
+    "master": {
+      "duration": 0.11,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 21164,
+      "sha256": "a522a2868772be8837886141146463b0609fe98e8961a57034e897dd6118ee3a"
+    },
+    "mp3": {
+      "duration": 0.144,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 2732,
+      "sha256": "5fcf815107f406cb98430bdfb2e72bb0f0bca5d6e59f102b5c402bdb979534f0",
+      "decoded_duration": 0.11
+    },
+    "ogg": {
+      "duration": 0.11,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 5704,
+      "sha256": "d3cbdc5b3204f499d09421c353d8962e907da0eddaa396a032369dd03a692e1f",
+      "decoded_duration": 0.10733333333333334
+    }
+  },
+  {
+    "key": "sfx_event_alert",
+    "kind": "sfx",
+    "duration_seconds": 0.65,
+    "master_duration_seconds": 0.65,
+    "peak_dbfs": -14.34,
+    "rms_dbfs": -26.59,
+    "master": {
+      "duration": 0.65,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 124844,
+      "sha256": "b4f68b48aae4f6b1c40ff82391c1c2f944ed978d6fa81abdb387a2254bdcf589"
+    },
+    "mp3": {
+      "duration": 0.696,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 11564,
+      "sha256": "0668ef5c5c6448421b1317e231c91596a7207c12038eefa0a238f3bfef7eb0b7",
+      "decoded_duration": 0.65
+    },
+    "ogg": {
+      "duration": 0.65,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 9354,
+      "sha256": "2af01818b1e814ba2a0f519c67764d64e7c93decc22757cb25d761579539c755",
+      "decoded_duration": 0.6473333333333333
+    }
+  },
+  {
+    "key": "sfx_event_success",
+    "kind": "sfx",
+    "duration_seconds": 0.64,
+    "master_duration_seconds": 0.64,
+    "peak_dbfs": -12.64,
+    "rms_dbfs": -25.6,
+    "master": {
+      "duration": 0.64,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 122924,
+      "sha256": "b98b9ebc1919fd27e543465cf0510cb08878314c5959b0426b19846ab52441b2"
+    },
+    "mp3": {
+      "duration": 0.672,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 11180,
+      "sha256": "b504c09ee42dff68296fbcc82688a648c972bba82b6633ccd55a08a929bbd906",
+      "decoded_duration": 0.64
+    },
+    "ogg": {
+      "duration": 0.64,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 9882,
+      "sha256": "cfbfe884cf2ae06633c90a589fd3f99b75511764fac59f8a4b4a5efd496ec068",
+      "decoded_duration": 0.6373333333333333
+    }
+  },
+  {
+    "key": "sfx_stair_step",
+    "kind": "sfx",
+    "duration_seconds": 0.19,
+    "master_duration_seconds": 0.19,
+    "peak_dbfs": -15.34,
+    "rms_dbfs": -27.97,
+    "master": {
+      "duration": 0.19,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 36524,
+      "sha256": "a48c07a7fcb47cabfb3fd6a6f196d8a002b66f78806111a0c43a614c0b66d7ae"
+    },
+    "mp3": {
+      "duration": 0.216,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 3884,
+      "sha256": "a93a703fe4c2f9b2a939f5758fea081f7ac9e43259c405d3ff9800e6f0784488",
+      "decoded_duration": 0.19
+    },
+    "ogg": {
+      "duration": 0.19,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 6356,
+      "sha256": "4d96e320eac1bce676cdf1058f991823c5f2e0f1dd80681d165102fab9bedb9d",
+      "decoded_duration": 0.18733333333333332
+    }
+  },
+  {
+    "key": "sfx_stair_sort",
+    "kind": "sfx",
+    "duration_seconds": 0.3,
+    "master_duration_seconds": 0.3,
+    "peak_dbfs": -19.21,
+    "rms_dbfs": -35.3,
+    "master": {
+      "duration": 0.3,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 57644,
+      "sha256": "6892e39270bfd1d134384055f7d60811e374867f70bb545b50e5a30b8858ed42"
+    },
+    "mp3": {
+      "duration": 0.336,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 5804,
+      "sha256": "f8c09b1525eaf1db09d204fcaf54d2b95ab229b008707b0d3507d4495189df3e",
+      "decoded_duration": 0.3
+    },
+    "ogg": {
+      "duration": 0.3,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 8101,
+      "sha256": "67216fb30f74f7c4da8cc19882225e86e964ff9d0c37357d2d7b5d6fa9cf564f",
+      "decoded_duration": 0.29733333333333334
+    }
+  },
+  {
+    "key": "sfx_stair_math",
+    "kind": "sfx",
+    "duration_seconds": 0.33,
+    "master_duration_seconds": 0.33,
+    "peak_dbfs": -17.27,
+    "rms_dbfs": -28.2,
+    "master": {
+      "duration": 0.33,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 63404,
+      "sha256": "58349d2eee71655f8aac8cc69ae1e4fd803a3b54acd342463cf93dcfde0fd647"
+    },
+    "mp3": {
+      "duration": 0.36,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 6188,
+      "sha256": "eea03ae688272eecaa09e9715664fcb44859edf356043cdc1589a627fa946358",
+      "decoded_duration": 0.33
+    },
+    "ogg": {
+      "duration": 0.33,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 6892,
+      "sha256": "d31f4b880134914451e43b7cab6326752660a6ca751009d69d5d90462fd65c3a",
+      "decoded_duration": 0.3273333333333333
+    }
+  },
+  {
+    "key": "sfx_stair_ip",
+    "kind": "sfx",
+    "duration_seconds": 0.34,
+    "master_duration_seconds": 0.34,
+    "peak_dbfs": -19.07,
+    "rms_dbfs": -28.14,
+    "master": {
+      "duration": 0.34,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 65324,
+      "sha256": "092f4f39333f7cb77cbadc557a88370424d7d5584663d89b7ccfdb9950f366be"
+    },
+    "mp3": {
+      "duration": 0.384,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 6572,
+      "sha256": "2a0b7515200ed10eb6bb16a2da84648ff140a2019137c77e123462a459cb62a7",
+      "decoded_duration": 0.34
+    },
+    "ogg": {
+      "duration": 0.34,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 8276,
+      "sha256": "677cdba55494240c2072295d2411a4203dff14b14f044d46a82d74c1bd26bff4",
+      "decoded_duration": 0.3373333333333333
+    }
+  },
+  {
+    "key": "sfx_sleep",
+    "kind": "sfx",
+    "duration_seconds": 0.95,
+    "master_duration_seconds": 0.95,
+    "peak_dbfs": -23.18,
+    "rms_dbfs": -35.82,
+    "master": {
+      "duration": 0.95,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 182444,
+      "sha256": "7ff57f7c17ef5dd209355796e145357d11347b6c771830d21277596f02d56221"
+    },
+    "mp3": {
+      "duration": 0.984,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 16172,
+      "sha256": "d8ddf7d84fdb3c445bc5685661506e23270badd9d731c7ec3c36c3b7a60abbba",
+      "decoded_duration": 0.95
+    },
+    "ogg": {
+      "duration": 0.95,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 12526,
+      "sha256": "c18255cf8f84680a35df1156d8047afcaa1c31d0b703e3c2097f19867b824a6b",
+      "decoded_duration": 0.9473333333333334
+    }
+  },
+  {
+    "key": "sfx_eat_burger",
+    "kind": "sfx",
+    "duration_seconds": 0.39,
+    "master_duration_seconds": 0.39,
+    "peak_dbfs": -16.33,
+    "rms_dbfs": -33.27,
+    "master": {
+      "duration": 0.39,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 74924,
+      "sha256": "f6742bae33a526bcdd9fb998dc1257837a7d68b2fe0a0501798840da1cbd2b1e"
+    },
+    "mp3": {
+      "duration": 0.432,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 7340,
+      "sha256": "173e9e50831f9810de4b46aa6455aae84a451dc73d1dc0d421d7485c446be573",
+      "decoded_duration": 0.39
+    },
+    "ogg": {
+      "duration": 0.39,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 8706,
+      "sha256": "70d08cb29acf8e8c820028b076620fcf365f6a790fcedfa982797c4ce3606a97",
+      "decoded_duration": 0.3873333333333333
+    }
+  },
+  {
+    "key": "sfx_eat_fries",
+    "kind": "sfx",
+    "duration_seconds": 0.39,
+    "master_duration_seconds": 0.39,
+    "peak_dbfs": -17.81,
+    "rms_dbfs": -36.79,
+    "master": {
+      "duration": 0.39,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 74924,
+      "sha256": "80c2ea5d36db4143306470d4bba9f5090f813031b0f95322acf87d390b715b31"
+    },
+    "mp3": {
+      "duration": 0.432,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 7340,
+      "sha256": "02f11a6a34e0652a00e42c2fb501febbc2c35fa2690041b18fd722b1e5567d41",
+      "decoded_duration": 0.39
+    },
+    "ogg": {
+      "duration": 0.39,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 9175,
+      "sha256": "88398c71087157a803dded8877086e7d13b2a0fde878ca8046697dd8002d4655",
+      "decoded_duration": 0.3873333333333333
+    }
+  },
+  {
+    "key": "sfx_eat_cola",
+    "kind": "sfx",
+    "duration_seconds": 0.66,
+    "master_duration_seconds": 0.66,
+    "peak_dbfs": -21.81,
+    "rms_dbfs": -33.98,
+    "master": {
+      "duration": 0.66,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 126764,
+      "sha256": "66b13ce4481d9351f423874a7193bc698062b069b76d34e58778f864c3236535"
+    },
+    "mp3": {
+      "duration": 0.696,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 11564,
+      "sha256": "e4b8ecb8f4efdc287ac359140304e5bd661d26c41c5a0cb9dc08b8532148d724",
+      "decoded_duration": 0.66
+    },
+    "ogg": {
+      "duration": 0.66,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 10788,
+      "sha256": "0dfc46a14b74b7312e72c7420a322ee0c831b0034d8ceb9bd5beb0f59d4a4ba5",
+      "decoded_duration": 0.6573333333333333
+    }
+  },
+  {
+    "key": "sfx_charge_quarter",
+    "kind": "sfx",
+    "duration_seconds": 0.32,
+    "master_duration_seconds": 0.32,
+    "peak_dbfs": -15.09,
+    "rms_dbfs": -24.08,
+    "master": {
+      "duration": 0.32,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 61484,
+      "sha256": "6b7d1752dbc812fd5b9f9b8e5ceb8f0ff733ecf3e2c4b24de937f99bf1cfd435"
+    },
+    "mp3": {
+      "duration": 0.36,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 6188,
+      "sha256": "f8aa643f3c107812af8d668a6cd92565b135e2ed18c8dffa83ce80be29a0a7f6",
+      "decoded_duration": 0.32
+    },
+    "ogg": {
+      "duration": 0.32,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 6917,
+      "sha256": "d4f48d5aca6afb510ee397f58ebbc1b0f7416bae0f6187b75db4545b1fd2a8f7",
+      "decoded_duration": 0.31733333333333336
+    }
+  },
+  {
+    "key": "sfx_charge_full",
+    "kind": "sfx",
+    "duration_seconds": 0.85,
+    "master_duration_seconds": 0.85,
+    "peak_dbfs": -11.38,
+    "rms_dbfs": -24.12,
+    "master": {
+      "duration": 0.85,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 163244,
+      "sha256": "5859bc4d4e609441c6543585ddd739b973c7266e51f9807c63e76ae8e9475d16"
+    },
+    "mp3": {
+      "duration": 0.888,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 14636,
+      "sha256": "fa992c16d61317cce5c1a2201a770b9478729dce956a028bdf4da14c3675ad69",
+      "decoded_duration": 0.85
+    },
+    "ogg": {
+      "duration": 0.85,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 12080,
+      "sha256": "73ae41fba72f137815a4de59a7b61b7cae99da787898eea562e3e308a350ef29",
+      "decoded_duration": 0.8473333333333334
+    }
+  },
+  {
+    "key": "sfx_skill_shield",
+    "kind": "sfx",
+    "duration_seconds": 0.86,
+    "master_duration_seconds": 0.86,
+    "peak_dbfs": -14.3,
+    "rms_dbfs": -28.6,
+    "master": {
+      "duration": 0.86,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 165164,
+      "sha256": "6e4878ec2a3a649cc6519db545b10d6b64569fc53c4be393a7b7260dca31d6d3"
+    },
+    "mp3": {
+      "duration": 0.888,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 14636,
+      "sha256": "bcc710e0ab7da95644df2aeb673bc80463db5b534e0814ced161b2ba6b005977",
+      "decoded_duration": 0.86
+    },
+    "ogg": {
+      "duration": 0.86,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 14024,
+      "sha256": "7e65fadb51fa7a13d6d2045ce114f0c810955c814f9d037795540a75751edbac",
+      "decoded_duration": 0.8573333333333333
+    }
+  },
+  {
+    "key": "sfx_skill_laser",
+    "kind": "sfx",
+    "duration_seconds": 0.4,
+    "master_duration_seconds": 0.4,
+    "peak_dbfs": -14.76,
+    "rms_dbfs": -24.0,
+    "master": {
+      "duration": 0.4,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 76844,
+      "sha256": "3d35fa279fe6ca45249d3c36056caaecbf5e6f6960a48f6a0e28cb87f676b23f"
+    },
+    "mp3": {
+      "duration": 0.432,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 7340,
+      "sha256": "347c6d1c94c84c4ccadd32467eb1d01903b9ecaf05c300e4c95c23bf8cf2be81",
+      "decoded_duration": 0.4
+    },
+    "ogg": {
+      "duration": 0.4,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 8924,
+      "sha256": "fca2ce507ed744d470d85a0de83877aecb2f5a691aa91f9c6802d657ff23dac6",
+      "decoded_duration": 0.3973333333333333
+    }
+  },
+  {
+    "key": "sfx_skill_slow",
+    "kind": "sfx",
+    "duration_seconds": 0.82,
+    "master_duration_seconds": 0.82,
+    "peak_dbfs": -16.47,
+    "rms_dbfs": -23.81,
+    "master": {
+      "duration": 0.82,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 157484,
+      "sha256": "8b3a5ac71b947759a0b2e4e6fbbcd149869e2e81624cbd03a4a4c26fc4b4acfa"
+    },
+    "mp3": {
+      "duration": 0.864,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 14252,
+      "sha256": "b109ebc1a389bd88d9723fa70550deb0ee188885163ceac3494a2d6283575070",
+      "decoded_duration": 0.82
+    },
+    "ogg": {
+      "duration": 0.82,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 10704,
+      "sha256": "ccd60e5baa8afcf7b0a69c13da4e3c4e396ab99fe4c21429dae22225742af800",
+      "decoded_duration": 0.8173333333333334
+    }
+  },
+  {
+    "key": "sfx_skill_pulse",
+    "kind": "sfx",
+    "duration_seconds": 0.64,
+    "master_duration_seconds": 0.64,
+    "peak_dbfs": -15.8,
+    "rms_dbfs": -29.09,
+    "master": {
+      "duration": 0.64,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 122924,
+      "sha256": "84cf266e227ab567e48e532a83b3d7a596a4340ab5fbbbbb8c6be2045409b144"
+    },
+    "mp3": {
+      "duration": 0.672,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 11180,
+      "sha256": "f921e952a89411f199d129d9f9ca3418c7801d858cbd1b4bfc7906c0d6af5ab5",
+      "decoded_duration": 0.64
+    },
+    "ogg": {
+      "duration": 0.64,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 11376,
+      "sha256": "2cd949c5710771457f2cbc85a44e352760d028f7926232bb258029fe65729916",
+      "decoded_duration": 0.66
+    }
+  },
+  {
+    "key": "sfx_clear_alarm",
+    "kind": "sfx",
+    "duration_seconds": 1.1,
+    "master_duration_seconds": 1.1,
+    "peak_dbfs": -19.28,
+    "rms_dbfs": -33.75,
+    "master": {
+      "duration": 1.1,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 211244,
+      "sha256": "2309f06837921c37c68b97cdce8df0fe7489dcefa530e223e31f5b435c357cd3"
+    },
+    "mp3": {
+      "duration": 1.128,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 18476,
+      "sha256": "892fcd1b65688b06d3051d2d53cf547fe77d0e76e88460ef313a91a18f060025",
+      "decoded_duration": 1.1
+    },
+    "ogg": {
+      "duration": 1.1,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 11154,
+      "sha256": "664d94e2d591db9b4869534b8ecc76a205073a0a8f035fe714c57fa14608abe2",
+      "decoded_duration": 1.1
+    }
+  },
+  {
+    "key": "sfx_clear_metro",
+    "kind": "sfx",
+    "duration_seconds": 1.25,
+    "master_duration_seconds": 1.25,
+    "peak_dbfs": -14.85,
+    "rms_dbfs": -28.77,
+    "master": {
+      "duration": 1.25,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 240044,
+      "sha256": "4969ea8d57519c310c717dc5eec42802c9a9f08f5753a4d8ecb90e6dda6f648b"
+    },
+    "mp3": {
+      "duration": 1.296,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 21164,
+      "sha256": "eeb8b9f9d306f275c9d6af1cc6b6407bdbfaad0e4e11a785e0ad15362167ee33",
+      "decoded_duration": 1.25
+    },
+    "ogg": {
+      "duration": 1.25,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 13356,
+      "sha256": "e063745cdca304781067ed2c31cbebe2727969fec43da32fe8b1c8b1495d3c1c",
+      "decoded_duration": 1.25
+    }
+  },
+  {
+    "key": "sfx_clear_runner",
+    "kind": "sfx",
+    "duration_seconds": 1.05,
+    "master_duration_seconds": 1.05,
+    "peak_dbfs": -15.29,
+    "rms_dbfs": -29.11,
+    "master": {
+      "duration": 1.05,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 201644,
+      "sha256": "428e5061272e217919f508ec3af507c314277a2ef84dc38ade986eb78cf44e4e"
+    },
+    "mp3": {
+      "duration": 1.08,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 17708,
+      "sha256": "39e2c58e171a0c7da67abd4d0d212c5ca92f021c43b52ad0b06793b4a77aa8cd",
+      "decoded_duration": 1.05
+    },
+    "ogg": {
+      "duration": 1.05,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 13061,
+      "sha256": "036969a35a5cbebb72afc6b5c2246456b5596ed61ee0b3aa8e8844afb5c3892d",
+      "decoded_duration": 1.05
+    }
+  },
+  {
+    "key": "sfx_clear_classroom",
+    "kind": "sfx",
+    "duration_seconds": 1.25,
+    "master_duration_seconds": 1.25,
+    "peak_dbfs": -14.88,
+    "rms_dbfs": -27.2,
+    "master": {
+      "duration": 1.25,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 240044,
+      "sha256": "c58faa38cd365d0f0e7a15d07c31528f533cbfd8a0be5a478d4cecdf9d56279e"
+    },
+    "mp3": {
+      "duration": 1.296,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 21164,
+      "sha256": "edb1aab8a13dec1f86b5315d927b2814e4c2905306c7ed05f482110ddc6ec037",
+      "decoded_duration": 1.25
+    },
+    "ogg": {
+      "duration": 1.25,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 13262,
+      "sha256": "e60dcfe974b5e54b66921e8097a58e8c812a305a552509cea962217bea0fca7e",
+      "decoded_duration": 1.25
+    }
+  },
+  {
+    "key": "sfx_clear_boss",
+    "kind": "sfx",
+    "duration_seconds": 1.6,
+    "master_duration_seconds": 1.6,
+    "peak_dbfs": -13.78,
+    "rms_dbfs": -28.79,
+    "master": {
+      "duration": 1.6,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 307244,
+      "sha256": "1b55f5ea63468f9891db8ec4df7f6ddd2e9242b7456c1911e88bef0a8687f299"
+    },
+    "mp3": {
+      "duration": 1.632,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 26540,
+      "sha256": "b5f3a586e5171cccdcce2a20185c8cec4eaafac7e031e512fe00a4fffb097364",
+      "decoded_duration": 1.6
+    },
+    "ogg": {
+      "duration": 1.6,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 14272,
+      "sha256": "6a2da8b15d4782ce3035de52d5cd19166e27673825235f4458119a550a0c9786",
+      "decoded_duration": 1.6
+    }
+  },
+  {
+    "key": "sfx_fail_alarm",
+    "kind": "sfx",
+    "duration_seconds": 0.9,
+    "master_duration_seconds": 0.9,
+    "peak_dbfs": -11.9,
+    "rms_dbfs": -25.24,
+    "master": {
+      "duration": 0.9,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 172844,
+      "sha256": "d6fd80210ffe7b63cf2a3e7889bc0a7b41739c122d50686dfee7748ddd034745"
+    },
+    "mp3": {
+      "duration": 0.936,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 15404,
+      "sha256": "b738f6810f51b532c3ccf5cba92e65014124a0d9af7ab806cfb2e0f3d8d45a1b",
+      "decoded_duration": 0.9
+    },
+    "ogg": {
+      "duration": 0.9,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 12492,
+      "sha256": "d013043ea338dcf6124a96ece44f47a84067ec09d74b3cd6644e763ee913e6d8",
+      "decoded_duration": 0.8973333333333333
+    }
+  },
+  {
+    "key": "sfx_fail_metro",
+    "kind": "sfx",
+    "duration_seconds": 1.0,
+    "master_duration_seconds": 1.0,
+    "peak_dbfs": -17.39,
+    "rms_dbfs": -32.98,
+    "master": {
+      "duration": 1.0,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 192044,
+      "sha256": "59cf031e41acd155879164cf878e4d026f0e344a1611e8924fb540f540ece867"
+    },
+    "mp3": {
+      "duration": 1.032,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 16940,
+      "sha256": "63d0e5a97f62ef5cbdc92a9116d46ca135abbaf41af524e2e774a9e7cb9651fe",
+      "decoded_duration": 1.0
+    },
+    "ogg": {
+      "duration": 1.0,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 11025,
+      "sha256": "6d290f37525c5655c4099611282b868ee96fbfea32775211dd0a0afe390ba3ec",
+      "decoded_duration": 0.9973333333333333
+    }
+  },
+  {
+    "key": "sfx_fail_runner",
+    "kind": "sfx",
+    "duration_seconds": 0.8,
+    "master_duration_seconds": 0.8,
+    "peak_dbfs": -13.44,
+    "rms_dbfs": -27.08,
+    "master": {
+      "duration": 0.8,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 153644,
+      "sha256": "bab327fbf13416d1f408346cefe6dbbb0983e719fd116b812df76a8675d2ae94"
+    },
+    "mp3": {
+      "duration": 0.84,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 13868,
+      "sha256": "1a80e679ce881a46897862ec004f1ce2d32537887a64b5acd29f5e0ff1dcb863",
+      "decoded_duration": 0.8
+    },
+    "ogg": {
+      "duration": 0.8,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 11878,
+      "sha256": "f986438c1516b51ae42fdce66d0133ce86362eb18b6003a1be052d0c5946a4b8",
+      "decoded_duration": 0.7973333333333333
+    }
+  },
+  {
+    "key": "sfx_fail_classroom",
+    "kind": "sfx",
+    "duration_seconds": 1.05,
+    "master_duration_seconds": 1.05,
+    "peak_dbfs": -14.11,
+    "rms_dbfs": -25.59,
+    "master": {
+      "duration": 1.05,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 201644,
+      "sha256": "33b4db566cad1aa0f9ba1bbcff96de8a2445ac58c0e1d08435b7b854d4028372"
+    },
+    "mp3": {
+      "duration": 1.08,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 17708,
+      "sha256": "13c2bf678e54e0289b511f9224eb2d9879902c7216aa4b0a4eafdfcd64591a94",
+      "decoded_duration": 1.05
+    },
+    "ogg": {
+      "duration": 1.05,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 11097,
+      "sha256": "87dc070289f7ddd4e486ff05cfbf072d2aae6f191a1368b7aa0675fe41db2c71",
+      "decoded_duration": 1.05
+    }
+  },
+  {
+    "key": "sfx_fail_boss",
+    "kind": "sfx",
+    "duration_seconds": 1.3,
+    "master_duration_seconds": 1.3,
+    "peak_dbfs": -11.79,
+    "rms_dbfs": -24.7,
+    "master": {
+      "duration": 1.3,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 249644,
+      "sha256": "f0e5f466c2122a2882de3a8c943559896d81d46cae4a08ffe2cb486e01ba51ab"
+    },
+    "mp3": {
+      "duration": 1.344,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 21932,
+      "sha256": "cc214ce12a417d6c725f33145ce215e41a9099cbd43b3125e0b0e3d0b5441ef4",
+      "decoded_duration": 1.3
+    },
+    "ogg": {
+      "duration": 1.3,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 11572,
+      "sha256": "19b86c561cb5783d82e896c0cadc36640849e71fbc67d6eb61deab2043eee1d2",
+      "decoded_duration": 1.3
+    }
+  },
+  {
+    "key": "sfx_metro_bump",
+    "kind": "sfx",
+    "duration_seconds": 0.38,
+    "master_duration_seconds": 0.38,
+    "peak_dbfs": -13.78,
+    "rms_dbfs": -28.24,
+    "master": {
+      "duration": 0.38,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 73004,
+      "sha256": "bd21e401844c29d8894d5fecfb5996fd5d43fcecad2a475ee58a6e7b457e04b6"
+    },
+    "mp3": {
+      "duration": 0.408,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 6956,
+      "sha256": "b22e9175de408a196a5a30b5211f4de7cca8d04f8d87927cbd273c2c7f6c7799",
+      "decoded_duration": 0.38
+    },
+    "ogg": {
+      "duration": 0.38,
+      "sample_rate": 48000,
+      "channels": 2,
+      "bytes": 8455,
+      "sha256": "750c375fd144488fd8ab6190cf7b45369aff255ccbad6e6af70f344863559fb6",
+      "decoded_duration": 0.37733333333333335
+    }
+  },
+  {
+    "key": "voice_close_recorded",
+    "kind": "voice",
+    "duration_seconds": 14.210625,
+    "master_duration_seconds": 14.210625,
+    "peak_dbfs": -5.23,
+    "rms_dbfs": -17.93,
+    "master": {
+      "duration": 14.210625,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bytes": 1364298,
+      "sha256": "139ebf5272d59e2e613b121500c98db7b996df4c0fc315a5e25616f01fdf272b"
+    },
+    "mp3": {
+      "duration": 14.256,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bytes": 228524,
+      "sha256": "bd09295858da62cf28a4f89ad5e1c11b90658413ae8fd15aea25414b9948ebd8",
+      "decoded_duration": 14.210625
+    },
+    "ogg": {
+      "duration": 14.210625,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bytes": 111934,
+      "sha256": "eb066e18df89ea1afd42a793b00a4775c535544caee0d49dd53a8bc3b4bcaa8a",
+      "decoded_duration": 14.210625
+    },
+    "source": {
+      "duration": 14.236735,
+      "sample_rate": 44100,
+      "channels": 2,
+      "bytes": 228204,
+      "sha256": "3c4d97b7df233dc08414b5e01291e7599229496a03a456d7808646e3331c7b36",
+      "decoded_duration": 14.210625
+    },
+    "source_name": "voice_close_soundcloud.mp3",
+    "source_url": "https://soundcloud.com/mtrsound/mtr2014-18-mtr",
+    "source_trim_seconds": [
+      0,
+      0
+    ],
+    "playback_speed": 1,
+    "normalization": {
+      "target_integrated_lufs": -18,
+      "true_peak_ceiling_dbtp": -2,
+      "method": "ffmpeg loudnorm two-pass linear=true, 8 ms edge fades",
+      "input_measured": {
+        "input_i": "-10.71",
+        "input_tp": "2.06",
+        "input_lra": "4.80",
+        "input_thresh": "-21.09",
+        "output_i": "-19.72",
+        "output_tp": "-6.54",
+        "output_lra": "2.90",
+        "output_thresh": "-30.12",
+        "normalization_type": "dynamic",
+        "target_offset": "1.72"
+      }
+    },
+    "timing_evidence": {
+      "rms_frame_seconds": 0.01,
+      "energy_threshold_dbfs": -42,
+      "first_energy_above_threshold_seconds": 0.79,
+      "last_energy_above_threshold_seconds": 13.85,
+      "plot": "voice_close_recorded-waveform.svg",
+      "rms_csv": "voice_close_recorded-rms.csv"
+    },
+    "verification": "Machine-assisted timing: faster-whisper small multilingual word timestamps, targeted English/Chinese passes, Silero VAD and 10 ms energy-boundary review. No manual listening verification was possible because this model did not receive the Video Tool audio payload."
+  },
+  {
+    "key": "voice_arrival_admiralty",
+    "kind": "voice",
+    "duration_seconds": 64.776,
+    "master_duration_seconds": 64.776,
+    "peak_dbfs": -6.23,
+    "rms_dbfs": -19.62,
+    "master": {
+      "duration": 64.776,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bytes": 6218574,
+      "sha256": "8c799713c8ec320ba2beed2a93ebb2c0d9c132256d0d7d8c382cc5c463539cfd"
+    },
+    "mp3": {
+      "duration": 64.8,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bytes": 1037228,
+      "sha256": "3aea299082834cddb02f2a2ecbc77331d920e3639c0241d5aa29377bd054d075",
+      "decoded_duration": 64.776
+    },
+    "ogg": {
+      "duration": 64.776,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bytes": 564321,
+      "sha256": "19772c7ec64cb2ee9e6d406baf875ad2ee6e6286e00561f3d0b4aa7b6878b246",
+      "decoded_duration": 64.776
+    },
+    "source": {
+      "duration": 64.776,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bytes": 1036416,
+      "sha256": "08cbdbc0bffbaf67df0fea40b8d50d81b39ae039616cb58778eaedb8b46b9847",
+      "decoded_duration": 64.776
+    },
+    "source_name": "金钟.mp3",
+    "source_url": null,
+    "source_trim_seconds": [
+      0,
+      0
+    ],
+    "playback_speed": 1,
+    "normalization": {
+      "target_integrated_lufs": -18,
+      "true_peak_ceiling_dbtp": -2,
+      "method": "ffmpeg loudnorm two-pass linear=true, 8 ms edge fades",
+      "input_measured": {
+        "input_i": "-10.71",
+        "input_tp": "1.06",
+        "input_lra": "3.70",
+        "input_thresh": "-21.64",
+        "output_i": "-17.94",
+        "output_tp": "-6.18",
+        "output_lra": "3.00",
+        "output_thresh": "-28.74",
+        "normalization_type": "dynamic",
+        "target_offset": "-0.06"
+      }
+    },
+    "timing_evidence": {
+      "rms_frame_seconds": 0.01,
+      "energy_threshold_dbfs": -42,
+      "first_energy_above_threshold_seconds": 0.3,
+      "last_energy_above_threshold_seconds": 64.44,
+      "plot": "voice_arrival_admiralty-waveform.svg",
+      "rms_csv": "voice_arrival_admiralty-rms.csv"
+    },
+    "verification": "Machine-assisted timing: faster-whisper small multilingual word timestamps, targeted English/Chinese passes, Silero VAD and 10 ms energy-boundary review. No manual listening verification was possible because this model did not receive the Video Tool audio payload."
+  },
+  {
+    "key": "voice_arrival_hku",
+    "kind": "voice",
+    "duration_seconds": 12.408,
+    "master_duration_seconds": 12.408,
+    "peak_dbfs": -5.45,
+    "rms_dbfs": -21.0,
+    "master": {
+      "duration": 12.408,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bytes": 1191246,
+      "sha256": "8e4cd5a6c0724fa7b2587a5ddb2bafdd4080d0e8f70cd0b1c473bf3a9c22ec1e"
+    },
+    "mp3": {
+      "duration": 12.432,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bytes": 199340,
+      "sha256": "68255b6a5c696d0af3751fd79dcdc9913302b1206e44b3375130a4e60d81061f",
+      "decoded_duration": 12.408
+    },
+    "ogg": {
+      "duration": 12.408,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bytes": 108017,
+      "sha256": "2dfb36757ef2d5c0c0a47dd82e602d5dec959ed53a89f9ed3c23ed966f2c5648",
+      "decoded_duration": 12.408
+    },
+    "source": {
+      "duration": 12.408,
+      "sample_rate": 48000,
+      "channels": 1,
+      "bytes": 198528,
+      "sha256": "bcbfdb4b8bbb41c641b0194767d27b6b2f32e7eb97ec4fd6397badcbe3677ebe",
+      "decoded_duration": 12.408
+    },
+    "source_name": "香港大学.mp3",
+    "source_url": null,
+    "source_trim_seconds": [
+      0,
+      0
+    ],
+    "playback_speed": 1,
+    "normalization": {
+      "target_integrated_lufs": -18,
+      "true_peak_ceiling_dbtp": -2,
+      "method": "ffmpeg loudnorm two-pass linear=true, 8 ms edge fades",
+      "input_measured": {
+        "input_i": "-11.43",
+        "input_tp": "1.15",
+        "input_lra": "8.50",
+        "input_thresh": "-23.68",
+        "output_i": "-18.35",
+        "output_tp": "-5.89",
+        "output_lra": "3.00",
+        "output_thresh": "-30.07",
+        "normalization_type": "dynamic",
+        "target_offset": "0.35"
+      }
+    },
+    "timing_evidence": {
+      "rms_frame_seconds": 0.01,
+      "energy_threshold_dbfs": -42,
+      "first_energy_above_threshold_seconds": 0.25,
+      "last_energy_above_threshold_seconds": 11.32,
+      "plot": "voice_arrival_hku-waveform.svg",
+      "rms_csv": "voice_arrival_hku-rms.csv"
+    },
+    "verification": "Machine-assisted timing: faster-whisper small multilingual word timestamps, targeted English/Chinese passes, Silero VAD and 10 ms energy-boundary review. No manual listening verification was possible because this model did not receive the Video Tool audio payload."
+  }
+]

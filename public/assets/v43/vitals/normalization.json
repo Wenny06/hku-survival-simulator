@@ -1,0 +1,226 @@
+[
+  {
+    "key": "v43-M01-tired",
+    "sourceCanvas": [
+      1374,
+      1145
+    ],
+    "sourceForegroundBounds": [
+      211,
+      63,
+      1097,
+      1104
+    ],
+    "scale": 0.274,
+    "outputForegroundBounds": [
+      70,
+      25,
+      313,
+      310
+    ],
+    "placement": [
+      70,
+      25
+    ],
+    "alphaMin": 0,
+    "alphaMax": 255,
+    "transparentPixels": 76173,
+    "alphaPolicy": "near-invisible generator haze alpha<8 removed; all other alpha preserved"
+  },
+  {
+    "key": "v43-M01-hungry",
+    "sourceCanvas": [
+      1374,
+      1145
+    ],
+    "sourceForegroundBounds": [
+      225,
+      49,
+      1095,
+      1127
+    ],
+    "scale": 0.274,
+    "outputForegroundBounds": [
+      73,
+      15,
+      311,
+      310
+    ],
+    "placement": [
+      73,
+      15
+    ],
+    "alphaMin": 0,
+    "alphaMax": 255,
+    "transparentPixels": 76617,
+    "alphaPolicy": "near-invisible generator haze alpha<8 removed; all other alpha preserved"
+  },
+  {
+    "key": "v43-F01-tired",
+    "sourceCanvas": [
+      1374,
+      1145
+    ],
+    "sourceForegroundBounds": [
+      231,
+      36,
+      1080,
+      1090
+    ],
+    "scale": 0.274,
+    "outputForegroundBounds": [
+      76,
+      21,
+      308,
+      310
+    ],
+    "placement": [
+      76,
+      21
+    ],
+    "alphaMin": 0,
+    "alphaMax": 255,
+    "transparentPixels": 73744,
+    "alphaPolicy": "near-invisible generator haze alpha<8 removed; all other alpha preserved"
+  },
+  {
+    "key": "v43-F01-hungry",
+    "sourceCanvas": [
+      1374,
+      1145
+    ],
+    "sourceForegroundBounds": [
+      255,
+      31,
+      1082,
+      1124
+    ],
+    "scale": 0.274,
+    "outputForegroundBounds": [
+      78,
+      11,
+      305,
+      310
+    ],
+    "placement": [
+      78,
+      11
+    ],
+    "alphaMin": 0,
+    "alphaMax": 255,
+    "transparentPixels": 71885,
+    "alphaPolicy": "near-invisible generator haze alpha<8 removed; all other alpha preserved"
+  },
+  {
+    "key": "v43-M02-tired",
+    "sourceCanvas": [
+      1374,
+      1145
+    ],
+    "sourceForegroundBounds": [
+      270,
+      66,
+      1098,
+      1111
+    ],
+    "scale": 0.27,
+    "outputForegroundBounds": [
+      80,
+      28,
+      304,
+      310
+    ],
+    "placement": [
+      80,
+      28
+    ],
+    "alphaMin": 0,
+    "alphaMax": 255,
+    "transparentPixels": 81155,
+    "alphaPolicy": "near-invisible generator haze alpha<8 removed; all other alpha preserved"
+  },
+  {
+    "key": "v43-M02-hungry",
+    "sourceCanvas": [
+      1374,
+      1145
+    ],
+    "sourceForegroundBounds": [
+      271,
+      55,
+      1056,
+      1117
+    ],
+    "scale": 0.27,
+    "outputForegroundBounds": [
+      86,
+      24,
+      298,
+      310
+    ],
+    "placement": [
+      86,
+      24
+    ],
+    "alphaMin": 0,
+    "alphaMax": 255,
+    "transparentPixels": 82219,
+    "alphaPolicy": "near-invisible generator haze alpha<8 removed; all other alpha preserved"
+  },
+  {
+    "key": "v43-F02-tired",
+    "sourceCanvas": [
+      1375,
+      1144
+    ],
+    "sourceForegroundBounds": [
+      267,
+      42,
+      1068,
+      1116
+    ],
+    "scale": 0.262,
+    "outputForegroundBounds": [
+      87,
+      29,
+      297,
+      310
+    ],
+    "placement": [
+      87,
+      29
+    ],
+    "alphaMin": 0,
+    "alphaMax": 255,
+    "transparentPixels": 78065,
+    "alphaPolicy": "near-invisible generator haze alpha<8 removed; all other alpha preserved"
+  },
+  {
+    "key": "v43-F02-hungry",
+    "sourceCanvas": [
+      1374,
+      1145
+    ],
+    "sourceForegroundBounds": [
+      277,
+      42,
+      1042,
+      1110
+    ],
+    "scale": 0.262,
+    "outputForegroundBounds": [
+      92,
+      30,
+      292,
+      310
+    ],
+    "placement": [
+      92,
+      30
+    ],
+    "alphaMin": 0,
+    "alphaMax": 255,
+    "transparentPixels": 79187,
+    "alphaPolicy": "near-invisible generator haze alpha<8 removed; all other alpha preserved"
+  }
+]

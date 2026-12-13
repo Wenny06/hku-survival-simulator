@@ -1,0 +1,44 @@
+{
+  "scope": "Real Chrome webpage; accelerated ordinary-action QA pilot, fixture-isolated wallet; not unaided manual play",
+  "runs": [
+    {
+      "student": "M01",
+      "name": "Matthew",
+      "route": "admiralty",
+      "result": "final report",
+      "failures": 0,
+      "missingImages": [],
+      "classroomSeconds": 60,
+      "bossSeconds": 30,
+      "overallStars": 4.6,
+      "score": 92,
+      "runnerHits": 0,
+      "trainRemaining": 9.0869,
+      "runnerRemaining": 72.1375
+    },
+    {
+      "student": "U10",
+      "name": "Luna",
+      "route": "hku",
+      "result": "final report",
+      "failures": 0,
+      "missingImages": [],
+      "classroomSeconds": 60,
+      "bossSeconds": 30,
+      "overallStars": 4.6,
+      "score": 92,
+      "runnerHits": 0,
+      "trainRemaining": 9.0852,
+      "runnerRemaining": 72.1439
+    }
+  ],
+  "interactions": [
+    "store run / skill preview",
+    "ticket report purchase 5000 to 4840",
+    "report scrolling / expanding grading / return to menu",
+    "maze failure3 chooses assistance starts35s",
+    "alarm failure5 story continues without clear reward or grade",
+    "professor close-up then8s quiz; correct answer sets suspicion25",
+    "journal EN / ZH; report EN / ZH"
+  ]
+}

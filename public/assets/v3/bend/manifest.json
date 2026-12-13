@@ -1,0 +1,106 @@
+[
+  {
+    "key": "v3-bend-M01",
+    "url": "/assets/v3/bend/bend-M01.png",
+    "width": 384,
+    "height": 320,
+    "baseline": 312,
+    "student": "M01",
+    "action": "class_bend",
+    "sourceId": "generated-pickup-atlas-v3",
+    "sourceFile": "/assets/v3/bend/sources/bend-atlas.png",
+    "sourceCrop": [
+      101,
+      100,
+      547,
+      580
+    ],
+    "contentPlacement": [
+      56,
+      21,
+      271,
+      291
+    ],
+    "uniformScale": 0.6065573770491803,
+    "transparent": true,
+    "note": "Full seated body and chair; use a lower floor anchor and larger display height than half-body class_idle poses. The hand reaches a dropped pen, eyes open."
+  },
+  {
+    "key": "v3-bend-F01",
+    "url": "/assets/v3/bend/bend-F01.png",
+    "width": 384,
+    "height": 320,
+    "baseline": 312,
+    "student": "F01",
+    "action": "class_bend",
+    "sourceId": "generated-pickup-atlas-v3",
+    "sourceFile": "/assets/v3/bend/sources/bend-atlas.png",
+    "sourceCrop": [
+      707,
+      110,
+      1130,
+      580
+    ],
+    "contentPlacement": [
+      63,
+      27,
+      257,
+      285
+    ],
+    "uniformScale": 0.6065573770491803,
+    "transparent": true,
+    "note": "Full seated body and chair; use a lower floor anchor and larger display height than half-body class_idle poses. The hand reaches a dropped pen, eyes open."
+  },
+  {
+    "key": "v3-bend-M02",
+    "url": "/assets/v3/bend/bend-M02.png",
+    "width": 384,
+    "height": 320,
+    "baseline": 312,
+    "student": "M02",
+    "action": "class_bend",
+    "sourceId": "generated-pickup-atlas-v3",
+    "sourceFile": "/assets/v3/bend/sources/bend-atlas.png",
+    "sourceCrop": [
+      101,
+      723,
+      546,
+      1211
+    ],
+    "contentPlacement": [
+      57,
+      16,
+      270,
+      296
+    ],
+    "uniformScale": 0.6065573770491803,
+    "transparent": true,
+    "note": "Full seated body and chair; use a lower floor anchor and larger display height than half-body class_idle poses. The hand reaches a dropped pen, eyes open."
+  },
+  {
+    "key": "v3-bend-F02",
+    "url": "/assets/v3/bend/bend-F02.png",
+    "width": 384,
+    "height": 320,
+    "baseline": 312,
+    "student": "F02",
+    "action": "class_bend",
+    "sourceId": "generated-pickup-atlas-v3",
+    "sourceFile": "/assets/v3/bend/sources/bend-atlas.png",
+    "sourceCrop": [
+      698,
+      736,
+      1130,
+      1211
+    ],
+    "contentPlacement": [
+      61,
+      24,
+      262,
+      288
+    ],
+    "uniformScale": 0.6065573770491803,
+    "transparent": true,
+    "note": "Full seated body and chair; use a lower floor anchor and larger display height than half-body class_idle poses. The hand reaches a dropped pen, eyes open."
+  }
+]

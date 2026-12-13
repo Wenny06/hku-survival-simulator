@@ -1,0 +1,377 @@
+[
+  {
+    "id": "iron-man",
+    "names": {
+      "en": "Iron Man",
+      "zh": "钢铁侠"
+    },
+    "category": {
+      "en": "Marvel",
+      "zh": "漫威"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-heroes/iron-man-silhouette.png",
+    "revealUrl": "/assets/v48/ip-heroes/iron-man-reveal.png",
+    "source_url": "https://pngimg.com/uploads/ironman/ironman_PNG90.png",
+    "source_page": "https://pngimg.com/images/marvel/ironman",
+    "source_file": "/assets/v48/ip-heroes/sources/iron-man.png",
+    "source_sha256": "fa884d8e0f72a9a730e4501b7e730feb4f8b2402561b00cf45fa13ee726ce83d",
+    "source_dimensions": [
+      480,
+      758
+    ],
+    "source_crop": [
+      110,
+      5,
+      386,
+      757
+    ],
+    "content_bounds": [
+      98,
+      32,
+      221,
+      366
+    ],
+    "normalization": {
+      "canvas": [
+        320,
+        400
+      ],
+      "contain": [
+        272,
+        334
+      ],
+      "baseline_y": 366,
+      "scale": 0.4441489361702128,
+      "alpha_crop_threshold": 60,
+      "silhouette_alpha": "exact-reveal-alpha",
+      "resampling": "LANCZOS"
+    },
+    "variant": "Red-and-gold armored full-body standing pose; helmet on.",
+    "source_kind": "public-web-image",
+    "generated": false,
+    "retrieved_on": "2026-12-12",
+    "license_status": "Public image host; character/image rights remain with their owners. No redistribution license independently verified.",
+    "processing": "Original foreground alpha retained; crop alpha bounds; contain within 272x334; transparent 320x400; ground at y366; black silhouette (Trump tie selectively red)."
+  },
+  {
+    "id": "captain-america",
+    "names": {
+      "en": "Captain America",
+      "zh": "美国队长"
+    },
+    "category": {
+      "en": "Marvel",
+      "zh": "漫威"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-heroes/captain-america-silhouette.png",
+    "revealUrl": "/assets/v48/ip-heroes/captain-america-reveal.png",
+    "source_url": "https://pngimg.com/uploads/captain_america/captain_america_PNG93.png",
+    "source_page": "https://pngimg.com/images/marvel/captain_america",
+    "source_file": "/assets/v48/ip-heroes/sources/captain-america.png",
+    "source_sha256": "7931f073c6bc4509a596eb656612fa925553d619cdcdb9d8efa8bdd9120beb6b",
+    "source_dimensions": [
+      2700,
+      3300
+    ],
+    "source_crop": [
+      95,
+      145,
+      2500,
+      3192
+    ],
+    "content_bounds": [
+      28,
+      32,
+      292,
+      366
+    ],
+    "normalization": {
+      "canvas": [
+        320,
+        400
+      ],
+      "contain": [
+        272,
+        334
+      ],
+      "baseline_y": 366,
+      "scale": 0.10961601575319987,
+      "alpha_crop_threshold": 60,
+      "silhouette_alpha": "exact-reveal-alpha",
+      "resampling": "LANCZOS"
+    },
+    "variant": "Full-body action pose with recognizable circular shield.",
+    "source_kind": "public-web-image",
+    "generated": false,
+    "retrieved_on": "2026-12-12",
+    "license_status": "Public image host; character/image rights remain with their owners. No redistribution license independently verified.",
+    "processing": "Original foreground alpha retained; crop alpha bounds; contain within 272x334; transparent 320x400; ground at y366; black silhouette (Trump tie selectively red)."
+  },
+  {
+    "id": "thor",
+    "names": {
+      "en": "Thor",
+      "zh": "雷神"
+    },
+    "category": {
+      "en": "Marvel",
+      "zh": "漫威"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-heroes/thor-silhouette.png",
+    "revealUrl": "/assets/v48/ip-heroes/thor-reveal.png",
+    "source_url": "https://freepngimg.com/download/thor/6-2-thor-png-image.png",
+    "source_page": "https://freepngimg.com/png/17888-thor-png-image",
+    "source_file": "/assets/v48/ip-heroes/sources/thor.png",
+    "source_sha256": "b05ebd1282366a3c4d5ac32962ce2bc24bc47efae6caed83e8a963de252ecad2",
+    "source_dimensions": [
+      1000,
+      1975
+    ],
+    "source_crop": [
+      0,
+      0,
+      1000,
+      1975
+    ],
+    "content_bounds": [
+      75,
+      32,
+      244,
+      366
+    ],
+    "normalization": {
+      "canvas": [
+        320,
+        400
+      ],
+      "contain": [
+        272,
+        334
+      ],
+      "baseline_y": 366,
+      "scale": 0.1691139240506329,
+      "alpha_crop_threshold": 60,
+      "silhouette_alpha": "exact-reveal-alpha",
+      "resampling": "LANCZOS"
+    },
+    "variant": "Full-body long-haired Thor, red cape and Mjolnir.",
+    "source_kind": "public-web-image",
+    "generated": false,
+    "retrieved_on": "2026-12-12",
+    "license_status": "Public image host; character/image rights remain with their owners. No redistribution license independently verified.",
+    "processing": "Original foreground alpha retained; crop alpha bounds; contain within 272x334; transparent 320x400; ground at y366; black silhouette (Trump tie selectively red)."
+  },
+  {
+    "id": "hulk",
+    "names": {
+      "en": "Hulk",
+      "zh": "浩克"
+    },
+    "category": {
+      "en": "Marvel",
+      "zh": "漫威"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-heroes/hulk-silhouette.png",
+    "revealUrl": "/assets/v48/ip-heroes/hulk-reveal.png",
+    "source_url": "https://pngimg.com/uploads/hulk/hulk_PNG118.png",
+    "source_page": "https://pngimg.com/images/marvel/hulk",
+    "source_file": "/assets/v48/ip-heroes/sources/hulk.png",
+    "source_sha256": "fe9845db15f281307cc56b7f4eb60f0f66de926a967c75ddf5128bf5a33ff224",
+    "source_dimensions": [
+      667,
+      600
+    ],
+    "source_crop": [
+      0,
+      0,
+      667,
+      598
+    ],
+    "content_bounds": [
+      24,
+      122,
+      296,
+      366
+    ],
+    "normalization": {
+      "canvas": [
+        320,
+        400
+      ],
+      "contain": [
+        272,
+        334
+      ],
+      "baseline_y": 366,
+      "scale": 0.4077961019490255,
+      "alpha_crop_threshold": 60,
+      "silhouette_alpha": "exact-reveal-alpha",
+      "resampling": "LANCZOS"
+    },
+    "variant": "Full-body green Hulk in purple trousers; crouched action pose.",
+    "source_kind": "public-web-image",
+    "generated": false,
+    "retrieved_on": "2026-12-12",
+    "license_status": "Public image host; character/image rights remain with their owners. No redistribution license independently verified.",
+    "processing": "Original foreground alpha retained; crop alpha bounds; contain within 272x334; transparent 320x400; ground at y366; black silhouette (Trump tie selectively red)."
+  },
+  {
+    "id": "doctor-strange",
+    "names": {
+      "en": "Doctor Strange",
+      "zh": "奇异博士"
+    },
+    "category": {
+      "en": "Marvel",
+      "zh": "漫威"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-heroes/doctor-strange-silhouette.png",
+    "revealUrl": "/assets/v48/ip-heroes/doctor-strange-reveal.png",
+    "source_url": "https://freepngimg.com/download/doctor_strange/21897-4-doctor-strange-image.png",
+    "source_page": "https://freepngimg.com/png/21897-doctor-strange-image",
+    "source_file": "/assets/v48/ip-heroes/sources/doctor-strange.png",
+    "source_sha256": "5bd9b5249861f5574bbed75d5a7ddb83c8b0b0e1a3a835fb74d57138cc612238",
+    "source_dimensions": [
+      1159,
+      1920
+    ],
+    "source_crop": [
+      2,
+      50,
+      1155,
+      1897
+    ],
+    "content_bounds": [
+      55,
+      32,
+      264,
+      366
+    ],
+    "normalization": {
+      "canvas": [
+        320,
+        400
+      ],
+      "contain": [
+        272,
+        334
+      ],
+      "baseline_y": 366,
+      "scale": 0.18083378451543042,
+      "alpha_crop_threshold": 60,
+      "silhouette_alpha": "exact-reveal-alpha",
+      "resampling": "LANCZOS"
+    },
+    "variant": "Full-body blue costume with red levitation cloak and spell gesture.",
+    "source_kind": "public-web-image",
+    "generated": false,
+    "retrieved_on": "2026-12-12",
+    "license_status": "Public image host; character/image rights remain with their owners. No redistribution license independently verified.",
+    "processing": "Original foreground alpha retained; crop alpha bounds; contain within 272x334; transparent 320x400; ground at y366; black silhouette (Trump tie selectively red)."
+  },
+  {
+    "id": "donald-trump",
+    "names": {
+      "en": "Donald Trump",
+      "zh": "特朗普"
+    },
+    "category": {
+      "en": "Famous faces",
+      "zh": "名人"
+    },
+    "width": 320,
+    "height": 400,
+    "silhouetteUrl": "/assets/v48/ip-heroes/donald-trump-silhouette.png",
+    "revealUrl": "/assets/v48/ip-heroes/donald-trump-reveal.png",
+    "source_url": "https://pngimg.com/uploads/donald_trump/donald_trump_PNG79.png",
+    "source_page": "https://pngimg.com/images/persons/donald_trump",
+    "source_file": "/assets/v48/ip-heroes/sources/donald-trump.png",
+    "source_sha256": "0f7eed07fc777a93d8d0121f84861cc0dad0b1382f0945600c5d7d88b76a9465",
+    "source_dimensions": [
+      600,
+      432
+    ],
+    "source_crop": [
+      42,
+      27,
+      517,
+      432
+    ],
+    "content_bounds": [
+      24,
+      134,
+      296,
+      366
+    ],
+    "normalization": {
+      "canvas": [
+        320,
+        400
+      ],
+      "contain": [
+        272,
+        334
+      ],
+      "baseline_y": 366,
+      "scale": 0.5726315789473684,
+      "alpha_crop_threshold": 60,
+      "silhouette_alpha": "exact-reveal-alpha",
+      "resampling": "LANCZOS"
+    },
+    "variant": "Neutral cartoon portrait; blond comb-over, raised hands, dark suit, visible red tie.",
+    "source_kind": "public-web-image",
+    "generated": false,
+    "retrieved_on": "2026-12-12",
+    "license_status": "Public image host; character/image rights remain with their owners. No redistribution license independently verified.",
+    "processing": "Original foreground alpha retained; crop alpha bounds; contain within 272x334; transparent 320x400; ground at y366; black silhouette (Trump tie selectively red).",
+    "selective_color": {
+      "mode": "semantic-necktie-polygon-plus-red-hue",
+      "source_polygon": [
+        [
+          261,
+          305
+        ],
+        [
+          282,
+          298
+        ],
+        [
+          312,
+          303
+        ],
+        [
+          313,
+          322
+        ],
+        [
+          300,
+          336
+        ],
+        [
+          328,
+          432
+        ],
+        [
+          279,
+          432
+        ],
+        [
+          280,
+          337
+        ]
+      ],
+      "hue_test": "r>110, r>g*1.45, r>b*1.15, alpha>80",
+      "output_file": "/assets/v48/ip-heroes/donald-trump-tie-mask.png"
+    }
+  }
+]

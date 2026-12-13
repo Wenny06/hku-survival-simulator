@@ -1,0 +1,155 @@
+[
+  {
+    "key": "v78-held-M01",
+    "url": "/assets/v78/held/M01.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-M01",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "d8a0b284dc848682bc8b9a95a90193133392af00a137e287b51b9b38b23b2d84"
+  },
+  {
+    "key": "v78-held-F01",
+    "url": "/assets/v78/held/F01.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-F01",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "efbf1fefe21dab769e7f589c39f1a564fbe2d020fa5f2766d2795ef4d1397c6c"
+  },
+  {
+    "key": "v78-held-M02",
+    "url": "/assets/v78/held/M02.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-M02",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "f9cc6e4b38ebbb4b114b38e9992393cfb2d69fdc9618e34190c46ce9c46a440b"
+  },
+  {
+    "key": "v78-held-F02",
+    "url": "/assets/v78/held/F02.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-F02",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "a8eaae725055700b6b3ee12a53d4bd19ed8e1e463c009e36c48ac7766e128d5b"
+  },
+  {
+    "key": "v78-held-U01",
+    "url": "/assets/v78/held/U01.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-U01",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "cfe08da6b9f41fddf29689721e627f91f74bd213dc56ae9e7f05c0c5273d0ae6"
+  },
+  {
+    "key": "v78-held-U02",
+    "url": "/assets/v78/held/U02.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-U02",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "b4236a770d57cb6698ebbfa4087566d6221ac21bc06b4e401528d3af4cdf741f"
+  },
+  {
+    "key": "v78-held-U03",
+    "url": "/assets/v78/held/U03.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-U03",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "a324fc08c0f7a1f3f0a95fa03e5728eef0264b365f5085a9f0e73754ff335d8a"
+  },
+  {
+    "key": "v78-held-U04",
+    "url": "/assets/v78/held/U04.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-U04",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "d63142018a6b5c99e2d8ba46df21027e045652897fc552d4822b505fd7678c98"
+  },
+  {
+    "key": "v78-held-U05",
+    "url": "/assets/v78/held/U05.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-U05",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "aecd21cb68d300ebf849623625166060fa7e66045c12986307b40b4d79d24618"
+  },
+  {
+    "key": "v78-held-U06",
+    "url": "/assets/v78/held/U06.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-U06",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "4c203778dda69241df19e030fb90d5b2e541e81845486e0fda385ac8c6b5606b"
+  },
+  {
+    "key": "v78-held-U07",
+    "url": "/assets/v78/held/U07.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-U07",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "3fdf99261e5a3d2e482f16cc8e09dd26341a6545b338f66048e228afc8fe4f5c"
+  },
+  {
+    "key": "v78-held-U08",
+    "url": "/assets/v78/held/U08.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-U08",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "a8789531f270e68c907c1a690e49662ae54ca1bdb856439622f33da306058ba0"
+  },
+  {
+    "key": "v78-held-U09",
+    "url": "/assets/v78/held/U09.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-U09",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "5b16c20731721bb4a487c114fca1f90acd4840ef9ee8fa6cd3db410edb8f4a90"
+  },
+  {
+    "key": "v78-held-U10",
+    "url": "/assets/v78/held/U10.png",
+    "width": 512,
+    "height": 768,
+    "sourceId": "held-launcher-v78-U10",
+    "note": "Original reference-guided generated holding pose; feet at y=744 of768, exactly two gripping hands; Cannon presentation only.",
+    "runtimeSha256": "b14d0870455012337c3cfa8b92c23e7c5c37ddc8d3641ff5eda9aa86abce8d88"
+  },
+  {
+    "key": "v78-rocket",
+    "url": "/assets/v78/rocket.png",
+    "width": 128,
+    "height": 320,
+    "sourceId": "rocket-v78",
+    "note": "Original generated upright teal/olive, cream and brass pixel rocket; exterior shockwave rings drawn dynamically.",
+    "runtimeSha256": "3206acc59f44d0d9229baa65710d7a5b7350d011b65be8d697c248af85616c3d"
+  },
+  {
+    "key": "v78-football-shooter",
+    "url": "/assets/v78/football-shooter.png",
+    "width": 128,
+    "height": 192,
+    "sourceId": "football-actor-v78-shooter",
+    "note": "Original generated cute campus pixel football actor; transparent, full standing figure.",
+    "runtimeSha256": "0b0d2adbf17608baa4667f9b550f0f2c63c38cfac5a84e93356c194257644593"
+  },
+  {
+    "key": "v78-football-keeper",
+    "url": "/assets/v78/football-keeper.png",
+    "width": 128,
+    "height": 192,
+    "sourceId": "football-actor-v78-keeper",
+    "note": "Original generated cute campus pixel football actor; transparent, full standing figure.",
+    "runtimeSha256": "1a7b6f417138e9aecfdede5dd0cea6b05ea1a074408d1bd07e5e418c0d771ecd"
+  }
+]

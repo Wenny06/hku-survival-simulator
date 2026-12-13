@@ -1,0 +1,5 @@
+/* A tiny animal remains a small full creature in the shared conversation frame.
+ * Human bust/full-body portraits retain all of their existing geometry. */
+.vn52-stage .vn52-figure.vn56-creature{width:calc(240*var(--u));height:calc(230*var(--u));bottom:calc(152*var(--u));overflow:visible}
+.vn52-stage.vn52-right .vn52-figure.vn56-creature{right:calc(84*var(--u))}
+.vn52-stage .vn56-creature>img{width:100%;height:100%;object-fit:contain;object-position:center bottom}

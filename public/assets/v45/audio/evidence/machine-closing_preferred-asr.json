@@ -1,0 +1,64 @@
+{
+  "file": "soundcloud-closing.mp3",
+  "decodedDuration": 14.210625,
+  "language": "en",
+  "probability": 0.47536733746528625,
+  "method": "faster-whisper small multilingual, CPU int8, beam=5, word_timestamps=true; machine transcript, not a human listening check",
+  "segments": [
+    {
+      "start": 6.04,
+      "end": 9.78,
+      "text": " 請不要靠近木門, please stand back from the platform doors.",
+      "words": [
+        {
+          "start": 6.04,
+          "end": 6.86,
+          "word": " 請不要靠近木門,",
+          "probability": 0.7540413923561573
+        },
+        {
+          "start": 7.2,
+          "end": 7.56,
+          "word": " please",
+          "probability": 0.6137723326683044
+        },
+        {
+          "start": 7.56,
+          "end": 8.0,
+          "word": " stand",
+          "probability": 0.9589512348175049
+        },
+        {
+          "start": 8.0,
+          "end": 8.4,
+          "word": " back",
+          "probability": 0.9964333772659302
+        },
+        {
+          "start": 8.4,
+          "end": 8.66,
+          "word": " from",
+          "probability": 0.9940715432167053
+        },
+        {
+          "start": 8.66,
+          "end": 8.84,
+          "word": " the",
+          "probability": 0.9843207597732544
+        },
+        {
+          "start": 8.84,
+          "end": 9.26,
+          "word": " platform",
+          "probability": 0.9762771725654602
+        },
+        {
+          "start": 9.26,
+          "end": 9.78,
+          "word": " doors.",
+          "probability": 0.9942751526832581
+        }
+      ]
+    }
+  ]
+}

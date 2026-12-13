@@ -1,0 +1,7 @@
+project_id = "hku-survival-leaderboard"
+
+[functions.hku-leaderboard]
+# Public reads use no account. Write endpoints authenticate the browser's
+# high-entropy device secret inside handler.ts and the database RPC.
+verify_jwt = false
+entrypoint = "./functions/hku-leaderboard/index.ts"

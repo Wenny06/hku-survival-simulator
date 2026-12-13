@@ -1,0 +1,476 @@
+asset_id,runtime_file,width,height,source,note,status
+char-U01-front,/assets/v47/cast-a/char-U01-front.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U01-idle_right,/assets/v47/cast-a/char-U01-idle_right.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U01-idle_left,/assets/v47/cast-a/char-U01-idle_left.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. Mirrored from right-facing pose.,integrated
+char-U01-back,/assets/v47/cast-a/char-U01-back.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U01-run0,/assets/v47/cast-a/char-U01-run0.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U01-run1,/assets/v47/cast-a/char-U01-run1.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U01-run2,/assets/v47/cast-a/char-U01-run2.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U01-run3,/assets/v47/cast-a/char-U01-run3.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U01-jump,/assets/v47/cast-a/char-U01-jump.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U01-stumble,/assets/v47/cast-a/char-U01-stumble.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U01-climb,/assets/v47/cast-a/char-U01-climb.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U01-victory,/assets/v47/cast-a/char-U01-victory.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U01-top_down0,/assets/v47/cast-a/char-U01-top_down0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U01-top_down1,/assets/v47/cast-a/char-U01-top_down1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U01-top_left0,/assets/v47/cast-a/char-U01-top_left0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U01-top_left1,/assets/v47/cast-a/char-U01-top_left1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U01-top_right0,/assets/v47/cast-a/char-U01-top_right0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U01-top_right1,/assets/v47/cast-a/char-U01-top_right1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U01-top_up0,/assets/v47/cast-a/char-U01-top_up0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U01-top_up1,/assets/v47/cast-a/char-U01-top_up1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U01-class_idle,/assets/v47/cast-a/char-U01-class_idle.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U01-class_notes,/assets/v47/cast-a/char-U01-class_notes.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U01-class_water,/assets/v47/cast-a/char-U01-class_water.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U01-class_thinking,/assets/v47/cast-a/char-U01-class_thinking.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U01-class_laptop,/assets/v47/cast-a/char-U01-class_laptop.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U01-class_book,/assets/v47/cast-a/char-U01-class_book.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U01-class_bend,/assets/v47/cast-a/char-U01-class_bend.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U01-class_called,/assets/v47/cast-a/char-U01-class_called.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U01-class_sleep,/assets/v47/cast-a/char-U01-class_sleep.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U01-class_tired,/assets/v47/cast-a/char-U01-class_tired.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U01-class_hungry,/assets/v47/cast-a/char-U01-class_hungry.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U01-class_eye,/assets/v47/cast-a/char-U01-class_eye.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U01-class_eat_burger-0,/assets/v47/cast-a/char-U01-class_eat_burger-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U01-class_eat_burger-1,/assets/v47/cast-a/char-U01-class_eat_burger-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U01-class_eat_fries-0,/assets/v47/cast-a/char-U01-class_eat_fries-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U01-class_eat_fries-1,/assets/v47/cast-a/char-U01-class_eat_fries-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U01-class_eat_cola-0,/assets/v47/cast-a/char-U01-class_eat_cola-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U01-class_eat_cola-1,/assets/v47/cast-a/char-U01-class_eat_cola-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U01-packing0,/assets/v47/cast-a/char-U01-packing0.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U01-packing1,/assets/v47/cast-a/char-U01-packing1.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U01-packing2,/assets/v47/cast-a/char-U01-packing2.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U01-portrait,/assets/v47/cast-a/char-U01-portrait.png,192,192,generated-fixed-cast-v47,Head-and-shoulder portrait cropped from generated classroom idle pose.,integrated
+v47-bedroom-U01-sleep-0,/assets/v47/cast-a/v47-bedroom-U01-sleep-0.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U01-sleep-1,/assets/v47/cast-a/v47-bedroom-U01-sleep-1.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U01-reach-0,/assets/v47/cast-a/v47-bedroom-U01-reach-0.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U01-reach-1,/assets/v47/cast-a/v47-bedroom-U01-reach-1.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-train-U01,/assets/v47/cast-a/v47-train-U01.webp,1280,720,generated-fixed-cast-v47,Fully generated crowded train with student seated at human scale.,integrated
+v47-train-U01-1,/assets/v47/cast-a/v47-train-U01-1.webp,1280,720,generated-fixed-cast-v47,Fully generated crowded train with student seated at human scale; blink variant.,integrated
+char-U02-front,/assets/v47/cast-a/char-U02-front.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U02-idle_right,/assets/v47/cast-a/char-U02-idle_right.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U02-idle_left,/assets/v47/cast-a/char-U02-idle_left.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. Mirrored from right-facing pose.,integrated
+char-U02-back,/assets/v47/cast-a/char-U02-back.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U02-run0,/assets/v47/cast-a/char-U02-run0.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U02-run1,/assets/v47/cast-a/char-U02-run1.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U02-run2,/assets/v47/cast-a/char-U02-run2.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U02-run3,/assets/v47/cast-a/char-U02-run3.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U02-jump,/assets/v47/cast-a/char-U02-jump.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U02-stumble,/assets/v47/cast-a/char-U02-stumble.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U02-climb,/assets/v47/cast-a/char-U02-climb.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U02-victory,/assets/v47/cast-a/char-U02-victory.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U02-top_down0,/assets/v47/cast-a/char-U02-top_down0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U02-top_down1,/assets/v47/cast-a/char-U02-top_down1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U02-top_left0,/assets/v47/cast-a/char-U02-top_left0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U02-top_left1,/assets/v47/cast-a/char-U02-top_left1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U02-top_right0,/assets/v47/cast-a/char-U02-top_right0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U02-top_right1,/assets/v47/cast-a/char-U02-top_right1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U02-top_up0,/assets/v47/cast-a/char-U02-top_up0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U02-top_up1,/assets/v47/cast-a/char-U02-top_up1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U02-class_idle,/assets/v47/cast-a/char-U02-class_idle.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U02-class_notes,/assets/v47/cast-a/char-U02-class_notes.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U02-class_water,/assets/v47/cast-a/char-U02-class_water.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U02-class_thinking,/assets/v47/cast-a/char-U02-class_thinking.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U02-class_laptop,/assets/v47/cast-a/char-U02-class_laptop.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U02-class_book,/assets/v47/cast-a/char-U02-class_book.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U02-class_bend,/assets/v47/cast-a/char-U02-class_bend.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U02-class_called,/assets/v47/cast-a/char-U02-class_called.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U02-class_sleep,/assets/v47/cast-a/char-U02-class_sleep.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U02-class_tired,/assets/v47/cast-a/char-U02-class_tired.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U02-class_hungry,/assets/v47/cast-a/char-U02-class_hungry.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U02-class_eye,/assets/v47/cast-a/char-U02-class_eye.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U02-class_eat_burger-0,/assets/v47/cast-a/char-U02-class_eat_burger-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U02-class_eat_burger-1,/assets/v47/cast-a/char-U02-class_eat_burger-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U02-class_eat_fries-0,/assets/v47/cast-a/char-U02-class_eat_fries-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U02-class_eat_fries-1,/assets/v47/cast-a/char-U02-class_eat_fries-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U02-class_eat_cola-0,/assets/v47/cast-a/char-U02-class_eat_cola-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U02-class_eat_cola-1,/assets/v47/cast-a/char-U02-class_eat_cola-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U02-packing0,/assets/v47/cast-a/char-U02-packing0.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U02-packing1,/assets/v47/cast-a/char-U02-packing1.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U02-packing2,/assets/v47/cast-a/char-U02-packing2.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U02-portrait,/assets/v47/cast-a/char-U02-portrait.png,192,192,generated-fixed-cast-v47,Head-and-shoulder portrait cropped from generated classroom idle pose.,integrated
+v47-bedroom-U02-sleep-0,/assets/v47/cast-a/v47-bedroom-U02-sleep-0.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U02-sleep-1,/assets/v47/cast-a/v47-bedroom-U02-sleep-1.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U02-reach-0,/assets/v47/cast-a/v47-bedroom-U02-reach-0.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U02-reach-1,/assets/v47/cast-a/v47-bedroom-U02-reach-1.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-train-U02,/assets/v47/cast-a/v47-train-U02.webp,1280,720,generated-fixed-cast-v47,Fully generated crowded train with student seated at human scale.,integrated
+v47-train-U02-1,/assets/v47/cast-a/v47-train-U02-1.webp,1280,720,generated-fixed-cast-v47,Fully generated crowded train with student seated at human scale; blink variant.,integrated
+char-U03-front,/assets/v47/cast-a/char-U03-front.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U03-idle_right,/assets/v47/cast-a/char-U03-idle_right.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U03-idle_left,/assets/v47/cast-a/char-U03-idle_left.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. Mirrored from right-facing pose.,integrated
+char-U03-back,/assets/v47/cast-a/char-U03-back.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U03-run0,/assets/v47/cast-a/char-U03-run0.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U03-run1,/assets/v47/cast-a/char-U03-run1.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U03-run2,/assets/v47/cast-a/char-U03-run2.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U03-run3,/assets/v47/cast-a/char-U03-run3.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U03-jump,/assets/v47/cast-a/char-U03-jump.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U03-stumble,/assets/v47/cast-a/char-U03-stumble.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U03-climb,/assets/v47/cast-a/char-U03-climb.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U03-victory,/assets/v47/cast-a/char-U03-victory.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U03-top_down0,/assets/v47/cast-a/char-U03-top_down0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U03-top_down1,/assets/v47/cast-a/char-U03-top_down1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U03-top_left0,/assets/v47/cast-a/char-U03-top_left0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U03-top_left1,/assets/v47/cast-a/char-U03-top_left1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U03-top_right0,/assets/v47/cast-a/char-U03-top_right0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U03-top_right1,/assets/v47/cast-a/char-U03-top_right1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U03-top_up0,/assets/v47/cast-a/char-U03-top_up0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U03-top_up1,/assets/v47/cast-a/char-U03-top_up1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U03-class_idle,/assets/v47/cast-a/char-U03-class_idle.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U03-class_notes,/assets/v47/cast-a/char-U03-class_notes.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U03-class_water,/assets/v47/cast-a/char-U03-class_water.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U03-class_thinking,/assets/v47/cast-a/char-U03-class_thinking.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U03-class_laptop,/assets/v47/cast-a/char-U03-class_laptop.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U03-class_book,/assets/v47/cast-a/char-U03-class_book.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U03-class_bend,/assets/v47/cast-a/char-U03-class_bend.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U03-class_called,/assets/v47/cast-a/char-U03-class_called.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U03-class_sleep,/assets/v47/cast-a/char-U03-class_sleep.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U03-class_tired,/assets/v47/cast-a/char-U03-class_tired.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U03-class_hungry,/assets/v47/cast-a/char-U03-class_hungry.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U03-class_eye,/assets/v47/cast-a/char-U03-class_eye.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U03-class_eat_burger-0,/assets/v47/cast-a/char-U03-class_eat_burger-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U03-class_eat_burger-1,/assets/v47/cast-a/char-U03-class_eat_burger-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U03-class_eat_fries-0,/assets/v47/cast-a/char-U03-class_eat_fries-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U03-class_eat_fries-1,/assets/v47/cast-a/char-U03-class_eat_fries-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U03-class_eat_cola-0,/assets/v47/cast-a/char-U03-class_eat_cola-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U03-class_eat_cola-1,/assets/v47/cast-a/char-U03-class_eat_cola-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U03-packing0,/assets/v47/cast-a/char-U03-packing0.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U03-packing1,/assets/v47/cast-a/char-U03-packing1.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U03-packing2,/assets/v47/cast-a/char-U03-packing2.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U03-portrait,/assets/v47/cast-a/char-U03-portrait.png,192,192,generated-fixed-cast-v47,Head-and-shoulder portrait cropped from generated classroom idle pose.,integrated
+v47-bedroom-U03-sleep-0,/assets/v47/cast-a/v47-bedroom-U03-sleep-0.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U03-sleep-1,/assets/v47/cast-a/v47-bedroom-U03-sleep-1.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U03-reach-0,/assets/v47/cast-a/v47-bedroom-U03-reach-0.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U03-reach-1,/assets/v47/cast-a/v47-bedroom-U03-reach-1.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-train-U03,/assets/v47/cast-a/v47-train-U03.webp,1280,720,generated-fixed-cast-v47,Fully generated crowded train with student seated at human scale.,integrated
+v47-train-U03-1,/assets/v47/cast-a/v47-train-U03-1.webp,1280,720,generated-fixed-cast-v47,Fully generated crowded train with student seated at human scale; blink variant.,integrated
+char-U04-front,/assets/v47/cast-a/char-U04-front.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U04-idle_right,/assets/v47/cast-a/char-U04-idle_right.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U04-idle_left,/assets/v47/cast-a/char-U04-idle_left.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. Mirrored from right-facing pose.,integrated
+char-U04-back,/assets/v47/cast-a/char-U04-back.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U04-run0,/assets/v47/cast-a/char-U04-run0.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U04-run1,/assets/v47/cast-a/char-U04-run1.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U04-run2,/assets/v47/cast-a/char-U04-run2.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U04-run3,/assets/v47/cast-a/char-U04-run3.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U04-jump,/assets/v47/cast-a/char-U04-jump.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U04-stumble,/assets/v47/cast-a/char-U04-stumble.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U04-climb,/assets/v47/cast-a/char-U04-climb.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U04-victory,/assets/v47/cast-a/char-U04-victory.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U04-top_down0,/assets/v47/cast-a/char-U04-top_down0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U04-top_down1,/assets/v47/cast-a/char-U04-top_down1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U04-top_left0,/assets/v47/cast-a/char-U04-top_left0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U04-top_left1,/assets/v47/cast-a/char-U04-top_left1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U04-top_right0,/assets/v47/cast-a/char-U04-top_right0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U04-top_right1,/assets/v47/cast-a/char-U04-top_right1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U04-top_up0,/assets/v47/cast-a/char-U04-top_up0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U04-top_up1,/assets/v47/cast-a/char-U04-top_up1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U04-class_idle,/assets/v47/cast-a/char-U04-class_idle.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U04-class_notes,/assets/v47/cast-a/char-U04-class_notes.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U04-class_water,/assets/v47/cast-a/char-U04-class_water.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U04-class_thinking,/assets/v47/cast-a/char-U04-class_thinking.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U04-class_laptop,/assets/v47/cast-a/char-U04-class_laptop.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U04-class_book,/assets/v47/cast-a/char-U04-class_book.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U04-class_bend,/assets/v47/cast-a/char-U04-class_bend.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U04-class_called,/assets/v47/cast-a/char-U04-class_called.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U04-class_sleep,/assets/v47/cast-a/char-U04-class_sleep.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U04-class_tired,/assets/v47/cast-a/char-U04-class_tired.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U04-class_hungry,/assets/v47/cast-a/char-U04-class_hungry.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U04-class_eye,/assets/v47/cast-a/char-U04-class_eye.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U04-class_eat_burger-0,/assets/v47/cast-a/char-U04-class_eat_burger-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U04-class_eat_burger-1,/assets/v47/cast-a/char-U04-class_eat_burger-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U04-class_eat_fries-0,/assets/v47/cast-a/char-U04-class_eat_fries-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U04-class_eat_fries-1,/assets/v47/cast-a/char-U04-class_eat_fries-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U04-class_eat_cola-0,/assets/v47/cast-a/char-U04-class_eat_cola-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U04-class_eat_cola-1,/assets/v47/cast-a/char-U04-class_eat_cola-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U04-packing0,/assets/v47/cast-a/char-U04-packing0.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U04-packing1,/assets/v47/cast-a/char-U04-packing1.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U04-packing2,/assets/v47/cast-a/char-U04-packing2.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U04-portrait,/assets/v47/cast-a/char-U04-portrait.png,192,192,generated-fixed-cast-v47,Head-and-shoulder portrait cropped from generated classroom idle pose.,integrated
+v47-bedroom-U04-sleep-0,/assets/v47/cast-a/v47-bedroom-U04-sleep-0.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U04-sleep-1,/assets/v47/cast-a/v47-bedroom-U04-sleep-1.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U04-reach-0,/assets/v47/cast-a/v47-bedroom-U04-reach-0.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U04-reach-1,/assets/v47/cast-a/v47-bedroom-U04-reach-1.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-train-U04,/assets/v47/cast-a/v47-train-U04.webp,1280,720,generated-fixed-cast-v47,Fully generated crowded train with student seated at human scale.,integrated
+v47-train-U04-1,/assets/v47/cast-a/v47-train-U04-1.webp,1280,720,generated-fixed-cast-v47,Fully generated crowded train with student seated at human scale; blink variant.,integrated
+char-U05-front,/assets/v47/cast-a/char-U05-front.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U05-idle_right,/assets/v47/cast-a/char-U05-idle_right.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U05-idle_left,/assets/v47/cast-a/char-U05-idle_left.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. Mirrored from right-facing pose.,integrated
+char-U05-back,/assets/v47/cast-a/char-U05-back.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U05-run0,/assets/v47/cast-a/char-U05-run0.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U05-run1,/assets/v47/cast-a/char-U05-run1.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U05-run2,/assets/v47/cast-a/char-U05-run2.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U05-run3,/assets/v47/cast-a/char-U05-run3.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U05-jump,/assets/v47/cast-a/char-U05-jump.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U05-stumble,/assets/v47/cast-a/char-U05-stumble.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U05-climb,/assets/v47/cast-a/char-U05-climb.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U05-victory,/assets/v47/cast-a/char-U05-victory.png,192,288,generated-fixed-cast-v47,Generated fixed-identity body pose; foot baseline 282. ,integrated
+char-U05-top_down0,/assets/v47/cast-a/char-U05-top_down0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U05-top_down1,/assets/v47/cast-a/char-U05-top_down1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U05-top_left0,/assets/v47/cast-a/char-U05-top_left0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U05-top_left1,/assets/v47/cast-a/char-U05-top_left1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U05-top_right0,/assets/v47/cast-a/char-U05-top_right0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U05-top_right1,/assets/v47/cast-a/char-U05-top_right1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U05-top_up0,/assets/v47/cast-a/char-U05-top_up0.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U05-top_up1,/assets/v47/cast-a/char-U05-top_up1.png,128,160,generated-fixed-cast-v47,Generated top-view direction; second frame has one-pixel footstep bob.,integrated
+char-U05-class_idle,/assets/v47/cast-a/char-U05-class_idle.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U05-class_notes,/assets/v47/cast-a/char-U05-class_notes.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U05-class_water,/assets/v47/cast-a/char-U05-class_water.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U05-class_thinking,/assets/v47/cast-a/char-U05-class_thinking.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U05-class_laptop,/assets/v47/cast-a/char-U05-class_laptop.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U05-class_book,/assets/v47/cast-a/char-U05-class_book.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U05-class_bend,/assets/v47/cast-a/char-U05-class_bend.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U05-class_called,/assets/v47/cast-a/char-U05-class_called.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U05-class_sleep,/assets/v47/cast-a/char-U05-class_sleep.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U05-class_tired,/assets/v47/cast-a/char-U05-class_tired.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U05-class_hungry,/assets/v47/cast-a/char-U05-class_hungry.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U05-class_eye,/assets/v47/cast-a/char-U05-class_eye.png,384,320,generated-fixed-cast-v47,Generated classroom pose; consistent identity and desk baseline312. Fallback expressions reuse generated idle/sleep. ,integrated
+char-U05-class_eat_burger-0,/assets/v47/cast-a/char-U05-class_eat_burger-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U05-class_eat_burger-1,/assets/v47/cast-a/char-U05-class_eat_burger-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U05-class_eat_fries-0,/assets/v47/cast-a/char-U05-class_eat_fries-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U05-class_eat_fries-1,/assets/v47/cast-a/char-U05-class_eat_fries-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U05-class_eat_cola-0,/assets/v47/cast-a/char-U05-class_eat_cola-0.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U05-class_eat_cola-1,/assets/v47/cast-a/char-U05-class_eat_cola-1.png,384,320,generated-fixed-cast-v47,Generated distinct food-in-hand pose; no water bottle retained. Second frame one-pixel eating bob.,integrated
+char-U05-packing0,/assets/v47/cast-a/char-U05-packing0.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U05-packing1,/assets/v47/cast-a/char-U05-packing1.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U05-packing2,/assets/v47/cast-a/char-U05-packing2.png,384,320,generated-fixed-cast-v47,Book/check/reach packing pantomime from generated poses; animated by game.,integrated
+char-U05-portrait,/assets/v47/cast-a/char-U05-portrait.png,192,192,generated-fixed-cast-v47,Head-and-shoulder portrait cropped from generated classroom idle pose.,integrated
+v47-bedroom-U05-sleep-0,/assets/v47/cast-a/v47-bedroom-U05-sleep-0.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U05-sleep-1,/assets/v47/cast-a/v47-bedroom-U05-sleep-1.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U05-reach-0,/assets/v47/cast-a/v47-bedroom-U05-reach-0.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-bedroom-U05-reach-1,/assets/v47/cast-a/v47-bedroom-U05-reach-1.webp,1280,720,generated-fixed-cast-v47,Fully generated integrated bedroom; lying student under duvet. Identical frame retained for scene-engine breathing motion.,integrated
+v47-train-U05,/assets/v47/cast-a/v47-train-U05.webp,1280,720,generated-fixed-cast-v47,Fully generated crowded train with student seated at human scale.,integrated
+v47-train-U05-1,/assets/v47/cast-a/v47-train-U05-1.webp,1280,720,generated-fixed-cast-v47,Fully generated crowded train with student seated at human scale; blink variant.,integrated
+char-U06-front,/assets/v47/cast-b/U06-front.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-idle_right,/assets/v47/cast-b/U06-idle_right.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-run0,/assets/v47/cast-b/U06-run0.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-run1,/assets/v47/cast-b/U06-run1.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-run2,/assets/v47/cast-b/U06-run2.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-run3,/assets/v47/cast-b/U06-run3.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-jump,/assets/v47/cast-b/U06-jump.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-back,/assets/v47/cast-b/U06-back.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-stumble,/assets/v47/cast-b/U06-stumble.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-victory,/assets/v47/cast-b/U06-victory.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-idle_left,/assets/v47/cast-b/U06-idle_left.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-portrait,/assets/v47/cast-b/U06-portrait.png,192,192,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-top_down0,/assets/v47/cast-b/U06-top_down0.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-top_down1,/assets/v47/cast-b/U06-top_down1.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-top_up0,/assets/v47/cast-b/U06-top_up0.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-top_up1,/assets/v47/cast-b/U06-top_up1.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-top_left0,/assets/v47/cast-b/U06-top_left0.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-top_left1,/assets/v47/cast-b/U06-top_left1.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-top_right0,/assets/v47/cast-b/U06-top_right0.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-top_right1,/assets/v47/cast-b/U06-top_right1.png,192,288,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_idle,/assets/v47/cast-b/U06-class_idle.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_notes,/assets/v47/cast-b/U06-class_notes.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_water,/assets/v47/cast-b/U06-class_water.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_thinking,/assets/v47/cast-b/U06-class_thinking.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_laptop,/assets/v47/cast-b/U06-class_laptop.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_book,/assets/v47/cast-b/U06-class_book.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_bend,/assets/v47/cast-b/U06-class_bend.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_called,/assets/v47/cast-b/U06-class_called.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_sleep,/assets/v47/cast-b/U06-class_sleep.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_tired,/assets/v47/cast-b/U06-class_tired.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_hungry,/assets/v47/cast-b/U06-class_hungry.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_eat_burger-0,/assets/v47/cast-b/U06-class_eat_burger-0.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_eat_burger-1,/assets/v47/cast-b/U06-class_eat_burger-1.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_eat_fries-0,/assets/v47/cast-b/U06-class_eat_fries-0.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_eat_fries-1,/assets/v47/cast-b/U06-class_eat_fries-1.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_eat_cola-0,/assets/v47/cast-b/U06-class_eat_cola-0.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-class_eat_cola-1,/assets/v47/cast-b/U06-class_eat_cola-1.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-packing0,/assets/v47/cast-b/U06-packing0.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-packing1,/assets/v47/cast-b/U06-packing1.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-packing2,/assets/v47/cast-b/U06-packing2.png,384,320,generated-fixed-cast-U06-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U06-lying_sleep,/assets/v47/cast-b/U06-lying_sleep.png,256,135,generated-fixed-cast-U06-v47,,integrated
+char-U06-lying_reach,/assets/v47/cast-b/U06-lying_reach.png,248,151,generated-fixed-cast-U06-v47,,integrated
+char-U07-front,/assets/v47/cast-b/U07-front.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-idle_right,/assets/v47/cast-b/U07-idle_right.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-run0,/assets/v47/cast-b/U07-run0.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-run1,/assets/v47/cast-b/U07-run1.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-run2,/assets/v47/cast-b/U07-run2.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-run3,/assets/v47/cast-b/U07-run3.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-jump,/assets/v47/cast-b/U07-jump.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-back,/assets/v47/cast-b/U07-back.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-stumble,/assets/v47/cast-b/U07-stumble.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-victory,/assets/v47/cast-b/U07-victory.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-idle_left,/assets/v47/cast-b/U07-idle_left.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-portrait,/assets/v47/cast-b/U07-portrait.png,192,192,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-top_down0,/assets/v47/cast-b/U07-top_down0.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-top_down1,/assets/v47/cast-b/U07-top_down1.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-top_up0,/assets/v47/cast-b/U07-top_up0.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-top_up1,/assets/v47/cast-b/U07-top_up1.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-top_left0,/assets/v47/cast-b/U07-top_left0.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-top_left1,/assets/v47/cast-b/U07-top_left1.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-top_right0,/assets/v47/cast-b/U07-top_right0.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-top_right1,/assets/v47/cast-b/U07-top_right1.png,192,288,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_idle,/assets/v47/cast-b/U07-class_idle.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_notes,/assets/v47/cast-b/U07-class_notes.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_water,/assets/v47/cast-b/U07-class_water.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_thinking,/assets/v47/cast-b/U07-class_thinking.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_laptop,/assets/v47/cast-b/U07-class_laptop.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_book,/assets/v47/cast-b/U07-class_book.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_bend,/assets/v47/cast-b/U07-class_bend.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_called,/assets/v47/cast-b/U07-class_called.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_sleep,/assets/v47/cast-b/U07-class_sleep.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_tired,/assets/v47/cast-b/U07-class_tired.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_hungry,/assets/v47/cast-b/U07-class_hungry.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_eat_burger-0,/assets/v47/cast-b/U07-class_eat_burger-0.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_eat_burger-1,/assets/v47/cast-b/U07-class_eat_burger-1.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_eat_fries-0,/assets/v47/cast-b/U07-class_eat_fries-0.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_eat_fries-1,/assets/v47/cast-b/U07-class_eat_fries-1.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_eat_cola-0,/assets/v47/cast-b/U07-class_eat_cola-0.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-class_eat_cola-1,/assets/v47/cast-b/U07-class_eat_cola-1.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-packing0,/assets/v47/cast-b/U07-packing0.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-packing1,/assets/v47/cast-b/U07-packing1.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-packing2,/assets/v47/cast-b/U07-packing2.png,384,320,generated-fixed-cast-U07-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U07-lying_sleep,/assets/v47/cast-b/U07-lying_sleep.png,256,144,generated-fixed-cast-U07-v47,,integrated
+char-U07-lying_reach,/assets/v47/cast-b/U07-lying_reach.png,244,146,generated-fixed-cast-U07-v47,,integrated
+char-U08-front,/assets/v47/cast-b/U08-front.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-idle_right,/assets/v47/cast-b/U08-idle_right.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-run0,/assets/v47/cast-b/U08-run0.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-run1,/assets/v47/cast-b/U08-run1.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-run2,/assets/v47/cast-b/U08-run2.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-run3,/assets/v47/cast-b/U08-run3.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-jump,/assets/v47/cast-b/U08-jump.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-back,/assets/v47/cast-b/U08-back.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-stumble,/assets/v47/cast-b/U08-stumble.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-victory,/assets/v47/cast-b/U08-victory.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-idle_left,/assets/v47/cast-b/U08-idle_left.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-portrait,/assets/v47/cast-b/U08-portrait.png,192,192,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-top_down0,/assets/v47/cast-b/U08-top_down0.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-top_down1,/assets/v47/cast-b/U08-top_down1.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-top_up0,/assets/v47/cast-b/U08-top_up0.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-top_up1,/assets/v47/cast-b/U08-top_up1.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-top_left0,/assets/v47/cast-b/U08-top_left0.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-top_left1,/assets/v47/cast-b/U08-top_left1.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-top_right0,/assets/v47/cast-b/U08-top_right0.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-top_right1,/assets/v47/cast-b/U08-top_right1.png,192,288,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_idle,/assets/v47/cast-b/U08-class_idle.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_notes,/assets/v47/cast-b/U08-class_notes.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_water,/assets/v47/cast-b/U08-class_water.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_thinking,/assets/v47/cast-b/U08-class_thinking.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_laptop,/assets/v47/cast-b/U08-class_laptop.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_book,/assets/v47/cast-b/U08-class_book.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_bend,/assets/v47/cast-b/U08-class_bend.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_called,/assets/v47/cast-b/U08-class_called.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_sleep,/assets/v47/cast-b/U08-class_sleep.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_tired,/assets/v47/cast-b/U08-class_tired.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_hungry,/assets/v47/cast-b/U08-class_hungry.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_eat_burger-0,/assets/v47/cast-b/U08-class_eat_burger-0.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_eat_burger-1,/assets/v47/cast-b/U08-class_eat_burger-1.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_eat_fries-0,/assets/v47/cast-b/U08-class_eat_fries-0.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_eat_fries-1,/assets/v47/cast-b/U08-class_eat_fries-1.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_eat_cola-0,/assets/v47/cast-b/U08-class_eat_cola-0.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-class_eat_cola-1,/assets/v47/cast-b/U08-class_eat_cola-1.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-packing0,/assets/v47/cast-b/U08-packing0.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-packing1,/assets/v47/cast-b/U08-packing1.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-packing2,/assets/v47/cast-b/U08-packing2.png,384,320,generated-fixed-cast-U08-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U08-lying_sleep,/assets/v47/cast-b/U08-lying_sleep.png,256,139,generated-fixed-cast-U08-v47,,integrated
+char-U08-lying_reach,/assets/v47/cast-b/U08-lying_reach.png,239,146,generated-fixed-cast-U08-v47,,integrated
+char-U09-front,/assets/v47/cast-b/U09-front.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-idle_right,/assets/v47/cast-b/U09-idle_right.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-run0,/assets/v47/cast-b/U09-run0.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-run1,/assets/v47/cast-b/U09-run1.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-run2,/assets/v47/cast-b/U09-run2.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-run3,/assets/v47/cast-b/U09-run3.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-jump,/assets/v47/cast-b/U09-jump.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-back,/assets/v47/cast-b/U09-back.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-stumble,/assets/v47/cast-b/U09-stumble.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-victory,/assets/v47/cast-b/U09-victory.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-idle_left,/assets/v47/cast-b/U09-idle_left.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-portrait,/assets/v47/cast-b/U09-portrait.png,192,192,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-top_down0,/assets/v47/cast-b/U09-top_down0.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-top_down1,/assets/v47/cast-b/U09-top_down1.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-top_up0,/assets/v47/cast-b/U09-top_up0.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-top_up1,/assets/v47/cast-b/U09-top_up1.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-top_left0,/assets/v47/cast-b/U09-top_left0.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-top_left1,/assets/v47/cast-b/U09-top_left1.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-top_right0,/assets/v47/cast-b/U09-top_right0.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-top_right1,/assets/v47/cast-b/U09-top_right1.png,192,288,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_idle,/assets/v47/cast-b/U09-class_idle.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_notes,/assets/v47/cast-b/U09-class_notes.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_water,/assets/v47/cast-b/U09-class_water.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_thinking,/assets/v47/cast-b/U09-class_thinking.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_laptop,/assets/v47/cast-b/U09-class_laptop.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_book,/assets/v47/cast-b/U09-class_book.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_bend,/assets/v47/cast-b/U09-class_bend.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_called,/assets/v47/cast-b/U09-class_called.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_sleep,/assets/v47/cast-b/U09-class_sleep.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_tired,/assets/v47/cast-b/U09-class_tired.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_hungry,/assets/v47/cast-b/U09-class_hungry.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_eat_burger-0,/assets/v47/cast-b/U09-class_eat_burger-0.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_eat_burger-1,/assets/v47/cast-b/U09-class_eat_burger-1.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_eat_fries-0,/assets/v47/cast-b/U09-class_eat_fries-0.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_eat_fries-1,/assets/v47/cast-b/U09-class_eat_fries-1.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_eat_cola-0,/assets/v47/cast-b/U09-class_eat_cola-0.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-class_eat_cola-1,/assets/v47/cast-b/U09-class_eat_cola-1.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-packing0,/assets/v47/cast-b/U09-packing0.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-packing1,/assets/v47/cast-b/U09-packing1.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-packing2,/assets/v47/cast-b/U09-packing2.png,384,320,generated-fixed-cast-U09-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U09-lying_sleep,/assets/v47/cast-b/U09-lying_sleep.png,256,122,generated-fixed-cast-U09-v47,,integrated
+char-U09-lying_reach,/assets/v47/cast-b/U09-lying_reach.png,242,135,generated-fixed-cast-U09-v47,,integrated
+char-U10-front,/assets/v47/cast-b/U10-front.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-idle_right,/assets/v47/cast-b/U10-idle_right.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-run0,/assets/v47/cast-b/U10-run0.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-run1,/assets/v47/cast-b/U10-run1.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-run2,/assets/v47/cast-b/U10-run2.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-run3,/assets/v47/cast-b/U10-run3.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-jump,/assets/v47/cast-b/U10-jump.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-back,/assets/v47/cast-b/U10-back.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-stumble,/assets/v47/cast-b/U10-stumble.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-victory,/assets/v47/cast-b/U10-victory.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-idle_left,/assets/v47/cast-b/U10-idle_left.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-portrait,/assets/v47/cast-b/U10-portrait.png,192,192,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-top_down0,/assets/v47/cast-b/U10-top_down0.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-top_down1,/assets/v47/cast-b/U10-top_down1.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-top_up0,/assets/v47/cast-b/U10-top_up0.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-top_up1,/assets/v47/cast-b/U10-top_up1.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-top_left0,/assets/v47/cast-b/U10-top_left0.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-top_left1,/assets/v47/cast-b/U10-top_left1.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-top_right0,/assets/v47/cast-b/U10-top_right0.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-top_right1,/assets/v47/cast-b/U10-top_right1.png,192,288,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_idle,/assets/v47/cast-b/U10-class_idle.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_notes,/assets/v47/cast-b/U10-class_notes.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_water,/assets/v47/cast-b/U10-class_water.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_thinking,/assets/v47/cast-b/U10-class_thinking.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_laptop,/assets/v47/cast-b/U10-class_laptop.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_book,/assets/v47/cast-b/U10-class_book.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_bend,/assets/v47/cast-b/U10-class_bend.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_called,/assets/v47/cast-b/U10-class_called.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_sleep,/assets/v47/cast-b/U10-class_sleep.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_tired,/assets/v47/cast-b/U10-class_tired.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_hungry,/assets/v47/cast-b/U10-class_hungry.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_eat_burger-0,/assets/v47/cast-b/U10-class_eat_burger-0.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_eat_burger-1,/assets/v47/cast-b/U10-class_eat_burger-1.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_eat_fries-0,/assets/v47/cast-b/U10-class_eat_fries-0.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_eat_fries-1,/assets/v47/cast-b/U10-class_eat_fries-1.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_eat_cola-0,/assets/v47/cast-b/U10-class_eat_cola-0.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-class_eat_cola-1,/assets/v47/cast-b/U10-class_eat_cola-1.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-packing0,/assets/v47/cast-b/U10-packing0.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-packing1,/assets/v47/cast-b/U10-packing1.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-packing2,/assets/v47/cast-b/U10-packing2.png,384,320,generated-fixed-cast-U10-v47,Normalized hand-authored crop of generated raster pose; no DIY rig.,integrated
+char-U10-lying_sleep,/assets/v47/cast-b/U10-lying_sleep.png,252,156,generated-fixed-cast-U10-v47,,integrated
+char-U10-lying_reach,/assets/v47/cast-b/U10-lying_reach.png,248,159,generated-fixed-cast-U10-v47,,integrated
+v47-bedroom-U06-sleep-0,/assets/v47/cast-b/U06-bedroom-sleep-0.webp,1280,720,generated-integrated-scene-U06-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U06-sleep-1,/assets/v47/cast-b/U06-bedroom-sleep-1.webp,1280,720,generated-integrated-scene-U06-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U06-reach-0,/assets/v47/cast-b/U06-bedroom-reach-0.webp,1280,720,generated-integrated-scene-U06-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U06-reach-1,/assets/v47/cast-b/U06-bedroom-reach-1.webp,1280,720,generated-integrated-scene-U06-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-train-U06,/assets/v47/cast-b/U06-train.webp,1280,720,generated-integrated-scene-U06-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U07-sleep-0,/assets/v47/cast-b/U07-bedroom-sleep-0.webp,1280,720,generated-integrated-scene-U07-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U07-sleep-1,/assets/v47/cast-b/U07-bedroom-sleep-1.webp,1280,720,generated-integrated-scene-U07-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U07-reach-0,/assets/v47/cast-b/U07-bedroom-reach-0.webp,1280,720,generated-integrated-scene-U07-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U07-reach-1,/assets/v47/cast-b/U07-bedroom-reach-1.webp,1280,720,generated-integrated-scene-U07-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-train-U07,/assets/v47/cast-b/U07-train.webp,1280,720,generated-integrated-scene-U07-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U08-sleep-0,/assets/v47/cast-b/U08-bedroom-sleep-0.webp,1280,720,generated-integrated-scene-U08-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U08-sleep-1,/assets/v47/cast-b/U08-bedroom-sleep-1.webp,1280,720,generated-integrated-scene-U08-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U08-reach-0,/assets/v47/cast-b/U08-bedroom-reach-0.webp,1280,720,generated-integrated-scene-U08-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U08-reach-1,/assets/v47/cast-b/U08-bedroom-reach-1.webp,1280,720,generated-integrated-scene-U08-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-train-U08,/assets/v47/cast-b/U08-train.webp,1280,720,generated-integrated-scene-U08-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U09-sleep-0,/assets/v47/cast-b/U09-bedroom-sleep-0.webp,1280,720,generated-integrated-scene-U09-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U09-sleep-1,/assets/v47/cast-b/U09-bedroom-sleep-1.webp,1280,720,generated-integrated-scene-U09-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U09-reach-0,/assets/v47/cast-b/U09-bedroom-reach-0.webp,1280,720,generated-integrated-scene-U09-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U09-reach-1,/assets/v47/cast-b/U09-bedroom-reach-1.webp,1280,720,generated-integrated-scene-U09-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-train-U09,/assets/v47/cast-b/U09-train.webp,1280,720,generated-integrated-scene-U09-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U10-sleep-0,/assets/v47/cast-b/U10-bedroom-sleep-0.webp,1280,720,generated-integrated-scene-U10-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U10-sleep-1,/assets/v47/cast-b/U10-bedroom-sleep-1.webp,1280,720,generated-integrated-scene-U10-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U10-reach-0,/assets/v47/cast-b/U10-bedroom-reach-0.webp,1280,720,generated-integrated-scene-U10-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-bedroom-U10-reach-1,/assets/v47/cast-b/U10-bedroom-reach-1.webp,1280,720,generated-integrated-scene-U10-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated
+v47-train-U10,/assets/v47/cast-b/U10-train.webp,1280,720,generated-integrated-scene-U10-v47,"Complete generated scene, mechanically split/cropped; no pasted hero.",integrated

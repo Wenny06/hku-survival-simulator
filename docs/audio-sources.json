@@ -1,0 +1,1387 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-12-11",
+  "summary": {
+    "runtime_clips": 43,
+    "loops": 7,
+    "sfx": 18,
+    "voices": 18,
+    "source_video_clips_obtained": 0,
+    "source_video_clips_used": 0
+  },
+  "runtime_policy": "Only local files; all current cues synthesized; no browser speech synthesis or remote media streaming",
+  "source_references": [
+    {
+      "source_id": "Ule3AHs8SUc",
+      "url": "https://www.youtube.com/watch?v=Ule3AHs8SUc",
+      "provided_by": "user / development brief",
+      "retrieved_metadata_title": "[港鐵/MTR] 港鐵廣播合集 | Hong Kong MTR Announcement Compilation",
+      "metadata_duration_seconds": 2227,
+      "metadata_status": "retrieved with standard public yt-dlp extraction",
+      "attempted_start_seconds": 267,
+      "attempted_end_seconds": 332,
+      "range_basis": "Uploader-provided Next Station chapter; station/language contents unverified",
+      "intended_output_name": "reference_Ule3AHs8SUc_0267-0332.m4a",
+      "intended_use": "Review source for train-cutscene next-station announcements",
+      "media_status": "not obtained",
+      "media_error": "HTTP 403 Forbidden from normal media URL",
+      "listened": false,
+      "incorporated_in_runtime": false,
+      "runtime_outputs": []
+    },
+    {
+      "source_id": "PbJEeN3jnyI",
+      "url": "https://www.youtube.com/watch?v=PbJEeN3jnyI",
+      "provided_by": "user / development brief",
+      "retrieved_metadata_title": "港鐵開關門提示聲(幕門) MTR Door Chimes(Platform doors)",
+      "metadata_duration_seconds": 17,
+      "metadata_status": "retrieved with standard public yt-dlp extraction",
+      "attempted_start_seconds": 0,
+      "attempted_end_seconds": 17,
+      "range_basis": "Complete short reference; no verified edit selection was possible",
+      "intended_output_name": "reference_PbJEeN3jnyI_0000-0017.m4a",
+      "intended_use": "Review source for a clean platform-door chime",
+      "media_status": "not obtained",
+      "media_error": "HTTP 403 Forbidden from normal media URL",
+      "listened": false,
+      "incorporated_in_runtime": false,
+      "runtime_outputs": []
+    },
+    {
+      "source_id": "bVCH_PxNlzA",
+      "url": "https://www.youtube.com/watch?v=bVCH_PxNlzA",
+      "provided_by": "development brief",
+      "intended_use": "Admiralty Centre location ambience reference",
+      "attempted_start_seconds": null,
+      "attempted_end_seconds": null,
+      "metadata_status": "not requested",
+      "media_status": "reference only; not requested",
+      "listened": false,
+      "incorporated_in_runtime": false,
+      "runtime_outputs": []
+    }
+  ],
+  "segments": [
+    {
+      "key": "amb_alarm",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 8.0,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "amb_alarm.ogg",
+      "runtime_url": "/assets/audio/amb_alarm.ogg",
+      "master_name": "synth_amb_alarm.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "loop",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "AlarmScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "amb_metro",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 16.0,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "amb_metro.ogg",
+      "runtime_url": "/assets/audio/amb_metro.ogg",
+      "master_name": "synth_amb_metro.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "loop",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "GateCutscene",
+        "MetroMazeScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "amb_train",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 12.0,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "amb_train.ogg",
+      "runtime_url": "/assets/audio/amb_train.ogg",
+      "master_name": "synth_amb_train.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "loop",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "TrainCutscene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "amb_steps",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 8.0,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "amb_steps.ogg",
+      "runtime_url": "/assets/audio/amb_steps.ogg",
+      "master_name": "synth_amb_steps.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "loop",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "RunnerScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "amb_escalator",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 12.0,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "amb_escalator.ogg",
+      "runtime_url": "/assets/audio/amb_escalator.ogg",
+      "master_name": "synth_amb_escalator.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "loop",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "RunnerScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "amb_classroom",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized environmental noise",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 20,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "amb_classroom.ogg",
+      "runtime_url": "/assets/audio/amb_classroom.ogg",
+      "master_name": "synth_amb_classroom.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "loop",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "Noise-only AC, paper, pen and chair textures; scripts/create_classroom_ambience.py; no human voice inputs",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "bgm",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 16.0,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "bgm.ogg",
+      "runtime_url": "/assets/audio/bgm.ogg",
+      "master_name": "synth_bgm.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "loop",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "shared interaction / result / scene ambience"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_ui",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.075,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_ui.ogg",
+      "runtime_url": "/assets/audio/sfx_ui.ogg",
+      "master_name": "synth_sfx_ui.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "shared interaction / result / scene ambience"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_press",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.13,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_press.ogg",
+      "runtime_url": "/assets/audio/sfx_press.ogg",
+      "master_name": "synth_sfx_press.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "shared interaction / result / scene ambience"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_dodge",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.18,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_dodge.ogg",
+      "runtime_url": "/assets/audio/sfx_dodge.ogg",
+      "master_name": "synth_sfx_dodge.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "shared interaction / result / scene ambience"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_gate",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.24,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_gate.ogg",
+      "runtime_url": "/assets/audio/sfx_gate.ogg",
+      "master_name": "synth_sfx_gate.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "GateCutscene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_door",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.39,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_door.ogg",
+      "runtime_url": "/assets/audio/sfx_door.ogg",
+      "master_name": "synth_sfx_door.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "MetroMazeScene",
+        "TrainCutscene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_jump",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.24,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_jump.ogg",
+      "runtime_url": "/assets/audio/sfx_jump.ogg",
+      "master_name": "synth_sfx_jump.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "RunnerScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_stumble",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.32,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_stumble.ogg",
+      "runtime_url": "/assets/audio/sfx_stumble.ogg",
+      "master_name": "synth_sfx_stumble.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "RunnerScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_bonus",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.42,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_bonus.ogg",
+      "runtime_url": "/assets/audio/sfx_bonus.ogg",
+      "master_name": "synth_sfx_bonus.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "RunnerScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_scan",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.21,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_scan.ogg",
+      "runtime_url": "/assets/audio/sfx_scan.ogg",
+      "master_name": "synth_sfx_scan.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_write",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.7,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_write.ogg",
+      "runtime_url": "/assets/audio/sfx_write.ogg",
+      "master_name": "synth_sfx_write.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_water",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.68,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_water.ogg",
+      "runtime_url": "/assets/audio/sfx_water.ogg",
+      "master_name": "synth_sfx_water.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_page",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.35,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_page.ogg",
+      "runtime_url": "/assets/audio/sfx_page.ogg",
+      "master_name": "synth_sfx_page.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_keyboard",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.5,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_keyboard.ogg",
+      "runtime_url": "/assets/audio/sfx_keyboard.ogg",
+      "master_name": "synth_sfx_keyboard.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_mic",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.18,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_mic.ogg",
+      "runtime_url": "/assets/audio/sfx_mic.ogg",
+      "master_name": "synth_sfx_mic.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_success",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.64,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_success.ogg",
+      "runtime_url": "/assets/audio/sfx_success.ogg",
+      "master_name": "synth_sfx_success.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "shared interaction / result / scene ambience"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_fail",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.6,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_fail.ogg",
+      "runtime_url": "/assets/audio/sfx_fail.ogg",
+      "master_name": "synth_sfx_fail.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "shared interaction / result / scene ambience"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_correct",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.31,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_correct.ogg",
+      "runtime_url": "/assets/audio/sfx_correct.ogg",
+      "master_name": "synth_sfx_correct.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "sfx_wrong",
+      "status": "generated local runtime asset",
+      "source_kind": "original procedural synthesis",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.34,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "sfx_wrong.ogg",
+      "runtime_url": "/assets/audio/sfx_wrong.ogg",
+      "master_name": "synth_sfx_wrong.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "sfx",
+      "language": null,
+      "subtitle": null,
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "original game synthesis · scripts/create_audio.py · not an MTR recording",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "prof_question",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 1.778,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "prof_question.ogg",
+      "runtime_url": "/assets/audio/prof_question.ogg",
+      "master_name": "synth_prof_question.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "en",
+      "subtitle": {
+        "en": "Can anyone answer this question?",
+        "zh": "有人可以回答這個問題嗎？"
+      },
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "prof_call",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.659,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "prof_call.ogg",
+      "runtime_url": "/assets/audio/prof_call.ogg",
+      "master_name": "synth_prof_call.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "en",
+      "subtitle": {
+        "en": "You there!",
+        "zh": "那邊的同學！"
+      },
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "prof_followup",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.826,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "prof_followup.ogg",
+      "runtime_url": "/assets/audio/prof_followup.ogg",
+      "master_name": "synth_prof_followup.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "en",
+      "subtitle": {
+        "en": "Anyone else?",
+        "zh": "還有其他人嗎？"
+      },
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "prof_last",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 2.121,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "prof_last.ogg",
+      "runtime_url": "/assets/audio/prof_last.ogg",
+      "master_name": "synth_prof_last.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "en",
+      "subtitle": {
+        "en": "One last question before we finish.",
+        "zh": "下課前最後一個問題。"
+      },
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "student_homework",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 2.396,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "student_homework.ogg",
+      "runtime_url": "/assets/audio/student_homework.ogg",
+      "master_name": "synth_student_homework.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "en",
+      "subtitle": {
+        "en": "Wait! Did you submit the assignment?",
+        "zh": "等等！你交了功課嗎？"
+      },
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "player_reply",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.906,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "player_reply.ogg",
+      "runtime_url": "/assets/audio/player_reply.ogg",
+      "master_name": "synth_player_reply.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "en",
+      "subtitle": {
+        "en": "After class!",
+        "zh": "下課再說！"
+      },
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "student_betrayal",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 1.041,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "student_betrayal.ogg",
+      "runtime_url": "/assets/audio/student_betrayal.ogg",
+      "master_name": "synth_student_betrayal.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "en",
+      "subtitle": {
+        "en": "They know this one!",
+        "zh": "這題他們會！"
+      },
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "student_thanks",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 1.328,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "student_thanks.ogg",
+      "runtime_url": "/assets/audio/student_thanks.ogg",
+      "master_name": "synth_student_thanks.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "en",
+      "subtitle": {
+        "en": "Thanks for your help!",
+        "zh": "謝謝你的幫忙！"
+      },
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "door_open",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 0.624,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "door_open.ogg",
+      "runtime_url": "/assets/audio/door_open.ogg",
+      "master_name": "synth_door_open.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "en",
+      "subtitle": {
+        "en": "Come in.",
+        "zh": "請進。"
+      },
+      "trigger_scenes": [
+        "ClassroomScene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "close_yue",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 1.447,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "close_yue.ogg",
+      "runtime_url": "/assets/audio/close_yue.ogg",
+      "master_name": "synth_close_yue.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "yue",
+      "subtitle": {
+        "en": "Please stand back from the train doors.",
+        "zh": "請勿靠近車門。"
+      },
+      "trigger_scenes": [
+        "MetroMazeScene",
+        "TrainCutscene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement · language=yue",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "close_zh",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 2.087,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "close_zh.ogg",
+      "runtime_url": "/assets/audio/close_zh.ogg",
+      "master_name": "synth_close_zh.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "zh",
+      "subtitle": {
+        "en": "Please stand back from the train doors.",
+        "zh": "请不要靠近车门。"
+      },
+      "trigger_scenes": [
+        "MetroMazeScene",
+        "TrainCutscene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement · language=zh",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "close_en",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 2.142,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "close_en.ogg",
+      "runtime_url": "/assets/audio/close_en.ogg",
+      "master_name": "synth_close_en.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "en",
+      "subtitle": {
+        "en": "Please stand back from the train doors.",
+        "zh": "请不要靠近车门。"
+      },
+      "trigger_scenes": [
+        "MetroMazeScene",
+        "TrainCutscene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement · language=en",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "next_admiralty_yue",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 1.637,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "next_admiralty_yue.ogg",
+      "runtime_url": "/assets/audio/next_admiralty_yue.ogg",
+      "master_name": "synth_next_admiralty_yue.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "yue",
+      "subtitle": {
+        "en": "Next station, Admiralty.",
+        "zh": "下一站，金鐘。"
+      },
+      "trigger_scenes": [
+        "TrainCutscene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement · language=yue",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "next_admiralty_zh",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 1.788,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "next_admiralty_zh.ogg",
+      "runtime_url": "/assets/audio/next_admiralty_zh.ogg",
+      "master_name": "synth_next_admiralty_zh.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "zh",
+      "subtitle": {
+        "en": "Next station, Admiralty.",
+        "zh": "下一站，金钟。"
+      },
+      "trigger_scenes": [
+        "TrainCutscene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement · language=zh",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "next_admiralty_en",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 1.722,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "next_admiralty_en.ogg",
+      "runtime_url": "/assets/audio/next_admiralty_en.ogg",
+      "master_name": "synth_next_admiralty_en.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "en",
+      "subtitle": {
+        "en": "Next station, Admiralty.",
+        "zh": "下一站，金钟。"
+      },
+      "trigger_scenes": [
+        "TrainCutscene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement · language=en",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "next_hku_yue",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 1.914,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "next_hku_yue.ogg",
+      "runtime_url": "/assets/audio/next_hku_yue.ogg",
+      "master_name": "synth_next_hku_yue.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "yue",
+      "subtitle": {
+        "en": "Next station, HKU.",
+        "zh": "下一站，香港大學。"
+      },
+      "trigger_scenes": [
+        "TrainCutscene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement · language=yue",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "next_hku_zh",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 2.226,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "next_hku_zh.ogg",
+      "runtime_url": "/assets/audio/next_hku_zh.ogg",
+      "master_name": "synth_next_hku_zh.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "zh",
+      "subtitle": {
+        "en": "Next station, HKU.",
+        "zh": "下一站，香港大学。"
+      },
+      "trigger_scenes": [
+        "TrainCutscene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement · language=zh",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    },
+    {
+      "key": "next_hku_en",
+      "status": "generated local runtime asset",
+      "source_kind": "game-synthesized speech",
+      "source_id": null,
+      "source_start_seconds": 0,
+      "source_end_seconds": 1.742,
+      "source_time_basis": "Generated master timeline, not a YouTube timestamp",
+      "output_name": "next_hku_en.ogg",
+      "runtime_url": "/assets/audio/next_hku_en.ogg",
+      "master_name": "synth_next_hku_en.wav",
+      "master_format": {
+        "sample_rate_hz": 48000,
+        "bits": 16,
+        "channels": 1,
+        "container": "WAV PCM"
+      },
+      "kind": "voice",
+      "language": "en",
+      "subtitle": {
+        "en": "Next station, HKU.",
+        "zh": "下一站，香港大学。"
+      },
+      "trigger_scenes": [
+        "TrainCutscene"
+      ],
+      "origin": "game-synthesized speech · eSpeak NG via espeakng-loader 0.2.4 · not an official announcement · language=en",
+      "runtime_file_available": true,
+      "human_auditioned": false,
+      "native_speaker_reviewed": false
+    }
+  ],
+  "pending_replacements": [
+    {
+      "keys": [
+        "sfx_door"
+      ],
+      "need": "Verified short pure chime from supplied platform-door reference; current cue is original two-note synthesis"
+    },
+    {
+      "keys": [
+        "close_yue",
+        "close_zh",
+        "close_en"
+      ],
+      "need": "Verified original close-door recordings; current files use accurate-script game synthesis"
+    },
+    {
+      "keys": [
+        "next_admiralty_yue",
+        "next_admiralty_zh",
+        "next_admiralty_en"
+      ],
+      "need": "Verified original Admiralty recordings; current files use accurate-script game synthesis"
+    },
+    {
+      "keys": [
+        "next_hku_yue",
+        "next_hku_zh",
+        "next_hku_en"
+      ],
+      "need": "Verified original HKU recordings; current files use accurate-script game synthesis"
+    },
+    {
+      "keys": [
+        "amb_metro",
+        "amb_train",
+        "amb_steps",
+        "amb_escalator"
+      ],
+      "need": "Optional recorded location ambience; current generated ambience remains playable offline"
+    }
+  ],
+  "validation": {
+    "all_runtime_ogg_decoded": true,
+    "all_masters_pcm16_mono_48000": true,
+    "all_loops_8_to_20_seconds": true,
+    "all_master_peaks_below_0_8": true,
+    "human_listening_performed": false,
+    "native_pronunciation_review_performed": false
+  },
+  "updated_on": "2026-12-12",
+  "classroom_revision": {
+    "runtime_key": "amb_classroom",
+    "generator": "scripts/create_classroom_ambience.py",
+    "status": "game synthesis, no human voice inputs",
+    "duration_seconds": 20,
+    "mixer_policy": "voice kind blocked in classroom/class/quiz/lecture/chapter-4; restored only outside class",
+    "details": "docs/audio-v2.md"
+  }
+}

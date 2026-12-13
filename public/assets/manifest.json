@@ -1,0 +1,4168 @@
+[
+  {
+    "key": "bg-B01",
+    "url": "/assets/backgrounds/bg-B01.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B01",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ]
+  },
+  {
+    "key": "bg-B02",
+    "url": "/assets/backgrounds/bg-B02.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B02",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ]
+  },
+  {
+    "key": "bg-B03",
+    "url": "/assets/backgrounds/bg-B03.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B03",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "note": "Combined source board retained for provenance; use the split keys during play."
+  },
+  {
+    "key": "bg-B04",
+    "url": "/assets/backgrounds/bg-B04.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B04",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ]
+  },
+  {
+    "key": "bg-B05",
+    "url": "/assets/backgrounds/bg-B05.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B05",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ]
+  },
+  {
+    "key": "bg-B06",
+    "url": "/assets/backgrounds/bg-B06.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B06",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ],
+    "note": "Combined source board retained for provenance; use the split keys during play."
+  },
+  {
+    "key": "bg-B07",
+    "url": "/assets/backgrounds/bg-B07.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B07",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ]
+  },
+  {
+    "key": "bg-B08",
+    "url": "/assets/backgrounds/bg-B08.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B08",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ]
+  },
+  {
+    "key": "bg-B09",
+    "url": "/assets/backgrounds/bg-B09.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B09",
+    "sourceCrop": [
+      0,
+      0,
+      1671,
+      941
+    ]
+  },
+  {
+    "key": "bg-B10",
+    "url": "/assets/backgrounds/bg-B10.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B10",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ]
+  },
+  {
+    "key": "bg-B11",
+    "url": "/assets/backgrounds/bg-B11.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B11",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ]
+  },
+  {
+    "key": "bg-B12",
+    "url": "/assets/backgrounds/bg-B12.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B12",
+    "sourceCrop": [
+      0,
+      0,
+      1671,
+      941
+    ]
+  },
+  {
+    "key": "bg-B13",
+    "url": "/assets/backgrounds/bg-B13.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B13",
+    "sourceCrop": [
+      0,
+      0,
+      1672,
+      941
+    ]
+  },
+  {
+    "key": "bg-B03-0",
+    "url": "/assets/backgrounds/bg-B03-0.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B03",
+    "sourceCrop": [
+      8,
+      8,
+      830,
+      466
+    ]
+  },
+  {
+    "key": "bg-B03-1",
+    "url": "/assets/backgrounds/bg-B03-1.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B03",
+    "sourceCrop": [
+      842,
+      8,
+      1665,
+      466
+    ]
+  },
+  {
+    "key": "bg-B03-2",
+    "url": "/assets/backgrounds/bg-B03-2.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B03",
+    "sourceCrop": [
+      8,
+      478,
+      830,
+      932
+    ]
+  },
+  {
+    "key": "bg-B03-3",
+    "url": "/assets/backgrounds/bg-B03-3.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B03",
+    "sourceCrop": [
+      842,
+      478,
+      1665,
+      932
+    ]
+  },
+  {
+    "key": "bg-B06-admiralty",
+    "url": "/assets/backgrounds/bg-B06-admiralty.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B06",
+    "sourceCrop": [
+      3,
+      3,
+      1669,
+      465
+    ],
+    "note": "Panel fitted to runtime 16:9 plate. Accurate station text is a live UI overlay."
+  },
+  {
+    "key": "bg-B06-hku",
+    "url": "/assets/backgrounds/bg-B06-hku.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "B06",
+    "sourceCrop": [
+      3,
+      478,
+      1669,
+      938
+    ],
+    "note": "Panel fitted to runtime 16:9 plate. Accurate station text is a live UI overlay."
+  },
+  {
+    "key": "char-M01-front",
+    "url": "/assets/characters/char-M01-front.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C01",
+    "sourceCrop": [
+      110,
+      6,
+      228,
+      305
+    ]
+  },
+  {
+    "key": "char-M01-back",
+    "url": "/assets/characters/char-M01-back.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C01",
+    "sourceCrop": [
+      417,
+      6,
+      533,
+      305
+    ]
+  },
+  {
+    "key": "char-M01-idle_right",
+    "url": "/assets/characters/char-M01-idle_right.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C01",
+    "sourceCrop": [
+      736,
+      7,
+      839,
+      305
+    ]
+  },
+  {
+    "key": "char-M01-idle_left",
+    "url": "/assets/characters/char-M01-idle_left.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C01",
+    "sourceCrop": [
+      1054,
+      7,
+      1158,
+      305
+    ]
+  },
+  {
+    "key": "char-M01-run0",
+    "url": "/assets/characters/char-M01-run0.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C01",
+    "sourceCrop": [
+      72,
+      334,
+      245,
+      605
+    ]
+  },
+  {
+    "key": "char-M01-run1",
+    "url": "/assets/characters/char-M01-run1.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C01",
+    "sourceCrop": [
+      383,
+      334,
+      556,
+      604
+    ]
+  },
+  {
+    "key": "char-M01-run2",
+    "url": "/assets/characters/char-M01-run2.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C01",
+    "sourceCrop": [
+      721,
+      334,
+      884,
+      605
+    ]
+  },
+  {
+    "key": "char-M01-run3",
+    "url": "/assets/characters/char-M01-run3.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C01",
+    "sourceCrop": [
+      1003,
+      323,
+      1203,
+      564
+    ]
+  },
+  {
+    "key": "char-M01-jump",
+    "url": "/assets/characters/char-M01-jump.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C01",
+    "sourceCrop": [
+      85,
+      622,
+      247,
+      864
+    ]
+  },
+  {
+    "key": "char-M01-stumble",
+    "url": "/assets/characters/char-M01-stumble.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C01",
+    "sourceCrop": [
+      369,
+      648,
+      565,
+      907
+    ]
+  },
+  {
+    "key": "char-M01-climb",
+    "url": "/assets/characters/char-M01-climb.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C01",
+    "sourceCrop": [
+      383,
+      334,
+      556,
+      604
+    ],
+    "note": "Uses the approved run1 raised-knee pose, with runtime vertical tween. Original climb cell excluded because it contains attached escalator scenery."
+  },
+  {
+    "key": "char-M01-victory",
+    "url": "/assets/characters/char-M01-victory.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C01",
+    "sourceCrop": [
+      1027,
+      624,
+      1179,
+      910
+    ]
+  },
+  {
+    "key": "char-M01-sleep0",
+    "url": "/assets/characters/char-M01-sleep0.png",
+    "width": 320,
+    "height": 224,
+    "sourceId": "C01",
+    "sourceCrop": [
+      29,
+      1013,
+      293,
+      1223
+    ],
+    "note": "Extra bedside spectacles removed with local mattress-colour scan-line masks; face and blanket preserved."
+  },
+  {
+    "key": "char-M01-sleep1",
+    "url": "/assets/characters/char-M01-sleep1.png",
+    "width": 320,
+    "height": 224,
+    "sourceId": "C01",
+    "sourceCrop": [
+      342,
+      990,
+      606,
+      1223
+    ],
+    "note": "Extra bedside spectacles removed with local mattress-colour scan-line masks; face and blanket preserved."
+  },
+  {
+    "key": "char-M01-wake",
+    "url": "/assets/characters/char-M01-wake.png",
+    "width": 320,
+    "height": 224,
+    "sourceId": "C01",
+    "sourceCrop": [
+      654,
+      967,
+      920,
+      1223
+    ],
+    "note": "Extra bedside spectacles removed with local mattress-colour scan-line masks; face and blanket preserved."
+  },
+  {
+    "key": "char-M01-portrait",
+    "url": "/assets/characters/char-M01-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "C01",
+    "sourceCrop": [
+      974,
+      958,
+      1229,
+      1223
+    ]
+  },
+  {
+    "key": "char-F01-front",
+    "url": "/assets/characters/char-F01-front.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C02",
+    "sourceCrop": [
+      107,
+      21,
+      236,
+      324
+    ]
+  },
+  {
+    "key": "char-F01-back",
+    "url": "/assets/characters/char-F01-back.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C02",
+    "sourceCrop": [
+      398,
+      23,
+      524,
+      323
+    ]
+  },
+  {
+    "key": "char-F01-idle_right",
+    "url": "/assets/characters/char-F01-idle_right.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C02",
+    "sourceCrop": [
+      677,
+      21,
+      786,
+      324
+    ]
+  },
+  {
+    "key": "char-F01-idle_left",
+    "url": "/assets/characters/char-F01-idle_left.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C02",
+    "sourceCrop": [
+      978,
+      22,
+      1088,
+      324
+    ]
+  },
+  {
+    "key": "char-F01-run0",
+    "url": "/assets/characters/char-F01-run0.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C02",
+    "sourceCrop": [
+      59,
+      361,
+      245,
+      638
+    ]
+  },
+  {
+    "key": "char-F01-run1",
+    "url": "/assets/characters/char-F01-run1.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C02",
+    "sourceCrop": [
+      359,
+      359,
+      541,
+      640
+    ]
+  },
+  {
+    "key": "char-F01-run2",
+    "url": "/assets/characters/char-F01-run2.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C02",
+    "sourceCrop": [
+      672,
+      361,
+      814,
+      640
+    ]
+  },
+  {
+    "key": "char-F01-run3",
+    "url": "/assets/characters/char-F01-run3.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C02",
+    "sourceCrop": [
+      969,
+      362,
+      1119,
+      638
+    ]
+  },
+  {
+    "key": "char-F01-jump",
+    "url": "/assets/characters/char-F01-jump.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C02",
+    "sourceCrop": [
+      65,
+      677,
+      224,
+      911
+    ]
+  },
+  {
+    "key": "char-F01-stumble",
+    "url": "/assets/characters/char-F01-stumble.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C02",
+    "sourceCrop": [
+      317,
+      687,
+      544,
+      960
+    ]
+  },
+  {
+    "key": "char-F01-climb",
+    "url": "/assets/characters/char-F01-climb.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C02",
+    "sourceCrop": [
+      359,
+      359,
+      541,
+      640
+    ],
+    "note": "Uses the approved run1 raised-knee pose, with runtime vertical tween. Original climb cell excluded because it contains attached escalator scenery."
+  },
+  {
+    "key": "char-F01-victory",
+    "url": "/assets/characters/char-F01-victory.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C02",
+    "sourceCrop": [
+      942,
+      663,
+      1144,
+      963
+    ]
+  },
+  {
+    "key": "char-F01-sleep0",
+    "url": "/assets/characters/char-F01-sleep0.png",
+    "width": 320,
+    "height": 224,
+    "sourceId": "C02",
+    "sourceCrop": [
+      33,
+      1066,
+      271,
+      1284
+    ]
+  },
+  {
+    "key": "char-F01-sleep1",
+    "url": "/assets/characters/char-F01-sleep1.png",
+    "width": 320,
+    "height": 224,
+    "sourceId": "C02",
+    "sourceCrop": [
+      320,
+      1067,
+      557,
+      1284
+    ]
+  },
+  {
+    "key": "char-F01-wake",
+    "url": "/assets/characters/char-F01-wake.png",
+    "width": 320,
+    "height": 224,
+    "sourceId": "C02",
+    "sourceCrop": [
+      605,
+      1018,
+      848,
+      1286
+    ]
+  },
+  {
+    "key": "char-F01-portrait",
+    "url": "/assets/characters/char-F01-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "C02",
+    "sourceCrop": [
+      907,
+      1019,
+      1153,
+      1276
+    ]
+  },
+  {
+    "key": "char-M02-front",
+    "url": "/assets/characters/char-M02-front.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C03",
+    "sourceCrop": [
+      123,
+      25,
+      242,
+      329
+    ]
+  },
+  {
+    "key": "char-M02-back",
+    "url": "/assets/characters/char-M02-back.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C03",
+    "sourceCrop": [
+      411,
+      24,
+      531,
+      329
+    ]
+  },
+  {
+    "key": "char-M02-idle_right",
+    "url": "/assets/characters/char-M02-idle_right.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C03",
+    "sourceCrop": [
+      692,
+      24,
+      785,
+      329
+    ]
+  },
+  {
+    "key": "char-M02-idle_left",
+    "url": "/assets/characters/char-M02-idle_left.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C03",
+    "sourceCrop": [
+      1000,
+      24,
+      1092,
+      329
+    ]
+  },
+  {
+    "key": "char-M02-run0",
+    "url": "/assets/characters/char-M02-run0.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C03",
+    "sourceCrop": [
+      69,
+      361,
+      262,
+      624
+    ]
+  },
+  {
+    "key": "char-M02-run1",
+    "url": "/assets/characters/char-M02-run1.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C03",
+    "sourceCrop": [
+      381,
+      361,
+      526,
+      624
+    ]
+  },
+  {
+    "key": "char-M02-run2",
+    "url": "/assets/characters/char-M02-run2.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C03",
+    "sourceCrop": [
+      653,
+      361,
+      848,
+      624
+    ]
+  },
+  {
+    "key": "char-M02-run3",
+    "url": "/assets/characters/char-M02-run3.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C03",
+    "sourceCrop": [
+      988,
+      361,
+      1121,
+      624
+    ]
+  },
+  {
+    "key": "char-M02-jump",
+    "url": "/assets/characters/char-M02-jump.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C03",
+    "sourceCrop": [
+      78,
+      653,
+      257,
+      908
+    ]
+  },
+  {
+    "key": "char-M02-stumble",
+    "url": "/assets/characters/char-M02-stumble.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C03",
+    "sourceCrop": [
+      356,
+      672,
+      547,
+      947
+    ]
+  },
+  {
+    "key": "char-M02-climb",
+    "url": "/assets/characters/char-M02-climb.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C03",
+    "sourceCrop": [
+      381,
+      361,
+      526,
+      624
+    ],
+    "note": "Uses the approved run1 raised-knee pose, with runtime vertical tween. Original climb cell excluded because it contains attached escalator scenery."
+  },
+  {
+    "key": "char-M02-victory",
+    "url": "/assets/characters/char-M02-victory.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C03",
+    "sourceCrop": [
+      968,
+      649,
+      1134,
+      953
+    ]
+  },
+  {
+    "key": "char-M02-sleep0",
+    "url": "/assets/characters/char-M02-sleep0.png",
+    "width": 320,
+    "height": 224,
+    "sourceId": "C03",
+    "sourceCrop": [
+      35,
+      1057,
+      284,
+      1239
+    ]
+  },
+  {
+    "key": "char-M02-sleep1",
+    "url": "/assets/characters/char-M02-sleep1.png",
+    "width": 320,
+    "height": 224,
+    "sourceId": "C03",
+    "sourceCrop": [
+      329,
+      1026,
+      580,
+      1239
+    ]
+  },
+  {
+    "key": "char-M02-wake",
+    "url": "/assets/characters/char-M02-wake.png",
+    "width": 320,
+    "height": 224,
+    "sourceId": "C03",
+    "sourceCrop": [
+      618,
+      1017,
+      875,
+      1239
+    ]
+  },
+  {
+    "key": "char-M02-portrait",
+    "url": "/assets/characters/char-M02-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "C03",
+    "sourceCrop": [
+      924,
+      1003,
+      1159,
+      1239
+    ]
+  },
+  {
+    "key": "char-F02-front",
+    "url": "/assets/characters/char-F02-front.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C04",
+    "sourceCrop": [
+      105,
+      19,
+      218,
+      298
+    ]
+  },
+  {
+    "key": "char-F02-back",
+    "url": "/assets/characters/char-F02-back.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C04",
+    "sourceCrop": [
+      423,
+      19,
+      532,
+      298
+    ]
+  },
+  {
+    "key": "char-F02-idle_right",
+    "url": "/assets/characters/char-F02-idle_right.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C04",
+    "sourceCrop": [
+      736,
+      19,
+      833,
+      298
+    ]
+  },
+  {
+    "key": "char-F02-idle_left",
+    "url": "/assets/characters/char-F02-idle_left.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C04",
+    "sourceCrop": [
+      1063,
+      19,
+      1160,
+      298
+    ]
+  },
+  {
+    "key": "char-F02-run0",
+    "url": "/assets/characters/char-F02-run0.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C04",
+    "sourceCrop": [
+      78,
+      336,
+      248,
+      600
+    ]
+  },
+  {
+    "key": "char-F02-run1",
+    "url": "/assets/characters/char-F02-run1.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C04",
+    "sourceCrop": [
+      378,
+      338,
+      574,
+      588
+    ]
+  },
+  {
+    "key": "char-F02-run2",
+    "url": "/assets/characters/char-F02-run2.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C04",
+    "sourceCrop": [
+      714,
+      338,
+      857,
+      600
+    ]
+  },
+  {
+    "key": "char-F02-run3",
+    "url": "/assets/characters/char-F02-run3.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C04",
+    "sourceCrop": [
+      1045,
+      338,
+      1170,
+      596
+    ]
+  },
+  {
+    "key": "char-F02-jump",
+    "url": "/assets/characters/char-F02-jump.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C04",
+    "sourceCrop": [
+      75,
+      631,
+      231,
+      879
+    ]
+  },
+  {
+    "key": "char-F02-stumble",
+    "url": "/assets/characters/char-F02-stumble.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C04",
+    "sourceCrop": [
+      346,
+      647,
+      590,
+      911
+    ]
+  },
+  {
+    "key": "char-F02-climb",
+    "url": "/assets/characters/char-F02-climb.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C04",
+    "sourceCrop": [
+      378,
+      338,
+      574,
+      588
+    ],
+    "note": "Uses the approved run1 raised-knee pose, with runtime vertical tween. Original climb cell excluded because it contains attached escalator scenery."
+  },
+  {
+    "key": "char-F02-victory",
+    "url": "/assets/characters/char-F02-victory.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "C04",
+    "sourceCrop": [
+      1030,
+      624,
+      1208,
+      911
+    ]
+  },
+  {
+    "key": "char-F02-sleep0",
+    "url": "/assets/characters/char-F02-sleep0.png",
+    "width": 320,
+    "height": 224,
+    "sourceId": "C04",
+    "sourceCrop": [
+      20,
+      1002,
+      297,
+      1214
+    ]
+  },
+  {
+    "key": "char-F02-sleep1",
+    "url": "/assets/characters/char-F02-sleep1.png",
+    "width": 320,
+    "height": 224,
+    "sourceId": "C04",
+    "sourceCrop": [
+      335,
+      987,
+      613,
+      1214
+    ]
+  },
+  {
+    "key": "char-F02-wake",
+    "url": "/assets/characters/char-F02-wake.png",
+    "width": 320,
+    "height": 224,
+    "sourceId": "C04",
+    "sourceCrop": [
+      652,
+      973,
+      929,
+      1214
+    ]
+  },
+  {
+    "key": "char-F02-portrait",
+    "url": "/assets/characters/char-F02-portrait.png",
+    "width": 192,
+    "height": 192,
+    "sourceId": "C04",
+    "sourceCrop": [
+      994,
+      962,
+      1214,
+      1214
+    ]
+  },
+  {
+    "key": "char-M01-top_down0",
+    "url": "/assets/characters/char-M01-top_down0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      114,
+      20,
+      213,
+      214
+    ]
+  },
+  {
+    "key": "char-M01-top_down1",
+    "url": "/assets/characters/char-M01-top_down1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      327,
+      21,
+      426,
+      214
+    ]
+  },
+  {
+    "key": "char-M01-top_up0",
+    "url": "/assets/characters/char-M01-top_up0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      546,
+      19,
+      641,
+      214
+    ]
+  },
+  {
+    "key": "char-M01-top_up1",
+    "url": "/assets/characters/char-M01-top_up1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      760,
+      19,
+      852,
+      211
+    ]
+  },
+  {
+    "key": "char-M01-top_left0",
+    "url": "/assets/characters/char-M01-top_left0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      972,
+      22,
+      1072,
+      214
+    ]
+  },
+  {
+    "key": "char-M01-top_left1",
+    "url": "/assets/characters/char-M01-top_left1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      1174,
+      23,
+      1282,
+      214
+    ]
+  },
+  {
+    "key": "char-M01-top_right0",
+    "url": "/assets/characters/char-M01-top_right0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      1382,
+      23,
+      1488,
+      214
+    ]
+  },
+  {
+    "key": "char-M01-top_right1",
+    "url": "/assets/characters/char-M01-top_right1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      1601,
+      23,
+      1711,
+      208
+    ]
+  },
+  {
+    "key": "char-F01-top_down0",
+    "url": "/assets/characters/char-F01-top_down0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      104,
+      240,
+      215,
+      438
+    ]
+  },
+  {
+    "key": "char-F01-top_down1",
+    "url": "/assets/characters/char-F01-top_down1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      319,
+      240,
+      430,
+      438
+    ]
+  },
+  {
+    "key": "char-F01-top_up0",
+    "url": "/assets/characters/char-F01-top_up0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      537,
+      241,
+      649,
+      438
+    ]
+  },
+  {
+    "key": "char-F01-top_up1",
+    "url": "/assets/characters/char-F01-top_up1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      752,
+      241,
+      862,
+      438
+    ]
+  },
+  {
+    "key": "char-F01-top_left0",
+    "url": "/assets/characters/char-F01-top_left0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      972,
+      241,
+      1081,
+      438
+    ]
+  },
+  {
+    "key": "char-F01-top_left1",
+    "url": "/assets/characters/char-F01-top_left1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      1180,
+      243,
+      1286,
+      438
+    ]
+  },
+  {
+    "key": "char-F01-top_right0",
+    "url": "/assets/characters/char-F01-top_right0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      1378,
+      243,
+      1488,
+      437
+    ]
+  },
+  {
+    "key": "char-F01-top_right1",
+    "url": "/assets/characters/char-F01-top_right1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      1589,
+      243,
+      1710,
+      434
+    ]
+  },
+  {
+    "key": "char-M02-top_down0",
+    "url": "/assets/characters/char-M02-top_down0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      112,
+      461,
+      211,
+      656
+    ]
+  },
+  {
+    "key": "char-M02-top_down1",
+    "url": "/assets/characters/char-M02-top_down1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      329,
+      461,
+      426,
+      656
+    ]
+  },
+  {
+    "key": "char-M02-top_up0",
+    "url": "/assets/characters/char-M02-top_up0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      545,
+      463,
+      638,
+      655
+    ]
+  },
+  {
+    "key": "char-M02-top_up1",
+    "url": "/assets/characters/char-M02-top_up1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      761,
+      462,
+      851,
+      655
+    ]
+  },
+  {
+    "key": "char-M02-top_left0",
+    "url": "/assets/characters/char-M02-top_left0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      972,
+      462,
+      1074,
+      656
+    ]
+  },
+  {
+    "key": "char-M02-top_left1",
+    "url": "/assets/characters/char-M02-top_left1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      1173,
+      462,
+      1278,
+      656
+    ]
+  },
+  {
+    "key": "char-M02-top_right0",
+    "url": "/assets/characters/char-M02-top_right0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      1380,
+      462,
+      1488,
+      654
+    ]
+  },
+  {
+    "key": "char-M02-top_right1",
+    "url": "/assets/characters/char-M02-top_right1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      1596,
+      465,
+      1707,
+      654
+    ]
+  },
+  {
+    "key": "char-F02-top_down0",
+    "url": "/assets/characters/char-F02-top_down0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      113,
+      682,
+      209,
+      875
+    ]
+  },
+  {
+    "key": "char-F02-top_down1",
+    "url": "/assets/characters/char-F02-top_down1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      329,
+      682,
+      423,
+      875
+    ]
+  },
+  {
+    "key": "char-F02-top_up0",
+    "url": "/assets/characters/char-F02-top_up0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      541,
+      684,
+      638,
+      875
+    ]
+  },
+  {
+    "key": "char-F02-top_up1",
+    "url": "/assets/characters/char-F02-top_up1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      760,
+      684,
+      852,
+      866
+    ]
+  },
+  {
+    "key": "char-F02-top_left0",
+    "url": "/assets/characters/char-F02-top_left0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      968,
+      684,
+      1068,
+      875
+    ]
+  },
+  {
+    "key": "char-F02-top_left1",
+    "url": "/assets/characters/char-F02-top_left1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      1174,
+      686,
+      1277,
+      875
+    ]
+  },
+  {
+    "key": "char-F02-top_right0",
+    "url": "/assets/characters/char-F02-top_right0.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      1382,
+      684,
+      1488,
+      875
+    ]
+  },
+  {
+    "key": "char-F02-top_right1",
+    "url": "/assets/characters/char-F02-top_right1.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "C05",
+    "sourceCrop": [
+      1600,
+      687,
+      1710,
+      875
+    ]
+  },
+  {
+    "key": "char-M01-class_idle",
+    "url": "/assets/characters/char-M01-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C06",
+    "sourceCrop": [
+      30,
+      36,
+      420,
+      405
+    ]
+  },
+  {
+    "key": "char-M01-class_notes",
+    "url": "/assets/characters/char-M01-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C06",
+    "sourceCrop": [
+      464,
+      38,
+      862,
+      405
+    ]
+  },
+  {
+    "key": "char-M01-class_water",
+    "url": "/assets/characters/char-M01-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C06",
+    "sourceCrop": [
+      910,
+      36,
+      1306,
+      406
+    ]
+  },
+  {
+    "key": "char-M01-class_thinking",
+    "url": "/assets/characters/char-M01-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C06",
+    "sourceCrop": [
+      1354,
+      37,
+      1749,
+      407
+    ]
+  },
+  {
+    "key": "char-M01-class_laptop",
+    "url": "/assets/characters/char-M01-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C06",
+    "sourceCrop": [
+      22,
+      481,
+      425,
+      852
+    ]
+  },
+  {
+    "key": "char-M01-class_book",
+    "url": "/assets/characters/char-M01-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C06",
+    "sourceCrop": [
+      465,
+      481,
+      864,
+      853
+    ]
+  },
+  {
+    "key": "char-M01-class_eye",
+    "url": "/assets/characters/char-M01-class_eye.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C06",
+    "sourceCrop": [
+      911,
+      481,
+      1306,
+      852
+    ]
+  },
+  {
+    "key": "char-M01-class_called",
+    "url": "/assets/characters/char-M01-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C06",
+    "sourceCrop": [
+      1353,
+      481,
+      1749,
+      855
+    ]
+  },
+  {
+    "key": "char-F01-class_idle",
+    "url": "/assets/characters/char-F01-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C07",
+    "sourceCrop": [
+      26,
+      26,
+      408,
+      425
+    ]
+  },
+  {
+    "key": "char-F01-class_notes",
+    "url": "/assets/characters/char-F01-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C07",
+    "sourceCrop": [
+      469,
+      26,
+      852,
+      425
+    ]
+  },
+  {
+    "key": "char-F01-class_water",
+    "url": "/assets/characters/char-F01-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C07",
+    "sourceCrop": [
+      913,
+      26,
+      1295,
+      425
+    ]
+  },
+  {
+    "key": "char-F01-class_thinking",
+    "url": "/assets/characters/char-F01-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C07",
+    "sourceCrop": [
+      1356,
+      32,
+      1738,
+      425
+    ]
+  },
+  {
+    "key": "char-F01-class_laptop",
+    "url": "/assets/characters/char-F01-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C07",
+    "sourceCrop": [
+      26,
+      474,
+      433,
+      869
+    ]
+  },
+  {
+    "key": "char-F01-class_book",
+    "url": "/assets/characters/char-F01-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C07",
+    "sourceCrop": [
+      469,
+      474,
+      852,
+      869
+    ]
+  },
+  {
+    "key": "char-F01-class_eye",
+    "url": "/assets/characters/char-F01-class_eye.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C07",
+    "sourceCrop": [
+      913,
+      471,
+      1295,
+      869
+    ]
+  },
+  {
+    "key": "char-F01-class_called",
+    "url": "/assets/characters/char-F01-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C07",
+    "sourceCrop": [
+      1356,
+      475,
+      1738,
+      869
+    ]
+  },
+  {
+    "key": "char-M02-class_idle",
+    "url": "/assets/characters/char-M02-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C08",
+    "sourceCrop": [
+      27,
+      28,
+      416,
+      412
+    ]
+  },
+  {
+    "key": "char-M02-class_notes",
+    "url": "/assets/characters/char-M02-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C08",
+    "sourceCrop": [
+      471,
+      30,
+      859,
+      412
+    ]
+  },
+  {
+    "key": "char-M02-class_water",
+    "url": "/assets/characters/char-M02-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C08",
+    "sourceCrop": [
+      915,
+      28,
+      1303,
+      412
+    ]
+  },
+  {
+    "key": "char-M02-class_thinking",
+    "url": "/assets/characters/char-M02-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C08",
+    "sourceCrop": [
+      1358,
+      35,
+      1746,
+      412
+    ]
+  },
+  {
+    "key": "char-M02-class_laptop",
+    "url": "/assets/characters/char-M02-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C08",
+    "sourceCrop": [
+      27,
+      479,
+      424,
+      857
+    ]
+  },
+  {
+    "key": "char-M02-class_book",
+    "url": "/assets/characters/char-M02-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C08",
+    "sourceCrop": [
+      471,
+      479,
+      859,
+      857
+    ]
+  },
+  {
+    "key": "char-M02-class_eye",
+    "url": "/assets/characters/char-M02-class_eye.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C08",
+    "sourceCrop": [
+      915,
+      468,
+      1303,
+      857
+    ]
+  },
+  {
+    "key": "char-M02-class_called",
+    "url": "/assets/characters/char-M02-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C08",
+    "sourceCrop": [
+      1358,
+      470,
+      1746,
+      857
+    ]
+  },
+  {
+    "key": "char-F02-class_idle",
+    "url": "/assets/characters/char-F02-class_idle.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C09",
+    "sourceCrop": [
+      39,
+      51,
+      408,
+      422
+    ]
+  },
+  {
+    "key": "char-F02-class_notes",
+    "url": "/assets/characters/char-F02-class_notes.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C09",
+    "sourceCrop": [
+      481,
+      51,
+      851,
+      422
+    ]
+  },
+  {
+    "key": "char-F02-class_water",
+    "url": "/assets/characters/char-F02-class_water.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C09",
+    "sourceCrop": [
+      925,
+      51,
+      1293,
+      422
+    ]
+  },
+  {
+    "key": "char-F02-class_thinking",
+    "url": "/assets/characters/char-F02-class_thinking.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C09",
+    "sourceCrop": [
+      1368,
+      51,
+      1737,
+      422
+    ]
+  },
+  {
+    "key": "char-F02-class_laptop",
+    "url": "/assets/characters/char-F02-class_laptop.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C09",
+    "sourceCrop": [
+      35,
+      493,
+      430,
+      867
+    ]
+  },
+  {
+    "key": "char-F02-class_book",
+    "url": "/assets/characters/char-F02-class_book.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C09",
+    "sourceCrop": [
+      481,
+      494,
+      858,
+      867
+    ]
+  },
+  {
+    "key": "char-F02-class_eye",
+    "url": "/assets/characters/char-F02-class_eye.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C09",
+    "sourceCrop": [
+      925,
+      493,
+      1293,
+      867
+    ]
+  },
+  {
+    "key": "char-F02-class_called",
+    "url": "/assets/characters/char-F02-class_called.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "C09",
+    "sourceCrop": [
+      1368,
+      493,
+      1737,
+      867
+    ]
+  },
+  {
+    "key": "prof-teach",
+    "url": "/assets/characters/prof-teach.png",
+    "width": 320,
+    "height": 320,
+    "sourceId": "C10",
+    "sourceCrop": [
+      26,
+      22,
+      430,
+      412
+    ],
+    "note": "Approved half-body professor; suitable behind the lectern or in close view."
+  },
+  {
+    "key": "prof-scan_left",
+    "url": "/assets/characters/prof-scan_left.png",
+    "width": 320,
+    "height": 320,
+    "sourceId": "C10",
+    "sourceCrop": [
+      488,
+      22,
+      811,
+      412
+    ],
+    "note": "Approved half-body professor; suitable behind the lectern or in close view."
+  },
+  {
+    "key": "prof-scan_right",
+    "url": "/assets/characters/prof-scan_right.png",
+    "width": 320,
+    "height": 320,
+    "sourceId": "C10",
+    "sourceCrop": [
+      937,
+      22,
+      1265,
+      412
+    ],
+    "note": "Approved half-body professor; suitable behind the lectern or in close view."
+  },
+  {
+    "key": "prof-lock",
+    "url": "/assets/characters/prof-lock.png",
+    "width": 320,
+    "height": 320,
+    "sourceId": "C10",
+    "sourceCrop": [
+      1389,
+      23,
+      1719,
+      412
+    ],
+    "note": "Approved half-body professor; suitable behind the lectern or in close view."
+  },
+  {
+    "key": "prof-mic",
+    "url": "/assets/characters/prof-mic.png",
+    "width": 320,
+    "height": 320,
+    "sourceId": "C10",
+    "sourceCrop": [
+      26,
+      473,
+      394,
+      855
+    ],
+    "note": "Approved half-body professor; suitable behind the lectern or in close view."
+  },
+  {
+    "key": "prof-close",
+    "url": "/assets/characters/prof-close.png",
+    "width": 320,
+    "height": 320,
+    "sourceId": "C10",
+    "sourceCrop": [
+      476,
+      469,
+      839,
+      858
+    ],
+    "note": "Approved half-body professor; suitable behind the lectern or in close view."
+  },
+  {
+    "key": "prof-forget",
+    "url": "/assets/characters/prof-forget.png",
+    "width": 320,
+    "height": 320,
+    "sourceId": "C10",
+    "sourceCrop": [
+      954,
+      477,
+      1273,
+      857
+    ],
+    "note": "Approved half-body professor; suitable behind the lectern or in close view."
+  },
+  {
+    "key": "prof-smile",
+    "url": "/assets/characters/prof-smile.png",
+    "width": 320,
+    "height": 320,
+    "sourceId": "C10",
+    "sourceCrop": [
+      1395,
+      476,
+      1713,
+      857
+    ],
+    "note": "Approved half-body professor; suitable behind the lectern or in close view."
+  },
+  {
+    "key": "npc-0-down",
+    "url": "/assets/npcs/npc-0-down.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      74,
+      29,
+      182,
+      254
+    ]
+  },
+  {
+    "key": "npc-0-up",
+    "url": "/assets/npcs/npc-0-up.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      332,
+      29,
+      442,
+      254
+    ]
+  },
+  {
+    "key": "npc-0-left",
+    "url": "/assets/npcs/npc-0-left.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      590,
+      30,
+      696,
+      253
+    ]
+  },
+  {
+    "key": "npc-0-right",
+    "url": "/assets/npcs/npc-0-right.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      838,
+      30,
+      950,
+      253
+    ]
+  },
+  {
+    "key": "npc-1-down",
+    "url": "/assets/npcs/npc-1-down.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      74,
+      283,
+      176,
+      512
+    ]
+  },
+  {
+    "key": "npc-1-up",
+    "url": "/assets/npcs/npc-1-up.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      333,
+      285,
+      431,
+      512
+    ]
+  },
+  {
+    "key": "npc-1-left",
+    "url": "/assets/npcs/npc-1-left.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      580,
+      286,
+      703,
+      512
+    ]
+  },
+  {
+    "key": "npc-1-right",
+    "url": "/assets/npcs/npc-1-right.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      836,
+      286,
+      959,
+      510
+    ]
+  },
+  {
+    "key": "npc-2-down",
+    "url": "/assets/npcs/npc-2-down.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      75,
+      543,
+      185,
+      766
+    ]
+  },
+  {
+    "key": "npc-2-up",
+    "url": "/assets/npcs/npc-2-up.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      329,
+      543,
+      437,
+      766
+    ]
+  },
+  {
+    "key": "npc-2-left",
+    "url": "/assets/npcs/npc-2-left.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      577,
+      545,
+      700,
+      763
+    ]
+  },
+  {
+    "key": "npc-2-right",
+    "url": "/assets/npcs/npc-2-right.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      836,
+      544,
+      956,
+      763
+    ]
+  },
+  {
+    "key": "npc-3-down",
+    "url": "/assets/npcs/npc-3-down.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      76,
+      798,
+      184,
+      1020
+    ]
+  },
+  {
+    "key": "npc-3-up",
+    "url": "/assets/npcs/npc-3-up.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      329,
+      799,
+      435,
+      1020
+    ]
+  },
+  {
+    "key": "npc-3-left",
+    "url": "/assets/npcs/npc-3-left.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      582,
+      799,
+      702,
+      1020
+    ]
+  },
+  {
+    "key": "npc-3-right",
+    "url": "/assets/npcs/npc-3-right.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      835,
+      799,
+      954,
+      1018
+    ]
+  },
+  {
+    "key": "npc-4-down",
+    "url": "/assets/npcs/npc-4-down.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      74,
+      1048,
+      182,
+      1280
+    ]
+  },
+  {
+    "key": "npc-4-up",
+    "url": "/assets/npcs/npc-4-up.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      330,
+      1048,
+      437,
+      1278
+    ]
+  },
+  {
+    "key": "npc-4-left",
+    "url": "/assets/npcs/npc-4-left.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      573,
+      1050,
+      694,
+      1280
+    ]
+  },
+  {
+    "key": "npc-4-right",
+    "url": "/assets/npcs/npc-4-right.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      838,
+      1050,
+      959,
+      1278
+    ]
+  },
+  {
+    "key": "npc-5-down",
+    "url": "/assets/npcs/npc-5-down.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      75,
+      1314,
+      181,
+      1529
+    ]
+  },
+  {
+    "key": "npc-5-up",
+    "url": "/assets/npcs/npc-5-up.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      332,
+      1312,
+      436,
+      1529
+    ]
+  },
+  {
+    "key": "npc-5-left",
+    "url": "/assets/npcs/npc-5-left.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      575,
+      1314,
+      695,
+      1525
+    ]
+  },
+  {
+    "key": "npc-5-right",
+    "url": "/assets/npcs/npc-5-right.png",
+    "width": 128,
+    "height": 160,
+    "sourceId": "N01",
+    "sourceCrop": [
+      840,
+      1314,
+      958,
+      1526
+    ]
+  },
+  {
+    "key": "student-phone",
+    "url": "/assets/npcs/student-phone.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "N02",
+    "sourceCrop": [
+      86,
+      38,
+      282,
+      357
+    ]
+  },
+  {
+    "key": "student-homework",
+    "url": "/assets/npcs/student-homework.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "N02",
+    "sourceCrop": [
+      436,
+      44,
+      651,
+      355
+    ]
+  },
+  {
+    "key": "student-books_pick",
+    "url": "/assets/npcs/student-books_pick.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "N02",
+    "sourceCrop": [
+      762,
+      101,
+      1015,
+      355
+    ]
+  },
+  {
+    "key": "student-card_drop",
+    "url": "/assets/npcs/student-card_drop.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "N02",
+    "sourceCrop": [
+      1151,
+      46,
+      1378,
+      354
+    ]
+  },
+  {
+    "key": "student-wait",
+    "url": "/assets/npcs/student-wait.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "N02",
+    "sourceCrop": [
+      112,
+      396,
+      239,
+      711
+    ]
+  },
+  {
+    "key": "student-thanks",
+    "url": "/assets/npcs/student-thanks.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "N02",
+    "sourceCrop": [
+      443,
+      396,
+      613,
+      711
+    ]
+  },
+  {
+    "key": "student-card_pick",
+    "url": "/assets/npcs/student-card_pick.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "N02",
+    "sourceCrop": [
+      765,
+      466,
+      1005,
+      712
+    ]
+  },
+  {
+    "key": "student-door_open",
+    "url": "/assets/npcs/student-door_open.png",
+    "width": 160,
+    "height": 240,
+    "sourceId": "N02",
+    "sourceCrop": [
+      1131,
+      394,
+      1408,
+      714
+    ]
+  },
+  {
+    "key": "student-class_neutral",
+    "url": "/assets/npcs/student-class_neutral.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "N02",
+    "sourceCrop": [
+      33,
+      764,
+      342,
+      1057
+    ]
+  },
+  {
+    "key": "student-class_smart",
+    "url": "/assets/npcs/student-class_smart.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "N02",
+    "sourceCrop": [
+      400,
+      755,
+      684,
+      1059
+    ]
+  },
+  {
+    "key": "student-class_betray",
+    "url": "/assets/npcs/student-class_betray.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "N02",
+    "sourceCrop": [
+      748,
+      769,
+      1041,
+      1058
+    ]
+  },
+  {
+    "key": "student-class_read",
+    "url": "/assets/npcs/student-class_read.png",
+    "width": 384,
+    "height": 320,
+    "sourceId": "N02",
+    "sourceCrop": [
+      1113,
+      776,
+      1409,
+      1059
+    ]
+  },
+  {
+    "key": "prop-P01-0",
+    "url": "/assets/props/prop-P01-0.png",
+    "width": 187,
+    "height": 205,
+    "sourceId": "P01",
+    "sourceCrop": [
+      87,
+      92,
+      274,
+      297
+    ]
+  },
+  {
+    "key": "prop-P01-1",
+    "url": "/assets/props/prop-P01-1.png",
+    "width": 237,
+    "height": 211,
+    "sourceId": "P01",
+    "sourceCrop": [
+      364,
+      90,
+      601,
+      301
+    ]
+  },
+  {
+    "key": "prop-P01-2",
+    "url": "/assets/props/prop-P01-2.png",
+    "width": 214,
+    "height": 208,
+    "sourceId": "P01",
+    "sourceCrop": [
+      729,
+      93,
+      943,
+      301
+    ]
+  },
+  {
+    "key": "prop-P01-3",
+    "url": "/assets/props/prop-P01-3.png",
+    "width": 222,
+    "height": 184,
+    "sourceId": "P01",
+    "sourceCrop": [
+      1020,
+      111,
+      1242,
+      295
+    ]
+  },
+  {
+    "key": "prop-P01-4",
+    "url": "/assets/props/prop-P01-4.png",
+    "width": 245,
+    "height": 184,
+    "sourceId": "P01",
+    "sourceCrop": [
+      65,
+      389,
+      310,
+      573
+    ]
+  },
+  {
+    "key": "prop-P01-5",
+    "url": "/assets/props/prop-P01-5.png",
+    "width": 245,
+    "height": 213,
+    "sourceId": "P01",
+    "sourceCrop": [
+      382,
+      403,
+      627,
+      616
+    ]
+  },
+  {
+    "key": "prop-P01-6",
+    "url": "/assets/props/prop-P01-6.png",
+    "width": 265,
+    "height": 218,
+    "sourceId": "P01",
+    "sourceCrop": [
+      689,
+      389,
+      954,
+      607
+    ]
+  },
+  {
+    "key": "prop-P01-7",
+    "url": "/assets/props/prop-P01-7.png",
+    "width": 237,
+    "height": 193,
+    "sourceId": "P01",
+    "sourceCrop": [
+      1034,
+      399,
+      1271,
+      592
+    ]
+  },
+  {
+    "key": "prop-P01-8",
+    "url": "/assets/props/prop-P01-8.png",
+    "width": 203,
+    "height": 47,
+    "sourceId": "P01",
+    "sourceCrop": [
+      69,
+      802,
+      272,
+      849
+    ]
+  },
+  {
+    "key": "prop-P01-9",
+    "url": "/assets/props/prop-P01-9.png",
+    "width": 193,
+    "height": 155,
+    "sourceId": "P01",
+    "sourceCrop": [
+      386,
+      723,
+      579,
+      878
+    ]
+  },
+  {
+    "key": "prop-P01-10",
+    "url": "/assets/props/prop-P01-10.png",
+    "width": 258,
+    "height": 118,
+    "sourceId": "P01",
+    "sourceCrop": [
+      680,
+      744,
+      938,
+      862
+    ]
+  },
+  {
+    "key": "prop-P01-11",
+    "url": "/assets/props/prop-P01-11.png",
+    "width": 178,
+    "height": 156,
+    "sourceId": "P01",
+    "sourceCrop": [
+      1039,
+      713,
+      1217,
+      869
+    ]
+  },
+  {
+    "key": "prop-P01-12",
+    "url": "/assets/props/prop-P01-12.png",
+    "width": 241,
+    "height": 93,
+    "sourceId": "P01",
+    "sourceCrop": [
+      47,
+      1018,
+      288,
+      1111
+    ]
+  },
+  {
+    "key": "prop-P01-13",
+    "url": "/assets/props/prop-P01-13.png",
+    "width": 249,
+    "height": 94,
+    "sourceId": "P01",
+    "sourceCrop": [
+      375,
+      1024,
+      624,
+      1118
+    ]
+  },
+  {
+    "key": "prop-P01-14",
+    "url": "/assets/props/prop-P01-14.png",
+    "width": 247,
+    "height": 152,
+    "sourceId": "P01",
+    "sourceCrop": [
+      691,
+      989,
+      938,
+      1141
+    ]
+  },
+  {
+    "key": "prop-P01-15",
+    "url": "/assets/props/prop-P01-15.png",
+    "width": 142,
+    "height": 108,
+    "sourceId": "P01",
+    "sourceCrop": [
+      1072,
+      999,
+      1214,
+      1107
+    ]
+  },
+  {
+    "key": "prop-P02-0",
+    "url": "/assets/props/prop-P02-0.png",
+    "width": 232,
+    "height": 211,
+    "sourceId": "P02",
+    "sourceCrop": [
+      55,
+      83,
+      287,
+      294
+    ]
+  },
+  {
+    "key": "prop-P02-1",
+    "url": "/assets/props/prop-P02-1.png",
+    "width": 231,
+    "height": 211,
+    "sourceId": "P02",
+    "sourceCrop": [
+      366,
+      83,
+      597,
+      294
+    ]
+  },
+  {
+    "key": "prop-P02-2",
+    "url": "/assets/props/prop-P02-2.png",
+    "width": 243,
+    "height": 158,
+    "sourceId": "P02",
+    "sourceCrop": [
+      671,
+      109,
+      914,
+      267
+    ]
+  },
+  {
+    "key": "prop-P02-3",
+    "url": "/assets/props/prop-P02-3.png",
+    "width": 179,
+    "height": 213,
+    "sourceId": "P02",
+    "sourceCrop": [
+      995,
+      79,
+      1174,
+      292
+    ]
+  },
+  {
+    "key": "prop-P02-4",
+    "url": "/assets/props/prop-P02-4.png",
+    "width": 132,
+    "height": 234,
+    "sourceId": "P02",
+    "sourceCrop": [
+      105,
+      388,
+      237,
+      622
+    ]
+  },
+  {
+    "key": "prop-P02-5",
+    "url": "/assets/props/prop-P02-5.png",
+    "width": 250,
+    "height": 115,
+    "sourceId": "P02",
+    "sourceCrop": [
+      361,
+      454,
+      611,
+      569
+    ]
+  },
+  {
+    "key": "prop-P02-6",
+    "url": "/assets/props/prop-P02-6.png",
+    "width": 251,
+    "height": 130,
+    "sourceId": "P02",
+    "sourceCrop": [
+      668,
+      449,
+      919,
+      579
+    ]
+  },
+  {
+    "key": "prop-P02-7",
+    "url": "/assets/props/prop-P02-7.png",
+    "width": 233,
+    "height": 87,
+    "sourceId": "P02",
+    "sourceCrop": [
+      978,
+      468,
+      1211,
+      555
+    ]
+  },
+  {
+    "key": "prop-P02-8",
+    "url": "/assets/props/prop-P02-8.png",
+    "width": 262,
+    "height": 236,
+    "sourceId": "P02",
+    "sourceCrop": [
+      41,
+      689,
+      303,
+      925
+    ]
+  },
+  {
+    "key": "prop-P02-9",
+    "url": "/assets/props/prop-P02-9.png",
+    "width": 262,
+    "height": 236,
+    "sourceId": "P02",
+    "sourceCrop": [
+      347,
+      689,
+      609,
+      925
+    ]
+  },
+  {
+    "key": "prop-P02-10",
+    "url": "/assets/props/prop-P02-10.png",
+    "width": 263,
+    "height": 236,
+    "sourceId": "P02",
+    "sourceCrop": [
+      655,
+      689,
+      918,
+      925
+    ]
+  },
+  {
+    "key": "prop-P02-11",
+    "url": "/assets/props/prop-P02-11.png",
+    "width": 262,
+    "height": 233,
+    "sourceId": "P02",
+    "sourceCrop": [
+      962,
+      689,
+      1224,
+      922
+    ]
+  },
+  {
+    "key": "prop-P02-12",
+    "url": "/assets/props/prop-P02-12.png",
+    "width": 155,
+    "height": 168,
+    "sourceId": "P02",
+    "sourceCrop": [
+      83,
+      1019,
+      238,
+      1187
+    ]
+  },
+  {
+    "key": "prop-P02-13",
+    "url": "/assets/props/prop-P02-13.png",
+    "width": 153,
+    "height": 168,
+    "sourceId": "P02",
+    "sourceCrop": [
+      383,
+      1019,
+      536,
+      1187
+    ]
+  },
+  {
+    "key": "prop-P02-14",
+    "url": "/assets/props/prop-P02-14.png",
+    "width": 243,
+    "height": 169,
+    "sourceId": "P02",
+    "sourceCrop": [
+      659,
+      1021,
+      902,
+      1190
+    ]
+  },
+  {
+    "key": "prop-P02-15",
+    "url": "/assets/props/prop-P02-15.png",
+    "width": 250,
+    "height": 122,
+    "sourceId": "P02",
+    "sourceCrop": [
+      958,
+      1040,
+      1208,
+      1162
+    ]
+  },
+  {
+    "key": "prop-P03-0",
+    "url": "/assets/props/prop-P03-0.png",
+    "width": 221,
+    "height": 119,
+    "sourceId": "P03",
+    "sourceCrop": [
+      54,
+      168,
+      275,
+      287
+    ]
+  },
+  {
+    "key": "prop-P03-1",
+    "url": "/assets/props/prop-P03-1.png",
+    "width": 203,
+    "height": 177,
+    "sourceId": "P03",
+    "sourceCrop": [
+      380,
+      110,
+      583,
+      287
+    ]
+  },
+  {
+    "key": "prop-P03-2",
+    "url": "/assets/props/prop-P03-2.png",
+    "width": 266,
+    "height": 138,
+    "sourceId": "P03",
+    "sourceCrop": [
+      669,
+      149,
+      935,
+      287
+    ]
+  },
+  {
+    "key": "prop-P03-3",
+    "url": "/assets/props/prop-P03-3.png",
+    "width": 271,
+    "height": 232,
+    "sourceId": "P03",
+    "sourceCrop": [
+      1001,
+      61,
+      1272,
+      293
+    ]
+  },
+  {
+    "key": "prop-P03-4",
+    "url": "/assets/props/prop-P03-4.png",
+    "width": 220,
+    "height": 176,
+    "sourceId": "P03",
+    "sourceCrop": [
+      58,
+      422,
+      278,
+      598
+    ]
+  },
+  {
+    "key": "prop-P03-5",
+    "url": "/assets/props/prop-P03-5.png",
+    "width": 279,
+    "height": 165,
+    "sourceId": "P03",
+    "sourceCrop": [
+      346,
+      419,
+      625,
+      584
+    ]
+  },
+  {
+    "key": "prop-P03-6",
+    "url": "/assets/props/prop-P03-6.png",
+    "width": 246,
+    "height": 149,
+    "sourceId": "P03",
+    "sourceCrop": [
+      688,
+      438,
+      934,
+      587
+    ]
+  },
+  {
+    "key": "prop-P03-7",
+    "url": "/assets/props/prop-P03-7.png",
+    "width": 218,
+    "height": 138,
+    "sourceId": "P03",
+    "sourceCrop": [
+      1032,
+      431,
+      1250,
+      569
+    ]
+  },
+  {
+    "key": "prop-P03-8",
+    "url": "/assets/props/prop-P03-8.png",
+    "width": 137,
+    "height": 217,
+    "sourceId": "P03",
+    "sourceCrop": [
+      106,
+      679,
+      243,
+      896
+    ]
+  },
+  {
+    "key": "prop-P03-9",
+    "url": "/assets/props/prop-P03-9.png",
+    "width": 249,
+    "height": 165,
+    "sourceId": "P03",
+    "sourceCrop": [
+      360,
+      707,
+      609,
+      872
+    ]
+  },
+  {
+    "key": "prop-P03-10",
+    "url": "/assets/props/prop-P03-10.png",
+    "width": 236,
+    "height": 231,
+    "sourceId": "P03",
+    "sourceCrop": [
+      690,
+      665,
+      926,
+      896
+    ]
+  },
+  {
+    "key": "prop-P03-11",
+    "url": "/assets/props/prop-P03-11.png",
+    "width": 185,
+    "height": 172,
+    "sourceId": "P03",
+    "sourceCrop": [
+      1048,
+      690,
+      1233,
+      862
+    ]
+  },
+  {
+    "key": "prop-P03-12",
+    "url": "/assets/props/prop-P03-12.png",
+    "width": 230,
+    "height": 209,
+    "sourceId": "P03",
+    "sourceCrop": [
+      55,
+      961,
+      285,
+      1170
+    ]
+  },
+  {
+    "key": "prop-P03-13",
+    "url": "/assets/props/prop-P03-13.png",
+    "width": 246,
+    "height": 174,
+    "sourceId": "P03",
+    "sourceCrop": [
+      356,
+      996,
+      602,
+      1170
+    ]
+  },
+  {
+    "key": "prop-P03-14",
+    "url": "/assets/props/prop-P03-14.png",
+    "width": 223,
+    "height": 109,
+    "sourceId": "P03",
+    "sourceCrop": [
+      708,
+      1014,
+      931,
+      1123
+    ]
+  },
+  {
+    "key": "prop-P03-15",
+    "url": "/assets/props/prop-P03-15.png",
+    "width": 177,
+    "height": 189,
+    "sourceId": "P03",
+    "sourceCrop": [
+      1049,
+      976,
+      1226,
+      1165
+    ]
+  },
+  {
+    "key": "prop-P04-0",
+    "url": "/assets/props/prop-P04-0.png",
+    "width": 188,
+    "height": 225,
+    "sourceId": "P04",
+    "sourceCrop": [
+      73,
+      99,
+      261,
+      324
+    ]
+  },
+  {
+    "key": "prop-P04-1",
+    "url": "/assets/props/prop-P04-1.png",
+    "width": 285,
+    "height": 188,
+    "sourceId": "P04",
+    "sourceCrop": [
+      324,
+      126,
+      609,
+      314
+    ]
+  },
+  {
+    "key": "prop-P04-2",
+    "url": "/assets/props/prop-P04-2.png",
+    "width": 121,
+    "height": 261,
+    "sourceId": "P04",
+    "sourceCrop": [
+      708,
+      73,
+      829,
+      334
+    ]
+  },
+  {
+    "key": "prop-P04-3",
+    "url": "/assets/props/prop-P04-3.png",
+    "width": 122,
+    "height": 260,
+    "sourceId": "P04",
+    "sourceCrop": [
+      1019,
+      73,
+      1141,
+      333
+    ]
+  },
+  {
+    "key": "prop-P04-4",
+    "url": "/assets/props/prop-P04-4.png",
+    "width": 271,
+    "height": 208,
+    "sourceId": "P04",
+    "sourceCrop": [
+      38,
+      429,
+      309,
+      637
+    ]
+  },
+  {
+    "key": "prop-P04-5",
+    "url": "/assets/props/prop-P04-5.png",
+    "width": 296,
+    "height": 183,
+    "sourceId": "P04",
+    "sourceCrop": [
+      309,
+      435,
+      605,
+      618
+    ]
+  },
+  {
+    "key": "prop-P04-6",
+    "url": "/assets/props/prop-P04-6.png",
+    "width": 275,
+    "height": 215,
+    "sourceId": "P04",
+    "sourceCrop": [
+      627,
+      414,
+      902,
+      629
+    ]
+  },
+  {
+    "key": "prop-P04-7",
+    "url": "/assets/props/prop-P04-7.png",
+    "width": 276,
+    "height": 215,
+    "sourceId": "P04",
+    "sourceCrop": [
+      941,
+      414,
+      1217,
+      629
+    ]
+  },
+  {
+    "key": "prop-P04-8",
+    "url": "/assets/props/prop-P04-8.png",
+    "width": 173,
+    "height": 207,
+    "sourceId": "P04",
+    "sourceCrop": [
+      82,
+      739,
+      255,
+      946
+    ]
+  },
+  {
+    "key": "prop-P04-9",
+    "url": "/assets/props/prop-P04-9.png",
+    "width": 190,
+    "height": 211,
+    "sourceId": "P04",
+    "sourceCrop": [
+      343,
+      725,
+      533,
+      936
+    ]
+  },
+  {
+    "key": "prop-P04-10",
+    "url": "/assets/props/prop-P04-10.png",
+    "width": 287,
+    "height": 201,
+    "sourceId": "P04",
+    "sourceCrop": [
+      618,
+      732,
+      905,
+      933
+    ]
+  },
+  {
+    "key": "prop-P04-11",
+    "url": "/assets/props/prop-P04-11.png",
+    "width": 261,
+    "height": 232,
+    "sourceId": "P04",
+    "sourceCrop": [
+      947,
+      721,
+      1208,
+      953
+    ]
+  },
+  {
+    "key": "prop-P04-12",
+    "url": "/assets/props/prop-P04-12.png",
+    "width": 278,
+    "height": 233,
+    "sourceId": "P04",
+    "sourceCrop": [
+      14,
+      1014,
+      292,
+      1247
+    ]
+  },
+  {
+    "key": "prop-P04-13",
+    "url": "/assets/props/prop-P04-13.png",
+    "width": 191,
+    "height": 238,
+    "sourceId": "P04",
+    "sourceCrop": [
+      381,
+      1009,
+      572,
+      1247
+    ]
+  },
+  {
+    "key": "prop-P04-14",
+    "url": "/assets/props/prop-P04-14.png",
+    "width": 153,
+    "height": 239,
+    "sourceId": "P04",
+    "sourceCrop": [
+      697,
+      1000,
+      850,
+      1239
+    ]
+  },
+  {
+    "key": "prop-P04-15",
+    "url": "/assets/props/prop-P04-15.png",
+    "width": 254,
+    "height": 237,
+    "sourceId": "P04",
+    "sourceCrop": [
+      946,
+      1003,
+      1200,
+      1240
+    ]
+  },
+  {
+    "key": "prop-P05-0",
+    "url": "/assets/props/prop-P05-0.png",
+    "width": 333,
+    "height": 256,
+    "sourceId": "P05",
+    "sourceCrop": [
+      27,
+      88,
+      360,
+      344
+    ]
+  },
+  {
+    "key": "prop-P05-1",
+    "url": "/assets/props/prop-P05-1.png",
+    "width": 327,
+    "height": 258,
+    "sourceId": "P05",
+    "sourceCrop": [
+      390,
+      86,
+      717,
+      344
+    ]
+  },
+  {
+    "key": "prop-P05-2",
+    "url": "/assets/props/prop-P05-2.png",
+    "width": 315,
+    "height": 130,
+    "sourceId": "P05",
+    "sourceCrop": [
+      747,
+      210,
+      1062,
+      340
+    ]
+  },
+  {
+    "key": "prop-P05-3",
+    "url": "/assets/props/prop-P05-3.png",
+    "width": 336,
+    "height": 100,
+    "sourceId": "P05",
+    "sourceCrop": [
+      1092,
+      242,
+      1428,
+      342
+    ]
+  },
+  {
+    "key": "prop-P05-4",
+    "url": "/assets/props/prop-P05-4.png",
+    "width": 309,
+    "height": 281,
+    "sourceId": "P05",
+    "sourceCrop": [
+      34,
+      421,
+      343,
+      702
+    ]
+  },
+  {
+    "key": "prop-P05-5",
+    "url": "/assets/props/prop-P05-5.png",
+    "width": 312,
+    "height": 281,
+    "sourceId": "P05",
+    "sourceCrop": [
+      393,
+      421,
+      705,
+      702
+    ]
+  },
+  {
+    "key": "prop-P05-6",
+    "url": "/assets/props/prop-P05-6.png",
+    "width": 308,
+    "height": 281,
+    "sourceId": "P05",
+    "sourceCrop": [
+      751,
+      421,
+      1059,
+      702
+    ]
+  },
+  {
+    "key": "prop-P05-7",
+    "url": "/assets/props/prop-P05-7.png",
+    "width": 311,
+    "height": 281,
+    "sourceId": "P05",
+    "sourceCrop": [
+      1112,
+      421,
+      1423,
+      702
+    ]
+  },
+  {
+    "key": "prop-P05-8",
+    "url": "/assets/props/prop-P05-8.png",
+    "width": 122,
+    "height": 176,
+    "sourceId": "P05",
+    "sourceCrop": [
+      131,
+      827,
+      253,
+      1003
+    ]
+  },
+  {
+    "key": "prop-P05-9",
+    "url": "/assets/props/prop-P05-9.png",
+    "width": 148,
+    "height": 307,
+    "sourceId": "P05",
+    "sourceCrop": [
+      472,
+      746,
+      620,
+      1053
+    ]
+  },
+  {
+    "key": "prop-P05-10",
+    "url": "/assets/props/prop-P05-10.png",
+    "width": 220,
+    "height": 261,
+    "sourceId": "P05",
+    "sourceCrop": [
+      782,
+      783,
+      1002,
+      1044
+    ]
+  },
+  {
+    "key": "prop-P05-11",
+    "url": "/assets/props/prop-P05-11.png",
+    "width": 254,
+    "height": 229,
+    "sourceId": "P05",
+    "sourceCrop": [
+      1135,
+      802,
+      1389,
+      1031
+    ]
+  },
+  {
+    "key": "ui-U01-0",
+    "url": "/assets/ui/ui-U01-0.png",
+    "width": 302,
+    "height": 127,
+    "sourceId": "U01",
+    "sourceCrop": [
+      60,
+      111,
+      362,
+      238
+    ]
+  },
+  {
+    "key": "ui-U01-1",
+    "url": "/assets/ui/ui-U01-1.png",
+    "width": 305,
+    "height": 127,
+    "sourceId": "U01",
+    "sourceCrop": [
+      402,
+      110,
+      707,
+      237
+    ]
+  },
+  {
+    "key": "ui-U01-2",
+    "url": "/assets/ui/ui-U01-2.png",
+    "width": 305,
+    "height": 127,
+    "sourceId": "U01",
+    "sourceCrop": [
+      743,
+      110,
+      1048,
+      237
+    ]
+  },
+  {
+    "key": "ui-U01-3",
+    "url": "/assets/ui/ui-U01-3.png",
+    "width": 302,
+    "height": 127,
+    "sourceId": "U01",
+    "sourceCrop": [
+      1088,
+      110,
+      1390,
+      237
+    ]
+  },
+  {
+    "key": "ui-U01-4",
+    "url": "/assets/ui/ui-U01-4.png",
+    "width": 271,
+    "height": 118,
+    "sourceId": "U01",
+    "sourceCrop": [
+      74,
+      383,
+      345,
+      501
+    ]
+  },
+  {
+    "key": "ui-U01-5",
+    "url": "/assets/ui/ui-U01-5.png",
+    "width": 271,
+    "height": 101,
+    "sourceId": "U01",
+    "sourceCrop": [
+      422,
+      394,
+      693,
+      495
+    ]
+  },
+  {
+    "key": "ui-U01-6",
+    "url": "/assets/ui/ui-U01-6.png",
+    "width": 179,
+    "height": 169,
+    "sourceId": "U01",
+    "sourceCrop": [
+      808,
+      355,
+      987,
+      524
+    ]
+  },
+  {
+    "key": "ui-U01-7",
+    "url": "/assets/ui/ui-U01-7.png",
+    "width": 173,
+    "height": 177,
+    "sourceId": "U01",
+    "sourceCrop": [
+      1153,
+      357,
+      1326,
+      534
+    ]
+  },
+  {
+    "key": "ui-U01-8",
+    "url": "/assets/ui/ui-U01-8.png",
+    "width": 307,
+    "height": 56,
+    "sourceId": "U01",
+    "sourceCrop": [
+      51,
+      646,
+      358,
+      702
+    ]
+  },
+  {
+    "key": "ui-U01-9",
+    "url": "/assets/ui/ui-U01-9.png",
+    "width": 306,
+    "height": 55,
+    "sourceId": "U01",
+    "sourceCrop": [
+      399,
+      646,
+      705,
+      701
+    ]
+  },
+  {
+    "key": "ui-U01-10",
+    "url": "/assets/ui/ui-U01-10.png",
+    "width": 307,
+    "height": 56,
+    "sourceId": "U01",
+    "sourceCrop": [
+      743,
+      646,
+      1050,
+      702
+    ]
+  },
+  {
+    "key": "ui-U01-11",
+    "url": "/assets/ui/ui-U01-11.png",
+    "width": 308,
+    "height": 56,
+    "sourceId": "U01",
+    "sourceCrop": [
+      1090,
+      646,
+      1398,
+      702
+    ]
+  },
+  {
+    "key": "ui-U01-12",
+    "url": "/assets/ui/ui-U01-12.png",
+    "width": 303,
+    "height": 170,
+    "sourceId": "U01",
+    "sourceCrop": [
+      59,
+      828,
+      362,
+      998
+    ]
+  },
+  {
+    "key": "ui-U01-13",
+    "url": "/assets/ui/ui-U01-13.png",
+    "width": 308,
+    "height": 160,
+    "sourceId": "U01",
+    "sourceCrop": [
+      395,
+      827,
+      703,
+      987
+    ]
+  },
+  {
+    "key": "ui-U01-14",
+    "url": "/assets/ui/ui-U01-14.png",
+    "width": 313,
+    "height": 161,
+    "sourceId": "U01",
+    "sourceCrop": [
+      739,
+      827,
+      1052,
+      988
+    ]
+  },
+  {
+    "key": "ui-U01-15",
+    "url": "/assets/ui/ui-U01-15.png",
+    "width": 308,
+    "height": 175,
+    "sourceId": "U01",
+    "sourceCrop": [
+      1086,
+      816,
+      1394,
+      991
+    ]
+  },
+  {
+    "key": "ui-U02-0",
+    "url": "/assets/ui/ui-U02-0.png",
+    "width": 137,
+    "height": 125,
+    "sourceId": "U02",
+    "sourceCrop": [
+      53,
+      63,
+      190,
+      188
+    ]
+  },
+  {
+    "key": "ui-U02-1",
+    "url": "/assets/ui/ui-U02-1.png",
+    "width": 137,
+    "height": 125,
+    "sourceId": "U02",
+    "sourceCrop": [
+      260,
+      63,
+      397,
+      188
+    ]
+  },
+  {
+    "key": "ui-U02-2",
+    "url": "/assets/ui/ui-U02-2.png",
+    "width": 120,
+    "height": 136,
+    "sourceId": "U02",
+    "sourceCrop": [
+      465,
+      56,
+      585,
+      192
+    ]
+  },
+  {
+    "key": "ui-U02-3",
+    "url": "/assets/ui/ui-U02-3.png",
+    "width": 125,
+    "height": 134,
+    "sourceId": "U02",
+    "sourceCrop": [
+      671,
+      58,
+      796,
+      192
+    ]
+  },
+  {
+    "key": "ui-U02-4",
+    "url": "/assets/ui/ui-U02-4.png",
+    "width": 150,
+    "height": 111,
+    "sourceId": "U02",
+    "sourceCrop": [
+      859,
+      73,
+      1009,
+      184
+    ]
+  },
+  {
+    "key": "ui-U02-5",
+    "url": "/assets/ui/ui-U02-5.png",
+    "width": 126,
+    "height": 168,
+    "sourceId": "U02",
+    "sourceCrop": [
+      1081,
+      41,
+      1207,
+      209
+    ]
+  },
+  {
+    "key": "ui-U02-6",
+    "url": "/assets/ui/ui-U02-6.png",
+    "width": 148,
+    "height": 142,
+    "sourceId": "U02",
+    "sourceCrop": [
+      49,
+      255,
+      197,
+      397
+    ]
+  },
+  {
+    "key": "ui-U02-7",
+    "url": "/assets/ui/ui-U02-7.png",
+    "width": 106,
+    "height": 111,
+    "sourceId": "U02",
+    "sourceCrop": [
+      276,
+      272,
+      382,
+      383
+    ]
+  },
+  {
+    "key": "ui-U02-8",
+    "url": "/assets/ui/ui-U02-8.png",
+    "width": 98,
+    "height": 113,
+    "sourceId": "U02",
+    "sourceCrop": [
+      482,
+      270,
+      580,
+      383
+    ]
+  },
+  {
+    "key": "ui-U02-9",
+    "url": "/assets/ui/ui-U02-9.png",
+    "width": 137,
+    "height": 136,
+    "sourceId": "U02",
+    "sourceCrop": [
+      661,
+      259,
+      798,
+      395
+    ]
+  },
+  {
+    "key": "ui-U02-10",
+    "url": "/assets/ui/ui-U02-10.png",
+    "width": 115,
+    "height": 117,
+    "sourceId": "U02",
+    "sourceCrop": [
+      872,
+      269,
+      987,
+      386
+    ]
+  },
+  {
+    "key": "ui-U02-11",
+    "url": "/assets/ui/ui-U02-11.png",
+    "width": 176,
+    "height": 137,
+    "sourceId": "U02",
+    "sourceCrop": [
+      1052,
+      258,
+      1228,
+      395
+    ]
+  },
+  {
+    "key": "ui-U02-12",
+    "url": "/assets/ui/ui-U02-12.png",
+    "width": 161,
+    "height": 141,
+    "sourceId": "U02",
+    "sourceCrop": [
+      45,
+      465,
+      206,
+      606
+    ]
+  },
+  {
+    "key": "ui-U02-13",
+    "url": "/assets/ui/ui-U02-13.png",
+    "width": 97,
+    "height": 160,
+    "sourceId": "U02",
+    "sourceCrop": [
+      279,
+      448,
+      376,
+      608
+    ]
+  },
+  {
+    "key": "ui-U02-14",
+    "url": "/assets/ui/ui-U02-14.png",
+    "width": 181,
+    "height": 176,
+    "sourceId": "U02",
+    "sourceCrop": [
+      427,
+      435,
+      608,
+      611
+    ]
+  },
+  {
+    "key": "ui-U02-15",
+    "url": "/assets/ui/ui-U02-15.png",
+    "width": 177,
+    "height": 137,
+    "sourceId": "U02",
+    "sourceCrop": [
+      627,
+      465,
+      804,
+      602
+    ]
+  },
+  {
+    "key": "ui-U02-16",
+    "url": "/assets/ui/ui-U02-16.png",
+    "width": 193,
+    "height": 134,
+    "sourceId": "U02",
+    "sourceCrop": [
+      834,
+      471,
+      1027,
+      605
+    ]
+  },
+  {
+    "key": "ui-U02-17",
+    "url": "/assets/ui/ui-U02-17.png",
+    "width": 168,
+    "height": 134,
+    "sourceId": "U02",
+    "sourceCrop": [
+      1063,
+      455,
+      1231,
+      589
+    ]
+  },
+  {
+    "key": "ui-U02-18",
+    "url": "/assets/ui/ui-U02-18.png",
+    "width": 146,
+    "height": 114,
+    "sourceId": "U02",
+    "sourceCrop": [
+      48,
+      679,
+      194,
+      793
+    ]
+  },
+  {
+    "key": "ui-U02-19",
+    "url": "/assets/ui/ui-U02-19.png",
+    "width": 147,
+    "height": 124,
+    "sourceId": "U02",
+    "sourceCrop": [
+      245,
+      673,
+      392,
+      797
+    ]
+  },
+  {
+    "key": "ui-U02-20",
+    "url": "/assets/ui/ui-U02-20.png",
+    "width": 149,
+    "height": 148,
+    "sourceId": "U02",
+    "sourceCrop": [
+      449,
+      658,
+      598,
+      806
+    ]
+  },
+  {
+    "key": "ui-U02-21",
+    "url": "/assets/ui/ui-U02-21.png",
+    "width": 194,
+    "height": 149,
+    "sourceId": "U02",
+    "sourceCrop": [
+      632,
+      658,
+      826,
+      807
+    ]
+  },
+  {
+    "key": "ui-U02-22",
+    "url": "/assets/ui/ui-U02-22.png",
+    "width": 145,
+    "height": 118,
+    "sourceId": "U02",
+    "sourceCrop": [
+      867,
+      672,
+      1012,
+      790
+    ]
+  },
+  {
+    "key": "ui-U02-23",
+    "url": "/assets/ui/ui-U02-23.png",
+    "width": 148,
+    "height": 143,
+    "sourceId": "U02",
+    "sourceCrop": [
+      1065,
+      660,
+      1213,
+      803
+    ]
+  },
+  {
+    "key": "ui-U02-24",
+    "url": "/assets/ui/ui-U02-24.png",
+    "width": 155,
+    "height": 144,
+    "sourceId": "U02",
+    "sourceCrop": [
+      44,
+      850,
+      199,
+      994
+    ]
+  },
+  {
+    "key": "ui-U02-25",
+    "url": "/assets/ui/ui-U02-25.png",
+    "width": 163,
+    "height": 138,
+    "sourceId": "U02",
+    "sourceCrop": [
+      240,
+      850,
+      403,
+      988
+    ]
+  },
+  {
+    "key": "ui-U02-26",
+    "url": "/assets/ui/ui-U02-26.png",
+    "width": 168,
+    "height": 114,
+    "sourceId": "U02",
+    "sourceCrop": [
+      440,
+      873,
+      608,
+      987
+    ]
+  },
+  {
+    "key": "ui-U02-27",
+    "url": "/assets/ui/ui-U02-27.png",
+    "width": 181,
+    "height": 149,
+    "sourceId": "U02",
+    "sourceCrop": [
+      639,
+      852,
+      820,
+      1001
+    ]
+  },
+  {
+    "key": "ui-U02-28",
+    "url": "/assets/ui/ui-U02-28.png",
+    "width": 191,
+    "height": 171,
+    "sourceId": "U02",
+    "sourceCrop": [
+      845,
+      836,
+      1036,
+      1007
+    ]
+  },
+  {
+    "key": "ui-U02-29",
+    "url": "/assets/ui/ui-U02-29.png",
+    "width": 163,
+    "height": 109,
+    "sourceId": "U02",
+    "sourceCrop": [
+      1069,
+      870,
+      1232,
+      979
+    ]
+  },
+  {
+    "key": "ui-U02-30",
+    "url": "/assets/ui/ui-U02-30.png",
+    "width": 178,
+    "height": 141,
+    "sourceId": "U02",
+    "sourceCrop": [
+      30,
+      1050,
+      208,
+      1191
+    ]
+  },
+  {
+    "key": "ui-U02-31",
+    "url": "/assets/ui/ui-U02-31.png",
+    "width": 153,
+    "height": 160,
+    "sourceId": "U02",
+    "sourceCrop": [
+      241,
+      1040,
+      394,
+      1200
+    ]
+  },
+  {
+    "key": "ui-U02-32",
+    "url": "/assets/ui/ui-U02-32.png",
+    "width": 189,
+    "height": 168,
+    "sourceId": "U02",
+    "sourceCrop": [
+      431,
+      1032,
+      620,
+      1200
+    ]
+  },
+  {
+    "key": "ui-U02-33",
+    "url": "/assets/ui/ui-U02-33.png",
+    "width": 162,
+    "height": 148,
+    "sourceId": "U02",
+    "sourceCrop": [
+      652,
+      1043,
+      814,
+      1191
+    ]
+  },
+  {
+    "key": "ui-U02-34",
+    "url": "/assets/ui/ui-U02-34.png",
+    "width": 142,
+    "height": 144,
+    "sourceId": "U02",
+    "sourceCrop": [
+      862,
+      1051,
+      1004,
+      1195
+    ]
+  },
+  {
+    "key": "ui-U02-35",
+    "url": "/assets/ui/ui-U02-35.png",
+    "width": 175,
+    "height": 135,
+    "sourceId": "U02",
+    "sourceCrop": [
+      1050,
+      1049,
+      1225,
+      1184
+    ]
+  }
+]

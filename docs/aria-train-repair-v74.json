@@ -1,0 +1,23 @@
+{
+  "student": "U08",
+  "name": "Aria",
+  "scene": "train",
+  "defect": "The adjacent navy-uniform seated NPC had two knees ending at the bench and no lower legs or feet. Aria herself was anatomically complete.",
+  "generator": "Built-in image_gen.imagegen edit",
+  "edit_input": "/assets/v47/cast-b/U08-train.webp",
+  "source_file": "/assets/v55/train/sources/U08-train-fixed-master.png",
+  "source_sha256": "88bc1834b5f4de685a7b0bdccdb45ec0db8289437688aea72e8fb99dbfb1003e",
+  "runtime_file": "/assets/v55/train/U08-train-fixed.webp",
+  "runtime_sha256": "bef0918845d64aebbcc06ef76c920f5ba44665b5fcd51748592367ad61ba682a",
+  "source_dimensions": [
+    1672,
+    941
+  ],
+  "runtime_dimensions": [
+    1280,
+    720
+  ],
+  "runtime_preparation": "Only mechanical aspect-preserving fit to1280×720 and WebP format conversion. No compositing, actor overlays, or manual limb drawing.",
+  "visual_check": "Final runtime scene viewed: two complete lower legs, white socks and dark loafers connect naturally to the schoolgirl’s knees. Aria, passenger count and carriage composition retained.",
+  "prompt": "Use case: precise-object-edit. Edit this exact completed pixel-art train-carriage image with one local anatomy repair only. The navy-uniform schoolgirl who is sitting immediately to the LEFT of the silver-bob-haired protagonist in a lilac jacket has a clear defect: her two bare knees end abruptly at the bench cushion, and BOTH her lower legs and feet are missing. Repair ONLY that schoolgirl's legs below the knees. Naturally continue each knee into a complete anatomically proportionate separate lower leg/shin in front of the bench, wearing short white school socks and dark brown school loafers. Both feet must rest on the train floor at the correct seated perspective, in the available space between the cream-dressed woman's shoes on the left and the lilac protagonist's white boots on the right. Two legs total, two feet total; natural neighboring seated pose, no duplicated limb, no knee ending in the seat, no fused feet. Preserve the schoolgirl's face, hair, phone, hands, navy skirt, seated torso, bag charm and existing knees. The silver-haired lilac protagonist Aria is ALREADY CORRECT: keep her face, jacket, lap hands, bag, jeans, legs, tall white boots exactly unchanged. Keep every other passenger, count of people, carriage furniture, windows, outside skyline, rails, hand straps, lighting, color palette, pixel-art style and complete16:9 composition unchanged. No new objects or people. Do not crop, reframe or zoom. This is a surgical repair to the schoolgirl's missing shins and feet only; all unrelated portions are locked to the original."
+}

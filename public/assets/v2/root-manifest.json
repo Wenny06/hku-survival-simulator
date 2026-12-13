@@ -1,0 +1,102 @@
+[
+  {
+    "key": "v2-prof-teach",
+    "url": "/assets/v2/professor-teach.png",
+    "width": 260,
+    "height": 460,
+    "sourceId": "generated-professor-v2"
+  },
+  {
+    "key": "v2-prof-scan",
+    "url": "/assets/v2/professor-scan.png",
+    "width": 260,
+    "height": 460,
+    "sourceId": "generated-professor-v2"
+  },
+  {
+    "key": "v2-prof-question",
+    "url": "/assets/v2/professor-question.png",
+    "width": 260,
+    "height": 460,
+    "sourceId": "generated-professor-v2"
+  },
+  {
+    "key": "v2-prof-board",
+    "url": "/assets/v79/professor-back.png",
+    "width": 260,
+    "height": 460,
+    "sourceId": "generated-professor-back-v79",
+    "runtimeSha256": "da0b11c59c7c8511f21892992b2e6d2e3319670d0be631db16aac64c58fba12d"
+  },
+  {
+    "key": "v2-gate-wide",
+    "url": "/assets/v2/gate-wide.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-gate-v2"
+  },
+  {
+    "key": "v2-event-grandmother",
+    "url": "/assets/v2/encounter-grandmother.png",
+    "width": 240,
+    "height": 320,
+    "sourceId": "generated-encounters-v2"
+  },
+  {
+    "key": "v2-event-vendor",
+    "url": "/assets/v2/encounter-vendor.png",
+    "width": 240,
+    "height": 320,
+    "sourceId": "generated-encounters-v2"
+  },
+  {
+    "key": "v2-event-classmate",
+    "url": "/assets/v2/encounter-classmate.png",
+    "width": 240,
+    "height": 320,
+    "sourceId": "generated-encounters-v2"
+  },
+  {
+    "key": "v2-event-assignment",
+    "url": "/assets/v2/encounter-assignment.png",
+    "width": 240,
+    "height": 320,
+    "sourceId": "generated-encounters-v2"
+  },
+  {
+    "key": "v2-event-books",
+    "url": "/assets/v2/encounter-books.png",
+    "width": 240,
+    "height": 320,
+    "sourceId": "generated-encounters-v2"
+  },
+  {
+    "key": "v2-event-visitor",
+    "url": "/assets/v2/encounter-visitor.png",
+    "width": 240,
+    "height": 320,
+    "sourceId": "generated-encounters-v2"
+  },
+  {
+    "key": "v2-gate-open",
+    "url": "/assets/v2/gate-open.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-gate-open-v2",
+    "sourceFile": "/assets/v2/sources/gate-open-master.png"
+  },
+  {
+    "key": "v2-alarm-hand",
+    "url": "/assets/v2/alarm-hand.png",
+    "width": 164,
+    "height": 208,
+    "sourceId": "generated-alarm-hand-v2",
+    "sourceFile": "/assets/v2/sources/alarm-hand-master.png",
+    "sourceCrop": [
+      153,
+      10,
+      935,
+      1256
+    ]
+  }
+]

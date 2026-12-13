@@ -1,0 +1,87 @@
+{
+  "U06": {
+    "generatedSource": "exec-a75458f5-1094-4c93-a61c-02908178bc30.png",
+    "generatedSHA256": "054829314800eec96522840d2d3f1a907b301b330bb838511512e6b5d53aa6e5",
+    "sourceClip": [
+      283,
+      97,
+      746,
+      974
+    ],
+    "url": "/assets/v63/poses/U06-class_bend.png",
+    "runtimeSHA256": "591ea0f7ef90ef0019be6acb883d824114d2d642b9406a2c3474547100b8d710",
+    "runtimeSize": [
+      384,
+      320
+    ],
+    "action": "Awake three-quarter crouch reaching down for a yellow pencil; both eyes open, complete limbs and shoes."
+  },
+  "U07": {
+    "generatedSource": "exec-35b359f3-d647-4660-9a64-76579f10c118.png",
+    "generatedSHA256": "a7b5d4311e12021bf49cb909acc99ef1a2afa4115100796f5530af0e50744ae9",
+    "sourceClip": [
+      287,
+      68,
+      781,
+      1007
+    ],
+    "url": "/assets/v63/poses/U07-class_bend.png",
+    "runtimeSHA256": "e8fd13818222dcbce65292c25895f14d35229e19c3ec67ca994a5854f199f350",
+    "runtimeSize": [
+      384,
+      320
+    ],
+    "action": "Awake three-quarter crouch reaching down for a yellow pencil; both eyes open, complete limbs and shoes."
+  },
+  "U08": {
+    "generatedSource": "exec-13645ae3-95b2-4927-8c44-192e689b17f8.png",
+    "generatedSHA256": "b6b54d2d8264727fd78509f1bb87122b2be3c3025f953923026bb87de0fb67aa",
+    "sourceClip": [
+      290,
+      86,
+      748,
+      981
+    ],
+    "url": "/assets/v63/poses/U08-class_bend.png",
+    "runtimeSHA256": "e2c4f79b07076ff14872c5013baaa437c2ec77d5aa3a0b091001774e3c6d2476",
+    "runtimeSize": [
+      384,
+      320
+    ],
+    "action": "Awake three-quarter crouch reaching down for a yellow pencil; both eyes open, complete limbs and shoes."
+  },
+  "U09": {
+    "generatedSource": "exec-6bb97f67-4b31-4c08-9a8a-7a89f3e31677.png",
+    "generatedSHA256": "8d5eaeeaf97bf1d62e722d7251a80556e2cf2167111e15989805d554208a17b7",
+    "sourceClip": [
+      236,
+      28,
+      873,
+      1078
+    ],
+    "url": "/assets/v63/poses/U09-class_bend.png",
+    "runtimeSHA256": "d7ce57ef3fdb9d3dfb9e0f6817aec29a232192febdcf0ef3dbc25701205e9259",
+    "runtimeSize": [
+      384,
+      320
+    ],
+    "action": "Awake three-quarter crouch reaching down for a yellow pencil; both eyes open, complete limbs and shoes."
+  },
+  "U10": {
+    "generatedSource": "exec-4b4258f2-e71e-4893-a230-1c8a435aeabc.png",
+    "generatedSHA256": "2e3d56ec5d544a26b8b2e3e41d3947646e1b8a24cb9240adf3ba0cdd349ee164",
+    "sourceClip": [
+      274,
+      36,
+      853,
+      1069
+    ],
+    "url": "/assets/v63/poses/U10-class_bend.png",
+    "runtimeSHA256": "a012ef6a4fbffd9ebf7c66fcae621525074ca76396bd96d1d4a29548e7ae3c17",
+    "runtimeSize": [
+      384,
+      320
+    ],
+    "action": "Awake three-quarter crouch reaching down for a yellow pencil; both eyes open, complete limbs and shoes."
+  }
+}

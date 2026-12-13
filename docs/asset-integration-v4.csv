@@ -1,0 +1,50 @@
+runtime_key,runtime_file,source,usage,status,note
+v4-alarm-grip,/assets/v4/interaction/alarm-grip.png,generated-v4-alarm-grip,Alarm final grip,integrated,generated original; true alpha
+v4-food-burger,/assets/v4/interaction/food-burger.png,generated-v4-breakfast,Classroom food,integrated,generated original; true alpha
+v4-food-fries,/assets/v4/interaction/food-fries.png,generated-v4-breakfast,Classroom food,integrated,generated original; true alpha
+v4-food-cola,/assets/v4/interaction/food-cola.png,generated-v4-breakfast,Classroom food,integrated,generated original; true alpha
+v4-item-student-card,/assets/v4/interaction/item-student-card.png,generated-v4-student-life,First stair item ordering,integrated,generated original; true alpha
+v4-item-travel-card,/assets/v4/interaction/item-travel-card.png,generated-v4-student-life,First stair item ordering,integrated,generated original; true alpha
+v4-item-umbrella,/assets/v4/interaction/item-umbrella.png,generated-v4-student-life,First stair item ordering,integrated,generated original; true alpha
+v4-item-laptop,/assets/v4/interaction/item-laptop.png,generated-v4-student-life,First stair item ordering,integrated,generated original; true alpha
+v4-item-noodles,/assets/v4/interaction/item-noodles.png,generated-v4-student-life,First stair item ordering,integrated,generated original; true alpha
+v3-ip-crybaby-silhouette,/assets/v4/ip-expansion/crybaby-silhouette.png,/assets/v4/ip-expansion/sources/crybaby.png,Second stair IP question,integrated,Official web image; see ip-sources-v4.json
+v3-ip-crybaby-reveal,/assets/v4/ip-expansion/crybaby-reveal.png,/assets/v4/ip-expansion/sources/crybaby.png,Second stair IP question,integrated,Official web image; see ip-sources-v4.json
+v3-ip-twinkle-twinkle-silhouette,/assets/v4/ip-expansion/twinkle-twinkle-silhouette.png,/assets/v4/ip-expansion/sources/twinkle-twinkle-icon.png,Second stair IP question,integrated,Official web image; see ip-sources-v4.json
+v3-ip-twinkle-twinkle-reveal,/assets/v4/ip-expansion/twinkle-twinkle-reveal.png,/assets/v4/ip-expansion/sources/twinkle-twinkle-icon.png,Second stair IP question,integrated,Official web image; see ip-sources-v4.json
+v3-ip-dimoo-silhouette,/assets/v4/ip-expansion/dimoo-silhouette.png,/assets/v4/ip-expansion/sources/dimoo-icon.png,Second stair IP question,integrated,Official web image; see ip-sources-v4.json
+v3-ip-dimoo-reveal,/assets/v4/ip-expansion/dimoo-reveal.png,/assets/v4/ip-expansion/sources/dimoo-icon.png,Second stair IP question,integrated,Official web image; see ip-sources-v4.json
+v3-ip-molly-silhouette,/assets/v4/ip-expansion/molly-silhouette.png,/assets/v4/ip-expansion/sources/molly-classic.png,Second stair IP question,integrated,Official web image; see ip-sources-v4.json
+v3-ip-molly-reveal,/assets/v4/ip-expansion/molly-reveal.png,/assets/v4/ip-expansion/sources/molly-classic.png,Second stair IP question,integrated,Official web image; see ip-sources-v4.json
+v43-M01-tired,/assets/v43/vitals/M01-tired.png,v43-gen-M01-tired,Low-energy classroom pose,integrated,generated from approved seated character; true alpha; baseline310
+v43-M01-hungry,/assets/v43/vitals/M01-hungry.png,v43-gen-M01-hungry,Low-stamina classroom pose,integrated,generated from approved seated character; true alpha; baseline310
+v43-F01-tired,/assets/v43/vitals/F01-tired.png,v43-gen-F01-tired,Low-energy classroom pose,integrated,generated from approved seated character; true alpha; baseline310
+v43-F01-hungry,/assets/v43/vitals/F01-hungry.png,v43-gen-F01-hungry,Low-stamina classroom pose,integrated,generated from approved seated character; true alpha; baseline310
+v43-M02-tired,/assets/v43/vitals/M02-tired.png,v43-gen-M02-tired,Low-energy classroom pose,integrated,generated from approved seated character; true alpha; baseline310
+v43-M02-hungry,/assets/v43/vitals/M02-hungry.png,v43-gen-M02-hungry,Low-stamina classroom pose,integrated,generated from approved seated character; true alpha; baseline310
+v43-F02-tired,/assets/v43/vitals/F02-tired.png,v43-gen-F02-tired,Low-energy classroom pose,integrated,generated from approved seated character; true alpha; baseline310
+v43-F02-hungry,/assets/v43/vitals/F02-hungry.png,v43-gen-F02-hungry,Low-stamina classroom pose,integrated,generated from approved seated character; true alpha; baseline310
+v44-M01-eat-burger-0,/assets/v44/eating/M01-burger-0.png,v44-gen-M01-eating-sheet,Classroom burger hold frame,integrated,actual food grip; alpha; seated baseline310
+v44-M01-eat-burger-1,/assets/v44/eating/M01-burger-1.png,v44-gen-M01-eating-sheet,Classroom burger consume frame,integrated,actual food grip; alpha; seated baseline310
+v44-M01-eat-fries-0,/assets/v44/eating/M01-fries-0.png,v44-gen-M01-eating-sheet,Classroom fries hold frame,integrated,actual food grip; alpha; seated baseline310
+v44-M01-eat-fries-1,/assets/v44/eating/M01-fries-1.png,v44-gen-M01-eating-sheet,Classroom fries consume frame,integrated,actual food grip; alpha; seated baseline310
+v44-M01-eat-cola-0,/assets/v44/eating/M01-cola-0.png,v44-gen-M01-eating-sheet,Classroom cola hold frame,integrated,actual food grip; alpha; seated baseline310
+v44-M01-eat-cola-1,/assets/v44/eating/M01-cola-1.png,v44-gen-M01-eating-sheet,Classroom cola consume frame,integrated,actual food grip; alpha; seated baseline310
+v44-F01-eat-burger-0,/assets/v44/eating/F01-burger-0.png,v44-gen-F01-eating-sheet,Classroom burger hold frame,integrated,actual food grip; alpha; seated baseline310
+v44-F01-eat-burger-1,/assets/v44/eating/F01-burger-1.png,v44-gen-F01-eating-sheet,Classroom burger consume frame,integrated,actual food grip; alpha; seated baseline310
+v44-F01-eat-fries-0,/assets/v44/eating/F01-fries-0.png,v44-gen-F01-eating-sheet,Classroom fries hold frame,integrated,actual food grip; alpha; seated baseline310
+v44-F01-eat-fries-1,/assets/v44/eating/F01-fries-1.png,v44-gen-F01-eating-sheet,Classroom fries consume frame,integrated,actual food grip; alpha; seated baseline310
+v44-F01-eat-cola-0,/assets/v44/eating/F01-cola-0.png,v44-gen-F01-eating-sheet,Classroom cola hold frame,integrated,actual food grip; alpha; seated baseline310
+v44-F01-eat-cola-1,/assets/v44/eating/F01-cola-1.png,v44-gen-F01-eating-sheet,Classroom cola consume frame,integrated,actual food grip; alpha; seated baseline310
+v44-M02-eat-burger-0,/assets/v44/eating/M02-burger-0.png,v44-gen-M02-eating-sheet,Classroom burger hold frame,integrated,actual food grip; alpha; seated baseline310
+v44-M02-eat-burger-1,/assets/v44/eating/M02-burger-1.png,v44-gen-M02-eating-sheet,Classroom burger consume frame,integrated,actual food grip; alpha; seated baseline310
+v44-M02-eat-fries-0,/assets/v44/eating/M02-fries-0.png,v44-gen-M02-eating-sheet,Classroom fries hold frame,integrated,actual food grip; alpha; seated baseline310
+v44-M02-eat-fries-1,/assets/v44/eating/M02-fries-1.png,v44-gen-M02-eating-sheet,Classroom fries consume frame,integrated,actual food grip; alpha; seated baseline310
+v44-M02-eat-cola-0,/assets/v44/eating/M02-cola-0.png,v44-gen-M02-eating-sheet,Classroom cola hold frame,integrated,actual food grip; alpha; seated baseline310
+v44-M02-eat-cola-1,/assets/v44/eating/M02-cola-1.png,v44-gen-M02-eating-sheet,Classroom cola consume frame,integrated,actual food grip; alpha; seated baseline310
+v44-F02-eat-burger-0,/assets/v44/eating/F02-burger-0.png,v44-gen-F02-eating-sheet,Classroom burger hold frame,integrated,actual food grip; alpha; seated baseline310
+v44-F02-eat-burger-1,/assets/v44/eating/F02-burger-1.png,v44-gen-F02-eating-sheet,Classroom burger consume frame,integrated,actual food grip; alpha; seated baseline310
+v44-F02-eat-fries-0,/assets/v44/eating/F02-fries-0.png,v44-gen-F02-eating-sheet,Classroom fries hold frame,integrated,actual food grip; alpha; seated baseline310
+v44-F02-eat-fries-1,/assets/v44/eating/F02-fries-1.png,v44-gen-F02-eating-sheet,Classroom fries consume frame,integrated,actual food grip; alpha; seated baseline310
+v44-F02-eat-cola-0,/assets/v44/eating/F02-cola-0.png,v44-gen-F02-eating-sheet,Classroom cola hold frame,integrated,actual food grip; alpha; seated baseline310
+v44-F02-eat-cola-1,/assets/v44/eating/F02-cola-1.png,v44-gen-F02-eating-sheet,Classroom cola consume frame,integrated,actual food grip; alpha; seated baseline310

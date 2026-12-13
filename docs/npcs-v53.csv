@@ -1,0 +1,3 @@
+key,url,sourceId,sourceFile,sourceSha256,runtimeSha256,baseline,scale
+v53-event-janitor,/assets/v53/npcs/janitor.png,v53-generated-npc-janitor,public/assets/v53/npcs/sources/janitor-master.png,77acf7f5371a96c8ccb17972c95a996a1346df8e49c788bf70e762afb1d54d96,45197053a1e33fd46f038d37f3afe5cd18b45ff0f17a0873d054bcaad1dec4d8,378,0.2678002125398512
+v53-event-lost-kitten,/assets/v53/npcs/lost-kitten.png,v53-generated-npc-lost-kitten,public/assets/v53/npcs/sources/lost-kitten-master.png,4eb4a7f0800acc2484c1fd8bc07f05839d3b907bcac7dc613273ea5d12758347,0a35a7de6fbcd1fe0c16f6942b8a4075ae81c7ca001d1a42769df8ea34abd213,378,0.26398852223816355

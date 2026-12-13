@@ -1,0 +1,390 @@
+{
+  "version": "V7.7 exact requested ten",
+  "activeIds": [
+    "bruce-lee",
+    "michael-jackson",
+    "cristiano-ronaldo",
+    "minion",
+    "flash-zootopia",
+    "tung-tung-tung-sahur",
+    "tralalero-tralala",
+    "niulai",
+    "meituan-kangaroo",
+    "piggy-hero"
+  ],
+  "removedEarlierActiveIds": [
+    "jackie-chan",
+    "stephen-chow",
+    "mr-bean",
+    "charlie-chaplin",
+    "rick-astley",
+    "john-cena",
+    "elon-musk"
+  ],
+  "generatedOwnThree": {
+    "specs": [
+      {
+        "id": "niulai",
+        "refs": [
+          "/tmp/v77refs/niulai1.jpg",
+          "/tmp/v77refs/niulai2.png"
+        ],
+        "prompt": "Use case: stylized-concept. Asset type: single full-body 320x400 guessing-game character card, truly transparent background. Reference images show the specific character 牛来 / Niu Lai from the new animated meme movie; use them to preserve identity, not a generic cow. Generate one complete upright anthropomorphic fuzzy golden-yellow bovine, exactly like the CENTRAL LARGE yellow cow in reference2: rounded stocky male body and modest belly, short yellow fur, broad low pink muzzle with flat long pink lips, heavy straight black eyebrows and sleepy sideways dark eyes, two short curved charcoal-gray horns angled outward/upward, pink inner ears, pale pink-gray hands and feet with split hoof tips. Friendly deadpan meme expression. Stand alone at a slight three-quarter angle, hands relaxed at sides, both feet fully visible. Render as polished bright detailed pixel-art RPG portrait with stepped crisp pixels and dark fine outlines, matching cozy campus quiz art, preserve signature yellow fur/pink muzzle/gray horns. Full figure centered with generous transparent margin on all sides; no other characters, no scenery, no cast shadow, no frame, no words or labels, no invented clothes, no extra or missing limbs. The reference scenery and smaller side characters must not appear."
+      },
+      {
+        "id": "meituan-kangaroo",
+        "refs": [
+          "/tmp/v77refs/meituan.jpg"
+        ],
+        "prompt": "Use case: stylized-concept. Asset type: one complete full-body character reveal for a pixel-art guessing game. Reference image is the specific Meituan mascot 团团, the very chubby yellow kangaroo from the 胆子真肥嘟嘟 meme. Make ONLY this mascot, recognizable from the reference, in a cute polished pixel-art RPG style. Keep huge long rounded upright yellow ears, yellow rounded head with its distinctive large black oval on the front-left muzzle/face and small black oval eye on the right, simple friendly smile, VERY ROUND fat yellow belly with pale cream-white oval belly patch, small thick arms, stubby rounded feet, one thick yellow kangaroo tail curling behind to the side. Full body clearly visible in a relaxed confident hands-on-belly pose, plump and funny, benign. Do not add helmet, rider clothing, parcels, placard or text. Omit ALL reference background, building, ID badge, signage, words and logos. Single centered figure on genuinely transparent background with generous padding, no panel, no scenery, no shadow floor, no other character. Crisp stepped pixel edges, fine dark outline, bright golden yellow/black/cream palette. Exactly two arms and two legs and one tail."
+      },
+      {
+        "id": "piggy-hero",
+        "prompt": "Use case: stylized-concept. Asset type: one full-body character reveal for a bright campus pixel-art guessing game. Subject: instantly recognizable 猪猪侠 / GG Bond, a cute pink pig superhero with large round pink snout and two nostrils, large lively black eyes and thick dark eyebrows, two pointed pink pig ears, a tiny curled dark hair tuft. Iconic bright RED close-fitting hero jumpsuit, YELLOW gloves, yellow boots, yellow belt with a simple round buckle; no readable letters or logos. His round belly and short stout limbs must remain cute and distinct, not a human boy. One confident cheerful heroic stance, both yellow-gloved fists on his hips, feet apart, entire head-to-toe visible. Style: detailed polished pixel-art RPG character, crisp stepped pixels, fine dark outlines and gentle highlights, bright red/yellow/pink palette. One figure only, centered in a portrait canvas with generous transparent margins. Genuinely transparent background, no scenery, no floor shadow panel, no label, no watermark, no frame, no extra or missing hands or feet. Exactly two arms and two legs."
+      }
+    ],
+    "sources": {
+      "niulai": "/workspace/scratch/f0d0931a00af/generated_images/exec-588ea9c2-bcdb-4d4c-899b-c045d8c2d919.png",
+      "meituan-kangaroo": "/workspace/scratch/f0d0931a00af/generated_images/exec-ea921d25-d3bc-484b-a98e-baf3b774a284.png",
+      "piggy-hero": "/workspace/scratch/f0d0931a00af/generated_images/exec-fdc43bc6-32a4-4d0c-883a-3c74fd3b3c7c.png"
+    }
+  },
+  "helperMetadataFiles": [
+    "docs/brainrot-cards-v77-processed.json",
+    "docs/brainrot-cards-v77-sourced.json",
+    "docs/brainrot-cards-v77-prompts.json"
+  ],
+  "references": {
+    "niulai": [
+      "https://img.3dmgame.com/uploads/images/news/20260917/1789612581_675366.jpg",
+      "https://x0.ifengimg.com/res/2026/447354C7DF20CB1359D3418A6B3E160DA5705B98_size969_w962_h727.png"
+    ],
+    "meituan-kangaroo": [
+      "https://p0.itc.cn/q_70/images03/20220711/5535287117e9407cb0d5b05fc24d459f.jpeg"
+    ]
+  },
+  "processing": "New own three: alpha bounds>24 crop, aspect-preserving LANCZOS fit into284x364 centered320x400 transparent canvas. Piggy opaque alpha>=250 normalized to255; no content retouch. All silhouette alpha matches reveal alpha exactly. Helper four use their recorded fit. MJ uses its existing PD classic dance PNG for BOTH images, no generated retry.",
+  "assets": [
+    {
+      "id": "bruce-lee",
+      "names": {
+        "en": "Bruce Lee",
+        "zh": "李小龙"
+      },
+      "category": {
+        "en": "Memes and icons",
+        "zh": "热梗与名人"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v76/ip/bruce-lee-silhouette.png",
+      "revealUrl": "/assets/v76/ip/bruce-lee-reveal.png",
+      "creditUrl": "/assets/v76/ip/credits.html",
+      "revealSha256": "75676fd83818815d42583202b8a89081cff58fdf8fbedf5bc1307d93d5464b19",
+      "silhouetteSha256": "8c98cd91331edbc4ce6fa92f5765652a1ebfdc5de9fd70bd5eafafa640efa662",
+      "generator": "Built-in image_gen.imagegen",
+      "sourceFile": "/assets/v76/ip/sources/bruce-lee-master.png",
+      "sourceSha256": "1a423b3d5d4c3830b82fe7fc35e06cf89c0b74287d7c50d2d19837a7d53d6583",
+      "source_url": "Generated original pixel illustration",
+      "license": "Generated illustration; no external source image"
+    },
+    {
+      "id": "michael-jackson",
+      "names": {
+        "en": "Michael Jackson",
+        "zh": "迈克尔·杰克逊（MJ）"
+      },
+      "category": {
+        "en": "Memes and icons",
+        "zh": "热梗与名人"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v76/ip/michael-jackson-silhouette.png",
+      "revealUrl": "/assets/v76/ip/michael-jackson-reveal.png",
+      "creditUrl": "/assets/v76/ip/credits.html",
+      "revealSha256": "82ccab28d892acbff99120b3a77f302c6e668b9ad58f09a09edafadffa528654",
+      "silhouetteSha256": "dcf3692322f1f94b9a4637762d308af7aecf5e12b6fc7c57cb15859ca371e9b4",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Michael_Jackson.svg",
+      "sourceFile": "/assets/v76/ip/sources/michael-jackson-dance.png",
+      "sourceSha256": "a1803cf70046cc93158c7fbaa20d70b3f1f70a90d482736f37bf6a0bbc599655",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Michael_Jackson.svg",
+      "source_author": "Pintoandres91; vector by Jovianeye",
+      "license": "Public domain dedication recorded by Wikimedia Commons",
+      "note": "Question and reveal use the same existing classic Billie Jean dance pose. Reveal retains black suit/white shirt; question is its black alpha silhouette. No new MJ imagery generated.",
+      "sourceVectorFile": "/assets/v76/ip/sources/michael-jackson.svg"
+    },
+    {
+      "id": "cristiano-ronaldo",
+      "names": {
+        "en": "Cristiano Ronaldo",
+        "zh": "克里斯蒂亚诺·罗纳尔多（C罗）"
+      },
+      "category": {
+        "en": "Memes and icons",
+        "zh": "热梗与名人"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v76/ip/cristiano-ronaldo-silhouette.png",
+      "revealUrl": "/assets/v76/ip/cristiano-ronaldo-reveal.png",
+      "creditUrl": "/assets/v76/ip/credits.html",
+      "revealSha256": "3583638a2b1e1626e791289acd39ab1aed0fbea6147f6d83e07c2273da839cf3",
+      "silhouetteSha256": "88d67f38b9f2db5f9ec4ca277828bcd085a114f18cac9072b02fb2cf042e200b",
+      "generator": "Built-in image_gen.imagegen",
+      "sourceFile": "/assets/v76/ip/sources/cristiano-ronaldo-master.png",
+      "sourceSha256": "9fa7cb3b025d26e93168093fbd827f09115e5f7dc207b0c7b537973353d57f95",
+      "source_url": "Generated original pixel illustration",
+      "license": "Generated illustration; no external source image"
+    },
+    {
+      "id": "minion",
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v76/ip/minion-silhouette.png",
+      "revealUrl": "/assets/v76/ip/minion-reveal.png",
+      "creditUrl": "/assets/v76/ip/credits.html",
+      "names": {
+        "en": "Minion",
+        "zh": "小黄人"
+      },
+      "category": {
+        "en": "Memes and icons",
+        "zh": "热梗与名人"
+      },
+      "sourceFile": "/assets/v76/ip/sources/minion-sourced.png",
+      "sourceDimensions": [
+        648,
+        1009
+      ],
+      "sourceSha256": "dc8a20dc5a4f5953dc2875423b66379546ac575f5fb525f3d66b501fa5a1bbf9",
+      "sourceAlphaCrop": [
+        0,
+        0,
+        648,
+        1009
+      ],
+      "contentBounds": [
+        52,
+        32,
+        267,
+        366
+      ],
+      "processing": "Alpha-bounds crop and aspect-preserving LANCZOS fit within272×334, centered x160 with baseline366 on transparent320×400 PNG. Silhouette uses exactly the reveal alpha with black RGB. Original source retained.",
+      "revealSha256": "964ce7cf1417a3123edf4312edc8f6cfcf6e382cf969c544ea91715e5a1f5726",
+      "silhouetteSha256": "6635b0dce01ed7e07d8e25bc8fb0af96d87e78e3028ca690d8b7cfaf3fcff5ae",
+      "revealBytes": 110121,
+      "silhouetteBytes": 7724,
+      "retrievedOn": "2026-12-13",
+      "source_url": "https://pngimg.com/image/36235",
+      "source_page": "https://pngimg.com/image/36235",
+      "actualDownloadUrl": "https://pngimg.com/uploads/minions/minions_PNG2.png",
+      "source_author": "PNGimg (provider attribution); Minions character copyright Universal Studios / Illumination",
+      "license": "Provider labels Attribution-NonCommercial 4.0 International (CC BY-NC 4.0); underlying character copyright remains with its owner; ownership not independently verified",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "licenseObserved": "https://pngimg.com/image/36235",
+      "note": "Existing recognizable full-body Minion cutout, not newly generated. No source retouching; mechanical fit and alpha-derived silhouette only."
+    },
+    {
+      "id": "flash-zootopia",
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v76/ip/flash-zootopia-silhouette.png",
+      "revealUrl": "/assets/v76/ip/flash-zootopia-reveal.png",
+      "creditUrl": "/assets/v76/ip/credits.html",
+      "names": {
+        "en": "Flash (Zootopia)",
+        "zh": "闪电（疯狂动物城）"
+      },
+      "category": {
+        "en": "Memes and icons",
+        "zh": "热梗与名人"
+      },
+      "sourceFile": "/assets/v76/ip/sources/flash-zootopia-sourced.png",
+      "sourceDimensions": [
+        456,
+        511
+      ],
+      "sourceSha256": "0bc71833cbf33c89f7bbcaee524f6e0de5c1cf3cc738ba0ec0163d876c072f93",
+      "sourceAlphaCrop": [
+        1,
+        1,
+        455,
+        510
+      ],
+      "contentBounds": [
+        24,
+        61,
+        296,
+        366
+      ],
+      "processing": "Alpha-bounds crop and aspect-preserving LANCZOS fit within272×334, centered x160 with baseline366 on transparent320×400 PNG. Silhouette uses exactly the reveal alpha with black RGB. Original source retained.",
+      "revealSha256": "35995b54420aefc905f980882881ef41200a4d6a3b0a04bc7b0e5a8d79cfc853",
+      "silhouetteSha256": "7b3d70e80fd17dc28b18c718fee8cc373186d3aef682290e0a51dff48243ebb3",
+      "revealBytes": 115337,
+      "silhouetteBytes": 14426,
+      "retrievedOn": "2026-12-13",
+      "source_url": "https://www.pngaaa.com/detail/4728767",
+      "source_page": "https://www.pngaaa.com/detail/4728767",
+      "actualDownloadUrl": "https://image.pngaaa.com/767/4728767.png",
+      "source_author": "PNGaaa (provider attribution; individual uploader not stated on public page); Zootopia / Flash character copyright Disney",
+      "license": "Provider labels Non-commercial Use; underlying character copyright remains Disney; ownership and sublicense authority not independently verified",
+      "license_url": "https://www.pngaaa.com/detail/4728767",
+      "licenseObserved": "https://www.pngaaa.com/detail/4728767",
+      "note": "Existing recognizable full-body Flash cutout, not newly generated. Mug lettering is intrinsic to the source artwork. No source retouching; mechanical fit and alpha-derived silhouette only."
+    },
+    {
+      "id": "tung-tung-tung-sahur",
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v76/ip/tung-tung-tung-sahur-silhouette.png",
+      "revealUrl": "/assets/v76/ip/tung-tung-tung-sahur-reveal.png",
+      "creditUrl": "/assets/v76/ip/credits.html",
+      "names": {
+        "en": "Tung Tung Tung Sahur",
+        "zh": "木棍人（Tung Tung Tung Sahur）"
+      },
+      "category": {
+        "en": "Memes and icons",
+        "zh": "热梗与名人"
+      },
+      "sourceFile": "/assets/v76/ip/sources/tung-tung-tung-sahur-master.png",
+      "sourceDimensions": [
+        1122,
+        1402
+      ],
+      "sourceSha256": "30c669b4b5846601855893600aa8ebfce2c1f0d25b949f19171dbbc06d49d119",
+      "sourceAlphaCrop": [
+        147,
+        14,
+        767,
+        1384
+      ],
+      "contentBounds": [
+        84,
+        32,
+        235,
+        366
+      ],
+      "processing": "Remove alpha <=8 fringe, alpha-bounds crop, aspect-preserving LANCZOS fit within 272×334, centered at x160 with baseline366 in a transparent320×400 PNG. Silhouette uses exactly the reveal alpha with black RGB. Generated master retained unmodified.",
+      "revealSha256": "10c63cd611755b507bc560c7336ae90f7549ee4e5af21c5d8bfeaa043cade538",
+      "silhouetteSha256": "ed3f015a99a6f4ff5d4376ae367a6f86b509fd10ae6c51594802962c0e548703",
+      "revealBytes": 64172,
+      "silhouetteBytes": 12615,
+      "generator": "Built-in image_gen.imagegen",
+      "source_url": "Generated game-card illustration",
+      "license": "Generated recognizable meme-character depiction; underlying character rights remain with their owners"
+    },
+    {
+      "id": "tralalero-tralala",
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v76/ip/tralalero-tralala-silhouette.png",
+      "revealUrl": "/assets/v76/ip/tralalero-tralala-reveal.png",
+      "creditUrl": "/assets/v76/ip/credits.html",
+      "names": {
+        "en": "Tralalero Tralala",
+        "zh": "三脚鲨鱼（Tralalero Tralala）"
+      },
+      "category": {
+        "en": "Memes and icons",
+        "zh": "热梗与名人"
+      },
+      "sourceFile": "/assets/v76/ip/sources/tralalero-tralala-master.png",
+      "sourceDimensions": [
+        1122,
+        1402
+      ],
+      "sourceSha256": "7a69fd980c56d4bb15ff229068abf20fc6aa488f01ff11ee4324756037207e58",
+      "sourceAlphaCrop": [
+        12,
+        283,
+        1110,
+        1125
+      ],
+      "contentBounds": [
+        24,
+        157,
+        296,
+        366
+      ],
+      "processing": "Remove alpha <=8 fringe, alpha-bounds crop, aspect-preserving LANCZOS fit within 272×334, centered at x160 with baseline366 in a transparent320×400 PNG. Silhouette uses exactly the reveal alpha with black RGB. Generated master retained unmodified.",
+      "revealSha256": "5a4d78c93c965f928d5672e089ed9bc3c203e42e49052f3c5a9ac5c25c2801cb",
+      "silhouetteSha256": "d907a51754d1cdb7be74c1014cb811f305d7f32a5f6ee2012918d4b1311591f1",
+      "revealBytes": 77616,
+      "silhouetteBytes": 15971,
+      "generator": "Built-in image_gen.imagegen",
+      "source_url": "Generated game-card illustration",
+      "license": "Generated recognizable meme-character depiction; underlying character rights remain with their owners"
+    },
+    {
+      "id": "niulai",
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v76/ip/niulai-silhouette.png",
+      "revealUrl": "/assets/v76/ip/niulai-reveal.png",
+      "creditUrl": "/assets/v76/ip/credits.html",
+      "names": {
+        "en": "Niu Lai",
+        "zh": "牛来"
+      },
+      "category": {
+        "en": "Memes and icons",
+        "zh": "热梗与名人"
+      },
+      "generator": "Built-in image_gen.imagegen",
+      "sourceFile": "/assets/v76/ip/sources/niulai-v77-master.png",
+      "source_url": "Generated game-card illustration",
+      "license": "Generated depiction of recognizable character; underlying character rights remain with their owners",
+      "sourceSha256": "caa68953c7aebc08b5ef1f2fb2bb284496e85520c9f6c729a41497f3fb2f924d",
+      "revealSha256": "3bfcebd46a976a4634ff725d6eb2d2d56a0ff82a698417440e2a4b532e5c6b6f",
+      "silhouetteSha256": "957abacef6800835f2a950b9f4167f4f816d80ff24ac20bcc23273c73d368dee"
+    },
+    {
+      "id": "meituan-kangaroo",
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v76/ip/meituan-kangaroo-silhouette.png",
+      "revealUrl": "/assets/v76/ip/meituan-kangaroo-reveal.png",
+      "creditUrl": "/assets/v76/ip/credits.html",
+      "names": {
+        "en": "Meituan Kangaroo",
+        "zh": "美团胖袋鼠"
+      },
+      "category": {
+        "en": "Memes and icons",
+        "zh": "热梗与名人"
+      },
+      "generator": "Built-in image_gen.imagegen",
+      "sourceFile": "/assets/v76/ip/sources/meituan-kangaroo-v77-master.png",
+      "source_url": "Generated game-card illustration",
+      "license": "Generated depiction of recognizable character; underlying character rights remain with their owners",
+      "sourceSha256": "77ffb203346f06411796b3df78bdc190cb35efd3f1586274a25a28da4e44034f",
+      "revealSha256": "a93d846f55a46a5fb5b9e9b19793ad757f12e87c555c1d2e6356723ec688dfca",
+      "silhouetteSha256": "a4a2b4bf29dfbb85558ea6ef692215d06ba17002ab4a77204b9dedd24e62a36f"
+    },
+    {
+      "id": "piggy-hero",
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v76/ip/piggy-hero-silhouette.png",
+      "revealUrl": "/assets/v76/ip/piggy-hero-reveal.png",
+      "creditUrl": "/assets/v76/ip/credits.html",
+      "names": {
+        "en": "GG Bond",
+        "zh": "猪猪侠"
+      },
+      "category": {
+        "en": "Memes and icons",
+        "zh": "热梗与名人"
+      },
+      "generator": "Built-in image_gen.imagegen",
+      "sourceFile": "/assets/v76/ip/sources/piggy-hero-v77-master.png",
+      "source_url": "Generated game-card illustration",
+      "license": "Generated depiction of recognizable character; underlying character rights remain with their owners",
+      "sourceSha256": "d837c3c65834ee52bd189b98d7627fce621e983a9ffe61ac7e351746cf803ebc",
+      "revealSha256": "90c7736074b4ccdc549723c86b83bb0260176e50dd4cfddf6ddd65396a494ecb",
+      "silhouetteSha256": "e8b1a85dfd00115d58137330dc53f97b316f1fdb7ac36787059ea4d5e81edefc"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+.menu-veil.home-veil-rain{background:linear-gradient(90deg,#f0f7f2e6,#e9f4efb5 55%,#e4f2ef64)}
+.menu-veil.home-veil-sunset{background:linear-gradient(90deg,#fff5dfe3,#fff0dbad 55%,#f2dbcd66)}
+.menu-veil.home-veil-night{background:linear-gradient(90deg,#e9f2e9e6,#dbece8a6 55%,#9cbfc435)}
+.home-veil-night~.menu .selection-label small{color:#fff8e0;text-shadow:0 1px 3px #173b49}
+#interface>.menu{z-index:2}
+.home-atmosphere55{position:absolute;inset:0;overflow:hidden;pointer-events:none!important;z-index:1;contain:paint;isolation:isolate}
+.home-atmosphere55>*{position:absolute;left:var(--px);top:var(--py);pointer-events:none!important;animation-delay:var(--delay);animation-duration:var(--duration);animation-iteration-count:infinite}
+.atmosphere-rain>i,.atmosphere-sunset>i{top:0;height:100%;width:var(--size)}
+/* A full-height invisible carrier makes transform percentages follow the actual
+   home or thumbnail height. The small painted particle travels inside it. */
+.atmosphere-rain>i{animation-name:home-rain55;animation-timing-function:linear}
+.atmosphere-rain>i::before{content:"";position:absolute;top:0;left:0;width:100%;height:24px;border-radius:90%;background:linear-gradient(transparent,#e2fbffe0);box-shadow:1px 0 #467b9750;transform:rotate(12deg)}
+.atmosphere-rain>b{width:5px;height:9px;box-shadow:inset -1px -2px 2px #bfeafc99,inset 1px 1px 2px #f4ffffcc;border-radius:70% 70% 60% 60%;animation-name:home-drop55;animation-timing-function:ease-in}
+.atmosphere-sunset>i{animation-name:home-leaf55;animation-timing-function:linear;opacity:.75}
+.atmosphere-sunset>i::before{content:"";position:absolute;top:0;left:0;width:100%;height:calc(var(--size)*.55);border-radius:80% 5% 80% 5%;background:#d58f32;box-shadow:inset 0 1px #ffe1a4;animation:home-leaf-spin55 var(--duration) linear var(--delay) infinite}
+.atmosphere-night>i{width:var(--size);height:var(--size);background:#fff5ce;border-radius:50%;box-shadow:0 0 7px 2px #fff0bbaa;animation-name:home-star55;animation-timing-function:ease-in-out;opacity:.25}
+.atmosphere-night>i:nth-child(3n){clip-path:polygon(50% 0,61% 38%,100% 50%,62% 61%,50% 100%,38% 61%,0 50%,38% 38%);width:calc(var(--size)*2);height:calc(var(--size)*2)}
+@keyframes home-rain55{from{transform:translate(12px,-4%);opacity:0}8%{opacity:.85}92%{opacity:.85}to{transform:translate(-45px,104%);opacity:0}}
+@keyframes home-drop55{0%,15%{opacity:0;transform:translateY(0) scale(.7)}30%{opacity:.7}85%,100%{opacity:0;transform:translateY(160px) scale(.9,1.3)}}
+@keyframes home-leaf55{from{transform:translate(0,-5%)}50%{transform:translate(-40px,50%)}to{transform:translate(25px,105%)}}
+@keyframes home-leaf-spin55{from{transform:rotate(var(--turn))}to{transform:rotate(calc(var(--turn) + 390deg))}}
+@keyframes home-star55{0%,100%{opacity:.12;transform:scale(.7)}40%{opacity:.9;transform:scale(1.18)}65%{opacity:.35;transform:scale(.88)}}
+.is-preview.atmosphere-rain>i{animation-duration:calc(var(--duration)*1.8);animation-delay:calc(var(--delay)*1.8)}
+.is-preview.atmosphere-rain>i::before{height:14px}
+.is-preview.atmosphere-sunset>i{width:calc(var(--size)*.7)}
+.is-preview.atmosphere-sunset>i::before{height:calc(var(--size)*.4)}
+.shop-home-display55{position:absolute;inset:0;overflow:hidden;isolation:isolate;background-size:cover;background-position:center}
+.shop-home-display55>img{display:block;width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
+.shop-home-display55>.home-preview-label55{position:absolute;left:6%;right:6%;bottom:6%;z-index:2;padding:4% 5%;border:1px solid #b4c8b5;border-radius:8px;background:#fffcecde;display:flex;justify-content:space-between;align-items:center;gap:6%;color:#2d655e}
+.home-preview-label55>strong{font-size:calc(14*var(--u));line-height:1.3}.home-preview-label55>span{font-size:calc(11*var(--u));white-space:nowrap}
+.shop-home-thumbnail55{position:relative;aspect-ratio:16/9;width:100%;overflow:hidden;border-radius:calc(10*var(--u));margin-bottom:calc(12*var(--u));border:calc(1*var(--u)) solid #b9c9b0;isolation:isolate}
+.shop-v51 .shop-stage.shop-preview-home{height:auto;aspect-ratio:16/9}
+.shop-home-thumbnail55{flex:0 0 auto}
+.shop-home-thumbnail55>.shop-home-display55>.home-preview-label55{display:none}
+.shop-v51 .shop-product.product-home{height:auto;min-height:calc(370*var(--u));display:flex;flex-direction:column}
+.shop-v51 .shop-tabs{gap:calc(5*var(--u));flex-wrap:wrap}
+.shop-v51 .shop-tabs .button{padding-left:calc(11*var(--u));padding-right:calc(11*var(--u));font-size:calc(14*var(--u))}
+.shop-v51 .shop-native-note55{display:block;font-size:calc(12*var(--u));color:#496d61;line-height:1.5;white-space:normal}
+.shop-v51 .shop-product .skill-signature55{display:inline-block;margin-bottom:calc(5*var(--u));font-size:calc(11*var(--u));font-weight:800;color:#2c7e70}
+.game-paused .home-atmosphere55>*,.game-paused .home-atmosphere55>*::before{animation-play-state:paused}
+.runner-penalty-thought55{left:calc(40*var(--u))!important;top:calc(225*var(--u))!important;max-width:calc(360*var(--u));font-size:calc(16*var(--u));z-index:14;transform:none;border:calc(1*var(--u)) solid #d6be8a;background:#fff9eaf2}
+.runner-penalty-thought55[data-penalty-scope=stair]{left:calc(740*var(--u))!important;top:calc(255*var(--u))!important;max-width:calc(425*var(--u))}
+@media(prefers-reduced-motion:reduce){.home-atmosphere55>*,.home-atmosphere55>*::before{animation:none!important}.atmosphere-rain>i,.atmosphere-sunset>i{top:var(--py)}.atmosphere-rain>i:nth-child(2n),.atmosphere-sunset>i:nth-child(2n){display:none}.atmosphere-night>i{opacity:.6}}

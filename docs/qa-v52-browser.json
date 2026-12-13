@@ -1,0 +1,45 @@
+{
+  "version": "5.2",
+  "dateHongKong": "2026-12-12",
+  "browser": "Cloud Chrome",
+  "preview": "managed Sites Vite preview",
+  "viewport": [
+    1363,
+    936
+  ],
+  "fullFlow": {
+    "mode": "ordinary QA input pilot in browser, 30 simulation steps per frame; not manual or real-time play",
+    "student": "M02",
+    "campus": "hku",
+    "allFiveChaptersWon": true,
+    "failures": 0,
+    "missingImages": [],
+    "gameOriginConsoleErrors": [],
+    "normalSpeed": false
+  },
+  "visualAndUI": [
+    "Alarm hint left margin clears right-hand charge HUD (no rectangle overlap)",
+    "Loader95% ZH and gust interaction: two decorated leaves; title and progress in separate left column",
+    "Cleared U01/U10 collection choose opens passport with five chapter buttons; footer and full-day entry visible",
+    "Pause in boss -> previous chapter enters classroom tutorial with same U10 identity",
+    "Quiz: U10 worried portrait left, professor and name right, four answers readable",
+    "Choose answer: student determined portrait/name left, teacher response waits for reply",
+    "Incident outcome: NPC bust right; persistent red white-text warning; no old green outcome card",
+    "Boss skill2.8s warning badge visible and mouse-only controls printed",
+    "Report journal EN/ZH, ticket EN, student EN/ZH inspected; all one sheet, no document scroll, core cards not clipped; scores clear ornaments after corrections"
+  ],
+  "audio": {
+    "observedDOMPlaybackState": {
+      "state": "running",
+      "muted": false,
+      "audible": true,
+      "scene": "demo:runner"
+    },
+    "note": "WebAudio reports active output, not a human headphone listening test. Autoplay remains subject to browser policy."
+  },
+  "limits": [
+    "No physical phone/Safari testing",
+    "Browser full-flow uses accelerated ordinary inputs; production timing is covered by fixed-step model tests",
+    "No live owner authentication bypass attempted"
+  ]
+}

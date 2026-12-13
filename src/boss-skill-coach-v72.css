@@ -1,0 +1,14 @@
+/* An extra row within the existing skill HUD, with no absolute playfield overlay. */
+.boss-skill .boss-skill-coach72{position:static;display:flex;align-items:center;align-self:stretch;gap:calc(9*var(--u));max-width:calc(245*var(--u));min-height:calc(36*var(--u));padding:calc(4*var(--u)) calc(8*var(--u));border:calc(1*var(--u)) solid #c6b373;border-radius:calc(7*var(--u));background:#fff4d6e6;color:#466e61;box-sizing:border-box;pointer-events:none}
+.boss-skill-coach72[hidden],.boss-skill-coach72.hidden{display:none!important}
+.boss-skill-coach72__motion{position:relative;display:block;flex:none;width:calc(35*var(--u));height:calc(28*var(--u));pointer-events:none}
+.boss-skill-coach72__motion kbd{position:absolute;left:0;top:0;display:grid;place-items:center;width:calc(27*var(--u));height:calc(26*var(--u));border:calc(1.5*var(--u)) solid #a58d52;border-radius:calc(5*var(--u));background:#fffcee;color:#4d6c5c;box-shadow:0 calc(3*var(--u)) #baa568;font-size:calc(18*var(--u));font-weight:900;font-family:inherit;line-height:1;animation:boss-skill-key72 1.4s ease-in-out infinite}
+.boss-skill-coach72__pointer{position:absolute;right:0;bottom:calc(-1*var(--u));width:calc(15*var(--u));height:calc(19*var(--u));fill:#fff9e9;stroke:#717e60;stroke-width:1.7;animation:boss-skill-pointer72 1.4s ease-in-out infinite}
+.boss-skill-coach72__tap{position:absolute;left:calc(11*var(--u));top:calc(7*var(--u));width:calc(5*var(--u));height:calc(5*var(--u));border-radius:50%;border:calc(1*var(--u)) solid #c3a24f;opacity:0;animation:boss-skill-tap72 1.4s ease-in-out infinite}
+.boss-skill-coach72__copy{font-size:calc(11.5*var(--u));font-weight:700;line-height:1.35;min-width:0;overflow-wrap:normal;color:#466e61;text-shadow:none}
+.boss-skill-coach72.is-paused *,.game-paused .boss-skill-coach72 *{animation-play-state:paused}
+.boss-skill-coach72.is-gentle *{animation:none!important}
+@keyframes boss-skill-key72{0%,35%,70%,100%{transform:translateY(0);box-shadow:0 calc(3*var(--u)) #baa568;background:#fffcee}45%,57%{transform:translateY(calc(2*var(--u)));box-shadow:0 calc(1*var(--u)) #baa568;background:#f1d391}}
+@keyframes boss-skill-pointer72{0%,25%,75%,100%{transform:translate(calc(3*var(--u)),calc(3*var(--u)))}40%,60%{transform:translate(0,0)}}
+@keyframes boss-skill-tap72{0%,35%,65%,100%{opacity:0;transform:scale(.6)}45%{opacity:.7;transform:scale(1)}60%{opacity:0;transform:scale(2.2)}}
+@media(prefers-reduced-motion:reduce){.boss-skill-coach72 *{animation:none!important}}

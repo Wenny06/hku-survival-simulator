@@ -1,0 +1,33 @@
+{
+  "asset_count": 35,
+  "encoded_files_decoded_by_build": 70,
+  "primary_mp3_duration_tolerance_to_master_seconds": 0.001,
+  "ogg_duration_tolerance_to_master_seconds": 0.021,
+  "exact_decoded_durations_recorded_per_format": true,
+  "unique_master_hashes": 35,
+  "voice_loudness": [
+    {
+      "key": "voice_close_recorded",
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -5.23,
+      "loudness_range_lu": 4.8
+    },
+    {
+      "key": "voice_arrival_admiralty",
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -6.23,
+      "loudness_range_lu": 3.7
+    },
+    {
+      "key": "voice_arrival_hku",
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -5.42,
+      "loudness_range_lu": 8.5
+    }
+  ],
+  "cues_checked": 27,
+  "voice_source_decoded_sample_counts_preserved_in_all_formats": true,
+  "source_uploads_untouched": true,
+  "manual_listening": false,
+  "manual_listening_reason": "Video Tool supplied audio blocks, but the active model could not receive audio input; ASR/VAD/waveform verification was used."
+}

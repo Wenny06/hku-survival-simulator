@@ -1,0 +1,1017 @@
+[
+  {
+    "key": "v50-icon-shield",
+    "url": "/assets/v50/icons-fx/icon-shield.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/skills-master.png",
+    "sourceSha256": "935cb00ff2b6b9e132fd8779f8d310c468b18e14d587a23a831f17d1aadb5385",
+    "sourceCrop": [
+      23,
+      46,
+      478,
+      456
+    ],
+    "registrationBox": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "scale": 0.31648351648351647,
+    "anchor": [
+      8,
+      15
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-laser",
+    "url": "/assets/v50/icons-fx/icon-laser.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/skills-master.png",
+    "sourceSha256": "935cb00ff2b6b9e132fd8779f8d310c468b18e14d587a23a831f17d1aadb5385",
+    "sourceCrop": [
+      518,
+      49,
+      1019,
+      453
+    ],
+    "registrationBox": [
+      512,
+      0,
+      1024,
+      512
+    ],
+    "scale": 0.2874251497005988,
+    "anchor": [
+      8,
+      22
+    ],
+    "removedTruncatedNeighbourComponents": [
+      [
+        247,
+        496,
+        263,
+        512
+      ]
+    ],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-slow",
+    "url": "/assets/v50/icons-fx/icon-slow.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/skills-master.png",
+    "sourceSha256": "935cb00ff2b6b9e132fd8779f8d310c468b18e14d587a23a831f17d1aadb5385",
+    "sourceCrop": [
+      1054,
+      23,
+      1510,
+      511
+    ],
+    "registrationBox": [
+      1024,
+      0,
+      1536,
+      512
+    ],
+    "scale": 0.29508196721311475,
+    "anchor": [
+      12,
+      8
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-pulse",
+    "url": "/assets/v50/icons-fx/icon-pulse.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/skills-master.png",
+    "sourceSha256": "935cb00ff2b6b9e132fd8779f8d310c468b18e14d587a23a831f17d1aadb5385",
+    "sourceCrop": [
+      12,
+      515,
+      478,
+      964
+    ],
+    "registrationBox": [
+      0,
+      512,
+      512,
+      1024
+    ],
+    "scale": 0.3090128755364807,
+    "anchor": [
+      8,
+      10
+    ],
+    "removedTruncatedNeighbourComponents": [
+      [
+        247,
+        0,
+        432,
+        91
+      ],
+      [
+        505,
+        84,
+        512,
+        123
+      ],
+      [
+        498,
+        128,
+        512,
+        177
+      ],
+      [
+        500,
+        190,
+        512,
+        220
+      ]
+    ],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-aegis",
+    "url": "/assets/v50/icons-fx/icon-aegis.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/skills-master.png",
+    "sourceSha256": "935cb00ff2b6b9e132fd8779f8d310c468b18e14d587a23a831f17d1aadb5385",
+    "sourceCrop": [
+      512,
+      512,
+      1024,
+      965
+    ],
+    "registrationBox": [
+      512,
+      512,
+      1024,
+      1024
+    ],
+    "scale": 0.28125,
+    "anchor": [
+      8,
+      16
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-supernova",
+    "url": "/assets/v50/icons-fx/icon-supernova.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/skills-master.png",
+    "sourceSha256": "935cb00ff2b6b9e132fd8779f8d310c468b18e14d587a23a831f17d1aadb5385",
+    "sourceCrop": [
+      1042,
+      512,
+      1526,
+      958
+    ],
+    "registrationBox": [
+      1024,
+      512,
+      1536,
+      1024
+    ],
+    "scale": 0.2975206611570248,
+    "anchor": [
+      8,
+      13
+    ],
+    "removedTruncatedNeighbourComponents": [
+      [
+        161,
+        0,
+        181,
+        16
+      ],
+      [
+        181,
+        0,
+        197,
+        11
+      ],
+      [
+        0,
+        128,
+        12,
+        172
+      ],
+      [
+        0,
+        191,
+        9,
+        217
+      ]
+    ],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-victory-classic",
+    "url": "/assets/v50/icons-fx/icon-victory-classic.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/shop-master.png",
+    "sourceSha256": "18f8a2cd99b2cf7250137d122b5b80e76db5c02f021f7f788225538ae3246d58",
+    "sourceCrop": [
+      52,
+      12,
+      360,
+      378
+    ],
+    "registrationBox": [
+      0,
+      0,
+      397,
+      396
+    ],
+    "scale": 0.39344262295081966,
+    "anchor": [
+      19,
+      8
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-victory-peace",
+    "url": "/assets/v50/icons-fx/icon-victory-peace.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/shop-master.png",
+    "sourceSha256": "18f8a2cd99b2cf7250137d122b5b80e76db5c02f021f7f788225538ae3246d58",
+    "sourceCrop": [
+      427,
+      48,
+      722,
+      371
+    ],
+    "registrationBox": [
+      397,
+      0,
+      793,
+      396
+    ],
+    "scale": 0.4458204334365325,
+    "anchor": [
+      14,
+      8
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-victory-hug",
+    "url": "/assets/v50/icons-fx/icon-victory-hug.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/shop-master.png",
+    "sourceSha256": "18f8a2cd99b2cf7250137d122b5b80e76db5c02f021f7f788225538ae3246d58",
+    "sourceCrop": [
+      807,
+      19,
+      1177,
+      385
+    ],
+    "registrationBox": [
+      793,
+      0,
+      1190,
+      396
+    ],
+    "scale": 0.3891891891891892,
+    "anchor": [
+      8,
+      9
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-victory-confetti",
+    "url": "/assets/v50/icons-fx/icon-victory-confetti.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/shop-master.png",
+    "sourceSha256": "18f8a2cd99b2cf7250137d122b5b80e76db5c02f021f7f788225538ae3246d58",
+    "sourceCrop": [
+      1226,
+      22,
+      1553,
+      372
+    ],
+    "registrationBox": [
+      1190,
+      0,
+      1586,
+      396
+    ],
+    "scale": 0.4114285714285714,
+    "anchor": [
+      12,
+      8
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-report-journal",
+    "url": "/assets/v50/icons-fx/icon-report-journal.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/shop-master.png",
+    "sourceSha256": "18f8a2cd99b2cf7250137d122b5b80e76db5c02f021f7f788225538ae3246d58",
+    "sourceCrop": [
+      1595,
+      47,
+      1972,
+      367
+    ],
+    "registrationBox": [
+      1586,
+      0,
+      1983,
+      396
+    ],
+    "scale": 0.3819628647214854,
+    "anchor": [
+      8,
+      19
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-report-ticket",
+    "url": "/assets/v50/icons-fx/icon-report-ticket.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/shop-master.png",
+    "sourceSha256": "18f8a2cd99b2cf7250137d122b5b80e76db5c02f021f7f788225538ae3246d58",
+    "sourceCrop": [
+      8,
+      475,
+      389,
+      726
+    ],
+    "registrationBox": [
+      0,
+      396,
+      397,
+      793
+    ],
+    "scale": 0.3779527559055118,
+    "anchor": [
+      8,
+      32
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-report-student",
+    "url": "/assets/v50/icons-fx/icon-report-student.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/shop-master.png",
+    "sourceSha256": "18f8a2cd99b2cf7250137d122b5b80e76db5c02f021f7f788225538ae3246d58",
+    "sourceCrop": [
+      414,
+      413,
+      771,
+      760
+    ],
+    "registrationBox": [
+      397,
+      396,
+      793,
+      793
+    ],
+    "scale": 0.40336134453781514,
+    "anchor": [
+      8,
+      10
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-loading-day",
+    "url": "/assets/v50/icons-fx/icon-loading-day.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/shop-master.png",
+    "sourceSha256": "18f8a2cd99b2cf7250137d122b5b80e76db5c02f021f7f788225538ae3246d58",
+    "sourceCrop": [
+      793,
+      423,
+      1161,
+      775
+    ],
+    "registrationBox": [
+      793,
+      396,
+      1190,
+      793
+    ],
+    "scale": 0.391304347826087,
+    "anchor": [
+      8,
+      11
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-loading-rain",
+    "url": "/assets/v50/icons-fx/icon-loading-rain.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/shop-master.png",
+    "sourceSha256": "18f8a2cd99b2cf7250137d122b5b80e76db5c02f021f7f788225538ae3246d58",
+    "sourceCrop": [
+      1194,
+      424,
+      1558,
+      775
+    ],
+    "registrationBox": [
+      1190,
+      396,
+      1586,
+      793
+    ],
+    "scale": 0.3956043956043956,
+    "anchor": [
+      8,
+      10
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-icon-loading-sunset",
+    "url": "/assets/v50/icons-fx/icon-loading-sunset.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/shop-master.png",
+    "sourceSha256": "18f8a2cd99b2cf7250137d122b5b80e76db5c02f021f7f788225538ae3246d58",
+    "sourceCrop": [
+      1590,
+      423,
+      1972,
+      774
+    ],
+    "registrationBox": [
+      1586,
+      396,
+      1983,
+      793
+    ],
+    "scale": 0.3769633507853403,
+    "anchor": [
+      8,
+      14
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-rps-rock",
+    "url": "/assets/v50/icons-fx/rps-rock.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/games-master.png",
+    "sourceSha256": "12d939f5dbd7632f1d8ad74a32e4ba5da33fd287571af61efaad22ad34d2379c",
+    "sourceCrop": [
+      53,
+      82,
+      393,
+      372
+    ],
+    "registrationBox": [
+      0,
+      0,
+      425,
+      411
+    ],
+    "scale": 0.4235294117647059,
+    "anchor": [
+      8,
+      18
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-rps-paper",
+    "url": "/assets/v50/icons-fx/rps-paper.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/games-master.png",
+    "sourceSha256": "12d939f5dbd7632f1d8ad74a32e4ba5da33fd287571af61efaad22ad34d2379c",
+    "sourceCrop": [
+      463,
+      63,
+      786,
+      379
+    ],
+    "registrationBox": [
+      425,
+      0,
+      851,
+      411
+    ],
+    "scale": 0.4458204334365325,
+    "anchor": [
+      8,
+      9
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-rps-scissors",
+    "url": "/assets/v50/icons-fx/rps-scissors.png",
+    "width": 160,
+    "height": 160,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/games-master.png",
+    "sourceSha256": "12d939f5dbd7632f1d8ad74a32e4ba5da33fd287571af61efaad22ad34d2379c",
+    "sourceCrop": [
+      897,
+      57,
+      1212,
+      388
+    ],
+    "registrationBox": [
+      851,
+      0,
+      1276,
+      411
+    ],
+    "scale": 0.4350453172205438,
+    "anchor": [
+      11,
+      8
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-match-0",
+    "url": "/assets/v50/icons-fx/match-0.png",
+    "width": 128,
+    "height": 128,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/games-master.png",
+    "sourceSha256": "12d939f5dbd7632f1d8ad74a32e4ba5da33fd287571af61efaad22ad34d2379c",
+    "sourceCrop": [
+      65,
+      452,
+      395,
+      811
+    ],
+    "registrationBox": [
+      0,
+      411,
+      425,
+      822
+    ],
+    "scale": 0.31197771587743733,
+    "anchor": [
+      12,
+      8
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-match-1",
+    "url": "/assets/v50/icons-fx/match-1.png",
+    "width": 128,
+    "height": 128,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/games-master.png",
+    "sourceSha256": "12d939f5dbd7632f1d8ad74a32e4ba5da33fd287571af61efaad22ad34d2379c",
+    "sourceCrop": [
+      479,
+      437,
+      772,
+      794
+    ],
+    "registrationBox": [
+      425,
+      411,
+      851,
+      822
+    ],
+    "scale": 0.3137254901960784,
+    "anchor": [
+      18,
+      8
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-match-2",
+    "url": "/assets/v50/icons-fx/match-2.png",
+    "width": 128,
+    "height": 128,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/games-master.png",
+    "sourceSha256": "12d939f5dbd7632f1d8ad74a32e4ba5da33fd287571af61efaad22ad34d2379c",
+    "sourceCrop": [
+      886,
+      461,
+      1199,
+      792
+    ],
+    "registrationBox": [
+      851,
+      411,
+      1276,
+      822
+    ],
+    "scale": 0.338368580060423,
+    "anchor": [
+      11,
+      8
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-match-3",
+    "url": "/assets/v50/icons-fx/match-3.png",
+    "width": 128,
+    "height": 128,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/games-master.png",
+    "sourceSha256": "12d939f5dbd7632f1d8ad74a32e4ba5da33fd287571af61efaad22ad34d2379c",
+    "sourceCrop": [
+      41,
+      865,
+      384,
+      1191
+    ],
+    "registrationBox": [
+      0,
+      822,
+      425,
+      1233
+    ],
+    "scale": 0.32653061224489793,
+    "anchor": [
+      8,
+      11
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-match-4",
+    "url": "/assets/v50/icons-fx/match-4.png",
+    "width": 128,
+    "height": 128,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/games-master.png",
+    "sourceSha256": "12d939f5dbd7632f1d8ad74a32e4ba5da33fd287571af61efaad22ad34d2379c",
+    "sourceCrop": [
+      444,
+      834,
+      813,
+      1201
+    ],
+    "registrationBox": [
+      425,
+      822,
+      851,
+      1233
+    ],
+    "scale": 0.3035230352303523,
+    "anchor": [
+      8,
+      8
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-match-5",
+    "url": "/assets/v50/icons-fx/match-5.png",
+    "width": 128,
+    "height": 128,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/games-master.png",
+    "sourceSha256": "12d939f5dbd7632f1d8ad74a32e4ba5da33fd287571af61efaad22ad34d2379c",
+    "sourceCrop": [
+      895,
+      838,
+      1226,
+      1199
+    ],
+    "registrationBox": [
+      851,
+      822,
+      1276,
+      1233
+    ],
+    "scale": 0.31024930747922436,
+    "anchor": [
+      12,
+      8
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-fx-shield",
+    "url": "/assets/v50/icons-fx/fx-shield.png",
+    "width": 512,
+    "height": 512,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/fx-master.png",
+    "sourceSha256": "e9402f1fb3d5ec4a74c403c71b5752a83ae512990c9c8a15b1770db01b48fe7d",
+    "sourceCrop": [
+      0,
+      36,
+      512,
+      475
+    ],
+    "registrationBox": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "scale": 0.953125,
+    "anchor": [
+      12,
+      47
+    ],
+    "removedTruncatedNeighbourComponents": [],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-fx-laser",
+    "url": "/assets/v50/icons-fx/fx-laser.png",
+    "width": 512,
+    "height": 512,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/fx-master.png",
+    "sourceSha256": "e9402f1fb3d5ec4a74c403c71b5752a83ae512990c9c8a15b1770db01b48fe7d",
+    "sourceCrop": [
+      514,
+      0,
+      1024,
+      512
+    ],
+    "registrationBox": [
+      512,
+      0,
+      1024,
+      512
+    ],
+    "scale": 0.953125,
+    "anchor": [
+      13,
+      12
+    ],
+    "removedTruncatedNeighbourComponents": [
+      [
+        491,
+        202,
+        512,
+        271
+      ],
+      [
+        0,
+        252,
+        16,
+        270
+      ]
+    ],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-fx-slow",
+    "url": "/assets/v50/icons-fx/fx-slow.png",
+    "width": 512,
+    "height": 512,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/fx-master.png",
+    "sourceSha256": "e9402f1fb3d5ec4a74c403c71b5752a83ae512990c9c8a15b1770db01b48fe7d",
+    "sourceCrop": [
+      1024,
+      17,
+      1535,
+      469
+    ],
+    "registrationBox": [
+      1024,
+      0,
+      1536,
+      512
+    ],
+    "scale": 0.9549902152641878,
+    "anchor": [
+      12,
+      40
+    ],
+    "removedTruncatedNeighbourComponents": [
+      [
+        252,
+        486,
+        271,
+        512
+      ]
+    ],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-fx-pulse",
+    "url": "/assets/v50/icons-fx/fx-pulse.png",
+    "width": 512,
+    "height": 512,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/fx-master.png",
+    "sourceSha256": "e9402f1fb3d5ec4a74c403c71b5752a83ae512990c9c8a15b1770db01b48fe7d",
+    "sourceCrop": [
+      0,
+      530,
+      512,
+      946
+    ],
+    "registrationBox": [
+      0,
+      512,
+      512,
+      1024
+    ],
+    "scale": 0.953125,
+    "anchor": [
+      12,
+      58
+    ],
+    "removedTruncatedNeighbourComponents": [
+      [
+        505,
+        78,
+        512,
+        126
+      ],
+      [
+        486,
+        120,
+        512,
+        246
+      ],
+      [
+        500,
+        258,
+        512,
+        282
+      ]
+    ],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-fx-aegis",
+    "url": "/assets/v50/icons-fx/fx-aegis.png",
+    "width": 512,
+    "height": 512,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/fx-master.png",
+    "sourceSha256": "e9402f1fb3d5ec4a74c403c71b5752a83ae512990c9c8a15b1770db01b48fe7d",
+    "sourceCrop": [
+      512,
+      512,
+      1024,
+      970
+    ],
+    "registrationBox": [
+      512,
+      512,
+      1024,
+      1024
+    ],
+    "scale": 0.953125,
+    "anchor": [
+      12,
+      37
+    ],
+    "removedTruncatedNeighbourComponents": [
+      [
+        435,
+        323,
+        512,
+        389
+      ]
+    ],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  },
+  {
+    "key": "v50-fx-supernova",
+    "url": "/assets/v50/icons-fx/fx-supernova.png",
+    "width": 512,
+    "height": 512,
+    "sourceId": "generated-icons-fx-v50",
+    "sourceFile": "/assets/v50/icons-fx/sources/fx-master.png",
+    "sourceSha256": "e9402f1fb3d5ec4a74c403c71b5752a83ae512990c9c8a15b1770db01b48fe7d",
+    "sourceCrop": [
+      1024,
+      512,
+      1536,
+      974
+    ],
+    "registrationBox": [
+      1024,
+      512,
+      1536,
+      1024
+    ],
+    "scale": 0.953125,
+    "anchor": [
+      12,
+      36
+    ],
+    "removedTruncatedNeighbourComponents": [
+      [
+        0,
+        123,
+        18,
+        192
+      ],
+      [
+        0,
+        259,
+        6,
+        275
+      ]
+    ],
+    "alphaCleanup": "Alpha\u22648 gutter noise discarded; small neighbour components truncated at cell edges excluded; opaque icon interiors\u2265245 normalized255; VFX glow preserved.",
+    "note": "Original built-in-generated pixel-art illustration; no emoji or symbol-font glyph."
+  }
+]

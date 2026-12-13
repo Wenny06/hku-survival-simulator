@@ -1,0 +1,230 @@
+[
+  {
+    "key": "sfx_v50_babble_F01_0",
+    "url": "/assets/v64/audio/sfx_v50_babble_F01_0.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "sampleRate": 24000,
+    "channels": 1,
+    "basePitch": 325,
+    "formants": [
+      897.0,
+      1426.0,
+      2842.0
+    ],
+    "rms": 0.12058928225214544,
+    "peak": 0.373809814453125,
+    "sha256": "4bb469b95bbfdd252263a84199fec845f776e6377fa29ae800ccebaa383faf17",
+    "source": "scripts/create_audio_v64.py",
+    "origin": "Original local feminine formant/harmonic game synthesis; no human recording or TTS"
+  },
+  {
+    "key": "sfx_v50_babble_F01_1",
+    "url": "/assets/v64/audio/sfx_v50_babble_F01_1.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "sampleRate": 24000,
+    "channels": 1,
+    "basePitch": 325,
+    "formants": [
+      517.5,
+      2294.0,
+      3074.0
+    ],
+    "rms": 0.15498450538715522,
+    "peak": 0.3623046875,
+    "sha256": "7054b18ed36b1afe4782511e9c3173f271c70882b1b4ba9633094d7f6fff1e75",
+    "source": "scripts/create_audio_v64.py",
+    "origin": "Original local feminine formant/harmonic game synthesis; no human recording or TTS"
+  },
+  {
+    "key": "sfx_v50_babble_F01_2",
+    "url": "/assets/v64/audio/sfx_v50_babble_F01_2.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "sampleRate": 24000,
+    "channels": 1,
+    "basePitch": 325,
+    "formants": [
+      356.5,
+      2666.0,
+      3422.0
+    ],
+    "rms": 0.1549829812875613,
+    "peak": 0.26422119140625,
+    "sha256": "2257beffcdfd6049603f679de1e7de3335c28dffabe9feecb787bf4f264a703a",
+    "source": "scripts/create_audio_v64.py",
+    "origin": "Original local feminine formant/harmonic game synthesis; no human recording or TTS"
+  },
+  {
+    "key": "sfx_v50_babble_F01_3",
+    "url": "/assets/v64/audio/sfx_v50_babble_F01_3.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "sampleRate": 24000,
+    "channels": 1,
+    "basePitch": 325,
+    "formants": [
+      598.0,
+      1116.0,
+      2784.0
+    ],
+    "rms": 0.1469360952180345,
+    "peak": 0.37713623046875,
+    "sha256": "655f8d9180d12fb9645b125f71f4ad7b9852857d88a0e30f20c658cefb24f949",
+    "source": "scripts/create_audio_v64.py",
+    "origin": "Original local feminine formant/harmonic game synthesis; no human recording or TTS"
+  },
+  {
+    "key": "sfx_v50_babble_F01_4",
+    "url": "/assets/v64/audio/sfx_v50_babble_F01_4.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "sampleRate": 24000,
+    "channels": 1,
+    "basePitch": 325,
+    "formants": [
+      402.5,
+      892.8,
+      2552.0
+    ],
+    "rms": 0.15498293511002725,
+    "peak": 0.323333740234375,
+    "sha256": "49cd5d00ff5653f17877173cc63debae4642119a724fa5f8538d8368749009cd",
+    "source": "scripts/create_audio_v64.py",
+    "origin": "Original local feminine formant/harmonic game synthesis; no human recording or TTS"
+  },
+  {
+    "key": "sfx_v50_babble_F01_5",
+    "url": "/assets/v64/audio/sfx_v50_babble_F01_5.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "sampleRate": 24000,
+    "channels": 1,
+    "basePitch": 325,
+    "formants": [
+      770.5,
+      1984.0,
+      2900.0
+    ],
+    "rms": 0.13131299015133152,
+    "peak": 0.343292236328125,
+    "sha256": "91e4fb9f6869380fea7520c2f3626f909fe3f3cd9614533503ba8ade06c2beac",
+    "source": "scripts/create_audio_v64.py",
+    "origin": "Original local feminine formant/harmonic game synthesis; no human recording or TTS"
+  },
+  {
+    "key": "sfx_v50_babble_F02_0",
+    "url": "/assets/v64/audio/sfx_v50_babble_F02_0.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "sampleRate": 24000,
+    "channels": 1,
+    "basePitch": 355,
+    "formants": [
+      928.395,
+      1475.91,
+      2941.47
+    ],
+    "rms": 0.12278515058667758,
+    "peak": 0.37481689453125,
+    "sha256": "beb93903c50caa5f1a4c0e31c92a20ad5cd91000d4a3d26871ecb34582c053a5",
+    "source": "scripts/create_audio_v64.py",
+    "origin": "Original local feminine formant/harmonic game synthesis; no human recording or TTS"
+  },
+  {
+    "key": "sfx_v50_babble_F02_1",
+    "url": "/assets/v64/audio/sfx_v50_babble_F02_1.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "sampleRate": 24000,
+    "channels": 1,
+    "basePitch": 355,
+    "formants": [
+      535.612,
+      2374.29,
+      3181.59
+    ],
+    "rms": 0.15498419721117937,
+    "peak": 0.34613037109375,
+    "sha256": "1c8730c71fdccd246d26dbb23c574036cd5cc2ecb4e427a6b132ec54525cf341",
+    "source": "scripts/create_audio_v64.py",
+    "origin": "Original local feminine formant/harmonic game synthesis; no human recording or TTS"
+  },
+  {
+    "key": "sfx_v50_babble_F02_2",
+    "url": "/assets/v64/audio/sfx_v50_babble_F02_2.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "sampleRate": 24000,
+    "channels": 1,
+    "basePitch": 355,
+    "formants": [
+      368.977,
+      2759.31,
+      3541.77
+    ],
+    "rms": 0.15498305966810275,
+    "peak": 0.260711669921875,
+    "sha256": "987e761bc8fbe4503bbd797280a252cf58f5655a4c2dd89c86337a6aad3d64cd",
+    "source": "scripts/create_audio_v64.py",
+    "origin": "Original local feminine formant/harmonic game synthesis; no human recording or TTS"
+  },
+  {
+    "key": "sfx_v50_babble_F02_3",
+    "url": "/assets/v64/audio/sfx_v50_babble_F02_3.wav",
+    "kind": "sfx",
+    "duration": 0.105,
+    "sampleRate": 24000,
+    "channels": 1,
+    "basePitch": 355,
+    "formants": [
+      618.93,
+      1155.06,
+      2881.44
+    ],
+    "rms": 0.14902464977138283,
+    "peak": 0.380401611328125,
+    "sha256": "a4ffa0866be9165d1d8b66fadae802987e697d019ed4deb935cb2187ac5f9c5f",
+    "source": "scripts/create_audio_v64.py",
+    "origin": "Original local feminine formant/harmonic game synthesis; no human recording or TTS"
+  },
+  {
+    "key": "sfx_v50_babble_F02_4",
+    "url": "/assets/v64/audio/sfx_v50_babble_F02_4.wav",
+    "kind": "sfx",
+    "duration": 0.117,
+    "sampleRate": 24000,
+    "channels": 1,
+    "basePitch": 355,
+    "formants": [
+      416.587,
+      924.048,
+      2641.32
+    ],
+    "rms": 0.15498305506595456,
+    "peak": 0.318817138671875,
+    "sha256": "e5bd3b524284533f56565a1957782d98a4687d9cc2450aa4148e28d73962db70",
+    "source": "scripts/create_audio_v64.py",
+    "origin": "Original local feminine formant/harmonic game synthesis; no human recording or TTS"
+  },
+  {
+    "key": "sfx_v50_babble_F02_5",
+    "url": "/assets/v64/audio/sfx_v50_babble_F02_5.wav",
+    "kind": "sfx",
+    "duration": 0.129,
+    "sampleRate": 24000,
+    "channels": 1,
+    "basePitch": 355,
+    "formants": [
+      797.467,
+      2053.44,
+      3001.5
+    ],
+    "rms": 0.14088305512377047,
+    "peak": 0.346221923828125,
+    "sha256": "ac1df15b6ce59dfce34a9371ce269999f24af6b5fd750c9439be9690e8bf6018",
+    "source": "scripts/create_audio_v64.py",
+    "origin": "Original local feminine formant/harmonic game synthesis; no human recording or TTS"
+  }
+]

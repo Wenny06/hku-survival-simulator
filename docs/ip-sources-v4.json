@@ -1,0 +1,293 @@
+{
+  "retrieved_on": "2026-12-12 (Hong Kong)",
+  "runtime_count": 4,
+  "cards": [
+    {
+      "id": "crybaby",
+      "names": {
+        "en": "CRYBABY",
+        "zh": "CRYBABY"
+      },
+      "category": {
+        "en": "Designer toys",
+        "zh": "潮玩"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v4/ip-expansion/crybaby-silhouette.png",
+      "revealUrl": "/assets/v4/ip-expansion/crybaby-reveal.png",
+      "source_url": "https://global-static.popmart.com/globalAdmin/1727150198003____baby-brown____.png",
+      "source_page": "https://www.popmart.com/us/products/1532/crybaby-crying-again-series-figures",
+      "source_file": "/assets/v4/ip-expansion/sources/crybaby.png",
+      "source_sha256": "5bf139cca1db631db3c8676f331a78ec954bfaeaa0e2e2d8c7805713baaea7d4",
+      "source_dimensions": [
+        400,
+        400
+      ],
+      "source_crop": [
+        113,
+        50,
+        287,
+        350
+      ],
+      "content_bounds": [
+        63,
+        32,
+        257,
+        366
+      ],
+      "variant": "Crying Again Series — BABY BROWN",
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; feet/base at y366; silhouette uses foreground alpha threshold 80 only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Official publisher web image. Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "twinkle-twinkle",
+      "names": {
+        "en": "Twinkle Twinkle",
+        "zh": "星星人"
+      },
+      "category": {
+        "en": "Designer toys",
+        "zh": "潮玩"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v4/ip-expansion/twinkle-twinkle-silhouette.png",
+      "revealUrl": "/assets/v4/ip-expansion/twinkle-twinkle-reveal.png",
+      "source_url": "https://prod-america-res.popmart.com/default/92890eec09668efed4cb7719cccb542b_____400x400.png",
+      "source_page": "https://www.popmart.com/us/products/9061/twinkle-twinkle-live-the-ordinary-series-figures",
+      "source_file": "/assets/v4/ip-expansion/sources/twinkle-twinkle-icon.png",
+      "source_sha256": "2ea30612277f337c05390c6a62c2a7fe2d078aa7547ba3b5e885eac3be214803",
+      "source_dimensions": [
+        400,
+        400
+      ],
+      "source_crop": [
+        64,
+        52,
+        319,
+        348
+      ],
+      "content_bounds": [
+        24,
+        50,
+        296,
+        366
+      ],
+      "variant": "Official Twinkle Twinkle character badge; scarf-and-bench pose",
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; feet/base at y366; silhouette uses foreground alpha threshold 80 only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Official publisher web image. Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "dimoo",
+      "names": {
+        "en": "DIMOO",
+        "zh": "DIMOO"
+      },
+      "category": {
+        "en": "Designer toys",
+        "zh": "潮玩"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v4/ip-expansion/dimoo-silhouette.png",
+      "revealUrl": "/assets/v4/ip-expansion/dimoo-reveal.png",
+      "source_url": "https://prod-america-res.popmart.com/default/11b6893f71b95e73540c90384af8289f_____400x400.png",
+      "source_page": "https://www.popmart.com/us/products/3678/dimoo-the-missing-day-series-figures",
+      "source_file": "/assets/v4/ip-expansion/sources/dimoo-icon.png",
+      "source_sha256": "ea42e5e99c4228166a5984d0d86282105813b054dc1dbdef3394559a6b689c52",
+      "source_dimensions": [
+        400,
+        400
+      ],
+      "source_crop": [
+        74,
+        43,
+        328,
+        358
+      ],
+      "content_bounds": [
+        25,
+        32,
+        294,
+        366
+      ],
+      "variant": "Official DIMOO character badge; black cat hood and pink wings",
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; feet/base at y366; silhouette uses foreground alpha threshold 80 only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Official publisher web image. Character copyright retained by its respective owner; no redistribution license was independently verified."
+    },
+    {
+      "id": "molly",
+      "names": {
+        "en": "MOLLY",
+        "zh": "MOLLY"
+      },
+      "category": {
+        "en": "Designer toys",
+        "zh": "潮玩"
+      },
+      "width": 320,
+      "height": 400,
+      "silhouetteUrl": "/assets/v4/ip-expansion/molly-silhouette.png",
+      "revealUrl": "/assets/v4/ip-expansion/molly-reveal.png",
+      "source_url": "https://prod-global-static.oss-us-east-1.aliyuncs.com/globalAdmin/1719993983444____you-are-not-alone-rebirth-2006-original-ver____.png",
+      "source_page": "https://www.popmart.com/us/products/1348/molly-anniversary-statues-classical-retro-2-series-figures",
+      "source_file": "/assets/v4/ip-expansion/sources/molly-classic.png",
+      "source_sha256": "bc620c8a8f5717100cfe05d16496a5c2e43d9e24f9532e977f6033707a0e6a66",
+      "source_dimensions": [
+        400,
+        400
+      ],
+      "source_crop": [
+        94,
+        49,
+        305,
+        350
+      ],
+      "content_bounds": [
+        43,
+        32,
+        277,
+        366
+      ],
+      "variant": "Classical Retro 2 — You Are Not Alone Rebirth 2006 (Original Ver.)",
+      "processing": "source-alpha; transparent foreground bounds crop; contain within 272x334; equal 320x400 canvas; feet/base at y366; silhouette uses foreground alpha threshold 80 only",
+      "retrieved_on": "2026-12-12",
+      "license_status": "Official publisher web image. Character copyright retained by its respective owner; no redistribution license was independently verified."
+    }
+  ],
+  "downloaded_originals": [
+    {
+      "file": "/assets/v4/ip-expansion/sources/crybaby.png",
+      "url": "https://global-static.popmart.com/globalAdmin/1727150198003____baby-brown____.png",
+      "page": "https://www.popmart.com/us/products/1532/crybaby-crying-again-series-figures",
+      "sha256": "5bf139cca1db631db3c8676f331a78ec954bfaeaa0e2e2d8c7805713baaea7d4",
+      "dimensions": [
+        400,
+        400
+      ],
+      "used_as_target": true,
+      "note": "Crying Again Series — BABY BROWN",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "file": "/assets/v4/ip-expansion/sources/twinkle-twinkle-icon.png",
+      "url": "https://prod-america-res.popmart.com/default/92890eec09668efed4cb7719cccb542b_____400x400.png",
+      "page": "https://www.popmart.com/us/products/9061/twinkle-twinkle-live-the-ordinary-series-figures",
+      "sha256": "2ea30612277f337c05390c6a62c2a7fe2d078aa7547ba3b5e885eac3be214803",
+      "dimensions": [
+        400,
+        400
+      ],
+      "used_as_target": true,
+      "note": "Official Twinkle Twinkle character badge; scarf-and-bench pose",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "file": "/assets/v4/ip-expansion/sources/dimoo-icon.png",
+      "url": "https://prod-america-res.popmart.com/default/11b6893f71b95e73540c90384af8289f_____400x400.png",
+      "page": "https://www.popmart.com/us/products/3678/dimoo-the-missing-day-series-figures",
+      "sha256": "ea42e5e99c4228166a5984d0d86282105813b054dc1dbdef3394559a6b689c52",
+      "dimensions": [
+        400,
+        400
+      ],
+      "used_as_target": true,
+      "note": "Official DIMOO character badge; black cat hood and pink wings",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "file": "/assets/v4/ip-expansion/sources/molly-classic.png",
+      "url": "https://prod-global-static.oss-us-east-1.aliyuncs.com/globalAdmin/1719993983444____you-are-not-alone-rebirth-2006-original-ver____.png",
+      "page": "https://www.popmart.com/us/products/1348/molly-anniversary-statues-classical-retro-2-series-figures",
+      "sha256": "bc620c8a8f5717100cfe05d16496a5c2e43d9e24f9532e977f6033707a0e6a66",
+      "dimensions": [
+        400,
+        400
+      ],
+      "used_as_target": true,
+      "note": "Classical Retro 2 — You Are Not Alone Rebirth 2006 (Original Ver.)",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "file": "/assets/v4/ip-expansion/sources/twinkle-twinkle.jpg",
+      "url": "https://prod-global-biz.popmart.com/globalAdmin/1790327381289_45a0bd2f4123458ca2c782ad23f1225b.jpg",
+      "page": "https://www.popmart.com/us/products/9061/twinkle-twinkle-live-the-ordinary-series-figures",
+      "sha256": "2c35651eaeacc0067ac80f5c077453dd7f0fe733732617376a050ae34e6b3fba",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "used_as_target": false,
+      "note": "Unused outdoor product photograph; source-alpha badge chosen instead for clean contours.",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "file": "/assets/v4/ip-expansion/sources/dimoo.jpg",
+      "url": "https://prod-global-biz.popmart.com/globalAdmin/1789715728052_4293f79f17d0c4561106d6713cfa5c2b.jpg",
+      "page": "https://www.popmart.com/us/products/3678/dimoo-the-missing-day-series-figures",
+      "sha256": "d12a22ca0aa85bdc43b22d2fd54e79b5455db122a109bf6ab4cb1c833d687909",
+      "dimensions": [
+        800,
+        800
+      ],
+      "used_as_target": false,
+      "note": "Unused product photograph; source-alpha badge chosen instead for clean contours.",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "file": "/assets/v4/ip-expansion/sources/molly.jpg",
+      "url": "https://prod-global-biz.popmart.com/globalAdmin/1792467113193_4293f79f17d0c4561106d6713cfa5c2b.jpg",
+      "page": "https://www.popmart.com/us/products/6078/molly-scenery-along-the-way-20th-anniversary-series-figures",
+      "sha256": "062d5086fe6b3e8ef17152eab88f4468e3d01e05a34c01301fb4be8dd969ff96",
+      "dimensions": [
+        800,
+        800
+      ],
+      "used_as_target": false,
+      "note": "Unused product photograph; non-collaboration source-alpha figure chosen instead.",
+      "retrieved_on": "2026-12-12"
+    },
+    {
+      "file": "/assets/v4/ip-expansion/sources/molly-icon.png",
+      "url": "https://prod-america-res.popmart.com/default/1b8f30b26d7470f3203a653af0622769_____400x400.png",
+      "page": "https://www.popmart.com/us/products/6078/molly-scenery-along-the-way-20th-anniversary-series-figures",
+      "sha256": "0022ea8082a1cb2d862b0749c3c26210f899df33390cf2df6bfd9bd88bddfedb",
+      "dimensions": [
+        400,
+        400
+      ],
+      "used_as_target": false,
+      "note": "Unused Snow White costume character badge; classic MOLLY image chosen to reduce quiz ambiguity.",
+      "retrieved_on": "2026-12-12"
+    }
+  ],
+  "identity_references": {
+    "crybaby": "https://www.popmart.com/us/products/1532/crybaby-crying-again-series-figures",
+    "twinkle-twinkle": "https://www.popmart.com/us/products/9061/twinkle-twinkle-live-the-ordinary-series-figures",
+    "dimoo": "https://www.popmart.com/us/collection/dimoo",
+    "molly": "https://www.popmart.com/us/collection/molly"
+  },
+  "normalization": {
+    "canvas": [
+      320,
+      400
+    ],
+    "max_content": [
+      272,
+      334
+    ],
+    "baseline": 366,
+    "background": "transparent"
+  },
+  "limitations": [
+    "Images depict specific official toy variants rather than a single universal pose for each IP.",
+    "Twinkle Twinkle source includes its integral bench; MOLLY source includes its integral display block and companion.",
+    "CRYBABY, DIMOO and MOLLY IDs replace same-named name-only distractors when merged into the complete catalog.",
+    "No copyright or redistribution permission is inferred from being publicly downloadable."
+  ],
+  "note": "Actual official web images, not generated lookalike characters. Runtime assets are local; no remote requests required."
+}

@@ -1,0 +1,12 @@
+﻿asset_id,runtime_file,type,source,source_start_s,source_end_s,language,status
+sfx_v49_unlock,/assets/v49/audio/sfx_v49_unlock.wav,sfx,scripts/create_audio_v49.py,0,1.15,none,original game synthesis; local audio; no human voice
+sfx_v49_equip,/assets/v49/audio/sfx_v49_equip.wav,sfx,scripts/create_audio_v49.py,0,1.15,none,original game synthesis; local audio; no human voice
+sfx_v49_assist,/assets/v49/audio/sfx_v49_assist.wav,sfx,scripts/create_audio_v49.py,0,1.15,none,original game synthesis; local audio; no human voice
+sfx_v49_victory,/assets/v49/audio/sfx_v49_victory.wav,sfx,scripts/create_audio_v49.py,0,1.15,none,original game synthesis; local audio; no human voice
+sfx_v49_page,/assets/v49/audio/sfx_v49_page.wav,sfx,scripts/create_audio_v49.py,0,0.32,none,original game synthesis; local audio; no human voice
+sfx_v49_stamp,/assets/v49/audio/sfx_v49_stamp.wav,sfx,scripts/create_audio_v49.py,0,0.22,none,original game synthesis; local audio; no human voice
+sfx_v49_callout,/assets/v49/audio/sfx_v49_callout.wav,sfx,scripts/create_audio_v49.py,0,0.72,none,original game synthesis; local audio; no human voice
+sfx_v49_caught,/assets/v49/audio/sfx_v49_caught.wav,sfx,scripts/create_audio_v49.py,0,1.05,none,original game synthesis; local audio; no human voice
+sfx_v49_expire,/assets/v49/audio/sfx_v49_expire.wav,sfx,scripts/create_audio_v49.py,0,0.16,none,original game synthesis; local audio; no human voice
+sfx_v49_notify,/assets/v49/audio/sfx_v49_notify.wav,sfx,scripts/create_audio_v49.py,0,0.22,none,original game synthesis; local audio; no human voice
+bgm_journal,/assets/v49/audio/bgm_journal.wav,loop,scripts/create_audio_v49.py,0,19.2,none,original game synthesis; local audio; no human voice

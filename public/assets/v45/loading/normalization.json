@@ -1,0 +1,1340 @@
+{
+  "generator": "built-in imagegen",
+  "canvas": [
+    384,
+    384
+  ],
+  "baseline": 365,
+  "alphaHazeMaxCleared": 8,
+  "resampling": "nearest-neighbour",
+  "characters": {
+    "M01": {
+      "source": "public/assets/v45/loading/sources/M01-three-poses-generated.png",
+      "sourceSha256": "ff2f13346c82b6433ed52795c7b478982dc554ded32f8f8119d369b74c3d5f89",
+      "sourceStats": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1536
+        ],
+        "alphaRange": [
+          0,
+          254
+        ],
+        "bbox": [
+          0,
+          9,
+          1010,
+          1536
+        ],
+        "transparentPixels": 1043144,
+        "nonzeroAlphaPixels": 529720,
+        "partiallyTransparentPixels": 529720,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "detectedComponents": [
+        {
+          "bbox": [
+            212,
+            16,
+            807,
+            526
+          ],
+          "pixels": 174917
+        },
+        {
+          "bbox": [
+            212,
+            544,
+            807,
+            1008
+          ],
+          "pixels": 163553
+        },
+        {
+          "bbox": [
+            391,
+            684,
+            392,
+            685
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            267,
+            919,
+            268,
+            920
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            212,
+            1021,
+            807,
+            1521
+          ],
+          "pixels": 158802
+        },
+        {
+          "bbox": [
+            322,
+            1094,
+            323,
+            1095
+          ],
+          "pixels": 1
+        }
+      ],
+      "hazePixelsCleared": 32445,
+      "visiblePixelsOutsideInspectedCrops": 0,
+      "uniformCharacterScale": 0.6050420168067226,
+      "bag": "navy backpack",
+      "frames": [
+        {
+          "frame": 0,
+          "pose": "hold-book",
+          "sourceCrop": [
+            212,
+            16,
+            807,
+            526
+          ],
+          "contentPlacement": [
+            12,
+            57,
+            360,
+            309
+          ],
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              384
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "bbox": [
+              12,
+              57,
+              372,
+              366
+            ],
+            "transparentPixels": 83330,
+            "nonzeroAlphaPixels": 64126,
+            "partiallyTransparentPixels": 64126,
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sha256": "bc50a26ccb723a1bf63b1866a5a16d6ee5914e15997f579663b1b4590009205a"
+        },
+        {
+          "frame": 1,
+          "pose": "lower-book-into-open-bag",
+          "sourceCrop": [
+            212,
+            544,
+            807,
+            1008
+          ],
+          "contentPlacement": [
+            12,
+            85,
+            360,
+            281
+          ],
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              384
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "bbox": [
+              12,
+              85,
+              372,
+              366
+            ],
+            "transparentPixels": 87604,
+            "nonzeroAlphaPixels": 59852,
+            "partiallyTransparentPixels": 59852,
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sha256": "d33d50d25fdf3a461b8818174fff86f817a99cb4dcccfa0868d67c0b681c7071"
+        },
+        {
+          "frame": 2,
+          "pose": "close-bag",
+          "sourceCrop": [
+            212,
+            1021,
+            807,
+            1521
+          ],
+          "contentPlacement": [
+            12,
+            63,
+            360,
+            303
+          ],
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              384
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "bbox": [
+              12,
+              63,
+              372,
+              366
+            ],
+            "transparentPixels": 89351,
+            "nonzeroAlphaPixels": 58105,
+            "partiallyTransparentPixels": 58105,
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sha256": "be4e6a138c9159e7ae83e257b781b6047d41b523514ad9a870a7c7e0111291eb"
+        }
+      ],
+      "references": {
+        "front": {
+          "path": "public/assets/v45/loading/sources/M01-approved-front.png",
+          "sha256": "bc3b265f13787498a243077a1d8d27155b6fad9af51859810cad672360d634ac"
+        },
+        "class_idle": {
+          "path": "public/assets/v45/loading/sources/M01-approved-class_idle.png",
+          "sha256": "9ba2f7d90854463be9fd261d7e895a239f3496465d85cfbd5e11ffc7a04e5a21"
+        }
+      },
+      "frameDifferences": [
+        {
+          "frames": [
+            0,
+            1
+          ],
+          "changedPixels": 67994
+        },
+        {
+          "frames": [
+            1,
+            2
+          ],
+          "changedPixels": 66507
+        },
+        {
+          "frames": [
+            0,
+            2
+          ],
+          "changedPixels": 65239
+        }
+      ]
+    },
+    "F01": {
+      "source": "public/assets/v45/loading/sources/F01-three-poses-generated.png",
+      "sourceSha256": "56aa3a3177564ea15444507f18da4c21daca4d150d1506d185de775b2f99cf6c",
+      "sourceStats": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1536
+        ],
+        "alphaRange": [
+          0,
+          254
+        ],
+        "bbox": [
+          0,
+          9,
+          1001,
+          1536
+        ],
+        "transparentPixels": 1049599,
+        "nonzeroAlphaPixels": 523265,
+        "partiallyTransparentPixels": 523265,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "detectedComponents": [
+        {
+          "bbox": [
+            240,
+            12,
+            782,
+            503
+          ],
+          "pixels": 169728
+        },
+        {
+          "bbox": [
+            633,
+            276,
+            634,
+            277
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            250,
+            465,
+            251,
+            466
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            240,
+            526,
+            783,
+            990
+          ],
+          "pixels": 162879
+        },
+        {
+          "bbox": [
+            638,
+            669,
+            639,
+            670
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            627,
+            749,
+            628,
+            750
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            652,
+            818,
+            653,
+            819
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            241,
+            1017,
+            783,
+            1509
+          ],
+          "pixels": 165700
+        },
+        {
+          "bbox": [
+            260,
+            1328,
+            261,
+            1329
+          ],
+          "pixels": 1
+        }
+      ],
+      "hazePixelsCleared": 24952,
+      "visiblePixelsOutsideInspectedCrops": 0,
+      "uniformCharacterScale": 0.6629834254143646,
+      "bag": "burgundy shoulder bag",
+      "frames": [
+        {
+          "frame": 0,
+          "pose": "hold-book",
+          "sourceCrop": [
+            240,
+            12,
+            782,
+            503
+          ],
+          "contentPlacement": [
+            12,
+            40,
+            359,
+            326
+          ],
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              384
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "bbox": [
+              12,
+              40,
+              371,
+              366
+            ],
+            "transparentPixels": 72893,
+            "nonzeroAlphaPixels": 74563,
+            "partiallyTransparentPixels": 74563,
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sha256": "3dd16cb2ef79165a78127d8ce7a4ef5d20ed8438d6aa0b0b4ae01702db487fb0"
+        },
+        {
+          "frame": 1,
+          "pose": "lower-book-into-open-bag",
+          "sourceCrop": [
+            240,
+            526,
+            783,
+            990
+          ],
+          "contentPlacement": [
+            12,
+            58,
+            360,
+            308
+          ],
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              384
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "bbox": [
+              12,
+              58,
+              372,
+              366
+            ],
+            "transparentPixels": 75769,
+            "nonzeroAlphaPixels": 71687,
+            "partiallyTransparentPixels": 71687,
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sha256": "362441d741251ecafb36d89c54641ad599a50d3bfd4b6518dbd52cf4fef0736d"
+        },
+        {
+          "frame": 2,
+          "pose": "close-bag",
+          "sourceCrop": [
+            241,
+            1017,
+            783,
+            1509
+          ],
+          "contentPlacement": [
+            12,
+            40,
+            359,
+            326
+          ],
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              384
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "bbox": [
+              12,
+              40,
+              371,
+              366
+            ],
+            "transparentPixels": 74746,
+            "nonzeroAlphaPixels": 72710,
+            "partiallyTransparentPixels": 72710,
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sha256": "88a2fe6a7849cfa5f8494f6177c5911543fdd28654a910f0ae9c06a3e89fe8a1"
+        }
+      ],
+      "references": {
+        "front": {
+          "path": "public/assets/v45/loading/sources/F01-approved-front.png",
+          "sha256": "8fc3d43dca86d5dc56517729f3acc368dd8328bfe659f097942ca4d95ac6361e"
+        },
+        "class_idle": {
+          "path": "public/assets/v45/loading/sources/F01-approved-class_idle.png",
+          "sha256": "331e81c7ac49057ed6f49bd420590bef91673d07c98f8706657c543e4144adee"
+        }
+      },
+      "frameDifferences": [
+        {
+          "frames": [
+            0,
+            1
+          ],
+          "changedPixels": 78148
+        },
+        {
+          "frames": [
+            1,
+            2
+          ],
+          "changedPixels": 77242
+        },
+        {
+          "frames": [
+            0,
+            2
+          ],
+          "changedPixels": 75769
+        }
+      ]
+    },
+    "M02": {
+      "source": "public/assets/v45/loading/sources/M02-three-poses-generated.png",
+      "sourceSha256": "f0e352b62939b4f16650995232090adaffc8f7d8f54050601abe680014be32ea",
+      "sourceStats": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1536
+        ],
+        "alphaRange": [
+          0,
+          254
+        ],
+        "bbox": [
+          0,
+          10,
+          1002,
+          1536
+        ],
+        "transparentPixels": 1047332,
+        "nonzeroAlphaPixels": 525532,
+        "partiallyTransparentPixels": 525532,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "detectedComponents": [
+        {
+          "bbox": [
+            218,
+            12,
+            806,
+            514
+          ],
+          "pixels": 163588
+        },
+        {
+          "bbox": [
+            477,
+            24,
+            478,
+            25
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            420,
+            27,
+            421,
+            28
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            526,
+            179,
+            527,
+            180
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            337,
+            249,
+            338,
+            250
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            762,
+            371,
+            763,
+            372
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            218,
+            524,
+            806,
+            1011
+          ],
+          "pixels": 158230
+        },
+        {
+          "bbox": [
+            551,
+            560,
+            552,
+            561
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            355,
+            631,
+            356,
+            632
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            573,
+            655,
+            574,
+            656
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            372,
+            677,
+            373,
+            678
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            372,
+            679,
+            373,
+            680
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            554,
+            765,
+            555,
+            766
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            218,
+            1026,
+            806,
+            1532
+          ],
+          "pixels": 158698
+        },
+        {
+          "bbox": [
+            418,
+            1035,
+            419,
+            1036
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            403,
+            1042,
+            404,
+            1043
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            325,
+            1111,
+            326,
+            1112
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            529,
+            1164,
+            530,
+            1165
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            526,
+            1185,
+            527,
+            1186
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            521,
+            1187,
+            522,
+            1188
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            490,
+            1533,
+            542,
+            1535
+          ],
+          "pixels": 87
+        }
+      ],
+      "hazePixelsCleared": 44912,
+      "visiblePixelsOutsideInspectedCrops": 0,
+      "uniformCharacterScale": 0.6122448979591837,
+      "bag": "dark-gray crossbody bag",
+      "frames": [
+        {
+          "frame": 0,
+          "pose": "hold-book",
+          "sourceCrop": [
+            218,
+            12,
+            806,
+            514
+          ],
+          "contentPlacement": [
+            12,
+            59,
+            360,
+            307
+          ],
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              384
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "bbox": [
+              12,
+              59,
+              372,
+              366
+            ],
+            "transparentPixels": 86184,
+            "nonzeroAlphaPixels": 61272,
+            "partiallyTransparentPixels": 61272,
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sha256": "27d30f465a429b163e551d0e201c0a02a0cc9df23f387fcaf1701cd1adaf9740"
+        },
+        {
+          "frame": 1,
+          "pose": "lower-book-into-open-bag",
+          "sourceCrop": [
+            218,
+            524,
+            806,
+            1011
+          ],
+          "contentPlacement": [
+            12,
+            68,
+            360,
+            298
+          ],
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              384
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "bbox": [
+              12,
+              68,
+              372,
+              366
+            ],
+            "transparentPixels": 88187,
+            "nonzeroAlphaPixels": 59269,
+            "partiallyTransparentPixels": 59269,
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sha256": "01a7bcdf0ec22fda735e734ad8fbdf0ffcb1e83f769fbd82da5bdd9023293576"
+        },
+        {
+          "frame": 2,
+          "pose": "close-bag",
+          "sourceCrop": [
+            218,
+            1026,
+            806,
+            1535
+          ],
+          "contentPlacement": [
+            12,
+            54,
+            360,
+            312
+          ],
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              384
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "bbox": [
+              12,
+              54,
+              372,
+              366
+            ],
+            "transparentPixels": 87865,
+            "nonzeroAlphaPixels": 59591,
+            "partiallyTransparentPixels": 59591,
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sha256": "2a14c7d6c6f35e0ec6e933e89c76e0e17425e85fe76a165a88a31115ef4390ba"
+        }
+      ],
+      "references": {
+        "front": {
+          "path": "public/assets/v45/loading/sources/M02-approved-front.png",
+          "sha256": "0a66819b9849557e9fd6e3d66bf998b5ed2f0fe7a89cd4b467c6088e4e0ccd9b"
+        },
+        "class_idle": {
+          "path": "public/assets/v45/loading/sources/M02-approved-class_idle.png",
+          "sha256": "907072fd3d88ac65c31b984d814d9015e19dad7b77c3be1021cc284c38901d55"
+        }
+      },
+      "frameDifferences": [
+        {
+          "frames": [
+            0,
+            1
+          ],
+          "changedPixels": 64362
+        },
+        {
+          "frames": [
+            1,
+            2
+          ],
+          "changedPixels": 65933
+        },
+        {
+          "frames": [
+            0,
+            2
+          ],
+          "changedPixels": 64144
+        }
+      ]
+    },
+    "F02": {
+      "source": "public/assets/v45/loading/sources/F02-three-poses-generated.png",
+      "sourceSha256": "501c707e925f75691db5993b5a4acd29c3baf5840d3e16af05324f3334b52e96",
+      "sourceStats": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1536
+        ],
+        "alphaRange": [
+          0,
+          254
+        ],
+        "bbox": [
+          19,
+          20,
+          1014,
+          1536
+        ],
+        "transparentPixels": 1007745,
+        "nonzeroAlphaPixels": 565119,
+        "partiallyTransparentPixels": 565119,
+        "cornerAlpha": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "detectedComponents": [
+        {
+          "bbox": [
+            209,
+            23,
+            815,
+            512
+          ],
+          "pixels": 173995
+        },
+        {
+          "bbox": [
+            569,
+            209,
+            570,
+            211
+          ],
+          "pixels": 2
+        },
+        {
+          "bbox": [
+            569,
+            212,
+            570,
+            214
+          ],
+          "pixels": 2
+        },
+        {
+          "bbox": [
+            569,
+            218,
+            570,
+            221
+          ],
+          "pixels": 3
+        },
+        {
+          "bbox": [
+            323,
+            284,
+            328,
+            285
+          ],
+          "pixels": 5
+        },
+        {
+          "bbox": [
+            329,
+            284,
+            330,
+            285
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            745,
+            425,
+            746,
+            426
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            209,
+            529,
+            815,
+            1013
+          ],
+          "pixels": 171097
+        },
+        {
+          "bbox": [
+            340,
+            615,
+            341,
+            616
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            304,
+            699,
+            305,
+            700
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            296,
+            711,
+            297,
+            712
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            296,
+            715,
+            297,
+            716
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            325,
+            766,
+            326,
+            767
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            319,
+            940,
+            320,
+            941
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            209,
+            1035,
+            816,
+            1527
+          ],
+          "pixels": 177634
+        },
+        {
+          "bbox": [
+            359,
+            1050,
+            360,
+            1051
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            569,
+            1223,
+            570,
+            1226
+          ],
+          "pixels": 3
+        },
+        {
+          "bbox": [
+            263,
+            1227,
+            264,
+            1228
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            581,
+            1293,
+            582,
+            1294
+          ],
+          "pixels": 1
+        },
+        {
+          "bbox": [
+            327,
+            1297,
+            328,
+            1298
+          ],
+          "pixels": 1
+        }
+      ],
+      "hazePixelsCleared": 42366,
+      "visiblePixelsOutsideInspectedCrops": 0,
+      "uniformCharacterScale": 0.5930807248764415,
+      "bag": "yellow backpack",
+      "frames": [
+        {
+          "frame": 0,
+          "pose": "hold-book",
+          "sourceCrop": [
+            209,
+            23,
+            815,
+            512
+          ],
+          "contentPlacement": [
+            12,
+            76,
+            359,
+            290
+          ],
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              384
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "bbox": [
+              12,
+              76,
+              371,
+              366
+            ],
+            "transparentPixels": 86316,
+            "nonzeroAlphaPixels": 61140,
+            "partiallyTransparentPixels": 61140,
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sha256": "a315645729089bf166c79186b2d050f1a488978c6883de353419abb292a25fb2"
+        },
+        {
+          "frame": 1,
+          "pose": "lower-book-into-open-bag",
+          "sourceCrop": [
+            209,
+            529,
+            815,
+            1013
+          ],
+          "contentPlacement": [
+            12,
+            79,
+            359,
+            287
+          ],
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              384
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "bbox": [
+              12,
+              79,
+              371,
+              366
+            ],
+            "transparentPixels": 87369,
+            "nonzeroAlphaPixels": 60087,
+            "partiallyTransparentPixels": 60087,
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sha256": "1aefcce520f200c0a4e5061f63f9af23408098a9d74e48ddc8db07108a90a2af"
+        },
+        {
+          "frame": 2,
+          "pose": "close-bag",
+          "sourceCrop": [
+            209,
+            1035,
+            816,
+            1527
+          ],
+          "contentPlacement": [
+            12,
+            74,
+            360,
+            292
+          ],
+          "stats": {
+            "mode": "RGBA",
+            "size": [
+              384,
+              384
+            ],
+            "alphaRange": [
+              0,
+              254
+            ],
+            "bbox": [
+              12,
+              74,
+              372,
+              366
+            ],
+            "transparentPixels": 84923,
+            "nonzeroAlphaPixels": 62533,
+            "partiallyTransparentPixels": 62533,
+            "cornerAlpha": [
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          "sha256": "b6f76f2d6c1938d9429332b1dac45edbace16b856a238841c04a4fead46bb93d"
+        }
+      ],
+      "references": {
+        "front": {
+          "path": "public/assets/v45/loading/sources/F02-approved-front.png",
+          "sha256": "89edc46af6ff22c67133a1fc929059deb9aced79cbd12bbaa26716869b0966a8"
+        },
+        "class_idle": {
+          "path": "public/assets/v45/loading/sources/F02-approved-class_idle.png",
+          "sha256": "2288cad3cca76200e78de1ce9cc7adc6d4c25557d2e48c862f092847afc7c1f0"
+        }
+      },
+      "frameDifferences": [
+        {
+          "frames": [
+            0,
+            1
+          ],
+          "changedPixels": 64256
+        },
+        {
+          "frames": [
+            1,
+            2
+          ],
+          "changedPixels": 66697
+        },
+        {
+          "frames": [
+            0,
+            2
+          ],
+          "changedPixels": 64242
+        }
+      ]
+    }
+  },
+  "cover": {
+    "source": "public/assets/v45/loading/sources/cover-generated.png",
+    "sourceSha256": "56e0ee482dbf76861c63b6bbd933087c9b8bf988f0d4a4c5120f639c75267fca",
+    "sourceSize": [
+      1672,
+      941
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "method": "center fit, nearest-neighbour, WebP quality 92",
+    "sha256": "0a00dd562c9853578b3966e290d4d59d7d5228278ead81b25bb74a87bffaf4bc",
+    "references": {
+      "B07": {
+        "path": "public/assets/v45/loading/sources/approved-bg-B07.webp",
+        "sha256": "5b2829faf6ddbdb1109d05720852097a4ffb29a958fa07b8f8c7f344fd4b040c"
+      },
+      "B13": {
+        "path": "public/assets/v45/loading/sources/approved-bg-B13.webp",
+        "sha256": "c377484c123274224e0ca5973987bdc236704b61964d41706449159b2421fe5e"
+      }
+    }
+  }
+}

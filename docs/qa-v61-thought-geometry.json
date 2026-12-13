@@ -1,0 +1,4912 @@
+{
+  "version": "6.1",
+  "method": "Deterministic pure geometry audit. These are model/production-alpha-bound checks, not browser screenshots or pixel-overlap observations.",
+  "coordinatePlane": {
+    "width": 1280,
+    "height": 720
+  },
+  "contract": {
+    "maxHeadRegionGap": 30,
+    "minCharacterClearance": 8,
+    "minPanelClearance": 4,
+    "maxTailLength": 48,
+    "screenInset": 10,
+    "noDistantFallback": true,
+    "completeSentenceReservedBeforeTypewriting": true
+  },
+  "sources": [
+    {
+      "path": "src/thought-anchor-v61.ts",
+      "sha256": "ab7d1ddf023ef22a4a380101a1804dc5a55874a7d7b474e8151fa01c253d5580"
+    },
+    {
+      "path": "src/thought-anchor-v61.css",
+      "sha256": "203efcc29916597f50ca2b2afc54be09aba98ca6b5830efede687787dbab4da1"
+    },
+    {
+      "path": "src/thought-scene-anchors-v61.ts",
+      "sha256": "028c18757ed3b8a8bcfcaef87e50b9728d7eed23ef7c7b07cb9b321fe361904d"
+    },
+    {
+      "path": "src/sprite-alpha-bounds-v61.ts",
+      "sha256": "aa8238821064e4f29faef1c9c9819374953773b06cbff4a898877fc93bee6cb7"
+    }
+  ],
+  "summary": {
+    "students": 14,
+    "sceneConfigurations": 140,
+    "bilingualSentences": 468,
+    "bedroomAnimationFrames": 48,
+    "bedroomWithActualAlarmHUD": true,
+    "measuredSpritePoses": 900,
+    "edgeStates": 512,
+    "totalValidPlacements": 69812,
+    "maxObservedHeadRegionGap": 20,
+    "maxObservedTailLength": 8.214511895030768,
+    "fullyBlockedBehavior": "null: hide this thought rather than place it remotely"
+  },
+  "spriteCounts": {
+    "M01": 60,
+    "F01": 60,
+    "M02": 60,
+    "F02": 60,
+    "U01": 66,
+    "U02": 66,
+    "U03": 66,
+    "U04": 66,
+    "U05": 66,
+    "U06": 66,
+    "U07": 66,
+    "U08": 66,
+    "U09": 66,
+    "U10": 66
+  },
+  "alarmHUD": [
+    {
+      "x": 1108,
+      "y": 22,
+      "width": 148,
+      "height": 43
+    },
+    {
+      "x": 26,
+      "y": 22,
+      "width": 255,
+      "height": 62.113
+    },
+    {
+      "x": 567.307,
+      "y": 22,
+      "width": 145.385,
+      "height": 53.999
+    },
+    {
+      "x": 996.317,
+      "y": 23.991,
+      "width": 98.694,
+      "height": 43.331
+    },
+    {
+      "x": 27.997,
+      "y": 111.988,
+      "width": 321.996,
+      "height": 71.577
+    },
+    {
+      "x": 1062.01,
+      "y": 90.99,
+      "width": 189.993,
+      "height": 46.442
+    }
+  ],
+  "edgeGrid": {
+    "x": [
+      -20,
+      1220,
+      40
+    ],
+    "y": [
+      0,
+      600,
+      40
+    ],
+    "sideCounts": {
+      "above": 512,
+      "left": 0,
+      "right": 0
+    }
+  },
+  "sceneCoverage": [
+    {
+      "student": "M01",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "M01",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "M01",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "M01",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "M01",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "M01",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "M01",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "M01",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "M01",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "M01",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "student": "F01",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "F01",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "F01",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "F01",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "F01",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "F01",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "F01",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "F01",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "F01",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "F01",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "student": "M02",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "M02",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "M02",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "M02",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "M02",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "M02",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "M02",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "M02",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "M02",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "M02",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "student": "F02",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "F02",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "F02",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "F02",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "F02",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "F02",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "F02",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "F02",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "F02",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "F02",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "student": "U01",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "U01",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U01",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U01",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U01",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U01",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "U01",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U01",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U01",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "U01",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "student": "U02",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "U02",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U02",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U02",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U02",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U02",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "U02",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U02",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U02",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "U02",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "student": "U03",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "U03",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U03",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U03",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U03",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U03",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "U03",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U03",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U03",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "U03",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "student": "U04",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "U04",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U04",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U04",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U04",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U04",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "U04",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U04",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U04",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "U04",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "student": "U05",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "U05",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U05",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U05",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U05",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U05",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "U05",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U05",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U05",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "U05",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "student": "U06",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "U06",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U06",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U06",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U06",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U06",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "U06",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U06",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U06",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "U06",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "student": "U07",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "U07",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U07",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U07",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U07",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U07",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "U07",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U07",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U07",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "U07",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "student": "U08",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "U08",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U08",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U08",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U08",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U08",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "U08",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U08",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U08",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "U08",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "student": "U09",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "U09",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U09",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U09",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U09",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U09",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "U09",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U09",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U09",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "U09",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    },
+    {
+      "student": "U10",
+      "scene": "metro",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "metro",
+        "body": {
+          "x": 269,
+          "y": 343,
+          "width": 62,
+          "height": 77
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 100
+          }
+        ]
+      }
+    },
+    {
+      "student": "U10",
+      "scene": "runner",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner",
+        "body": {
+          "x": 235,
+          "y": 460,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U10",
+      "scene": "runner-jump",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-jump",
+        "body": {
+          "x": 235,
+          "y": 310,
+          "width": 130,
+          "height": 194
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 130
+          }
+        ]
+      }
+    },
+    {
+      "student": "U10",
+      "scene": "runner-stair",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-stair",
+        "body": {
+          "x": 1017,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 28,
+            "y": 143,
+            "width": 625,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U10",
+      "scene": "runner-incident",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-incident",
+        "body": {
+          "x": 237,
+          "y": 436,
+          "width": 126,
+          "height": 214
+        },
+        "obstacles": [
+          {
+            "x": 625,
+            "y": 160,
+            "width": 623,
+            "height": 430
+          },
+          {
+            "x": 0,
+            "y": 665,
+            "width": 1280,
+            "height": 55
+          }
+        ]
+      }
+    },
+    {
+      "student": "U10",
+      "scene": "runner-door",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "runner-door",
+        "body": {
+          "x": 963,
+          "y": 290,
+          "width": 170,
+          "height": 255
+        },
+        "obstacles": [
+          {
+            "x": 25,
+            "y": 130,
+            "width": 610,
+            "height": 440
+          }
+        ]
+      }
+    },
+    {
+      "student": "U10",
+      "scene": "classroom-seated",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-seated",
+        "body": {
+          "x": 155.5,
+          "y": 374,
+          "width": 169,
+          "height": 141
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U10",
+      "scene": "classroom-sleep",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "classroom-sleep",
+        "body": {
+          "x": 120,
+          "y": 367,
+          "width": 240,
+          "height": 200
+        },
+        "obstacles": [
+          {
+            "x": 40,
+            "y": 75,
+            "width": 360,
+            "height": 120
+          },
+          {
+            "x": 0,
+            "y": 610,
+            "width": 1280,
+            "height": 110
+          }
+        ]
+      }
+    },
+    {
+      "student": "U10",
+      "scene": "boss",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "boss",
+        "body": {
+          "x": 596,
+          "y": 451,
+          "width": 88,
+          "height": 132
+        },
+        "obstacles": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 120
+          }
+        ]
+      }
+    },
+    {
+      "student": "U10",
+      "scene": "vn-quiz",
+      "fullBilingualSentences": 468,
+      "validPlacements": 468,
+      "fixture": {
+        "scene": "vn-quiz",
+        "body": {
+          "x": 43,
+          "y": 265,
+          "width": 269,
+          "height": 275
+        },
+        "obstacles": [
+          {
+            "x": 15,
+            "y": 550,
+            "width": 1250,
+            "height": 160
+          },
+          {
+            "x": 560,
+            "y": 185,
+            "width": 450,
+            "height": 300
+          }
+        ]
+      }
+    }
+  ],
+  "bedroomCoverage": [
+    {
+      "key": "v2-bedroom-M01-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 110,
+          "y": 295,
+          "width": 405,
+          "height": 300
+        },
+        "headRect": {
+          "x": 110,
+          "y": 295,
+          "width": 225,
+          "height": 200
+        },
+        "headPoint": {
+          "x": 235,
+          "y": 390
+        }
+      }
+    },
+    {
+      "key": "v2-bedroom-M01-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 110,
+          "y": 295,
+          "width": 405,
+          "height": 300
+        },
+        "headRect": {
+          "x": 110,
+          "y": 295,
+          "width": 225,
+          "height": 200
+        },
+        "headPoint": {
+          "x": 235,
+          "y": 390
+        }
+      }
+    },
+    {
+      "key": "v2-bedroom-F01-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 100,
+          "y": 290,
+          "width": 510,
+          "height": 345
+        },
+        "headRect": {
+          "x": 100,
+          "y": 290,
+          "width": 440,
+          "height": 280
+        },
+        "headPoint": {
+          "x": 295,
+          "y": 425
+        }
+      }
+    },
+    {
+      "key": "v2-bedroom-F01-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 100,
+          "y": 290,
+          "width": 510,
+          "height": 345
+        },
+        "headRect": {
+          "x": 100,
+          "y": 290,
+          "width": 440,
+          "height": 280
+        },
+        "headPoint": {
+          "x": 295,
+          "y": 425
+        }
+      }
+    },
+    {
+      "key": "v2-bedroom-M02-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 80,
+          "y": 158,
+          "width": 505,
+          "height": 427
+        },
+        "headRect": {
+          "x": 175,
+          "y": 210,
+          "width": 170,
+          "height": 160
+        },
+        "headPoint": {
+          "x": 245,
+          "y": 295
+        },
+        "characterRects": [
+          {
+            "x": 80,
+            "y": 158,
+            "width": 265,
+            "height": 230
+          },
+          {
+            "x": 275,
+            "y": 205,
+            "width": 310,
+            "height": 200
+          },
+          {
+            "x": 329,
+            "y": 365,
+            "width": 226,
+            "height": 220
+          }
+        ]
+      }
+    },
+    {
+      "key": "v2-bedroom-M02-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 80,
+          "y": 158,
+          "width": 505,
+          "height": 427
+        },
+        "headRect": {
+          "x": 175,
+          "y": 210,
+          "width": 170,
+          "height": 160
+        },
+        "headPoint": {
+          "x": 245,
+          "y": 295
+        },
+        "characterRects": [
+          {
+            "x": 80,
+            "y": 158,
+            "width": 265,
+            "height": 230
+          },
+          {
+            "x": 275,
+            "y": 205,
+            "width": 310,
+            "height": 200
+          },
+          {
+            "x": 329,
+            "y": 365,
+            "width": 226,
+            "height": 220
+          }
+        ]
+      }
+    },
+    {
+      "key": "v2-bedroom-F02-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 100,
+          "y": 320,
+          "width": 565,
+          "height": 315
+        },
+        "headRect": {
+          "x": 100,
+          "y": 320,
+          "width": 310,
+          "height": 245
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 445
+        }
+      }
+    },
+    {
+      "key": "v2-bedroom-F02-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 100,
+          "y": 320,
+          "width": 565,
+          "height": 315
+        },
+        "headRect": {
+          "x": 100,
+          "y": 320,
+          "width": 310,
+          "height": 245
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 445
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U01-sleep-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 140,
+          "y": 390,
+          "width": 385,
+          "height": 240
+        },
+        "headRect": {
+          "x": 140,
+          "y": 390,
+          "width": 290,
+          "height": 200
+        },
+        "headPoint": {
+          "x": 285,
+          "y": 495
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U01-sleep-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 140,
+          "y": 390,
+          "width": 385,
+          "height": 240
+        },
+        "headRect": {
+          "x": 140,
+          "y": 390,
+          "width": 290,
+          "height": 200
+        },
+        "headPoint": {
+          "x": 285,
+          "y": 495
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U01-reach-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 140,
+          "y": 390,
+          "width": 425,
+          "height": 320
+        },
+        "headRect": {
+          "x": 140,
+          "y": 390,
+          "width": 290,
+          "height": 200
+        },
+        "headPoint": {
+          "x": 285,
+          "y": 495
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U01-reach-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 140,
+          "y": 390,
+          "width": 425,
+          "height": 320
+        },
+        "headRect": {
+          "x": 140,
+          "y": 390,
+          "width": 290,
+          "height": 200
+        },
+        "headPoint": {
+          "x": 285,
+          "y": 495
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U02-sleep-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 145,
+          "y": 375,
+          "width": 395,
+          "height": 225
+        },
+        "headRect": {
+          "x": 145,
+          "y": 375,
+          "width": 390,
+          "height": 200
+        },
+        "headPoint": {
+          "x": 295,
+          "y": 495
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U02-sleep-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 145,
+          "y": 375,
+          "width": 395,
+          "height": 225
+        },
+        "headRect": {
+          "x": 145,
+          "y": 375,
+          "width": 390,
+          "height": 200
+        },
+        "headPoint": {
+          "x": 295,
+          "y": 495
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U02-reach-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 145,
+          "y": 375,
+          "width": 495,
+          "height": 340
+        },
+        "headRect": {
+          "x": 145,
+          "y": 375,
+          "width": 390,
+          "height": 200
+        },
+        "headPoint": {
+          "x": 295,
+          "y": 495
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U02-reach-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 145,
+          "y": 375,
+          "width": 495,
+          "height": 340
+        },
+        "headRect": {
+          "x": 145,
+          "y": 375,
+          "width": 390,
+          "height": 200
+        },
+        "headPoint": {
+          "x": 295,
+          "y": 495
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U03-sleep-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 135,
+          "y": 375,
+          "width": 335,
+          "height": 240
+        },
+        "headRect": {
+          "x": 135,
+          "y": 375,
+          "width": 260,
+          "height": 215
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 505
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U03-sleep-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 135,
+          "y": 375,
+          "width": 335,
+          "height": 240
+        },
+        "headRect": {
+          "x": 135,
+          "y": 375,
+          "width": 260,
+          "height": 215
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 505
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U03-reach-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 135,
+          "y": 375,
+          "width": 485,
+          "height": 340
+        },
+        "headRect": {
+          "x": 135,
+          "y": 375,
+          "width": 260,
+          "height": 215
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 505
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U03-reach-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 135,
+          "y": 375,
+          "width": 485,
+          "height": 340
+        },
+        "headRect": {
+          "x": 135,
+          "y": 375,
+          "width": 260,
+          "height": 215
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 505
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U04-sleep-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 130,
+          "y": 355,
+          "width": 370,
+          "height": 250
+        },
+        "headRect": {
+          "x": 130,
+          "y": 355,
+          "width": 300,
+          "height": 215
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 475
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U04-sleep-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 130,
+          "y": 355,
+          "width": 370,
+          "height": 250
+        },
+        "headRect": {
+          "x": 130,
+          "y": 355,
+          "width": 300,
+          "height": 215
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 475
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U04-reach-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 130,
+          "y": 355,
+          "width": 420,
+          "height": 340
+        },
+        "headRect": {
+          "x": 130,
+          "y": 355,
+          "width": 300,
+          "height": 215
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 475
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U04-reach-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 130,
+          "y": 355,
+          "width": 420,
+          "height": 340
+        },
+        "headRect": {
+          "x": 130,
+          "y": 355,
+          "width": 300,
+          "height": 215
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 475
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U05-sleep-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 150,
+          "y": 380,
+          "width": 340,
+          "height": 240
+        },
+        "headRect": {
+          "x": 150,
+          "y": 380,
+          "width": 245,
+          "height": 210
+        },
+        "headPoint": {
+          "x": 290,
+          "y": 500
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U05-sleep-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 150,
+          "y": 380,
+          "width": 340,
+          "height": 240
+        },
+        "headRect": {
+          "x": 150,
+          "y": 380,
+          "width": 245,
+          "height": 210
+        },
+        "headPoint": {
+          "x": 290,
+          "y": 500
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U05-reach-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 150,
+          "y": 380,
+          "width": 420,
+          "height": 310
+        },
+        "headRect": {
+          "x": 150,
+          "y": 380,
+          "width": 245,
+          "height": 210
+        },
+        "headPoint": {
+          "x": 290,
+          "y": 500
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U05-reach-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 150,
+          "y": 380,
+          "width": 420,
+          "height": 310
+        },
+        "headRect": {
+          "x": 150,
+          "y": 380,
+          "width": 245,
+          "height": 210
+        },
+        "headPoint": {
+          "x": 290,
+          "y": 500
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U06-sleep-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 110,
+          "y": 300,
+          "width": 335,
+          "height": 290
+        },
+        "headRect": {
+          "x": 110,
+          "y": 300,
+          "width": 280,
+          "height": 250
+        },
+        "headPoint": {
+          "x": 255,
+          "y": 440
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U06-sleep-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 110,
+          "y": 300,
+          "width": 335,
+          "height": 290
+        },
+        "headRect": {
+          "x": 110,
+          "y": 300,
+          "width": 280,
+          "height": 250
+        },
+        "headPoint": {
+          "x": 255,
+          "y": 440
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U06-reach-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 110,
+          "y": 300,
+          "width": 385,
+          "height": 345
+        },
+        "headRect": {
+          "x": 110,
+          "y": 300,
+          "width": 280,
+          "height": 250
+        },
+        "headPoint": {
+          "x": 255,
+          "y": 440
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U06-reach-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 110,
+          "y": 300,
+          "width": 385,
+          "height": 345
+        },
+        "headRect": {
+          "x": 110,
+          "y": 300,
+          "width": 280,
+          "height": 250
+        },
+        "headPoint": {
+          "x": 255,
+          "y": 440
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U07-sleep-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 130,
+          "y": 345,
+          "width": 345,
+          "height": 250
+        },
+        "headRect": {
+          "x": 130,
+          "y": 345,
+          "width": 255,
+          "height": 220
+        },
+        "headPoint": {
+          "x": 270,
+          "y": 480
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U07-sleep-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 130,
+          "y": 345,
+          "width": 345,
+          "height": 250
+        },
+        "headRect": {
+          "x": 130,
+          "y": 345,
+          "width": 255,
+          "height": 220
+        },
+        "headPoint": {
+          "x": 270,
+          "y": 480
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U07-reach-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 130,
+          "y": 345,
+          "width": 515,
+          "height": 350
+        },
+        "headRect": {
+          "x": 130,
+          "y": 345,
+          "width": 255,
+          "height": 220
+        },
+        "headPoint": {
+          "x": 270,
+          "y": 480
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U07-reach-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 130,
+          "y": 345,
+          "width": 515,
+          "height": 350
+        },
+        "headRect": {
+          "x": 130,
+          "y": 345,
+          "width": 255,
+          "height": 220
+        },
+        "headPoint": {
+          "x": 270,
+          "y": 480
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U08-sleep-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 125,
+          "y": 325,
+          "width": 345,
+          "height": 280
+        },
+        "headRect": {
+          "x": 125,
+          "y": 325,
+          "width": 295,
+          "height": 240
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 475
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U08-sleep-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 125,
+          "y": 325,
+          "width": 345,
+          "height": 280
+        },
+        "headRect": {
+          "x": 125,
+          "y": 325,
+          "width": 295,
+          "height": 240
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 475
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U08-reach-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 125,
+          "y": 325,
+          "width": 565,
+          "height": 370
+        },
+        "headRect": {
+          "x": 125,
+          "y": 325,
+          "width": 295,
+          "height": 240
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 475
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U08-reach-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 125,
+          "y": 325,
+          "width": 565,
+          "height": 370
+        },
+        "headRect": {
+          "x": 125,
+          "y": 325,
+          "width": 295,
+          "height": 240
+        },
+        "headPoint": {
+          "x": 275,
+          "y": 475
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U09-sleep-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 140,
+          "y": 325,
+          "width": 335,
+          "height": 260
+        },
+        "headRect": {
+          "x": 140,
+          "y": 325,
+          "width": 275,
+          "height": 230
+        },
+        "headPoint": {
+          "x": 285,
+          "y": 460
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U09-sleep-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 140,
+          "y": 325,
+          "width": 335,
+          "height": 260
+        },
+        "headRect": {
+          "x": 140,
+          "y": 325,
+          "width": 275,
+          "height": 230
+        },
+        "headPoint": {
+          "x": 285,
+          "y": 460
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U09-reach-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 140,
+          "y": 325,
+          "width": 535,
+          "height": 370
+        },
+        "headRect": {
+          "x": 140,
+          "y": 325,
+          "width": 275,
+          "height": 230
+        },
+        "headPoint": {
+          "x": 285,
+          "y": 460
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U09-reach-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 140,
+          "y": 325,
+          "width": 535,
+          "height": 370
+        },
+        "headRect": {
+          "x": 140,
+          "y": 325,
+          "width": 275,
+          "height": 230
+        },
+        "headPoint": {
+          "x": 285,
+          "y": 460
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U10-sleep-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 90,
+          "y": 258,
+          "width": 495,
+          "height": 365
+        },
+        "headRect": {
+          "x": 90,
+          "y": 258,
+          "width": 480,
+          "height": 305
+        },
+        "headPoint": {
+          "x": 310,
+          "y": 435
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U10-sleep-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 90,
+          "y": 258,
+          "width": 495,
+          "height": 365
+        },
+        "headRect": {
+          "x": 90,
+          "y": 258,
+          "width": 480,
+          "height": 305
+        },
+        "headPoint": {
+          "x": 310,
+          "y": 435
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U10-reach-0",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 90,
+          "y": 258,
+          "width": 555,
+          "height": 425
+        },
+        "headRect": {
+          "x": 90,
+          "y": 258,
+          "width": 480,
+          "height": 305
+        },
+        "headPoint": {
+          "x": 310,
+          "y": 435
+        }
+      }
+    },
+    {
+      "key": "v47-bedroom-U10-reach-1",
+      "fullBilingualSentences": 30,
+      "hudConfigurations": 2,
+      "anchor": {
+        "heroRect": {
+          "x": 90,
+          "y": 258,
+          "width": 555,
+          "height": 425
+        },
+        "headRect": {
+          "x": 90,
+          "y": 258,
+          "width": 480,
+          "height": 305
+        },
+        "headPoint": {
+          "x": 310,
+          "y": 435
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Runtime integration must supply the used, visible actor and alpha/crop/origin-correct bounds.",
+    "A completely obstructed head area intentionally suppresses its thought until a nearby position becomes available.",
+    "Only the actor silhouette and supplied obstacle rectangles are tested; visual art outside these measured bounds is not inferred."
+  ]
+}

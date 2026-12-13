@@ -1,0 +1,321 @@
+{
+  "scope": "Deterministic model simulation through normal action methods, not manual browser play",
+  "step": "1/120 second",
+  "images": 1282,
+  "metroExtraObstacles": [
+    {
+      "id": "luggage-a",
+      "x": 356,
+      "y": 326,
+      "w": 49,
+      "h": 24,
+      "key": "v3-obstacle-bag",
+      "visualW": 67,
+      "visualH": 69
+    },
+    {
+      "id": "luggage-b",
+      "x": 908,
+      "y": 350,
+      "w": 48,
+      "h": 25,
+      "key": "v3-obstacle-bag",
+      "visualW": 64,
+      "visualH": 70
+    },
+    {
+      "id": "wet-floor",
+      "x": 629,
+      "y": 542,
+      "w": 37,
+      "h": 22,
+      "key": "v3-obstacle-cone",
+      "visualW": 49,
+      "visualH": 62
+    },
+    {
+      "id": "cleaning-trolley",
+      "x": 822,
+      "y": 172,
+      "w": 57,
+      "h": 27,
+      "key": "prop-P03-3",
+      "visualW": 75,
+      "visualH": 77
+    }
+  ],
+  "runs": [
+    {
+      "character": "M01",
+      "route": "admiralty",
+      "alarm": "won",
+      "alarmTaps": 9,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.4416666666689,
+      "runnerHits": 0,
+      "ipHistory": [
+        "doraemon",
+        "donald-trump",
+        "mario",
+        "spongebob"
+      ],
+      "events": [
+        "travel-card",
+        "visitor",
+        "grandmother"
+      ],
+      "classroom": "won",
+      "energy": 100,
+      "stamina": 72.83333333331419,
+      "foodsEaten": 3,
+      "blockedActions": [],
+      "satiety": 72.83333333331419,
+      "picked": 0,
+      "boss": "won",
+      "bossSeconds": 30,
+      "skill": "shield",
+      "skillUsed": true,
+      "spawned": 209,
+      "peakVisible": 26,
+      "destroyed": 5
+    },
+    {
+      "character": "M01",
+      "route": "hku",
+      "alarm": "won",
+      "alarmTaps": 9,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.4416666666689,
+      "runnerHits": 0,
+      "ipHistory": [
+        "doraemon",
+        "donald-trump",
+        "mario",
+        "spongebob"
+      ],
+      "events": [
+        "travel-card",
+        "visitor",
+        "grandmother"
+      ],
+      "classroom": "won",
+      "energy": 100,
+      "stamina": 72.83333333331419,
+      "foodsEaten": 3,
+      "blockedActions": [],
+      "satiety": 72.83333333331419,
+      "picked": 0,
+      "boss": "won",
+      "bossSeconds": 30,
+      "skill": "shield",
+      "skillUsed": true,
+      "spawned": 209,
+      "peakVisible": 26,
+      "destroyed": 5
+    },
+    {
+      "character": "F01",
+      "route": "admiralty",
+      "alarm": "won",
+      "alarmTaps": 9,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.4416666666689,
+      "runnerHits": 0,
+      "ipHistory": [
+        "doraemon",
+        "donald-trump",
+        "mario",
+        "spongebob"
+      ],
+      "events": [
+        "travel-card",
+        "visitor",
+        "grandmother"
+      ],
+      "classroom": "won",
+      "energy": 100,
+      "stamina": 72.83333333331419,
+      "foodsEaten": 3,
+      "blockedActions": [],
+      "satiety": 72.83333333331419,
+      "picked": 0,
+      "boss": "won",
+      "bossSeconds": 30,
+      "skill": "laser",
+      "skillUsed": true,
+      "spawned": 209,
+      "peakVisible": 26,
+      "destroyed": 19
+    },
+    {
+      "character": "F01",
+      "route": "hku",
+      "alarm": "won",
+      "alarmTaps": 9,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.4416666666689,
+      "runnerHits": 0,
+      "ipHistory": [
+        "doraemon",
+        "donald-trump",
+        "mario",
+        "spongebob"
+      ],
+      "events": [
+        "travel-card",
+        "visitor",
+        "grandmother"
+      ],
+      "classroom": "won",
+      "energy": 100,
+      "stamina": 72.83333333331419,
+      "foodsEaten": 3,
+      "blockedActions": [],
+      "satiety": 72.83333333331419,
+      "picked": 0,
+      "boss": "won",
+      "bossSeconds": 30,
+      "skill": "laser",
+      "skillUsed": true,
+      "spawned": 209,
+      "peakVisible": 26,
+      "destroyed": 19
+    },
+    {
+      "character": "M02",
+      "route": "admiralty",
+      "alarm": "won",
+      "alarmTaps": 9,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.4416666666689,
+      "runnerHits": 0,
+      "ipHistory": [
+        "doraemon",
+        "donald-trump",
+        "mario",
+        "spongebob"
+      ],
+      "events": [
+        "travel-card",
+        "visitor",
+        "grandmother"
+      ],
+      "classroom": "won",
+      "energy": 100,
+      "stamina": 72.83333333331419,
+      "foodsEaten": 3,
+      "blockedActions": [],
+      "satiety": 72.83333333331419,
+      "picked": 0,
+      "boss": "won",
+      "bossSeconds": 30,
+      "skill": "slow",
+      "skillUsed": true,
+      "spawned": 177,
+      "peakVisible": 26,
+      "destroyed": 0
+    },
+    {
+      "character": "M02",
+      "route": "hku",
+      "alarm": "won",
+      "alarmTaps": 9,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.4416666666689,
+      "runnerHits": 0,
+      "ipHistory": [
+        "doraemon",
+        "donald-trump",
+        "mario",
+        "spongebob"
+      ],
+      "events": [
+        "travel-card",
+        "visitor",
+        "grandmother"
+      ],
+      "classroom": "won",
+      "energy": 100,
+      "stamina": 72.83333333331419,
+      "foodsEaten": 3,
+      "blockedActions": [],
+      "satiety": 72.83333333331419,
+      "picked": 0,
+      "boss": "won",
+      "bossSeconds": 30,
+      "skill": "slow",
+      "skillUsed": true,
+      "spawned": 177,
+      "peakVisible": 26,
+      "destroyed": 0
+    },
+    {
+      "character": "F02",
+      "route": "admiralty",
+      "alarm": "won",
+      "alarmTaps": 9,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.4416666666689,
+      "runnerHits": 0,
+      "ipHistory": [
+        "doraemon",
+        "donald-trump",
+        "mario",
+        "spongebob"
+      ],
+      "events": [
+        "travel-card",
+        "visitor",
+        "grandmother"
+      ],
+      "classroom": "won",
+      "energy": 100,
+      "stamina": 72.83333333331419,
+      "foodsEaten": 3,
+      "blockedActions": [],
+      "satiety": 72.83333333331419,
+      "picked": 0,
+      "boss": "won",
+      "bossSeconds": 30,
+      "skill": "pulse",
+      "skillUsed": true,
+      "spawned": 209,
+      "peakVisible": 26,
+      "destroyed": 28
+    },
+    {
+      "character": "F02",
+      "route": "hku",
+      "alarm": "won",
+      "alarmTaps": 9,
+      "metroRemaining": 9.566666666666903,
+      "runnerRemaining": 70.4416666666689,
+      "runnerHits": 0,
+      "ipHistory": [
+        "doraemon",
+        "donald-trump",
+        "mario",
+        "spongebob"
+      ],
+      "events": [
+        "travel-card",
+        "visitor",
+        "grandmother"
+      ],
+      "classroom": "won",
+      "energy": 100,
+      "stamina": 72.83333333331419,
+      "foodsEaten": 3,
+      "blockedActions": [],
+      "satiety": 72.83333333331419,
+      "picked": 0,
+      "boss": "won",
+      "bossSeconds": 30,
+      "skill": "pulse",
+      "skillUsed": true,
+      "spawned": 209,
+      "peakVisible": 26,
+      "destroyed": 28
+    }
+  ]
+}

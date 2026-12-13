@@ -1,0 +1,117 @@
+{
+  "revision": "4.5",
+  "date": "2026-12-12",
+  "timezone": "Asia/Hong_Kong",
+  "scope": "Desktop Chrome, actual CUA UI and development-only ordinary-input pilot. Full routes accelerated; recorded arrivals normal speed. Not human manual full runs.",
+  "fullRoutes": [
+    {
+      "character": "M01",
+      "route": "admiralty",
+      "language": "zh",
+      "chapterStars": [
+        5,
+        3,
+        5,
+        5,
+        5
+      ],
+      "chapterScores": [
+        100,
+        62,
+        100,
+        97,
+        100
+      ],
+      "overallStars": 4.6,
+      "overallScore": 92,
+      "failedAttempts": 0,
+      "trainRemaining": 9.19999999999964,
+      "checkinRemaining": 72.1500000000015,
+      "energy": 100,
+      "stamina": 70.50000000001333,
+      "foods": 6,
+      "classroomSeconds": 60,
+      "bossSeconds": 30,
+      "missingImages": []
+    },
+    {
+      "character": "F02",
+      "route": "hku",
+      "language": "en",
+      "timingAudit": true,
+      "chapterStars": [
+        5,
+        3,
+        5,
+        5,
+        5
+      ],
+      "chapterScores": [
+        100,
+        62,
+        94,
+        97,
+        100
+      ],
+      "overallStars": 4.6,
+      "overallScore": 91,
+      "failedAttempts": 0,
+      "trainRemaining": 9.213406666666373,
+      "checkinRemaining": 58.33333333333561,
+      "energy": 100,
+      "stamina": 70.50000000001333,
+      "foods": 6,
+      "classroomSeconds": 60,
+      "bossSeconds": 30,
+      "missingImages": []
+    }
+  ],
+  "timingAudit": {
+    "memoryPreviewSeconds": 2,
+    "memoryRecallWaitObserved": 4.5,
+    "recallTimedOut": false,
+    "overallClockContinues": true,
+    "storySeconds": 3,
+    "instructionSeconds": 3.75,
+    "keyInputSeconds": 3,
+    "wrongIPDoorWait": 1,
+    "wrongMathsCumulativeDoorWait": 2,
+    "doorEntryElapsed": 54.81666666666477,
+    "loadingEntryElapsed": 56.816666666664666,
+    "puzzleEntryElapsed": 58.81666666666455
+  },
+  "recordedArrivals": {
+    "admiralty": {
+      "decodedDuration": 64.77598639455782,
+      "pausedAudioSecondsBefore": 22.372426303854876,
+      "pausedAudioSecondsAfter": 22.372426303854876,
+      "observedPauseWallSeconds": 1.2,
+      "englishCaptionsObserved": [
+        "Next station: Admiralty.",
+        "Doors will open on the right.",
+        "Please exit from the train."
+      ],
+      "waitedForFullAudioBeforeRunnerTutorial": true
+    },
+    "hku": {
+      "decodedDuration": 12.40798185941043,
+      "subtitleAtAudio6_179": "下一站，香港大学。",
+      "waitedForFullAudioBeforeRunnerTutorial": true
+    }
+  },
+  "uiChecks": [
+    "New loading cover and actual packing animation visible",
+    "Five separate chapter stars and exact average visible in both languages",
+    "Per-student album with five whole-day titles and nineteen achievement conditions",
+    "Zero energy locks five reactions",
+    "Caught sleeping directly fails without a rescue panel",
+    "Retry resets classroom clock and both resources to100",
+    "No missing runtime images in either full route"
+  ],
+  "limits": [
+    "No native-speaker manual listening",
+    "No physical mobile-device pass",
+    "No broad Safari/Firefox pass",
+    "No new human manual full run"
+  ]
+}

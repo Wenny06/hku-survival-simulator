@@ -1,0 +1,242 @@
+[
+  {
+    "key": "v42-work-assignment",
+    "url": "/assets/v42/boss/work-assignment.png",
+    "width": 256,
+    "height": 256,
+    "baseline": 240,
+    "sourceId": "generated-coursework-atlas-v42",
+    "sourceFile": "/assets/v42/boss/sources/coursework-atlas-master-v2.png",
+    "sourceCrop": [
+      119,
+      104,
+      401,
+      385
+    ],
+    "foregroundCrop": [
+      19,
+      21,
+      266,
+      263
+    ],
+    "contentPlacement": [
+      16,
+      21,
+      224,
+      219
+    ],
+    "sourceSha256": "fa159fd1bd1a6474a45a0bf427985e40ba2609f32397d376565be1bd0df270a8",
+    "transparent": true,
+    "note": "Original built-in imagegen art; inspected bounds, disconnected alpha-gutter speckles removed, retained true foreground alpha, nearest-neighbor normalization. No official logo or baked words."
+  },
+  {
+    "key": "v42-work-paper",
+    "url": "/assets/v42/boss/work-paper.png",
+    "width": 256,
+    "height": 256,
+    "baseline": 240,
+    "sourceId": "generated-coursework-atlas-v42",
+    "sourceFile": "/assets/v42/boss/sources/coursework-atlas-master-v2.png",
+    "sourceCrop": [
+      519,
+      106,
+      803,
+      385
+    ],
+    "foregroundCrop": [
+      17,
+      19,
+      263,
+      261
+    ],
+    "contentPlacement": [
+      16,
+      20,
+      224,
+      220
+    ],
+    "sourceSha256": "fa159fd1bd1a6474a45a0bf427985e40ba2609f32397d376565be1bd0df270a8",
+    "transparent": true,
+    "note": "Original built-in imagegen art; inspected bounds, disconnected alpha-gutter speckles removed, retained true foreground alpha, nearest-neighbor normalization. No official logo or baked words."
+  },
+  {
+    "key": "v42-work-group",
+    "url": "/assets/v42/boss/work-group.png",
+    "width": 256,
+    "height": 256,
+    "baseline": 240,
+    "sourceId": "generated-coursework-atlas-v42",
+    "sourceFile": "/assets/v42/boss/sources/coursework-atlas-master-v2.png",
+    "sourceCrop": [
+      935,
+      117,
+      1226,
+      385
+    ],
+    "foregroundCrop": [
+      20,
+      23,
+      274,
+      246
+    ],
+    "contentPlacement": [
+      16,
+      43,
+      224,
+      197
+    ],
+    "sourceSha256": "fa159fd1bd1a6474a45a0bf427985e40ba2609f32397d376565be1bd0df270a8",
+    "transparent": true,
+    "note": "Original built-in imagegen art; inspected bounds, disconnected alpha-gutter speckles removed, retained true foreground alpha, nearest-neighbor normalization. No official logo or baked words."
+  },
+  {
+    "key": "v42-work-presentation",
+    "url": "/assets/v42/boss/work-presentation.png",
+    "width": 256,
+    "height": 256,
+    "baseline": 240,
+    "sourceId": "generated-coursework-atlas-v42",
+    "sourceFile": "/assets/v42/boss/sources/coursework-atlas-master-v2.png",
+    "sourceCrop": [
+      1328,
+      114,
+      1652,
+      390
+    ],
+    "foregroundCrop": [
+      20,
+      22,
+      294,
+      254
+    ],
+    "contentPlacement": [
+      16,
+      50,
+      224,
+      190
+    ],
+    "sourceSha256": "fa159fd1bd1a6474a45a0bf427985e40ba2609f32397d376565be1bd0df270a8",
+    "transparent": true,
+    "note": "Original built-in imagegen art; inspected bounds, disconnected alpha-gutter speckles removed, retained true foreground alpha, nearest-neighbor normalization. No official logo or baked words."
+  },
+  {
+    "key": "v42-work-case",
+    "url": "/assets/v42/boss/work-case.png",
+    "width": 256,
+    "height": 256,
+    "baseline": 240,
+    "sourceId": "generated-coursework-atlas-v42",
+    "sourceFile": "/assets/v42/boss/sources/coursework-atlas-master-v2.png",
+    "sourceCrop": [
+      115,
+      498,
+      403,
+      780
+    ],
+    "foregroundCrop": [
+      23,
+      24,
+      269,
+      263
+    ],
+    "contentPlacement": [
+      16,
+      22,
+      224,
+      218
+    ],
+    "sourceSha256": "fa159fd1bd1a6474a45a0bf427985e40ba2609f32397d376565be1bd0df270a8",
+    "transparent": true,
+    "note": "Original built-in imagegen art; inspected bounds, disconnected alpha-gutter speckles removed, retained true foreground alpha, nearest-neighbor normalization. No official logo or baked words."
+  },
+  {
+    "key": "v42-work-review",
+    "url": "/assets/v42/boss/work-review.png",
+    "width": 256,
+    "height": 256,
+    "baseline": 240,
+    "sourceId": "generated-coursework-atlas-v42",
+    "sourceFile": "/assets/v42/boss/sources/coursework-atlas-master-v2.png",
+    "sourceCrop": [
+      525,
+      490,
+      801,
+      785
+    ],
+    "foregroundCrop": [
+      31,
+      18,
+      253,
+      272
+    ],
+    "contentPlacement": [
+      30,
+      16,
+      196,
+      224
+    ],
+    "sourceSha256": "fa159fd1bd1a6474a45a0bf427985e40ba2609f32397d376565be1bd0df270a8",
+    "transparent": true,
+    "note": "Original built-in imagegen art; inspected bounds, disconnected alpha-gutter speckles removed, retained true foreground alpha, nearest-neighbor normalization. No official logo or baked words."
+  },
+  {
+    "key": "v42-work-final",
+    "url": "/assets/v42/boss/work-final.png",
+    "width": 256,
+    "height": 256,
+    "baseline": 240,
+    "sourceId": "generated-coursework-atlas-v42",
+    "sourceFile": "/assets/v42/boss/sources/coursework-atlas-master-v2.png",
+    "sourceCrop": [
+      931,
+      505,
+      1228,
+      785
+    ],
+    "foregroundCrop": [
+      24,
+      19,
+      278,
+      257
+    ],
+    "contentPlacement": [
+      16,
+      30,
+      224,
+      210
+    ],
+    "sourceSha256": "fa159fd1bd1a6474a45a0bf427985e40ba2609f32397d376565be1bd0df270a8",
+    "transparent": true,
+    "note": "Original built-in imagegen art; inspected bounds, disconnected alpha-gutter speckles removed, retained true foreground alpha, nearest-neighbor normalization. No official logo or baked words."
+  },
+  {
+    "key": "v42-work-reading",
+    "url": "/assets/v42/boss/work-reading.png",
+    "width": 256,
+    "height": 256,
+    "baseline": 240,
+    "sourceId": "generated-coursework-atlas-v42",
+    "sourceFile": "/assets/v42/boss/sources/coursework-atlas-master-v2.png",
+    "sourceCrop": [
+      1334,
+      507,
+      1654,
+      778
+    ],
+    "foregroundCrop": [
+      24,
+      19,
+      297,
+      254
+    ],
+    "contentPlacement": [
+      16,
+      47,
+      224,
+      193
+    ],
+    "sourceSha256": "fa159fd1bd1a6474a45a0bf427985e40ba2609f32397d376565be1bd0df270a8",
+    "transparent": true,
+    "note": "Original built-in imagegen art; inspected bounds, disconnected alpha-gutter speckles removed, retained true foreground alpha, nearest-neighbor normalization. No official logo or baked words."
+  }
+]

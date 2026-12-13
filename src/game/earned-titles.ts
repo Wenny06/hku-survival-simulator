@@ -1,0 +1,37 @@
+export const EARNED_TITLES = {
+ 'campus-companion':{en:'A Little Help, A Long Way',zh:'借一阵顺风'},
+ 'campus-story':{en:'Campus Story Collector',zh:'校园故事收藏家'},
+ 'fully-recharged':{en:'Fully Recharged Scholar',zh:'满电学者'},
+ 'power-nap':{en:'Power Nap Professional',zh:'午睡高手'},
+ 'on-the-mend':{en:'Battery on the Mend',zh:'电量回升中'},
+ 'on-reserves':{en:'Running on Reserves',zh:'低电量生存者'},
+ 'needs-a-nap':{en:'Still Needs a Nap',zh:'还需要补一觉'},
+ 'hku-legend':{en:'HKU Campus Legend',zh:'港大校园传说'},
+ 'campus-pro':{en:'Campus Survival Pro',zh:'校园生存专家'},
+ 'morning-survivor':{en:'Certified Morning Survivor',zh:'认证早课生还者'},
+ 'determined-student':{en:'The Determined Student',zh:'不服输的同学'},
+ 'against-the-odds':{en:'Against All Odds',zh:'逆风翻盘王'},
+ 'first-day':{en:'First Day, Still Here',zh:'第一天，活下来了'},
+ 'retry-five':{en:'Resilience Rookie',zh:'越挫越勇新同学'},
+ 'retry-ten':{en:'Professional Restarter',zh:'重开专业户'},
+ 'boss-three':{en:'Buried in Coursework',zh:'作业土拨鼠'},
+ 'boss-ten':{en:'Deadline Frequent Flyer',zh:'DDL常旅客'},
+ 'water-eight':{en:'Hydration Specialist',zh:'水杯不离手'},
+ 'water-twenty':{en:'Honorary Water Cooler',zh:'人形饮水机'},
+ 'sleep-thirty':{en:'Power Nap Society',zh:'补觉研究会'},
+ 'food-ten':{en:'Breakfast Enthusiast',zh:'早餐永动机'},
+ 'burgers-five':{en:'Burger Scholar',zh:'汉堡学者'},
+ 'rescued-three':{en:'Last-Second Genius',zh:'临场急智王'},
+ 'caught-eating':{en:'Caught with a Bite',zh:'嘴里有证据'},
+ 'caught-sleeping':{en:'Dreaming in Lecture',zh:'梦里也在上课'},
+ 'help-five':{en:'Campus Good Samaritan',zh:'校园热心肠'},
+ 'work-fifty':{en:'Paper Shredder Club',zh:'作业粉碎俱乐部'},
+ 'both-campuses':{en:'Two-Campus Explorer',zh:'双校区探险家'},
+ 'clean-day':{en:'One-Take Wonder',zh:'一命通关选手'},
+ 'all-five':{en:'Five-Star All-Rounder',zh:'全科五星王'},
+ 'five-days':{en:'Campus Regular',zh:'校园熟面孔'},
+} as const;
+export type EarnedTitleId=keyof typeof EARNED_TITLES;
+export function earnedTitleId(energy:number):EarnedTitleId{
+ return energy>=100?'fully-recharged':energy>=75?'power-nap':energy>=40?'on-the-mend':energy>0?'on-reserves':'needs-a-nap';
+}

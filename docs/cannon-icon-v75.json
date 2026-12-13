@@ -1,0 +1,13 @@
+{
+  "asset": "/assets/v75/cannon-icon.png",
+  "key": "v50-icon-cannon",
+  "generator": "Built-in image_gen.imagegen",
+  "transparent_background": true,
+  "source_file": "generated_images/exec-beb4a638-2d7c-4e57-920c-0882b664b128.png",
+  "size": [
+    1254,
+    1254
+  ],
+  "postprocessing": "None. Original generated RGBA PNG copied into project without raster modification.",
+  "prompt": "Use case: stylized-concept. Asset type: one isolated premium skill icon for a bright cozy campus pixel RPG. Primary request: a charming fantasy field cannon, a magical little Italian-cannon skill, rendered as a compact polished pixel-art inventory emblem. A single short stout mint-teal cannon barrel points diagonally toward the upper right, with warm amber-gold metal bands and a dark round muzzle, mounted on a little charcoal-and-amber carriage with two small rounded wheels, one wheel clearly visible and the far wheel partly behind. Toy-like heroic proportions, crisp fine dark stepped pixel outlines, rich hand-painted pixel highlights, matching a premium magical ant-with-backpack emblem or jeweled-shield RPG icon family. Three small glowing amber-gold projectile orbs form one short arc above and to the right of the muzzle to signify three shots, each distinct and easily counted. A restrained mint-and-gold energy ring and a few tiny lavender/gold sparkles frame the cannon without obscuring it. Center the complete emblem with generous transparent padding; every wheel, barrel and orb fully inside the square. Bright teal, warm amber gold, cream highlights, charcoal outlines and subtle lilac accents. Readable at160px. Truly transparent background, no opaque square, no scenery, no floor, no shadow panel. No text, letters, numbers, flags, national emblems, logos, watermark, people or faces; no superhero costume imagery. Exactly one cannon, no extra weapons. This is a cute fictional game skill icon, not a realistic weapons diagram."
+}

@@ -1,0 +1,1172 @@
+[
+  {
+    "url": "/assets/v47/cast-a/char-U01-class_thinking.png",
+    "clip": [
+      0,
+      0,
+      315,
+      320
+    ],
+    "sourceSHA256": "e5e9258f8e66093683d38d0310b0a71ef012ce75bc34cb77f79acb359aace69f",
+    "removedOpaquePixels": 95,
+    "retainedMainComponentPixels": 56499,
+    "retainedBoundsPixels": [
+      53,
+      7,
+      306,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U01-class_eat_cola-0.png",
+    "clip": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "sourceSHA256": "d157581b47c7bb39e77f53afec83d2e739d51f922d43ecf651d5da66e2e3586b",
+    "removedOpaquePixels": 230,
+    "retainedMainComponentPixels": 57009,
+    "retainedBoundsPixels": [
+      50,
+      13,
+      313,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U01-class_eat_cola-1.png",
+    "clip": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "sourceSHA256": "accf7265bac5dc2080046e390c192290c49880b3fc94587f52dab3e90d96054d",
+    "removedOpaquePixels": 230,
+    "retainedMainComponentPixels": 57009,
+    "retainedBoundsPixels": [
+      50,
+      12,
+      313,
+      311
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U01-class_eat_burger-0.png",
+    "clip": [
+      60,
+      0,
+      324,
+      320
+    ],
+    "sourceSHA256": "f8bf830ce3097396d9fab95ab5aa797d265948feecc5f578eebae479a1ea42ed",
+    "removedOpaquePixels": 13,
+    "retainedMainComponentPixels": 56870,
+    "retainedBoundsPixels": [
+      68,
+      15,
+      331,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U01-class_eat_burger-1.png",
+    "clip": [
+      60,
+      0,
+      324,
+      320
+    ],
+    "sourceSHA256": "86134d6918135c3d392f59f5206ff10aae28ffb62d6facc97cd77a466794fa21",
+    "removedOpaquePixels": 13,
+    "retainedMainComponentPixels": 56870,
+    "retainedBoundsPixels": [
+      68,
+      14,
+      331,
+      311
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U02-class_eat_burger-0.png",
+    "clip": [
+      78,
+      0,
+      306,
+      320
+    ],
+    "sourceSHA256": "7e5221c97681d76ba1390898b6c3b0f36c8c8edd9280a975d35e2b235b499854",
+    "removedOpaquePixels": 91,
+    "retainedMainComponentPixels": 48816,
+    "retainedBoundsPixels": [
+      83,
+      18,
+      312,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U02-class_eat_burger-1.png",
+    "clip": [
+      78,
+      0,
+      306,
+      320
+    ],
+    "sourceSHA256": "a70811d81d9313ece6fee958a96e902ea06394e2680fac3770c959b1be292489",
+    "removedOpaquePixels": 91,
+    "retainedMainComponentPixels": 48816,
+    "retainedBoundsPixels": [
+      83,
+      17,
+      312,
+      311
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U02-class_eat_cola-0.png",
+    "clip": [
+      0,
+      0,
+      291,
+      320
+    ],
+    "sourceSHA256": "1ba958ba7f629fb511f51a721c1f5f6fa4de34f3d87f79784de1fd56be60a363",
+    "removedOpaquePixels": 1168,
+    "retainedMainComponentPixels": 46059,
+    "retainedBoundsPixels": [
+      66,
+      16,
+      287,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U02-class_eat_cola-1.png",
+    "clip": [
+      0,
+      0,
+      291,
+      320
+    ],
+    "sourceSHA256": "e5f4e7afc9553c5850b0be13a497a31ca7ebdf5b48349b2f81bd73968e2c456f",
+    "removedOpaquePixels": 1168,
+    "retainedMainComponentPixels": 46059,
+    "retainedBoundsPixels": [
+      66,
+      15,
+      287,
+      311
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U02-class_thinking.png",
+    "clip": [
+      0,
+      0,
+      305,
+      320
+    ],
+    "sourceSHA256": "aa8e1131a033166e9a0163a1db22b50de918bde271b8a41b7ba05a7664f106db",
+    "removedOpaquePixels": 33,
+    "retainedMainComponentPixels": 47746,
+    "retainedBoundsPixels": [
+      69,
+      22,
+      298,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U03-class_book.png",
+    "clip": [
+      0,
+      20,
+      384,
+      300
+    ],
+    "sourceSHA256": "a8fff06ff25b71b039f17dcc0c6fac1a904930ad12002a6c66b31f4c27016554",
+    "removedOpaquePixels": 245,
+    "retainedMainComponentPixels": 31873,
+    "retainedBoundsPixels": [
+      87,
+      76,
+      297,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U03-packing0.png",
+    "clip": [
+      0,
+      20,
+      384,
+      300
+    ],
+    "sourceSHA256": "a8fff06ff25b71b039f17dcc0c6fac1a904930ad12002a6c66b31f4c27016554",
+    "removedOpaquePixels": 245,
+    "retainedMainComponentPixels": 31873,
+    "retainedBoundsPixels": [
+      87,
+      76,
+      297,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U03-class_laptop.png",
+    "clip": [
+      0,
+      20,
+      384,
+      300
+    ],
+    "sourceSHA256": "7a1a64a90fb1ad91c892fa272a2d1d3b093fb6cfca64280a95ee940bb71c2fa1",
+    "removedOpaquePixels": 107,
+    "retainedMainComponentPixels": 32453,
+    "retainedBoundsPixels": [
+      84,
+      72,
+      299,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U03-class_eat_cola-0.png",
+    "clip": [
+      0,
+      0,
+      300,
+      320
+    ],
+    "sourceSHA256": "ce8c42ee19f1f2d2afd18cee460210aba86d6ecf312e46e5ce6444fbd6b20fc9",
+    "removedOpaquePixels": 1687,
+    "retainedMainComponentPixels": 49548,
+    "retainedBoundsPixels": [
+      50,
+      7,
+      292,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U03-class_eat_cola-1.png",
+    "clip": [
+      0,
+      0,
+      300,
+      320
+    ],
+    "sourceSHA256": "8c765e797b45b856909e7c111cfdc319c5ff2e1fa8f3af8522be9a8a8d68e7c2",
+    "removedOpaquePixels": 1687,
+    "retainedMainComponentPixels": 49548,
+    "retainedBoundsPixels": [
+      50,
+      6,
+      292,
+      311
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U03-class_thinking.png",
+    "clip": [
+      0,
+      0,
+      300,
+      320
+    ],
+    "sourceSHA256": "184233223577d1e291573e0019903bba54092686a74e2ce0332546c3d4ed3b34",
+    "removedOpaquePixels": 184,
+    "retainedMainComponentPixels": 49158,
+    "retainedBoundsPixels": [
+      55,
+      15,
+      291,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U03-top_down0.png",
+    "clip": [
+      0,
+      20,
+      128,
+      140
+    ],
+    "sourceSHA256": "5842e395046b43725e1ee20be8414258c8d6748f8f642550c42f9e402b2ef2aa",
+    "removedOpaquePixels": 13,
+    "retainedMainComponentPixels": 5708,
+    "retainedBoundsPixels": [
+      29,
+      34,
+      98,
+      156
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U03-top_down1.png",
+    "clip": [
+      0,
+      20,
+      128,
+      140
+    ],
+    "sourceSHA256": "4f6ef06e1eb3ac74f9384658b01eb44b3f7179fce3f7bf08df27b4a073fa1b5b",
+    "removedOpaquePixels": 13,
+    "retainedMainComponentPixels": 5708,
+    "retainedBoundsPixels": [
+      29,
+      33,
+      98,
+      155
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U03-top_left0.png",
+    "clip": [
+      0,
+      20,
+      128,
+      140
+    ],
+    "sourceSHA256": "0e2165296c23846be374a71befd6088d4701c0aaeef484a2e6f0903468fdb5cf",
+    "removedOpaquePixels": 14,
+    "retainedMainComponentPixels": 4712,
+    "retainedBoundsPixels": [
+      36,
+      35,
+      92,
+      156
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U03-top_left1.png",
+    "clip": [
+      0,
+      20,
+      128,
+      140
+    ],
+    "sourceSHA256": "944b0db7b557970731ace78a660fbc3f8209b861a89317862ce668e6ab6eaf45",
+    "removedOpaquePixels": 14,
+    "retainedMainComponentPixels": 4712,
+    "retainedBoundsPixels": [
+      36,
+      34,
+      92,
+      155
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-class_book.png",
+    "clip": [
+      0,
+      35,
+      384,
+      285
+    ],
+    "sourceSHA256": "74db7a17e8182d4c203ea29ec9736172cf4ee4dfde24845f4b202724b204d7e5",
+    "removedOpaquePixels": 1840,
+    "retainedMainComponentPixels": 35227,
+    "retainedBoundsPixels": [
+      93,
+      58,
+      291,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-packing0.png",
+    "clip": [
+      0,
+      35,
+      384,
+      285
+    ],
+    "sourceSHA256": "74db7a17e8182d4c203ea29ec9736172cf4ee4dfde24845f4b202724b204d7e5",
+    "removedOpaquePixels": 1840,
+    "retainedMainComponentPixels": 35227,
+    "retainedBoundsPixels": [
+      93,
+      58,
+      291,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-class_laptop.png",
+    "clip": [
+      0,
+      35,
+      384,
+      285
+    ],
+    "sourceSHA256": "f080c85c9c7baaa763f9c8d3ba16b2f940c75752ee896166c1b432fa27c107ba",
+    "removedOpaquePixels": 836,
+    "retainedMainComponentPixels": 36517,
+    "retainedBoundsPixels": [
+      83,
+      61,
+      300,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-class_eat_cola-0.png",
+    "clip": [
+      0,
+      0,
+      275,
+      320
+    ],
+    "sourceSHA256": "dd9336034ee250557d8f58ee4b068268d15b26d43808ade10abfdea5b60b264d",
+    "removedOpaquePixels": 3497,
+    "retainedMainComponentPixels": 47636,
+    "retainedBoundsPixels": [
+      52,
+      11,
+      262,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-class_eat_cola-1.png",
+    "clip": [
+      0,
+      0,
+      275,
+      320
+    ],
+    "sourceSHA256": "709eadbcb40e4a72860ac1e555839e033cbc412b9970af631e325606f4f656b0",
+    "removedOpaquePixels": 3497,
+    "retainedMainComponentPixels": 47636,
+    "retainedBoundsPixels": [
+      52,
+      10,
+      262,
+      311
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-class_eat_fries-0.png",
+    "clip": [
+      0,
+      0,
+      305,
+      320
+    ],
+    "sourceSHA256": "6fd1ae0705226c7928aeed1254573762ebee96729c26afe8b7734b4a9fb198b4",
+    "removedOpaquePixels": 384,
+    "retainedMainComponentPixels": 51978,
+    "retainedBoundsPixels": [
+      56,
+      12,
+      292,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-class_eat_fries-1.png",
+    "clip": [
+      0,
+      0,
+      305,
+      320
+    ],
+    "sourceSHA256": "a317d2444662cb370763c35afd6215ae94c4b139b358003b28095d401cfdac2b",
+    "removedOpaquePixels": 384,
+    "retainedMainComponentPixels": 51978,
+    "retainedBoundsPixels": [
+      56,
+      11,
+      292,
+      311
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-class_sleep.png",
+    "clip": [
+      66,
+      0,
+      318,
+      320
+    ],
+    "sourceSHA256": "e4cb8ba7ef321712f7dc35a071562b604809d721cdcfac0b664646b589d0d4f8",
+    "removedOpaquePixels": 808,
+    "retainedMainComponentPixels": 36420,
+    "retainedBoundsPixels": [
+      68,
+      109,
+      331,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-class_tired.png",
+    "clip": [
+      66,
+      0,
+      318,
+      320
+    ],
+    "sourceSHA256": "e4cb8ba7ef321712f7dc35a071562b604809d721cdcfac0b664646b589d0d4f8",
+    "removedOpaquePixels": 808,
+    "retainedMainComponentPixels": 36420,
+    "retainedBoundsPixels": [
+      68,
+      109,
+      331,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-class_thinking.png",
+    "clip": [
+      0,
+      0,
+      280,
+      320
+    ],
+    "sourceSHA256": "08b3275f06aead2d1f91fb0ce4e3c71f19c91ab334c7e05d855723b3863f18cb",
+    "removedOpaquePixels": 1851,
+    "retainedMainComponentPixels": 48811,
+    "retainedBoundsPixels": [
+      58,
+      8,
+      258,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-class_eat_burger-0.png",
+    "clip": [
+      72,
+      0,
+      312,
+      320
+    ],
+    "sourceSHA256": "f6f1d62dac18e13c22e128061b0ebd20aac94a1ce13e9632d1536e6aa204b2c6",
+    "removedOpaquePixels": 14,
+    "retainedMainComponentPixels": 53521,
+    "retainedBoundsPixels": [
+      81,
+      7,
+      319,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-class_eat_burger-1.png",
+    "clip": [
+      72,
+      0,
+      312,
+      320
+    ],
+    "sourceSHA256": "3fba90a977dbe327d0b9ac37721350010d2d8cffa47a1bd859c66210d0073cb0",
+    "removedOpaquePixels": 14,
+    "retainedMainComponentPixels": 53521,
+    "retainedBoundsPixels": [
+      81,
+      6,
+      319,
+      311
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-top_down0.png",
+    "clip": [
+      0,
+      20,
+      128,
+      140
+    ],
+    "sourceSHA256": "756a2062277d19f10cdc4891eed4e98318f1012b60b2f26fe0115761342cb262",
+    "removedOpaquePixels": 183,
+    "retainedMainComponentPixels": 5314,
+    "retainedBoundsPixels": [
+      29,
+      47,
+      99,
+      156
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-top_down1.png",
+    "clip": [
+      0,
+      20,
+      128,
+      140
+    ],
+    "sourceSHA256": "04638e0e73ad74a0318865eb918ddc807370de27069e6eac42e844031deb6768",
+    "removedOpaquePixels": 183,
+    "retainedMainComponentPixels": 5314,
+    "retainedBoundsPixels": [
+      29,
+      46,
+      99,
+      155
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-top_left0.png",
+    "clip": [
+      0,
+      20,
+      128,
+      140
+    ],
+    "sourceSHA256": "786fd980f6c744eaf6a100f81094f8d6c1b0415927ab10ff62d13b1c86709450",
+    "removedOpaquePixels": 92,
+    "retainedMainComponentPixels": 4777,
+    "retainedBoundsPixels": [
+      33,
+      45,
+      95,
+      156
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-top_left1.png",
+    "clip": [
+      0,
+      20,
+      128,
+      140
+    ],
+    "sourceSHA256": "c7a2361775ac8fdd65c5f4370042349233243598b96ab79b769eaa68cd8e9874",
+    "removedOpaquePixels": 92,
+    "retainedMainComponentPixels": 4777,
+    "retainedBoundsPixels": [
+      33,
+      44,
+      95,
+      155
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-top_right0.png",
+    "clip": [
+      0,
+      20,
+      128,
+      140
+    ],
+    "sourceSHA256": "c56989b02e324b931923d2766cd6b960d7607e0ab34e98819c2606bc0fd53d09",
+    "removedOpaquePixels": 45,
+    "retainedMainComponentPixels": 4992,
+    "retainedBoundsPixels": [
+      31,
+      47,
+      95,
+      156
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-top_right1.png",
+    "clip": [
+      0,
+      20,
+      128,
+      140
+    ],
+    "sourceSHA256": "c0b98118152c90ba621e5cf70beab251e197c2c3173cb963c0fcf49bf78c0983",
+    "removedOpaquePixels": 45,
+    "retainedMainComponentPixels": 4992,
+    "retainedBoundsPixels": [
+      31,
+      46,
+      95,
+      155
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U04-victory.png",
+    "clip": [
+      0,
+      0,
+      180,
+      288
+    ],
+    "sourceSHA256": "acd73761d786e7203c7e121e39acada89a1cf5290face712bba463410cc7a465",
+    "removedOpaquePixels": 34,
+    "retainedMainComponentPixels": 20751,
+    "retainedBoundsPixels": [
+      7,
+      10,
+      141,
+      282
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U05-class_bend.png",
+    "clip": [
+      0,
+      0,
+      312,
+      320
+    ],
+    "sourceSHA256": "9d55ecd4afcdd96e822ce4f0a758814a9242fe851ab8449b71deb63df6f651cf",
+    "removedOpaquePixels": 134,
+    "retainedMainComponentPixels": 42326,
+    "retainedBoundsPixels": [
+      64,
+      4,
+      307,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U05-packing2.png",
+    "clip": [
+      0,
+      0,
+      312,
+      320
+    ],
+    "sourceSHA256": "9d55ecd4afcdd96e822ce4f0a758814a9242fe851ab8449b71deb63df6f651cf",
+    "removedOpaquePixels": 134,
+    "retainedMainComponentPixels": 42326,
+    "retainedBoundsPixels": [
+      64,
+      4,
+      307,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U05-class_eat_cola-0.png",
+    "clip": [
+      0,
+      0,
+      298,
+      320
+    ],
+    "sourceSHA256": "1754bdcb29495b558b13481cfbf27ff81f810f7d0421c8208c12bcb143edb362",
+    "removedOpaquePixels": 624,
+    "retainedMainComponentPixels": 46736,
+    "retainedBoundsPixels": [
+      63,
+      12,
+      289,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U05-class_eat_cola-1.png",
+    "clip": [
+      0,
+      0,
+      298,
+      320
+    ],
+    "sourceSHA256": "920d660cb7b86b87733b328c006ea1d052eb71f4e71b21a3cca1b27ea39e7608",
+    "removedOpaquePixels": 624,
+    "retainedMainComponentPixels": 46736,
+    "retainedBoundsPixels": [
+      63,
+      11,
+      289,
+      311
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U05-class_thinking.png",
+    "clip": [
+      0,
+      0,
+      300,
+      320
+    ],
+    "sourceSHA256": "dcf3746cc59bfd9847db1bc3b56c635c813529efe8d52f7907a75a4135369368",
+    "removedOpaquePixels": 163,
+    "retainedMainComponentPixels": 47279,
+    "retainedBoundsPixels": [
+      70,
+      4,
+      290,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U05-class_book.png",
+    "clip": [
+      71,
+      0,
+      313,
+      320
+    ],
+    "sourceSHA256": "a255dc500b9fc872ecf06c91a047cdaeed17652ee4fbf762ccfe508e322777db",
+    "removedOpaquePixels": 59,
+    "retainedMainComponentPixels": 49768,
+    "retainedBoundsPixels": [
+      74,
+      16,
+      319,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U05-packing0.png",
+    "clip": [
+      71,
+      0,
+      313,
+      320
+    ],
+    "sourceSHA256": "a255dc500b9fc872ecf06c91a047cdaeed17652ee4fbf762ccfe508e322777db",
+    "removedOpaquePixels": 59,
+    "retainedMainComponentPixels": 49768,
+    "retainedBoundsPixels": [
+      74,
+      16,
+      319,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U05-class_eat_burger-0.png",
+    "clip": [
+      0,
+      0,
+      312,
+      320
+    ],
+    "sourceSHA256": "0b4bf5477b60ada7ed8064da07ceaaa0d547715d8b9e69fd113faea1770684af",
+    "removedOpaquePixels": 63,
+    "retainedMainComponentPixels": 49766,
+    "retainedBoundsPixels": [
+      62,
+      12,
+      296,
+      312
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-a/char-U05-class_eat_burger-1.png",
+    "clip": [
+      0,
+      0,
+      312,
+      320
+    ],
+    "sourceSHA256": "6754391da98d89eb17a41f8ff289c9b87f356b822b7b08b950ca3d9b51941bf6",
+    "removedOpaquePixels": 63,
+    "retainedMainComponentPixels": 49766,
+    "retainedBoundsPixels": [
+      62,
+      11,
+      296,
+      311
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U07-lying_sleep.png",
+    "clip": [
+      0,
+      0,
+      225,
+      144
+    ],
+    "sourceSHA256": "f639eeb54b7af7c4b7087279b85d3a9e22a3aac77f63afb5e68031588b6d3f1b",
+    "removedOpaquePixels": 857,
+    "retainedMainComponentPixels": 20818,
+    "retainedBoundsPixels": [
+      0,
+      0,
+      212,
+      144
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U08-class_sleep.png",
+    "clip": [
+      0,
+      0,
+      315,
+      320
+    ],
+    "sourceSHA256": "e9fde4ff7d7f29f7c46cba75bd41a61ecc544599cde243fe08de4f904d849a5d",
+    "removedOpaquePixels": 1979,
+    "retainedMainComponentPixels": 37633,
+    "retainedBoundsPixels": [
+      12,
+      77,
+      297,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U08-class_tired.png",
+    "clip": [
+      0,
+      0,
+      315,
+      320
+    ],
+    "sourceSHA256": "e9fde4ff7d7f29f7c46cba75bd41a61ecc544599cde243fe08de4f904d849a5d",
+    "removedOpaquePixels": 1979,
+    "retainedMainComponentPixels": 37633,
+    "retainedBoundsPixels": [
+      12,
+      77,
+      297,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U08-class_called.png",
+    "clip": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "sourceSHA256": "72e5f13e40f8fddcf52cfa636d75cbd3830a8a0583aa601a44d7ef96565ec84a",
+    "removedOpaquePixels": 217,
+    "retainedMainComponentPixels": 49308,
+    "retainedBoundsPixels": [
+      12,
+      39,
+      299,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U08-class_hungry.png",
+    "clip": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "sourceSHA256": "72e5f13e40f8fddcf52cfa636d75cbd3830a8a0583aa601a44d7ef96565ec84a",
+    "removedOpaquePixels": 217,
+    "retainedMainComponentPixels": 49308,
+    "retainedBoundsPixels": [
+      12,
+      39,
+      299,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U08-class_thinking.png",
+    "clip": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "sourceSHA256": "72e5f13e40f8fddcf52cfa636d75cbd3830a8a0583aa601a44d7ef96565ec84a",
+    "removedOpaquePixels": 217,
+    "retainedMainComponentPixels": 49308,
+    "retainedBoundsPixels": [
+      12,
+      39,
+      299,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U08-class_eat_cola-0.png",
+    "clip": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "sourceSHA256": "61e3f43b2a6c0c28ba715f1be655f922ad73a8dba2f611a9d5a0af6c93a6edf5",
+    "removedOpaquePixels": 2207,
+    "retainedMainComponentPixels": 46296,
+    "retainedBoundsPixels": [
+      12,
+      41,
+      296,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U08-class_eat_cola-1.png",
+    "clip": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "sourceSHA256": "61e3f43b2a6c0c28ba715f1be655f922ad73a8dba2f611a9d5a0af6c93a6edf5",
+    "removedOpaquePixels": 2207,
+    "retainedMainComponentPixels": 46296,
+    "retainedBoundsPixels": [
+      12,
+      41,
+      296,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U08-lying_sleep.png",
+    "clip": [
+      0,
+      0,
+      212,
+      139
+    ],
+    "sourceSHA256": "b3aa11eee333ee30c7ffbe82da8b2e12ae817395db01606d6c09503073640dce",
+    "removedOpaquePixels": 1516,
+    "retainedMainComponentPixels": 20165,
+    "retainedBoundsPixels": [
+      0,
+      0,
+      199,
+      139
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U09-class_sleep.png",
+    "clip": [
+      0,
+      0,
+      310,
+      320
+    ],
+    "sourceSHA256": "f7ffcde868488d0c33f2010b39f45cb284e6ced5c3c8ccc2b94dc1b79a178e25",
+    "removedOpaquePixels": 1866,
+    "retainedMainComponentPixels": 38528,
+    "retainedBoundsPixels": [
+      12,
+      98,
+      295,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U09-class_tired.png",
+    "clip": [
+      0,
+      0,
+      310,
+      320
+    ],
+    "sourceSHA256": "f7ffcde868488d0c33f2010b39f45cb284e6ced5c3c8ccc2b94dc1b79a178e25",
+    "removedOpaquePixels": 1866,
+    "retainedMainComponentPixels": 38528,
+    "retainedBoundsPixels": [
+      12,
+      98,
+      295,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U09-class_called.png",
+    "clip": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "sourceSHA256": "ab32e979fdf3e18db98a1ba9e8f95f5b6b6415b51c4a7a2dad8de467603c34ad",
+    "removedOpaquePixels": 615,
+    "retainedMainComponentPixels": 49686,
+    "retainedBoundsPixels": [
+      12,
+      25,
+      296,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U09-class_hungry.png",
+    "clip": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "sourceSHA256": "ab32e979fdf3e18db98a1ba9e8f95f5b6b6415b51c4a7a2dad8de467603c34ad",
+    "removedOpaquePixels": 615,
+    "retainedMainComponentPixels": 49686,
+    "retainedBoundsPixels": [
+      12,
+      25,
+      296,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U09-class_thinking.png",
+    "clip": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "sourceSHA256": "ab32e979fdf3e18db98a1ba9e8f95f5b6b6415b51c4a7a2dad8de467603c34ad",
+    "removedOpaquePixels": 615,
+    "retainedMainComponentPixels": 49686,
+    "retainedBoundsPixels": [
+      12,
+      25,
+      296,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U09-class_eat_cola-0.png",
+    "clip": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "sourceSHA256": "b2bf6debbdae51e8a30d4c366d781dfedee3fa97e4e9a879166e5cc4d7d7f56b",
+    "removedOpaquePixels": 1035,
+    "retainedMainComponentPixels": 49465,
+    "retainedBoundsPixels": [
+      12,
+      16,
+      297,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U09-class_eat_cola-1.png",
+    "clip": [
+      0,
+      0,
+      320,
+      320
+    ],
+    "sourceSHA256": "b2bf6debbdae51e8a30d4c366d781dfedee3fa97e4e9a879166e5cc4d7d7f56b",
+    "removedOpaquePixels": 1035,
+    "retainedMainComponentPixels": 49465,
+    "retainedBoundsPixels": [
+      12,
+      16,
+      297,
+      316
+    ]
+  },
+  {
+    "url": "/assets/v47/cast-b/U09-lying_sleep.png",
+    "clip": [
+      0,
+      0,
+      185,
+      122
+    ],
+    "sourceSHA256": "8aaeb01dc07b04701377e2a669a52cf536f109c42a9d10afb3979cfea223af65",
+    "removedOpaquePixels": 2828,
+    "retainedMainComponentPixels": 15391,
+    "retainedBoundsPixels": [
+      0,
+      0,
+      168,
+      122
+    ]
+  }
+]

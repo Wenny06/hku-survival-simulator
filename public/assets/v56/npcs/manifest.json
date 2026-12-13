@@ -1,0 +1,31 @@
+[
+  {
+    "key": "v56-event-stray-kitten",
+    "url": "/assets/v56/npcs/stray-kitten.png",
+    "width": 256,
+    "height": 256,
+    "sourceId": "V56-original-stray-kitten",
+    "baseline": 250,
+    "displayWidth": 80,
+    "alphaBounds": [
+      19,
+      37,
+      246,
+      249
+    ],
+    "source_file": "public/assets/v56/npcs/sources/stray-kitten-master.png",
+    "source_dimensions": [
+      1312,
+      1199
+    ],
+    "source_bbox": [
+      0,
+      27,
+      1282,
+      1183
+    ],
+    "source_sha256": "e1a22c40144a39c64fd9784e0af237ca00e08fbf4ea2c9419ecdfae5a730832e",
+    "sha256": "a28f8260fdc157c7222196a1c7c38bb294c7763256346f0e0d77685c85ed20ae",
+    "provenance": "Original built-in image_gen; alpha crop, shared nearest-neighbour scale and transparent-canvas normalization only. No collar, human, scenery or baked text."
+  }
+]

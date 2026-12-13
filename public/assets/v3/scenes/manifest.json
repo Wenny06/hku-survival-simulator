@@ -1,0 +1,24 @@
+[
+  {
+    "key": "v3-arrival-admiralty",
+    "url": "/assets/v3/scenes/arrival-admiralty.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-arrival-admiralty-v3",
+    "sourceFile": "/assets/v3/scenes/sources/arrival-admiralty-master.png",
+    "note": "New complete generated arrival scene; Traditional Chinese station lettering is part of the generated tiled wall, not a code overlay.",
+    "stationText": "金鐘",
+    "englishText": "Admiralty"
+  },
+  {
+    "key": "v3-arrival-hku",
+    "url": "/assets/v3/scenes/arrival-hku.webp",
+    "width": 1280,
+    "height": 720,
+    "sourceId": "generated-arrival-hku-v3",
+    "sourceFile": "/assets/v3/scenes/sources/arrival-hku-master.png",
+    "note": "New complete generated arrival scene; Traditional Chinese station lettering is part of the generated tiled wall, not a code overlay.",
+    "stationText": "香港大學",
+    "englishText": "HKU"
+  }
+]

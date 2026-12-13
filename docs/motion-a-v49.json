@@ -1,0 +1,2363 @@
+{
+  "tool": "built-in image_gen",
+  "generations": [
+    {
+      "id": "U01",
+      "source": "public/assets/v49/motion-a/sources/U01-master.png",
+      "prompt": "Use case: identity-preserve. Asset type: production transparent pixel-art sprite atlas for HKU Survival Simulator.\nREFERENCE IMAGE: the attached approved character is the exact identity/style/outfit reference. Preserve every facial, hair, clothing, bag and accessory feature. Aurora: peach/blond long wavy hair, white pearl cardigan, amber pleated skirt, white tights, cream shoes, cream shoulder bag and small white feather angel wings.\nCreate ONE new clean atlas, wide landscape, EXACTLY 8 separate full-body poses in a 4-column by 2-row layout, with transparent generous gutters and no labels, no grid lines, no shadows, no background, no text.\nRead across row 1 then row 2: poses 1\u20136 are SIX GENUINELY DIFFERENT consecutive phases of one natural RIGHT-FACING RUN CYCLE. Camera is stable clean side view / slight 3/4, facing screen right in ALL six running poses. Phase 1 right-foot forward heel contact, phase 2 right-foot support recoil and left knee passing, phase 3 toe push-off with left knee lifted, phase 4 left foot forward contact (opposite legs to phase 1), phase 5 left-leg support recoil and right knee passing, phase 6 left toe push-off with right knee lifted (opposite phase 3). Arms swing opposite to the legs, elbows bend naturally. Feet visibly change. Keep torso lean, limb lengths, HEAD SIZE, face, costume lengths, bag size and body proportions stable across all six. Do not just shift or mirror two frames. Six distinct grounded running poses, athletic but gentle, not exaggerated leaps or squat legs.\nPose 7: full-body cheerful victory with a graceful PEACE hand sign, facing slightly toward camera.\nPose 8: full-body happy BAG-HUG celebration, hugging the existing approved bag against torso, natural arms and expression.\nAll eight characters must be the same size, same detailed 16-bit-inspired refined pixel illustration style as reference, crisp dark pixel outlines, beautiful readable face, consistent head-to-body ratio around 1:4.5. Never enlarge heads. Do not fuse fingers, duplicate limbs or change garments/accessories. Full hair, feet, wings and bag remain within their own cell. REAL transparent alpha. No white/checkerboard baked background.",
+      "generated": true,
+      "tool": "built-in image_gen",
+      "date": "2026-12-12",
+      "original_generation_path": "/workspace/scratch/f0d0931a00af/generated_images/exec-7826d1c2-6847-41dd-a6e9-8215ce75b201.png"
+    },
+    {
+      "id": "U02",
+      "source": "public/assets/v49/motion-a/sources/U02-master.png",
+      "prompt": "Use case: identity-preserve. Asset type: production transparent pixel-art sprite atlas for HKU Survival Simulator.\nREFERENCE IMAGE: the attached approved character is the exact identity/style/outfit reference. Preserve every facial, hair, clothing, bag and accessory feature. Celine: long black hair, jade-and-rose Qing-inspired embroidered ankle-length green gown with cream cuffs, green hair ornament, small cream embroidered shoulder bag.\nCreate ONE new clean atlas, wide landscape, EXACTLY 8 separate full-body poses in a 4-column by 2-row layout, with transparent generous gutters and no labels, no grid lines, no shadows, no background, no text.\nRead across row 1 then row 2: poses 1\u20136 are SIX GENUINELY DIFFERENT consecutive phases of one natural RIGHT-FACING RUN CYCLE. Camera is stable clean side view / slight 3/4, facing screen right in ALL six running poses. Phase 1 right-foot forward heel contact, phase 2 right-foot support recoil and left knee passing, phase 3 toe push-off with left knee lifted, phase 4 left foot forward contact (opposite legs to phase 1), phase 5 left-leg support recoil and right knee passing, phase 6 left toe push-off with right knee lifted (opposite phase 3). Arms swing opposite to the legs, elbows bend naturally. Feet visibly change. Keep torso lean, limb lengths, HEAD SIZE, face, costume lengths, bag size and body proportions stable across all six. Do not just shift or mirror two frames. Six distinct grounded running poses, athletic but gentle, not exaggerated leaps or squat legs.\nPose 7: full-body cheerful victory with a graceful PEACE hand sign, facing slightly toward camera.\nPose 8: full-body happy BAG-HUG celebration, hugging the existing approved bag against torso, natural arms and expression.\nAll eight characters must be the same size, same detailed 16-bit-inspired refined pixel illustration style as reference, crisp dark pixel outlines, beautiful readable face, consistent head-to-body ratio around 1:4.5. Never enlarge heads. Do not fuse fingers, duplicate limbs or change garments/accessories. Full hair, feet, wings and bag remain within their own cell. REAL transparent alpha. No white/checkerboard baked background.",
+      "generated": true,
+      "tool": "built-in image_gen",
+      "date": "2026-12-12",
+      "original_generation_path": "/workspace/scratch/f0d0931a00af/generated_images/exec-b8aa9dad-5779-4bb9-9435-33219e95a743.png"
+    },
+    {
+      "id": "U03",
+      "source": "public/assets/v49/motion-a/sources/U03-master.png",
+      "prompt": "Use case: identity-preserve. Asset type: production transparent pixel-art sprite atlas for HKU Survival Simulator.\nREFERENCE IMAGE: the attached approved character is the exact identity/style/outfit reference. Preserve every facial, hair, clothing, bag and accessory feature. Nico: short indigo-black hair, blue sunglasses on his head, black/cyan techwear jacket, white t-shirt, charcoal cargo trousers, cyan/white sneakers, charcoal crossbody satchel.\nCreate ONE new clean atlas, wide landscape, EXACTLY 8 separate full-body poses in a 4-column by 2-row layout, with transparent generous gutters and no labels, no grid lines, no shadows, no background, no text.\nRead across row 1 then row 2: poses 1\u20136 are SIX GENUINELY DIFFERENT consecutive phases of one natural RIGHT-FACING RUN CYCLE. Camera is stable clean side view / slight 3/4, facing screen right in ALL six running poses. Phase 1 right-foot forward heel contact, phase 2 right-foot support recoil and left knee passing, phase 3 toe push-off with left knee lifted, phase 4 left foot forward contact (opposite legs to phase 1), phase 5 left-leg support recoil and right knee passing, phase 6 left toe push-off with right knee lifted (opposite phase 3). Arms swing opposite to the legs, elbows bend naturally. Feet visibly change. Keep torso lean, limb lengths, HEAD SIZE, face, costume lengths, bag size and body proportions stable across all six. Do not just shift or mirror two frames. Six distinct grounded running poses, athletic but gentle, not exaggerated leaps or squat legs.\nPose 7: full-body cheerful victory with a graceful PEACE hand sign, facing slightly toward camera.\nPose 8: full-body happy BAG-HUG celebration, hugging the existing approved bag against torso, natural arms and expression.\nAll eight characters must be the same size, same detailed 16-bit-inspired refined pixel illustration style as reference, crisp dark pixel outlines, beautiful readable face, consistent head-to-body ratio around 1:4.5. Never enlarge heads. Do not fuse fingers, duplicate limbs or change garments/accessories. Full hair, feet, wings and bag remain within their own cell. REAL transparent alpha. No white/checkerboard baked background.",
+      "generated": true,
+      "tool": "built-in image_gen",
+      "date": "2026-12-12",
+      "original_generation_path": "/workspace/scratch/f0d0931a00af/generated_images/exec-0d2d9a33-7594-4a3d-a293-76b97f2cb27a.png"
+    },
+    {
+      "id": "U04",
+      "source": "public/assets/v49/motion-a/sources/U04-master.png",
+      "prompt": "Use case: identity-preserve. Asset type: production transparent pixel-art sprite atlas for HKU Survival Simulator.\nREFERENCE IMAGE: the attached approved character is the exact identity/style/outfit reference. Preserve every facial, hair, clothing, bag and accessory feature. Jade: brown wavy bob, green frog-eye knit beanie, pink/cream jacket over white top, dark olive shorts, white socks, green/cream sneakers, cream shoulder bag.\nCreate ONE new clean atlas, wide landscape, EXACTLY 8 separate full-body poses in a 4-column by 2-row layout, with transparent generous gutters and no labels, no grid lines, no shadows, no background, no text.\nRead across row 1 then row 2: poses 1\u20136 are SIX GENUINELY DIFFERENT consecutive phases of one natural RIGHT-FACING RUN CYCLE. Camera is stable clean side view / slight 3/4, facing screen right in ALL six running poses. Phase 1 right-foot forward heel contact, phase 2 right-foot support recoil and left knee passing, phase 3 toe push-off with left knee lifted, phase 4 left foot forward contact (opposite legs to phase 1), phase 5 left-leg support recoil and right knee passing, phase 6 left toe push-off with right knee lifted (opposite phase 3). Arms swing opposite to the legs, elbows bend naturally. Feet visibly change. Keep torso lean, limb lengths, HEAD SIZE, face, costume lengths, bag size and body proportions stable across all six. Do not just shift or mirror two frames. Six distinct grounded running poses, athletic but gentle, not exaggerated leaps or squat legs.\nPose 7: full-body cheerful victory with a graceful PEACE hand sign, facing slightly toward camera.\nPose 8: full-body happy BAG-HUG celebration, hugging the existing approved bag against torso, natural arms and expression.\nAll eight characters must be the same size, same detailed 16-bit-inspired refined pixel illustration style as reference, crisp dark pixel outlines, beautiful readable face, consistent head-to-body ratio around 1:4.5. Never enlarge heads. Do not fuse fingers, duplicate limbs or change garments/accessories. Full hair, feet, wings and bag remain within their own cell. REAL transparent alpha. No white/checkerboard baked background.",
+      "generated": true,
+      "tool": "built-in image_gen",
+      "date": "2026-12-12",
+      "original_generation_path": "/workspace/scratch/f0d0931a00af/generated_images/exec-219f8ac7-e1ed-46e5-9cea-794be5051baa.png"
+    },
+    {
+      "id": "U05",
+      "source": "public/assets/v49/motion-a/sources/U05-master.png",
+      "prompt": "Use case: identity-preserve. Asset type: production transparent pixel-art sprite atlas for HKU Survival Simulator.\nREFERENCE IMAGE: the attached approved character is the exact identity/style/outfit reference. Preserve every facial, hair, clothing, bag and accessory feature. Felix: brown swept hair, orange cat-ear headphones, orange/cream hoodie, cream wide trousers, orange/white sneakers, black crossbody bag.\nCreate ONE new clean atlas, wide landscape, EXACTLY 8 separate full-body poses in a 4-column by 2-row layout, with transparent generous gutters and no labels, no grid lines, no shadows, no background, no text.\nRead across row 1 then row 2: poses 1\u20136 are SIX GENUINELY DIFFERENT consecutive phases of one natural RIGHT-FACING RUN CYCLE. Camera is stable clean side view / slight 3/4, facing screen right in ALL six running poses. Phase 1 right-foot forward heel contact, phase 2 right-foot support recoil and left knee passing, phase 3 toe push-off with left knee lifted, phase 4 left foot forward contact (opposite legs to phase 1), phase 5 left-leg support recoil and right knee passing, phase 6 left toe push-off with right knee lifted (opposite phase 3). Arms swing opposite to the legs, elbows bend naturally. Feet visibly change. Keep torso lean, limb lengths, HEAD SIZE, face, costume lengths, bag size and body proportions stable across all six. Do not just shift or mirror two frames. Six distinct grounded running poses, athletic but gentle, not exaggerated leaps or squat legs.\nPose 7: full-body cheerful victory with a graceful PEACE hand sign, facing slightly toward camera.\nPose 8: full-body happy BAG-HUG celebration, hugging the existing approved bag against torso, natural arms and expression.\nAll eight characters must be the same size, same detailed 16-bit-inspired refined pixel illustration style as reference, crisp dark pixel outlines, beautiful readable face, consistent head-to-body ratio around 1:4.5. Never enlarge heads. Do not fuse fingers, duplicate limbs or change garments/accessories. Full hair, feet, wings and bag remain within their own cell. REAL transparent alpha. No white/checkerboard baked background.",
+      "generated": true,
+      "tool": "built-in image_gen",
+      "date": "2026-12-12",
+      "original_generation_path": "/workspace/scratch/f0d0931a00af/generated_images/exec-0ee6bc5d-7e4a-445c-b46f-f10fd1381e48.png"
+    },
+    {
+      "id": "original-emotes",
+      "source": "public/assets/v49/motion-a/sources/original-emotes-master.png",
+      "prompt": "Use case: identity-preserve. Production sprite atlas for a refined bright pixel-art campus game. The FOUR attached references are four different approved student identities; preserve EXACT hair, face, eyes, glasses, clothes, footwear and bags. Reference1 Matthew male brown side-part hair, green/white varsity jacket, dark jeans, navy backpack. Reference2 Chloe female long highlighted brown waves, cream cardigan, black top, flared light jeans, burgundy shoulder bag. Reference3 Ethan male short black hair, square glasses, brick-red shirt, navy cargo pants, dark crossbody bag. Reference4 Iris female black bob/bangs, round glasses, purple hoodie, long denim skirt, yellow backpack.\nCreate exactly 8 isolated full-body sprites on REAL transparent background arranged in FOUR COLUMNS and TWO ROWS. Each column belongs to the matching reference from left to right, and keeps the same identity in both rows.\nTop row: each student gives a beautiful cheerful victory PEACE hand sign, natural human fingers, facing slightly toward viewer. Bottom row: each student hugs their OWN bag against their chest with a delighted relieved expression, hands visibly holding the bag naturally. Backpack students may take backpack off and hug it. Preserve each bag's exact color and style. All eight full figures from complete hair to soles, consistent 1:4.5 head-to-body scale matching reference, same body scale between the two poses, clean crisp dark pixel outlines, subtle blocky shading exactly like references. Generous transparent gutters, no text, no labels, no panels, no shadows, no ground line, no scenery. Never fuse hands, duplicate limbs, enlarge heads or change outfit/identity. Landscape atlas with every full character in its own independent cell.",
+      "generated": true,
+      "tool": "built-in image_gen",
+      "date": "2026-12-12",
+      "original_generation_path": "/workspace/scratch/f0d0931a00af/generated_images/exec-784e26cf-8281-4723-abf0-5c9ee7e5a15e.png"
+    },
+    {
+      "id": "called",
+      "source": "public/assets/v49/motion-a/sources/called-master.png",
+      "prompt": "Use case: identity-preserve. Production transparent full-body sprites for a bright refined pixel-art university game.\nUse the FIVE attached character references IN ORDER and preserve exact identities, hairstyle, face, accessories, bags and clothing. One sprite for each reference, arranged FIVE COLUMNS in ONE ROW, full body, all feet along a common baseline, generous transparent gutters. They have just been unexpectedly called on by a professor: surprised worried eyes, raised eyebrows, slightly open mouth, tense shoulders, standing up straight with hands held nervously near the torso, gently leaning back. Frightened but cute and comic, not horror.\nLeft to right: 1 Aurora long peach/blond wavy hair, white cardigan, amber skirt, white tights, cream bag, small white angel wings; 2 Celine long black hair and flower tassel ornament, jade/rose embroidered long Qing-inspired robe, cream embroidered bag; 3 Nico indigo-black hair, sunglasses on head, black/cyan tech jacket, white top, charcoal cargo pants, dark satchel; 4 Jade brown bob and green frog beanie, pink/cream jacket, white top, olive shorts, cream bag; 5 Felix brown hair, orange cat-ear headphones, orange/cream hoodie, cream trousers, black crossbody bag. Clean crisp pixel outlines, delicate readable face, consistent head size and normal cute 1:4.5 body proportions matching references. TRUE TRANSPARENT ALPHA. No background, no labels/text, no frame lines, no shadows, no added props. Each is a full standing called-on/startled pose from hair to feet, no cropping. Maintain faithful approved designs.",
+      "generated": true,
+      "tool": "built-in image_gen",
+      "date": "2026-12-12",
+      "original_generation_path": "/workspace/scratch/f0d0931a00af/generated_images/exec-402b779f-ac9a-467d-98fa-4631cc8d359d.png"
+    },
+    {
+      "id": "original-called",
+      "source": "public/assets/v49/motion-a/sources/original-called-master.png",
+      "original_generation_path": "/workspace/scratch/f0d0931a00af/generated_images/exec-9fc15533-b77b-4bf9-93cf-3501f0ee4598.png",
+      "prompt": "Use case: identity-preserve. Asset type: FOUR production transparent full-body frightened student sprites for HKU Survival Simulator. Each attached reference is an exact approved identity; preserve the SAME detailed bright refined pixel-art look, head size, face, hair, clothing, glasses, shoes and bag.\nMake one very wide atlas, EXACTLY FOUR separate full-body figures in ONE horizontal row, left to right matching the four references. Each has just stood up abruptly after being called on by the professor: wide startled eyes, eyebrows raised, slightly open nervous mouth, shoulders tense, knees natural, hands nervously held near chest or gripping their own bag strap. Cute comic shock, not horror or sad crying. Face toward camera in slight three-quarter angle. Grounded full standing pose. No sitting, no desks.\n1 Matthew male brown side-part hair, NO glasses, green/white varsity jacket, white shirt, dark jeans, navy backpack. 2 Chloe female highlighted long wavy brown hair, NO glasses, cream cardigan, black top, flared light jeans, burgundy shoulder bag. 3 Ethan male short black hair, square glasses, brick-red shirt, navy cargo trousers, charcoal crossbody bag. 4 Iris female short black bob and bangs, round glasses, purple hoodie, long denim skirt, yellow backpack.\nAll four at a consistent 1:4.5 cute human head-to-body scale matching references. One body each, full hair to complete feet, generous transparent gutters, no duplicate arms, no fused fingers, no enlarged head. TRUE transparent background. NO stars, NO question marks, NO icons, NO glow, NO shadow, NO text, NO labels, NO cell borders, NO scenery. The figures alone, keeping exactly the approved designs and crisp dark pixel outlines.",
+      "generated": true,
+      "tool": "built-in image_gen",
+      "date": "2026-12-12"
+    }
+  ],
+  "identities": {
+    "U01": {
+      "uniformScale": 0.6323185011709602,
+      "nativeBodyHeight": 238.0,
+      "renderScaleCorrection": 1.121849,
+      "baseline": 282,
+      "runFrames": 6,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "calledSourceHeightCalibrated": true
+    },
+    "U02": {
+      "uniformScale": 0.6367924528301887,
+      "nativeBodyHeight": 257.5,
+      "renderScaleCorrection": 1.036893,
+      "baseline": 282,
+      "runFrames": 6,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "calledSourceHeightCalibrated": true
+    },
+    "U03": {
+      "uniformScale": 0.6506024096385542,
+      "nativeBodyHeight": 250.5,
+      "renderScaleCorrection": 1.065868,
+      "baseline": 282,
+      "runFrames": 6,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "calledSourceHeightCalibrated": true
+    },
+    "U04": {
+      "uniformScale": 0.6521739130434783,
+      "nativeBodyHeight": 253.5,
+      "renderScaleCorrection": 1.053254,
+      "baseline": 282,
+      "runFrames": 6,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "calledSourceHeightCalibrated": true
+    },
+    "U05": {
+      "uniformScale": 0.6617647058823529,
+      "nativeBodyHeight": 260.0,
+      "renderScaleCorrection": 1.026923,
+      "baseline": 282,
+      "runFrames": 6,
+      "frameOrder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "calledSourceHeightCalibrated": true
+    },
+    "M01": {
+      "uniformScale": 0.5590062111801242,
+      "nativeBodyHeight": 270,
+      "renderScaleCorrection": 1,
+      "baseline": 282,
+      "runFrames": 0,
+      "frameOrder": [],
+      "calledSourceHeightCalibrated": true
+    },
+    "F01": {
+      "uniformScale": 0.5648535564853556,
+      "nativeBodyHeight": 270,
+      "renderScaleCorrection": 1,
+      "baseline": 282,
+      "runFrames": 0,
+      "frameOrder": [],
+      "calledSourceHeightCalibrated": true
+    },
+    "M02": {
+      "uniformScale": 0.5578512396694215,
+      "nativeBodyHeight": 270,
+      "renderScaleCorrection": 1,
+      "baseline": 282,
+      "runFrames": 0,
+      "frameOrder": [],
+      "calledSourceHeightCalibrated": true
+    },
+    "F02": {
+      "uniformScale": 0.574468085106383,
+      "nativeBodyHeight": 270,
+      "renderScaleCorrection": 1,
+      "baseline": 282,
+      "runFrames": 0,
+      "frameOrder": [],
+      "calledSourceHeightCalibrated": true
+    }
+  },
+  "frames": [
+    {
+      "key": "v49-U01-run0",
+      "url": "/assets/v49/motion-a/U01-run0.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U01",
+      "pose": "run0",
+      "sourceFile": "/assets/v49/motion-a/sources/U01-master.png",
+      "sourceSha256": "d2e59facb59067f46f4c4c6edb263d50432ba16c2abe04ca28a317c4c389a95f",
+      "sourceCrop": [
+        137,
+        11,
+        393,
+        387
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6323185011709602,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        15,
+        44,
+        177,
+        282
+      ],
+      "roi": [
+        134,
+        7,
+        396,
+        391
+      ],
+      "alpha_component_area": 45725,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U01-run1",
+      "url": "/assets/v49/motion-a/U01-run1.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U01",
+      "pose": "run1",
+      "sourceFile": "/assets/v49/motion-a/sources/U01-master.png",
+      "sourceSha256": "d2e59facb59067f46f4c4c6edb263d50432ba16c2abe04ca28a317c4c389a95f",
+      "sourceCrop": [
+        552,
+        11,
+        771,
+        388
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6323185011709602,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        27,
+        44,
+        165,
+        282
+      ],
+      "roi": [
+        549,
+        7,
+        774,
+        391
+      ],
+      "alpha_component_area": 41920,
+      "removed_components": 1
+    },
+    {
+      "key": "v49-U01-run2",
+      "url": "/assets/v49/motion-a/U01-run2.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U01",
+      "pose": "run2",
+      "sourceFile": "/assets/v49/motion-a/sources/U01-master.png",
+      "sourceSha256": "d2e59facb59067f46f4c4c6edb263d50432ba16c2abe04ca28a317c4c389a95f",
+      "sourceCrop": [
+        961,
+        11,
+        1183,
+        388
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6323185011709602,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        26,
+        44,
+        166,
+        282
+      ],
+      "roi": [
+        958,
+        7,
+        1186,
+        391
+      ],
+      "alpha_component_area": 43346,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U01-run3",
+      "url": "/assets/v49/motion-a/U01-run3.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U01",
+      "pose": "run3",
+      "sourceFile": "/assets/v49/motion-a/sources/U01-master.png",
+      "sourceSha256": "d2e59facb59067f46f4c4c6edb263d50432ba16c2abe04ca28a317c4c389a95f",
+      "sourceCrop": [
+        1354,
+        12,
+        1617,
+        387
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6323185011709602,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        13,
+        45,
+        179,
+        282
+      ],
+      "roi": [
+        1350,
+        8,
+        1620,
+        391
+      ],
+      "alpha_component_area": 46507,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U01-run4",
+      "url": "/assets/v49/motion-a/U01-run4.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U01",
+      "pose": "run4",
+      "sourceFile": "/assets/v49/motion-a/sources/U01-master.png",
+      "sourceSha256": "d2e59facb59067f46f4c4c6edb263d50432ba16c2abe04ca28a317c4c389a95f",
+      "sourceCrop": [
+        143,
+        429,
+        371,
+        819
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6323185011709602,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        24,
+        35,
+        168,
+        282
+      ],
+      "roi": [
+        139,
+        425,
+        375,
+        822
+      ],
+      "alpha_component_area": 45170,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U01-run5",
+      "url": "/assets/v49/motion-a/U01-run5.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U01",
+      "pose": "run5",
+      "sourceFile": "/assets/v49/motion-a/sources/U01-master.png",
+      "sourceSha256": "d2e59facb59067f46f4c4c6edb263d50432ba16c2abe04ca28a317c4c389a95f",
+      "sourceCrop": [
+        546,
+        428,
+        781,
+        818
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6323185011709602,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        21,
+        35,
+        170,
+        282
+      ],
+      "roi": [
+        543,
+        425,
+        785,
+        821
+      ],
+      "alpha_component_area": 46131,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U01-peace",
+      "url": "/assets/v49/motion-a/U01-peace.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U01",
+      "pose": "peace",
+      "sourceFile": "/assets/v49/motion-a/sources/U01-master.png",
+      "sourceSha256": "d2e59facb59067f46f4c4c6edb263d50432ba16c2abe04ca28a317c4c389a95f",
+      "sourceCrop": [
+        950,
+        424,
+        1210,
+        851
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6323185011709602,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        14,
+        12,
+        178,
+        282
+      ],
+      "roi": [
+        946,
+        421,
+        1214,
+        854
+      ],
+      "alpha_component_area": 55361,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U01-hug",
+      "url": "/assets/v49/motion-a/U01-hug.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U01",
+      "pose": "hug",
+      "sourceFile": "/assets/v49/motion-a/sources/U01-master.png",
+      "sourceSha256": "d2e59facb59067f46f4c4c6edb263d50432ba16c2abe04ca28a317c4c389a95f",
+      "sourceCrop": [
+        1352,
+        423,
+        1588,
+        847
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6323185011709602,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        21,
+        14,
+        170,
+        282
+      ],
+      "roi": [
+        1349,
+        420,
+        1591,
+        850
+      ],
+      "alpha_component_area": 50760,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U01-called",
+      "url": "/assets/v49/motion-a/U01-called.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U01",
+      "pose": "called",
+      "sourceFile": "/assets/v49/motion-a/sources/called-master.png",
+      "sourceSha256": "3018e2bfe872bd4411116de92bdb66f6eed61d75de7017d19e9ea4ee3511c3ad",
+      "sourceCrop": [
+        122,
+        43,
+        467,
+        692
+      ],
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "normalizationScale": 0.4145632083948283,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        24,
+        13,
+        167,
+        282
+      ],
+      "roi": [
+        119,
+        40,
+        470,
+        696
+      ],
+      "alpha_component_area": 113424,
+      "removed_components": 3
+    },
+    {
+      "key": "v49-U02-run0",
+      "url": "/assets/v49/motion-a/U02-run0.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U02",
+      "pose": "run0",
+      "sourceFile": "/assets/v49/motion-a/sources/U02-master.png",
+      "sourceSha256": "29376f731ca746ed9ff16b63f4790a3fd0219053df550448ef22e3d4b45c1d5f",
+      "sourceCrop": [
+        100,
+        15,
+        342,
+        421
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6367924528301887,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        19,
+        23,
+        173,
+        282
+      ],
+      "roi": [
+        96,
+        12,
+        345,
+        425
+      ],
+      "alpha_component_area": 54606,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U02-run1",
+      "url": "/assets/v49/motion-a/U02-run1.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U02",
+      "pose": "run1",
+      "sourceFile": "/assets/v49/motion-a/sources/U02-master.png",
+      "sourceSha256": "29376f731ca746ed9ff16b63f4790a3fd0219053df550448ef22e3d4b45c1d5f",
+      "sourceCrop": [
+        566,
+        15,
+        778,
+        418
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6367924528301887,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        28,
+        25,
+        163,
+        282
+      ],
+      "roi": [
+        562,
+        12,
+        781,
+        422
+      ],
+      "alpha_component_area": 48491,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U02-run2",
+      "url": "/assets/v49/motion-a/U02-run2.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U02",
+      "pose": "run2",
+      "sourceFile": "/assets/v49/motion-a/sources/U02-master.png",
+      "sourceSha256": "29376f731ca746ed9ff16b63f4790a3fd0219053df550448ef22e3d4b45c1d5f",
+      "sourceCrop": [
+        1008,
+        12,
+        1221,
+        415
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6367924528301887,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        28,
+        25,
+        164,
+        282
+      ],
+      "roi": [
+        1004,
+        9,
+        1224,
+        418
+      ],
+      "alpha_component_area": 48636,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U02-run3",
+      "url": "/assets/v49/motion-a/U02-run3.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U02",
+      "pose": "run3",
+      "sourceFile": "/assets/v49/motion-a/sources/U02-master.png",
+      "sourceSha256": "29376f731ca746ed9ff16b63f4790a3fd0219053df550448ef22e3d4b45c1d5f",
+      "sourceCrop": [
+        1438,
+        18,
+        1676,
+        421
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6367924528301887,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        20,
+        25,
+        172,
+        282
+      ],
+      "roi": [
+        1435,
+        14,
+        1679,
+        425
+      ],
+      "alpha_component_area": 52029,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U02-run4",
+      "url": "/assets/v49/motion-a/U02-run4.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U02",
+      "pose": "run4",
+      "sourceFile": "/assets/v49/motion-a/sources/U02-master.png",
+      "sourceSha256": "29376f731ca746ed9ff16b63f4790a3fd0219053df550448ef22e3d4b45c1d5f",
+      "sourceCrop": [
+        121,
+        460,
+        339,
+        868
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6367924528301887,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        26,
+        22,
+        165,
+        282
+      ],
+      "roi": [
+        118,
+        456,
+        342,
+        872
+      ],
+      "alpha_component_area": 49529,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U02-run5",
+      "url": "/assets/v49/motion-a/U02-run5.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U02",
+      "pose": "run5",
+      "sourceFile": "/assets/v49/motion-a/sources/U02-master.png",
+      "sourceSha256": "29376f731ca746ed9ff16b63f4790a3fd0219053df550448ef22e3d4b45c1d5f",
+      "sourceCrop": [
+        551,
+        460,
+        779,
+        865
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6367924528301887,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        23,
+        24,
+        168,
+        282
+      ],
+      "roi": [
+        547,
+        456,
+        782,
+        869
+      ],
+      "alpha_component_area": 48237,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U02-peace",
+      "url": "/assets/v49/motion-a/U02-peace.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U02",
+      "pose": "peace",
+      "sourceFile": "/assets/v49/motion-a/sources/U02-master.png",
+      "sourceSha256": "29376f731ca746ed9ff16b63f4790a3fd0219053df550448ef22e3d4b45c1d5f",
+      "sourceCrop": [
+        995,
+        454,
+        1191,
+        876
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6367924528301887,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        33,
+        13,
+        158,
+        282
+      ],
+      "roi": [
+        991,
+        450,
+        1194,
+        880
+      ],
+      "alpha_component_area": 55261,
+      "removed_components": 3
+    },
+    {
+      "key": "v49-U02-hug",
+      "url": "/assets/v49/motion-a/U02-hug.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U02",
+      "pose": "hug",
+      "sourceFile": "/assets/v49/motion-a/sources/U02-master.png",
+      "sourceSha256": "29376f731ca746ed9ff16b63f4790a3fd0219053df550448ef22e3d4b45c1d5f",
+      "sourceCrop": [
+        1454,
+        454,
+        1631,
+        878
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6367924528301887,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        39,
+        12,
+        152,
+        282
+      ],
+      "roi": [
+        1450,
+        450,
+        1634,
+        882
+      ],
+      "alpha_component_area": 53556,
+      "removed_components": 2
+    },
+    {
+      "key": "v49-U02-called",
+      "url": "/assets/v49/motion-a/U02-called.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U02",
+      "pose": "called",
+      "sourceFile": "/assets/v49/motion-a/sources/called-master.png",
+      "sourceSha256": "3018e2bfe872bd4411116de92bdb66f6eed61d75de7017d19e9ea4ee3511c3ad",
+      "sourceCrop": [
+        559,
+        39,
+        834,
+        692
+      ],
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "normalizationScale": 0.41250108353318504,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        39,
+        13,
+        152,
+        282
+      ],
+      "roi": [
+        556,
+        36,
+        837,
+        696
+      ],
+      "alpha_component_area": 122422,
+      "removed_components": 3
+    },
+    {
+      "key": "v49-U03-run0",
+      "url": "/assets/v49/motion-a/U03-run0.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U03",
+      "pose": "run0",
+      "sourceFile": "/assets/v49/motion-a/sources/U03-master.png",
+      "sourceSha256": "ac4ce52e34f0b6e4763539e9944f357f5a24a38efaf9fe506efc532d4becaa74",
+      "sourceCrop": [
+        95,
+        20,
+        330,
+        406
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6506024096385542,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        19,
+        31,
+        172,
+        282
+      ],
+      "roi": [
+        92,
+        17,
+        334,
+        409
+      ],
+      "alpha_component_area": 39813,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U03-run1",
+      "url": "/assets/v49/motion-a/U03-run1.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U03",
+      "pose": "run1",
+      "sourceFile": "/assets/v49/motion-a/sources/U03-master.png",
+      "sourceSha256": "ac4ce52e34f0b6e4763539e9944f357f5a24a38efaf9fe506efc532d4becaa74",
+      "sourceCrop": [
+        566,
+        21,
+        754,
+        406
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6506024096385542,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        35,
+        32,
+        157,
+        282
+      ],
+      "roi": [
+        563,
+        17,
+        757,
+        409
+      ],
+      "alpha_component_area": 35739,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U03-run2",
+      "url": "/assets/v49/motion-a/U03-run2.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U03",
+      "pose": "run2",
+      "sourceFile": "/assets/v49/motion-a/sources/U03-master.png",
+      "sourceSha256": "ac4ce52e34f0b6e4763539e9944f357f5a24a38efaf9fe506efc532d4becaa74",
+      "sourceCrop": [
+        972,
+        21,
+        1196,
+        406
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6506024096385542,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        23,
+        32,
+        169,
+        282
+      ],
+      "roi": [
+        969,
+        17,
+        1200,
+        410
+      ],
+      "alpha_component_area": 39806,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U03-run3",
+      "url": "/assets/v49/motion-a/U03-run3.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U03",
+      "pose": "run3",
+      "sourceFile": "/assets/v49/motion-a/sources/U03-master.png",
+      "sourceSha256": "ac4ce52e34f0b6e4763539e9944f357f5a24a38efaf9fe506efc532d4becaa74",
+      "sourceCrop": [
+        1413,
+        22,
+        1679,
+        406
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6506024096385542,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        9,
+        32,
+        182,
+        282
+      ],
+      "roi": [
+        1409,
+        19,
+        1683,
+        410
+      ],
+      "alpha_component_area": 40913,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U03-run4",
+      "url": "/assets/v49/motion-a/U03-run4.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U03",
+      "pose": "run4",
+      "sourceFile": "/assets/v49/motion-a/sources/U03-master.png",
+      "sourceSha256": "ac4ce52e34f0b6e4763539e9944f357f5a24a38efaf9fe506efc532d4becaa74",
+      "sourceCrop": [
+        141,
+        463,
+        318,
+        852
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6506024096385542,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        38,
+        29,
+        153,
+        282
+      ],
+      "roi": [
+        138,
+        460,
+        321,
+        855
+      ],
+      "alpha_component_area": 36150,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U03-run5",
+      "url": "/assets/v49/motion-a/U03-run5.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U03",
+      "pose": "run5",
+      "sourceFile": "/assets/v49/motion-a/sources/U03-master.png",
+      "sourceSha256": "ac4ce52e34f0b6e4763539e9944f357f5a24a38efaf9fe506efc532d4becaa74",
+      "sourceCrop": [
+        538,
+        463,
+        761,
+        852
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6506024096385542,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        23,
+        29,
+        168,
+        282
+      ],
+      "roi": [
+        535,
+        460,
+        764,
+        855
+      ],
+      "alpha_component_area": 38577,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U03-peace",
+      "url": "/assets/v49/motion-a/U03-peace.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U03",
+      "pose": "peace",
+      "sourceFile": "/assets/v49/motion-a/sources/U03-master.png",
+      "sourceSha256": "ac4ce52e34f0b6e4763539e9944f357f5a24a38efaf9fe506efc532d4becaa74",
+      "sourceCrop": [
+        1016,
+        452,
+        1188,
+        866
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6506024096385542,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        40,
+        13,
+        152,
+        282
+      ],
+      "roi": [
+        1013,
+        448,
+        1192,
+        869
+      ],
+      "alpha_component_area": 45651,
+      "removed_components": 1
+    },
+    {
+      "key": "v49-U03-hug",
+      "url": "/assets/v49/motion-a/U03-hug.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U03",
+      "pose": "hug",
+      "sourceFile": "/assets/v49/motion-a/sources/U03-master.png",
+      "sourceSha256": "ac4ce52e34f0b6e4763539e9944f357f5a24a38efaf9fe506efc532d4becaa74",
+      "sourceCrop": [
+        1468,
+        453,
+        1630,
+        868
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6506024096385542,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        43,
+        12,
+        148,
+        282
+      ],
+      "roi": [
+        1464,
+        449,
+        1634,
+        871
+      ],
+      "alpha_component_area": 44195,
+      "removed_components": 3
+    },
+    {
+      "key": "v49-U03-called",
+      "url": "/assets/v49/motion-a/U03-called.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U03",
+      "pose": "called",
+      "sourceFile": "/assets/v49/motion-a/sources/called-master.png",
+      "sourceSha256": "3018e2bfe872bd4411116de92bdb66f6eed61d75de7017d19e9ea4ee3511c3ad",
+      "sourceCrop": [
+        980,
+        32,
+        1212,
+        692
+      ],
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "normalizationScale": 0.40859802847754656,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        48,
+        12,
+        143,
+        282
+      ],
+      "roi": [
+        976,
+        28,
+        1215,
+        696
+      ],
+      "alpha_component_area": 107529,
+      "removed_components": 3
+    },
+    {
+      "key": "v49-U04-run0",
+      "url": "/assets/v49/motion-a/U04-run0.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U04",
+      "pose": "run0",
+      "sourceFile": "/assets/v49/motion-a/sources/U04-master.png",
+      "sourceSha256": "855a5584cd4b379a76ff9c0229333eeb03ac103c1b9800a80661360b65c45338",
+      "sourceCrop": [
+        123,
+        22,
+        332,
+        410
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6521739130434783,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        28,
+        29,
+        164,
+        282
+      ],
+      "roi": [
+        119,
+        19,
+        335,
+        413
+      ],
+      "alpha_component_area": 43264,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U04-run1",
+      "url": "/assets/v49/motion-a/U04-run1.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U04",
+      "pose": "run1",
+      "sourceFile": "/assets/v49/motion-a/sources/U04-master.png",
+      "sourceSha256": "855a5584cd4b379a76ff9c0229333eeb03ac103c1b9800a80661360b65c45338",
+      "sourceCrop": [
+        583,
+        23,
+        767,
+        410
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6521739130434783,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        36,
+        30,
+        156,
+        282
+      ],
+      "roi": [
+        580,
+        19,
+        770,
+        413
+      ],
+      "alpha_component_area": 40607,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U04-run2",
+      "url": "/assets/v49/motion-a/U04-run2.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U04",
+      "pose": "run2",
+      "sourceFile": "/assets/v49/motion-a/sources/U04-master.png",
+      "sourceSha256": "855a5584cd4b379a76ff9c0229333eeb03ac103c1b9800a80661360b65c45338",
+      "sourceCrop": [
+        1019,
+        20,
+        1218,
+        410
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6521739130434783,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        31,
+        28,
+        161,
+        282
+      ],
+      "roi": [
+        1015,
+        17,
+        1222,
+        413
+      ],
+      "alpha_component_area": 42539,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U04-run3",
+      "url": "/assets/v49/motion-a/U04-run3.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U04",
+      "pose": "run3",
+      "sourceFile": "/assets/v49/motion-a/sources/U04-master.png",
+      "sourceSha256": "855a5584cd4b379a76ff9c0229333eeb03ac103c1b9800a80661360b65c45338",
+      "sourceCrop": [
+        1447,
+        22,
+        1673,
+        410
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6521739130434783,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        22,
+        29,
+        169,
+        282
+      ],
+      "roi": [
+        1444,
+        19,
+        1676,
+        413
+      ],
+      "alpha_component_area": 42284,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U04-run4",
+      "url": "/assets/v49/motion-a/U04-run4.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U04",
+      "pose": "run4",
+      "sourceFile": "/assets/v49/motion-a/sources/U04-master.png",
+      "sourceSha256": "855a5584cd4b379a76ff9c0229333eeb03ac103c1b9800a80661360b65c45338",
+      "sourceCrop": [
+        144,
+        467,
+        319,
+        857
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6521739130434783,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        39,
+        28,
+        153,
+        282
+      ],
+      "roi": [
+        140,
+        464,
+        322,
+        861
+      ],
+      "alpha_component_area": 40235,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U04-run5",
+      "url": "/assets/v49/motion-a/U04-run5.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U04",
+      "pose": "run5",
+      "sourceFile": "/assets/v49/motion-a/sources/U04-master.png",
+      "sourceSha256": "855a5584cd4b379a76ff9c0229333eeb03ac103c1b9800a80661360b65c45338",
+      "sourceCrop": [
+        548,
+        467,
+        768,
+        857
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6521739130434783,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        24,
+        28,
+        167,
+        282
+      ],
+      "roi": [
+        544,
+        464,
+        771,
+        861
+      ],
+      "alpha_component_area": 41527,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U04-peace",
+      "url": "/assets/v49/motion-a/U04-peace.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U04",
+      "pose": "peace",
+      "sourceFile": "/assets/v49/motion-a/sources/U04-master.png",
+      "sourceSha256": "855a5584cd4b379a76ff9c0229333eeb03ac103c1b9800a80661360b65c45338",
+      "sourceCrop": [
+        1014,
+        455,
+        1206,
+        869
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6521739130434783,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        33,
+        12,
+        158,
+        282
+      ],
+      "roi": [
+        1010,
+        452,
+        1210,
+        873
+      ],
+      "alpha_component_area": 49271,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U04-hug",
+      "url": "/assets/v49/motion-a/U04-hug.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U04",
+      "pose": "hug",
+      "sourceFile": "/assets/v49/motion-a/sources/U04-master.png",
+      "sourceSha256": "855a5584cd4b379a76ff9c0229333eeb03ac103c1b9800a80661360b65c45338",
+      "sourceCrop": [
+        1465,
+        455,
+        1643,
+        869
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6521739130434783,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        38,
+        12,
+        154,
+        282
+      ],
+      "roi": [
+        1462,
+        452,
+        1646,
+        873
+      ],
+      "alpha_component_area": 45734,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U04-called",
+      "url": "/assets/v49/motion-a/U04-called.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U04",
+      "pose": "called",
+      "sourceFile": "/assets/v49/motion-a/sources/called-master.png",
+      "sourceSha256": "3018e2bfe872bd4411116de92bdb66f6eed61d75de7017d19e9ea4ee3511c3ad",
+      "sourceCrop": [
+        1358,
+        31,
+        1593,
+        692
+      ],
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "normalizationScale": 0.4084720121028744,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        48,
+        12,
+        144,
+        282
+      ],
+      "roi": [
+        1355,
+        28,
+        1596,
+        696
+      ],
+      "alpha_component_area": 102230,
+      "removed_components": 3
+    },
+    {
+      "key": "v49-U05-run0",
+      "url": "/assets/v49/motion-a/U05-run0.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U05",
+      "pose": "run0",
+      "sourceFile": "/assets/v49/motion-a/sources/U05-master.png",
+      "sourceSha256": "ecbc363968d2b988534f643e04953fce58a51d896108741470d711bfc6e8f6ba",
+      "sourceCrop": [
+        105,
+        17,
+        349,
+        410
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6617647058823529,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        15,
+        22,
+        176,
+        282
+      ],
+      "roi": [
+        102,
+        13,
+        353,
+        413
+      ],
+      "alpha_component_area": 46774,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U05-run1",
+      "url": "/assets/v49/motion-a/U05-run1.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U05",
+      "pose": "run1",
+      "sourceFile": "/assets/v49/motion-a/sources/U05-master.png",
+      "sourceSha256": "ecbc363968d2b988534f643e04953fce58a51d896108741470d711bfc6e8f6ba",
+      "sourceCrop": [
+        576,
+        16,
+        753,
+        409
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6617647058823529,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        37,
+        22,
+        154,
+        282
+      ],
+      "roi": [
+        573,
+        13,
+        756,
+        412
+      ],
+      "alpha_component_area": 42350,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U05-run2",
+      "url": "/assets/v49/motion-a/U05-run2.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U05",
+      "pose": "run2",
+      "sourceFile": "/assets/v49/motion-a/sources/U05-master.png",
+      "sourceSha256": "ecbc363968d2b988534f643e04953fce58a51d896108741470d711bfc6e8f6ba",
+      "sourceCrop": [
+        973,
+        10,
+        1189,
+        407
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6617647058823529,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        24,
+        19,
+        167,
+        282
+      ],
+      "roi": [
+        969,
+        7,
+        1193,
+        411
+      ],
+      "alpha_component_area": 45092,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U05-run3",
+      "url": "/assets/v49/motion-a/U05-run3.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U05",
+      "pose": "run3",
+      "sourceFile": "/assets/v49/motion-a/sources/U05-master.png",
+      "sourceSha256": "ecbc363968d2b988534f643e04953fce58a51d896108741470d711bfc6e8f6ba",
+      "sourceCrop": [
+        1411,
+        19,
+        1659,
+        410
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6617647058823529,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        14,
+        23,
+        178,
+        282
+      ],
+      "roi": [
+        1408,
+        16,
+        1663,
+        413
+      ],
+      "alpha_component_area": 44841,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U05-run4",
+      "url": "/assets/v49/motion-a/U05-run4.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U05",
+      "pose": "run4",
+      "sourceFile": "/assets/v49/motion-a/sources/U05-master.png",
+      "sourceSha256": "ecbc363968d2b988534f643e04953fce58a51d896108741470d711bfc6e8f6ba",
+      "sourceCrop": [
+        137,
+        460,
+        322,
+        854
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6617647058823529,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        35,
+        21,
+        157,
+        282
+      ],
+      "roi": [
+        133,
+        457,
+        325,
+        858
+      ],
+      "alpha_component_area": 41200,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U05-run5",
+      "url": "/assets/v49/motion-a/U05-run5.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U05",
+      "pose": "run5",
+      "sourceFile": "/assets/v49/motion-a/sources/U05-master.png",
+      "sourceSha256": "ecbc363968d2b988534f643e04953fce58a51d896108741470d711bfc6e8f6ba",
+      "sourceCrop": [
+        531,
+        463,
+        750,
+        854
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6617647058823529,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        23,
+        23,
+        168,
+        282
+      ],
+      "roi": [
+        528,
+        460,
+        754,
+        858
+      ],
+      "alpha_component_area": 43604,
+      "removed_components": 1
+    },
+    {
+      "key": "v49-U05-peace",
+      "url": "/assets/v49/motion-a/U05-peace.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U05",
+      "pose": "peace",
+      "sourceFile": "/assets/v49/motion-a/sources/U05-master.png",
+      "sourceSha256": "ecbc363968d2b988534f643e04953fce58a51d896108741470d711bfc6e8f6ba",
+      "sourceCrop": [
+        1015,
+        453,
+        1198,
+        861
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6617647058823529,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        35,
+        12,
+        156,
+        282
+      ],
+      "roi": [
+        1012,
+        450,
+        1202,
+        864
+      ],
+      "alpha_component_area": 48343,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U05-hug",
+      "url": "/assets/v49/motion-a/U05-hug.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U05",
+      "pose": "hug",
+      "sourceFile": "/assets/v49/motion-a/sources/U05-master.png",
+      "sourceSha256": "ecbc363968d2b988534f643e04953fce58a51d896108741470d711bfc6e8f6ba",
+      "sourceCrop": [
+        1451,
+        453,
+        1623,
+        861
+      ],
+      "sourceDimensions": [
+        1774,
+        887
+      ],
+      "normalizationScale": 0.6617647058823529,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        39,
+        12,
+        153,
+        282
+      ],
+      "roi": [
+        1448,
+        450,
+        1626,
+        864
+      ],
+      "alpha_component_area": 45926,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-U05-called",
+      "url": "/assets/v49/motion-a/U05-called.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "U05",
+      "pose": "called",
+      "sourceFile": "/assets/v49/motion-a/sources/called-master.png",
+      "sourceSha256": "3018e2bfe872bd4411116de92bdb66f6eed61d75de7017d19e9ea4ee3511c3ad",
+      "sourceCrop": [
+        1750,
+        32,
+        1989,
+        692
+      ],
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "normalizationScale": 0.40909090909090906,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        47,
+        12,
+        145,
+        282
+      ],
+      "roi": [
+        1747,
+        28,
+        1993,
+        696
+      ],
+      "alpha_component_area": 109398,
+      "removed_components": 3
+    },
+    {
+      "key": "v49-M01-peace",
+      "url": "/assets/v49/motion-a/M01-peace.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "M01",
+      "pose": "peace",
+      "sourceFile": "/assets/v49/motion-a/sources/original-emotes-master.png",
+      "sourceSha256": "7652d0df57868a06ea73d4448f3a5206d98aa067217814854740f1ef0cfda8dd",
+      "sourceCrop": [
+        113,
+        13,
+        300,
+        484
+      ],
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "normalizationScale": 0.5590062111801242,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        43,
+        19,
+        148,
+        282
+      ],
+      "roi": [
+        110,
+        9,
+        304,
+        488
+      ],
+      "alpha_component_area": 56441,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-M01-hug",
+      "url": "/assets/v49/motion-a/M01-hug.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "M01",
+      "pose": "hug",
+      "sourceFile": "/assets/v49/motion-a/sources/original-emotes-master.png",
+      "sourceSha256": "7652d0df57868a06ea73d4448f3a5206d98aa067217814854740f1ef0cfda8dd",
+      "sourceCrop": [
+        134,
+        522,
+        305,
+        1005
+      ],
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "normalizationScale": 0.5590062111801242,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        48,
+        12,
+        144,
+        282
+      ],
+      "roi": [
+        131,
+        519,
+        308,
+        1008
+      ],
+      "alpha_component_area": 54513,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-M01-called",
+      "url": "/assets/v49/motion-a/M01-called.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "M01",
+      "pose": "called",
+      "sourceFile": "/assets/v49/motion-a/sources/original-called-master.png",
+      "sourceSha256": "37d6dba5c32584d22e826e3559f9dd7256418fd5fa5a070fbc735ce9130cc28a",
+      "sourceCrop": [
+        218,
+        14,
+        469,
+        699
+      ],
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "normalizationScale": 0.38926417917214484,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        47,
+        15,
+        145,
+        282
+      ],
+      "roi": [
+        214,
+        11,
+        472,
+        703
+      ],
+      "alpha_component_area": 113618,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-F01-peace",
+      "url": "/assets/v49/motion-a/F01-peace.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "F01",
+      "pose": "peace",
+      "sourceFile": "/assets/v49/motion-a/sources/original-emotes-master.png",
+      "sourceSha256": "7652d0df57868a06ea73d4448f3a5206d98aa067217814854740f1ef0cfda8dd",
+      "sourceCrop": [
+        477,
+        13,
+        678,
+        484
+      ],
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "normalizationScale": 0.5648535564853556,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        39,
+        16,
+        153,
+        282
+      ],
+      "roi": [
+        473,
+        10,
+        682,
+        488
+      ],
+      "alpha_component_area": 64392,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-F01-hug",
+      "url": "/assets/v49/motion-a/F01-hug.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "F01",
+      "pose": "hug",
+      "sourceFile": "/assets/v49/motion-a/sources/original-emotes-master.png",
+      "sourceSha256": "7652d0df57868a06ea73d4448f3a5206d98aa067217814854740f1ef0cfda8dd",
+      "sourceCrop": [
+        477,
+        527,
+        678,
+        1005
+      ],
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "normalizationScale": 0.5648535564853556,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        39,
+        12,
+        153,
+        282
+      ],
+      "roi": [
+        473,
+        523,
+        682,
+        1008
+      ],
+      "alpha_component_area": 63227,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-F01-called",
+      "url": "/assets/v49/motion-a/F01-called.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "F01",
+      "pose": "called",
+      "sourceFile": "/assets/v49/motion-a/sources/original-called-master.png",
+      "sourceSha256": "37d6dba5c32584d22e826e3559f9dd7256418fd5fa5a070fbc735ce9130cc28a",
+      "sourceCrop": [
+        691,
+        21,
+        959,
+        698
+      ],
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "normalizationScale": 0.39589809830472855,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        43,
+        14,
+        149,
+        282
+      ],
+      "roi": [
+        687,
+        17,
+        963,
+        701
+      ],
+      "alpha_component_area": 126204,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-M02-peace",
+      "url": "/assets/v49/motion-a/M02-peace.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "M02",
+      "pose": "peace",
+      "sourceFile": "/assets/v49/motion-a/sources/original-emotes-master.png",
+      "sourceSha256": "7652d0df57868a06ea73d4448f3a5206d98aa067217814854740f1ef0cfda8dd",
+      "sourceCrop": [
+        858,
+        11,
+        1047,
+        484
+      ],
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "normalizationScale": 0.5578512396694215,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        43,
+        18,
+        148,
+        282
+      ],
+      "roi": [
+        855,
+        8,
+        1050,
+        488
+      ],
+      "alpha_component_area": 59530,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-M02-hug",
+      "url": "/assets/v49/motion-a/M02-hug.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "M02",
+      "pose": "hug",
+      "sourceFile": "/assets/v49/motion-a/sources/original-emotes-master.png",
+      "sourceSha256": "7652d0df57868a06ea73d4448f3a5206d98aa067217814854740f1ef0cfda8dd",
+      "sourceCrop": [
+        877,
+        521,
+        1052,
+        1005
+      ],
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "normalizationScale": 0.5578512396694215,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        47,
+        12,
+        145,
+        282
+      ],
+      "roi": [
+        873,
+        518,
+        1055,
+        1008
+      ],
+      "alpha_component_area": 57141,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-M02-called",
+      "url": "/assets/v49/motion-a/M02-called.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "M02",
+      "pose": "called",
+      "sourceFile": "/assets/v49/motion-a/sources/original-called-master.png",
+      "sourceSha256": "37d6dba5c32584d22e826e3559f9dd7256418fd5fa5a070fbc735ce9130cc28a",
+      "sourceCrop": [
+        1168,
+        15,
+        1426,
+        698
+      ],
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "normalizationScale": 0.3908225742047119,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        45,
+        15,
+        146,
+        282
+      ],
+      "roi": [
+        1164,
+        11,
+        1430,
+        702
+      ],
+      "alpha_component_area": 119744,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-F02-peace",
+      "url": "/assets/v49/motion-a/F02-peace.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "F02",
+      "pose": "peace",
+      "sourceFile": "/assets/v49/motion-a/sources/original-emotes-master.png",
+      "sourceSha256": "7652d0df57868a06ea73d4448f3a5206d98aa067217814854740f1ef0cfda8dd",
+      "sourceCrop": [
+        1234,
+        21,
+        1421,
+        484
+      ],
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "normalizationScale": 0.574468085106383,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        42,
+        16,
+        149,
+        282
+      ],
+      "roi": [
+        1231,
+        17,
+        1424,
+        487
+      ],
+      "alpha_component_area": 60511,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-F02-hug",
+      "url": "/assets/v49/motion-a/F02-hug.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "F02",
+      "pose": "hug",
+      "sourceFile": "/assets/v49/motion-a/sources/original-emotes-master.png",
+      "sourceSha256": "7652d0df57868a06ea73d4448f3a5206d98aa067217814854740f1ef0cfda8dd",
+      "sourceCrop": [
+        1246,
+        535,
+        1426,
+        1005
+      ],
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "normalizationScale": 0.574468085106383,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        44,
+        12,
+        147,
+        282
+      ],
+      "roi": [
+        1242,
+        532,
+        1430,
+        1008
+      ],
+      "alpha_component_area": 60065,
+      "removed_components": 0
+    },
+    {
+      "key": "v49-F02-called",
+      "url": "/assets/v49/motion-a/F02-called.png",
+      "width": 192,
+      "height": 288,
+      "sourceId": "generated-motion-a-v49",
+      "note": "New identity-preserving raster pose; shared per-character run scale; foot baseline282; alpha component crop.",
+      "studentId": "F02",
+      "pose": "called",
+      "sourceFile": "/assets/v49/motion-a/sources/original-called-master.png",
+      "sourceSha256": "37d6dba5c32584d22e826e3559f9dd7256418fd5fa5a070fbc735ce9130cc28a",
+      "sourceCrop": [
+        1657,
+        26,
+        1910,
+        698
+      ],
+      "sourceDimensions": [
+        2172,
+        724
+      ],
+      "normalizationScale": 0.3987936930091186,
+      "generatedAlphaCleanup": "largest subject component +2px edge; alpha<24 removed, alpha>=240 opaque",
+      "contentBounds": [
+        45,
+        14,
+        146,
+        282
+      ],
+      "roi": [
+        1653,
+        23,
+        1914,
+        701
+      ],
+      "alpha_component_area": 121484,
+      "removed_components": 0
+    }
+  ]
+}

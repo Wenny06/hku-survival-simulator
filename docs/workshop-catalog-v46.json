@@ -1,0 +1,562 @@
+[
+  {
+    "id": "male-hair-0",
+    "category": "hair",
+    "gender": "male",
+    "value": 0,
+    "en": "Chestnut Side Part",
+    "zh": "棕色微分碎盖",
+    "price": 0,
+    "color": "#75513e"
+  },
+  {
+    "id": "male-hair-1",
+    "category": "hair",
+    "gender": "male",
+    "value": 1,
+    "en": "Midnight Crop",
+    "zh": "黑色短寸",
+    "price": 35,
+    "color": "#292c39"
+  },
+  {
+    "id": "male-hair-2",
+    "category": "hair",
+    "gender": "male",
+    "value": 2,
+    "en": "Wavy Espresso",
+    "zh": "栗色卷发",
+    "price": 55,
+    "color": "#95704c"
+  },
+  {
+    "id": "male-hair-3",
+    "category": "hair",
+    "gender": "male",
+    "value": 3,
+    "en": "Ash-blond Curtains",
+    "zh": "亚麻金中分",
+    "price": 70,
+    "color": "#c5b794"
+  },
+  {
+    "id": "male-hair-4",
+    "category": "hair",
+    "gender": "male",
+    "value": 4,
+    "en": "Blue-black Layers",
+    "zh": "蓝黑层次长发",
+    "price": 85,
+    "color": "#506d94"
+  },
+  {
+    "id": "male-hair-5",
+    "category": "hair",
+    "gender": "male",
+    "value": 5,
+    "en": "Silver Curls",
+    "zh": "银灰卷发",
+    "price": 100,
+    "color": "#c9c9d4"
+  },
+  {
+    "id": "female-hair-0",
+    "category": "hair",
+    "gender": "female",
+    "value": 0,
+    "en": "Classic Bob",
+    "zh": "黑色短波波",
+    "price": 0,
+    "color": "#292c39"
+  },
+  {
+    "id": "female-hair-1",
+    "category": "hair",
+    "gender": "female",
+    "value": 1,
+    "en": "Cocoa Waves",
+    "zh": "棕色长卷发",
+    "price": 35,
+    "color": "#75513e"
+  },
+  {
+    "id": "female-hair-2",
+    "category": "hair",
+    "gender": "female",
+    "value": 2,
+    "en": "Champagne Highlights",
+    "zh": "灰金挑染长发",
+    "price": 55,
+    "color": "#b7a083"
+  },
+  {
+    "id": "female-hair-3",
+    "category": "hair",
+    "gender": "female",
+    "value": 3,
+    "en": "Copper Ponytail",
+    "zh": "暖铜色马尾",
+    "price": 70,
+    "color": "#a35c43"
+  },
+  {
+    "id": "female-hair-4",
+    "category": "hair",
+    "gender": "female",
+    "value": 4,
+    "en": "Ocean Pixie",
+    "zh": "蓝色精灵短发",
+    "price": 85,
+    "color": "#507b96"
+  },
+  {
+    "id": "female-hair-5",
+    "category": "hair",
+    "gender": "female",
+    "value": 5,
+    "en": "Silver Braids",
+    "zh": "银色双辫",
+    "price": 100,
+    "color": "#c9c9d4"
+  },
+  {
+    "id": "male-top-0",
+    "category": "top",
+    "gender": "male",
+    "value": 0,
+    "en": "Cream Tee",
+    "zh": "奶油白T恤",
+    "price": 0,
+    "color": "#f1e8cf"
+  },
+  {
+    "id": "male-top-1",
+    "category": "top",
+    "gender": "male",
+    "value": 1,
+    "en": "Teal Varsity",
+    "zh": "蓝绿棒球服",
+    "price": 50,
+    "color": "#478b80"
+  },
+  {
+    "id": "male-top-2",
+    "category": "top",
+    "gender": "male",
+    "value": 2,
+    "en": "Brick Overshirt",
+    "zh": "砖红衬衫",
+    "price": 65,
+    "color": "#bc735b"
+  },
+  {
+    "id": "male-top-3",
+    "category": "top",
+    "gender": "male",
+    "value": 3,
+    "en": "Lavender Hoodie",
+    "zh": "淡紫卫衣",
+    "price": 80,
+    "color": "#a093c6"
+  },
+  {
+    "id": "male-bottom-0",
+    "category": "bottom",
+    "gender": "male",
+    "value": 0,
+    "en": "Navy Denim",
+    "zh": "深蓝牛仔裤",
+    "price": 0,
+    "color": "#425a75"
+  },
+  {
+    "id": "male-bottom-1",
+    "category": "bottom",
+    "gender": "male",
+    "value": 1,
+    "en": "Sand Trousers",
+    "zh": "浅卡其长裤",
+    "price": 45,
+    "color": "#c1ae89"
+  },
+  {
+    "id": "male-bottom-2",
+    "category": "bottom",
+    "gender": "male",
+    "value": 2,
+    "en": "Slate Cargo",
+    "zh": "石灰工装裤",
+    "price": 60,
+    "color": "#687482"
+  },
+  {
+    "id": "male-bottom-3",
+    "category": "bottom",
+    "gender": "male",
+    "value": 3,
+    "en": "Campus Shorts",
+    "zh": "校园短裤",
+    "price": 65,
+    "color": "#5a7798"
+  },
+  {
+    "id": "male-onepiece-0",
+    "category": "onepiece",
+    "gender": "male",
+    "value": 0,
+    "en": "Classic Denim Overalls",
+    "zh": "经典牛仔背带裤",
+    "price": 85,
+    "color": "#5c7e9e"
+  },
+  {
+    "id": "male-onepiece-1",
+    "category": "onepiece",
+    "gender": "male",
+    "value": 1,
+    "en": "Sand Boilersuit",
+    "zh": "卡其连体工装",
+    "price": 105,
+    "color": "#b9a984"
+  },
+  {
+    "id": "male-onepiece-2",
+    "category": "onepiece",
+    "gender": "male",
+    "value": 2,
+    "en": "Navy Overalls",
+    "zh": "海军蓝背带裤",
+    "price": 120,
+    "color": "#354d68"
+  },
+  {
+    "id": "male-onepiece-3",
+    "category": "onepiece",
+    "gender": "male",
+    "value": 3,
+    "en": "Olive Jumpsuit",
+    "zh": "橄榄绿连体衣",
+    "price": 140,
+    "color": "#75886d"
+  },
+  {
+    "id": "female-top-0",
+    "category": "top",
+    "gender": "female",
+    "value": 0,
+    "en": "Cream Tee",
+    "zh": "奶油白T恤",
+    "price": 0,
+    "color": "#f1e8cf"
+  },
+  {
+    "id": "female-top-1",
+    "category": "top",
+    "gender": "female",
+    "value": 1,
+    "en": "Teal Varsity",
+    "zh": "蓝绿棒球服",
+    "price": 50,
+    "color": "#478b80"
+  },
+  {
+    "id": "female-top-2",
+    "category": "top",
+    "gender": "female",
+    "value": 2,
+    "en": "Brick Overshirt",
+    "zh": "砖红衬衫",
+    "price": 65,
+    "color": "#bc735b"
+  },
+  {
+    "id": "female-top-3",
+    "category": "top",
+    "gender": "female",
+    "value": 3,
+    "en": "Lavender Hoodie",
+    "zh": "淡紫卫衣",
+    "price": 80,
+    "color": "#a093c6"
+  },
+  {
+    "id": "female-bottom-0",
+    "category": "bottom",
+    "gender": "female",
+    "value": 0,
+    "en": "Navy Denim",
+    "zh": "深蓝牛仔裤",
+    "price": 0,
+    "color": "#425a75"
+  },
+  {
+    "id": "female-bottom-1",
+    "category": "bottom",
+    "gender": "female",
+    "value": 1,
+    "en": "Sand Trousers",
+    "zh": "浅卡其长裤",
+    "price": 45,
+    "color": "#c1ae89"
+  },
+  {
+    "id": "female-bottom-2",
+    "category": "bottom",
+    "gender": "female",
+    "value": 2,
+    "en": "Slate Cargo",
+    "zh": "石灰工装裤",
+    "price": 60,
+    "color": "#687482"
+  },
+  {
+    "id": "female-bottom-3",
+    "category": "bottom",
+    "gender": "female",
+    "value": 3,
+    "en": "Denim Skirt",
+    "zh": "牛仔半裙",
+    "price": 65,
+    "color": "#5a7798"
+  },
+  {
+    "id": "female-onepiece-0",
+    "category": "onepiece",
+    "gender": "female",
+    "value": 0,
+    "en": "Sunday Cream Dress",
+    "zh": "奶油连衣裙",
+    "price": 85,
+    "color": "#e7d8b7"
+  },
+  {
+    "id": "female-onepiece-1",
+    "category": "onepiece",
+    "gender": "female",
+    "value": 1,
+    "en": "Glasshouse Dress",
+    "zh": "蓝绿连衣裙",
+    "price": 105,
+    "color": "#65a294"
+  },
+  {
+    "id": "female-onepiece-2",
+    "category": "onepiece",
+    "gender": "female",
+    "value": 2,
+    "en": "Brick Pinafore",
+    "zh": "砖红背带裙",
+    "price": 120,
+    "color": "#b66e5c"
+  },
+  {
+    "id": "female-onepiece-3",
+    "category": "onepiece",
+    "gender": "female",
+    "value": 3,
+    "en": "Lilac Day Dress",
+    "zh": "浅紫连衣裙",
+    "price": 140,
+    "color": "#a8a0c3"
+  },
+  {
+    "id": "all-eyes-0",
+    "category": "eyes",
+    "gender": "all",
+    "value": 0,
+    "en": "Warm Brown",
+    "zh": "暖棕",
+    "price": 0,
+    "color": "#855a3c"
+  },
+  {
+    "id": "all-eyes-1",
+    "category": "eyes",
+    "gender": "all",
+    "value": 1,
+    "en": "Sky Blue",
+    "zh": "天蓝",
+    "price": 30,
+    "color": "#5d9ab8"
+  },
+  {
+    "id": "all-eyes-2",
+    "category": "eyes",
+    "gender": "all",
+    "value": 2,
+    "en": "Golden Hazel",
+    "zh": "金榛",
+    "price": 35,
+    "color": "#a58a4b"
+  },
+  {
+    "id": "all-eyes-3",
+    "category": "eyes",
+    "gender": "all",
+    "value": 3,
+    "en": "Forest Green",
+    "zh": "森绿",
+    "price": 40,
+    "color": "#679c74"
+  },
+  {
+    "id": "all-glasses-0",
+    "category": "glasses",
+    "gender": "all",
+    "value": 0,
+    "en": "No Glasses",
+    "zh": "不戴眼镜",
+    "price": 0,
+    "color": "#ddd9c8"
+  },
+  {
+    "id": "all-glasses-1",
+    "category": "glasses",
+    "gender": "all",
+    "value": 1,
+    "en": "Round Frames",
+    "zh": "圆框眼镜",
+    "price": 35,
+    "color": "#765a4e"
+  },
+  {
+    "id": "all-glasses-2",
+    "category": "glasses",
+    "gender": "all",
+    "value": 2,
+    "en": "Square Frames",
+    "zh": "方框眼镜",
+    "price": 40,
+    "color": "#38485b"
+  },
+  {
+    "id": "all-glasses-3",
+    "category": "glasses",
+    "gender": "all",
+    "value": 3,
+    "en": "Sun Club",
+    "zh": "太阳镜",
+    "price": 70,
+    "color": "#334454"
+  },
+  {
+    "id": "all-hat-0",
+    "category": "hat",
+    "gender": "all",
+    "value": 0,
+    "en": "No Hat",
+    "zh": "不戴帽子",
+    "price": 0,
+    "color": "#ddd9c8"
+  },
+  {
+    "id": "all-hat-1",
+    "category": "hat",
+    "gender": "all",
+    "value": 1,
+    "en": "Campus Cap",
+    "zh": "校园棒球帽",
+    "price": 45,
+    "color": "#4a8290"
+  },
+  {
+    "id": "all-hat-2",
+    "category": "hat",
+    "gender": "all",
+    "value": 2,
+    "en": "Soft Beanie",
+    "zh": "针织毛线帽",
+    "price": 55,
+    "color": "#b78d69"
+  },
+  {
+    "id": "all-hat-3",
+    "category": "hat",
+    "gender": "all",
+    "value": 3,
+    "en": "Daytrip Bucket Hat",
+    "zh": "出游渔夫帽",
+    "price": 65,
+    "color": "#d6bd7f"
+  },
+  {
+    "id": "all-bag-0",
+    "category": "bag",
+    "gender": "all",
+    "value": 0,
+    "en": "Navy Canvas Backpack",
+    "zh": "海军蓝帆布包",
+    "price": 0,
+    "color": "#344c69"
+  },
+  {
+    "id": "all-bag-1",
+    "category": "bag",
+    "gender": "all",
+    "value": 1,
+    "en": "Burgundy Satchel",
+    "zh": "酒红肩包",
+    "price": 45,
+    "color": "#915565"
+  },
+  {
+    "id": "all-bag-2",
+    "category": "bag",
+    "gender": "all",
+    "value": 2,
+    "en": "Sunshine Backpack",
+    "zh": "黄色背包",
+    "price": 55,
+    "color": "#e6b94d"
+  },
+  {
+    "id": "all-bag-3",
+    "category": "bag",
+    "gender": "all",
+    "value": 3,
+    "en": "Charcoal Crossbody",
+    "zh": "深灰斜挎包",
+    "price": 65,
+    "color": "#4d5969"
+  },
+  {
+    "id": "skill-slow",
+    "category": "skill",
+    "gender": "all",
+    "value": "slow",
+    "price": 0,
+    "en": "Time Buffer",
+    "zh": "时间缓冲",
+    "color": "#77bde1"
+  },
+  {
+    "id": "skill-shield",
+    "category": "skill",
+    "gender": "all",
+    "value": "shield",
+    "price": 180,
+    "en": "Deadline Shield",
+    "zh": "死线护盾",
+    "color": "#65d7bd"
+  },
+  {
+    "id": "skill-laser",
+    "category": "skill",
+    "gender": "all",
+    "value": "laser",
+    "price": 240,
+    "en": "Laser Focus",
+    "zh": "专注激光",
+    "color": "#f3bc72"
+  },
+  {
+    "id": "skill-pulse",
+    "category": "skill",
+    "gender": "all",
+    "value": "pulse",
+    "price": 220,
+    "en": "Paper Shredder",
+    "zh": "作业粉碎机",
+    "color": "#b7a1e5"
+  }
+]

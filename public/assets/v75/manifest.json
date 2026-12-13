@@ -1,0 +1,11 @@
+[
+  {
+    "key": "v50-icon-cannon",
+    "url": "/assets/v75/cannon-icon.png",
+    "width": 1254,
+    "height": 1254,
+    "sourceId": "cannon-skill-v75",
+    "sourceSha256": "63fce2cdd762071cfcd9db0e6cafa22ec5ce7eb93c88d95106ab9e0c24298a10",
+    "note": "Original built-in-generated transparent pixel-art field-cannon skill emblem with three golden projectiles. No flags or text."
+  }
+]

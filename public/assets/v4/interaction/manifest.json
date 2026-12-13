@@ -1,0 +1,209 @@
+[
+  {
+    "key": "v4-alarm-grip",
+    "url": "/assets/v4/interaction/alarm-grip.png",
+    "width": 320,
+    "height": 300,
+    "baseline": 288,
+    "sourceId": "generated-v4-alarm-grip",
+    "sourceFile": "/assets/v4/interaction/sources/alarm-grip-master.png",
+    "sourceCrop": [
+      265,
+      129,
+      1052,
+      1046
+    ],
+    "contentPlacement": [
+      41,
+      12,
+      237,
+      276
+    ],
+    "transparent": true,
+    "note": "Imagegen original art; mechanically alpha-trimmed and nearest-neighbor resized. Original pixel alpha retained within crop. No official brand logo."
+  },
+  {
+    "key": "v4-food-burger",
+    "url": "/assets/v4/interaction/food-burger.png",
+    "width": 192,
+    "height": 192,
+    "baseline": 180,
+    "sourceId": "generated-v4-breakfast",
+    "sourceFile": "/assets/v4/interaction/sources/breakfast-master.png",
+    "sourceCrop": [
+      55,
+      104,
+      676,
+      686
+    ],
+    "contentPlacement": [
+      12,
+      23,
+      168,
+      157
+    ],
+    "transparent": true,
+    "note": "Imagegen original art; mechanically alpha-trimmed and nearest-neighbor resized. Original pixel alpha retained within crop. No official brand logo."
+  },
+  {
+    "key": "v4-food-fries",
+    "url": "/assets/v4/interaction/food-fries.png",
+    "width": 192,
+    "height": 192,
+    "baseline": 180,
+    "sourceId": "generated-v4-breakfast",
+    "sourceFile": "/assets/v4/interaction/sources/breakfast-master.png",
+    "sourceCrop": [
+      839,
+      56,
+      1359,
+      682
+    ],
+    "contentPlacement": [
+      26,
+      12,
+      140,
+      168
+    ],
+    "transparent": true,
+    "note": "Imagegen original art; mechanically alpha-trimmed and nearest-neighbor resized. Original pixel alpha retained within crop. No official brand logo."
+  },
+  {
+    "key": "v4-food-cola",
+    "url": "/assets/v4/interaction/food-cola.png",
+    "width": 192,
+    "height": 192,
+    "baseline": 180,
+    "sourceId": "generated-v4-breakfast",
+    "sourceFile": "/assets/v4/interaction/sources/breakfast-master.png",
+    "sourceCrop": [
+      1599,
+      16,
+      2022,
+      696
+    ],
+    "contentPlacement": [
+      43,
+      12,
+      105,
+      168
+    ],
+    "transparent": true,
+    "note": "Imagegen original art; mechanically alpha-trimmed and nearest-neighbor resized. Original pixel alpha retained within crop. No official brand logo."
+  },
+  {
+    "key": "v4-item-student-card",
+    "url": "/assets/v4/interaction/item-student-card.png",
+    "width": 192,
+    "height": 192,
+    "baseline": 180,
+    "sourceId": "generated-v4-student-life",
+    "sourceFile": "/assets/v4/interaction/sources/student-life-master.png",
+    "sourceCrop": [
+      42,
+      246,
+      425,
+      510
+    ],
+    "contentPlacement": [
+      12,
+      64,
+      168,
+      116
+    ],
+    "transparent": true,
+    "note": "Imagegen original art; mechanically alpha-trimmed and nearest-neighbor resized. Original pixel alpha retained within crop. No official brand logo."
+  },
+  {
+    "key": "v4-item-travel-card",
+    "url": "/assets/v4/interaction/item-travel-card.png",
+    "width": 192,
+    "height": 192,
+    "baseline": 180,
+    "sourceId": "generated-v4-student-life",
+    "sourceFile": "/assets/v4/interaction/sources/student-life-master.png",
+    "sourceCrop": [
+      494,
+      246,
+      869,
+      502
+    ],
+    "contentPlacement": [
+      12,
+      65,
+      168,
+      115
+    ],
+    "transparent": true,
+    "note": "Imagegen original art; mechanically alpha-trimmed and nearest-neighbor resized. Original pixel alpha retained within crop. No official brand logo."
+  },
+  {
+    "key": "v4-item-umbrella",
+    "url": "/assets/v4/interaction/item-umbrella.png",
+    "width": 192,
+    "height": 192,
+    "baseline": 180,
+    "sourceId": "generated-v4-student-life",
+    "sourceFile": "/assets/v4/interaction/sources/student-life-master.png",
+    "sourceCrop": [
+      947,
+      169,
+      1284,
+      565
+    ],
+    "contentPlacement": [
+      24,
+      12,
+      143,
+      168
+    ],
+    "transparent": true,
+    "note": "Imagegen original art; mechanically alpha-trimmed and nearest-neighbor resized. Original pixel alpha retained within crop. No official brand logo."
+  },
+  {
+    "key": "v4-item-laptop",
+    "url": "/assets/v4/interaction/item-laptop.png",
+    "width": 192,
+    "height": 192,
+    "baseline": 180,
+    "sourceId": "generated-v4-student-life",
+    "sourceFile": "/assets/v4/interaction/sources/student-life-master.png",
+    "sourceCrop": [
+      1332,
+      216,
+      1725,
+      538
+    ],
+    "contentPlacement": [
+      12,
+      42,
+      168,
+      138
+    ],
+    "transparent": true,
+    "note": "Imagegen original art; mechanically alpha-trimmed and nearest-neighbor resized. Original pixel alpha retained within crop. No official brand logo."
+  },
+  {
+    "key": "v4-item-noodles",
+    "url": "/assets/v4/interaction/item-noodles.png",
+    "width": 192,
+    "height": 192,
+    "baseline": 180,
+    "sourceId": "generated-v4-student-life",
+    "sourceFile": "/assets/v4/interaction/sources/student-life-master.png",
+    "sourceCrop": [
+      1817,
+      175,
+      2123,
+      549
+    ],
+    "contentPlacement": [
+      27,
+      12,
+      137,
+      168
+    ],
+    "transparent": true,
+    "note": "Imagegen original art; mechanically alpha-trimmed and nearest-neighbor resized. Original pixel alpha retained within crop. No official brand logo."
+  }
+]

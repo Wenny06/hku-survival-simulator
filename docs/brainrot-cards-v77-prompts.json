@@ -1,0 +1,23 @@
+{
+  "task": "V7.7 new character guessing cards",
+  "generated": [
+    {
+      "id": "tung-tung-tung-sahur",
+      "prompt": "Use case: style-transfer and background-extraction. Input image role: character identity and shape reference for Tung Tung Tung Sahur. Create one complete isolated full-body pixel-art cutout of this SAME wooden anthropomorphic cylinder character, removing all of the original building, floor, background and writing. Preserve its distinctive tall smooth warm-brown wooden cylinder torso with a flat pale cut-wood top, enormous round expressive dark eyes, raised brows, long nose and broad friendly smile. Its two slender wooden arms, two slender wooden legs and two large bare wooden feet with visible toes must be complete. Hold one long simple wooden baseball bat diagonally down to its left side as in the reference, fully inside the frame. One character, two arms, two legs, two feet, one bat. Reinterpret in polished hand-painted pixel art for a bright cozy guessing game: crisp stepped outlines and soft woodgrain highlights, recognizable proportions and face, not a different tree creature. Center the complete figure and bat with generous transparent padding for a portrait320x400 guessing card. Truly transparent background, no cast floor panel, buildings, signs, words, labels, logos, watermark, extra people, detached body parts or cropped bat/feet.",
+      "reference": "/workspace/scratch/f0d0931a00af/upload/Screenshot 2026-12-13 at 4.13.25 PM.webp",
+      "generator": "builtin image_gen",
+      "transparent_background": true
+    },
+    {
+      "id": "tralalero-tralala",
+      "prompt": "Use case: stylized-concept. Asset type: transparent full-figure character cutout for a bright cozy pixel-game guessing card. Draw the recognizable Tralalero Tralala meme: a single blue-gray shark with a pale belly, dorsal fin, two ordinary pectoral fins, a complete curved shark tail and a long shark snout with a slightly open toothy mouth, standing on EXACTLY THREE intentional human-like legs under its belly. Three legs is the defining feature, not an anatomy error: show all three separate legs and EXACTLY THREE blue athletic sneakers, each with a clean white Nike swoosh and white sole. Use a three-quarter side standing view, arrange the three legs visibly apart so no shoe is hidden, all three shoes resting at the same ground baseline. Do not add a fourth leg or any human arms. Polished hand-painted pixel art with fine crisp stepped outlines, soft highlights, rich blue-gray and cobalt colors, friendly absurd meme energy; clear readable silhouette. One shark only, its entire snout, dorsal fin, tail and all three sneakers fully inside the frame, centered with generous transparent padding for a portrait320x400 guessing card. Truly transparent background; no ocean, beach, ground, shadow panel, scenery, frame, text labels, words, numbers, watermark or extra characters.",
+      "reference": null,
+      "generator": "builtin image_gen",
+      "transparent_background": true
+    }
+  ],
+  "toolLimitations": [
+    "Minion generation was rejected by output safety filter, category other. No generation retry.",
+    "Flash Zootopia generation was rejected by output safety filter, category other. No generation retry."
+  ]
+}

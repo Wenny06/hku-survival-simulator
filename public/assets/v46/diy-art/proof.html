@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>DIY student art contact proof · development only</title>
+<style>body{font:16px system-ui;background:#e9f2ef;color:#274454;margin:24px}h1{font-size:24px}section{display:grid;grid-template-columns:repeat(6,minmax(140px,1fr));gap:14px}article{background:#fffcf0;padding:8px;border:1px solid #86aba7;border-radius:12px;text-align:center}canvas{max-width:100%;height:auto;image-rendering:pixelated}article canvas{height:215px;max-width:100%;object-fit:contain}p{margin:3px;font-size:12px}.scenes{display:flex;flex-direction:column}.scenes canvas{width:100%;height:auto}</style>
+<h1>DIY pixel student rig · hairstyles, apparel, actions and complete scenes</h1><section id="variants"></section><h1>Full scenes</h1><div class="scenes" id="scenes"></div>
+<script type="module">
+import{renderDiySprite,renderDiyRoom,renderDiyTrain,loadDiyArt}from'/src/avatar-renderer.ts';
+await loadDiyArt();const base={gender:'male',hair:0,top:0,bottom:0,onepiece:null,eyes:0,glasses:0,hat:0,bag:0};
+function add(a,p,label){const item=document.createElement('article');item.append(renderDiySprite(a,p));const q=document.createElement('p');q.textContent=label;item.append(q);document.getElementById('variants').append(item)}
+for(const gender of ['male','female'])for(let hair=0;hair<6;hair++)add({...base,gender,hair,top:hair%4,bottom:hair%4,eyes:hair%4,glasses:hair%4,hat:hair===5?2:0,bag:hair%4},'front',gender+' hair '+hair);
+for(const gender of ['male','female'])for(let onepiece=0;onepiece<4;onepiece++)add({...base,gender,hair:onepiece+1,onepiece,eyes:onepiece},'front',gender+' onepiece '+onepiece);
+const sample={...base,gender:'female',hair:2,top:3,bag:1,eyes:3,glasses:1};for(const pose of ['portrait','run0','run1','jump','top_up0','class_notes','class_water','class_bend','class_sleep','class_eat_burger','class_eat_fries','class_eat_cola','packing0','packing1','packing2','class_called'])add(sample,pose,pose);
+document.getElementById('scenes').append(renderDiyRoom(sample,'sleep',0),renderDiyRoom(sample,'reach',1),renderDiyTrain(sample,0));
+</script>
