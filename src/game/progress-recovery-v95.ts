@@ -1,8 +1,8 @@
 import {CHAPTERS,DeviceProgress,type CompletionHistoryEntry} from './device-progress.ts';
 import {bestRunRecord,parseRunRecord,type RunRecord} from './run-records-v67.ts';
 
-/** Full cards restore journey access even when chapters were skipped. Only
- * unaided clear cards may restore bests; skipped campuses never grant exploration. */
+/** Full cards restore journey access even when chapters were skipped. Eligible
+ * standard or discounted aided cards may restore bests; skips never may. */
 export function recoverRecordedProgress(progress:DeviceProgress,raw:readonly unknown[]):boolean{
  const unique=new Map<string,RunRecord>();
  for(const value of raw){

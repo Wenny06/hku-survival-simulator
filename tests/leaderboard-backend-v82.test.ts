@@ -3,15 +3,20 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createLeaderboardHandler,createSupabaseLeaderboardStore,type LeaderboardBackendStore} from '../supabase/functions/hku-leaderboard/handler.ts';
 import {LEADERBOARD_CHAPTERS,leaderboardRunCompare,type LeaderboardEntry,type LeaderboardSubmission} from '../src/game/leaderboard-contract-v82.ts';
+import {calculateRunRating,normalizeChapterRating107} from '../src/game/run-rating-v87.ts';
 
 const ORIGIN='https://example.github.io',API='https://example.supabase.co/functions/v1/hku-leaderboard',NOW=1_797_163_200_000;
 const secret='ab'.repeat(32),otherSecret='cd'.repeat(32);
 const device=(n:number)=>`12345678-1234-4234-8234-${String(n).padStart(12,'0')}`;
 const publicId=(n:number)=>`abcdefab-abcd-4abc-8abc-${String(n).padStart(12,'0')}`;
-const submission=(id='run-1',stars=4,score=80,extra:Partial<LeaderboardSubmission>={}):LeaderboardSubmission=>({
- runId:id,studentId:'M01',skillId:'shield',routeId:'admiralty',bossDifficulty:'standard',stars,score,completedAt:NOW-1000,gameVersion:'8.2',
- chapters:Object.fromEntries(LEADERBOARD_CHAPTERS.map(chapter=>[chapter,{stars,score,mode:'standard'}])) as LeaderboardSubmission['chapters'],kind:'standard',assistedChapters:[],skippedChapters:[],...extra,
-});
+const submission=(id='run-1',stars=4,score=80,extra:Partial<LeaderboardSubmission>={}):LeaderboardSubmission=>{
+ const run:LeaderboardSubmission={runId:id,studentId:'M01',skillId:'shield',routeId:'admiralty',bossDifficulty:'standard',stars,score,completedAt:NOW-1000,gameVersion:'8.2',chapters:Object.fromEntries(LEADERBOARD_CHAPTERS.map(chapter=>[chapter,{stars,score,mode:'standard'}])) as LeaderboardSubmission['chapters'],kind:'standard',assistedChapters:[],skippedChapters:[],...extra};
+ if(run.bossDifficulty==='hell'){
+  const boss=normalizeChapterRating107('boss',run.chapters.boss,false,'hell');run.chapters={...run.chapters,boss:{stars:boss.stars,score:boss.score,baseStars:boss.baseStars,baseScore:boss.baseScore,mode:'standard'}};
+  const rating=calculateRunRating(run.chapters,'hell');run.stars=rating.stars;run.score=rating.score;
+ }
+ return run;
+};
 type Player={playerId:string;deviceId:string;secretHash:string;nickname:string;nameKey:string};
 class MemoryStore implements LeaderboardBackendStore{
  players=new Map<string,Player>();best=new Map<string,LeaderboardSubmission>();runs=new Map<string,LeaderboardSubmission>();registers:unknown[]=[];
@@ -75,7 +80,7 @@ test('global best spans characters, skills and maps while retaining exactly one 
  response=await post(better);const changed=await response.json();assert.equal(changed.improved,true);assert.equal(changed.entry.run.studentId,'U10');assert.equal(changed.entry.run.skillId,'ant');assert.equal(changed.entry.run.routeId,'hku');
  assert.equal((await (await post(submission('run-3',4,85))).json()).improved,false);
  assert.equal((await (await post(better)).json()).improved,false);
- const page=await (await handler(request('/global'))).json();assert.equal(page.total,1);assert.equal(page.entries.length,1);assert.equal(page.entries[0].run.runId,'run-2');assert.equal(page.entries[0].run.stars,5);assert.equal(page.entries[0].run.score,95);
+ const page=await (await handler(request('/global'))).json();assert.equal(page.total,1);assert.equal(page.entries.length,1);assert.equal(page.entries[0].run.runId,'run-2');assert.equal(page.entries[0].run.stars,5);assert.equal(page.entries[0].run.score,100);
  const me=await (await handler(request('/me',{id:device(1)}))).json();assert.deepEqual(me.entry,page.entries[0]);
 });
 
@@ -96,7 +101,7 @@ test('global pagination covers all players and competition ties do not expose pr
  for(const query of ['?offset=-1','?limit=0','?limit=101','?offset=1.5','?limit=hello'])assert.equal((await handler(request('/global'+query))).status,400);
 });
 
-test('only complete standard claims with canonical chapter averages can be submitted',async()=>{
+test('only complete claims with canonical chapter scores and matching final modes can be submitted',async()=>{
  const {handler}=setup();await register(handler);
  const invalid:unknown[]=[{...submission(),stars:4.9},{...submission(),score:99},{...submission(),kind:'assisted'},{...submission(),assistedChapters:['boss']},{...submission(),skippedChapters:['runner']},{...submission(),chapters:{alarm:{stars:4,score:80,mode:'standard'}}},{...submission(),skillId:'fake-shield'},{...submission(),studentId:'diy-unknown'},{...submission(),completedAt:NOW+300_001},null];
  for(const run of invalid){const response=await handler(request('/best',{id:device(1),body:{version:1,run}}));assert.equal(response.status,400,JSON.stringify(run));}

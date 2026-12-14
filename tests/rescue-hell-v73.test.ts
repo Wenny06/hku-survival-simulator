@@ -13,9 +13,9 @@ test('only Hell Boss restricts rescues; default and all other chapter difficulty
  }
 });
 
-test('first-failure skips retain second-failure assistance while Hell Boss suppresses every tier',()=>{
+test('first-failure help and skips remain suppressed for Hell Boss',()=>{
  for(const failures of [-1,0,1,2,3,4,10,100,Infinity,NaN]){
-  const normal={hint:failures>=1,assist:failures>=2,story:failures>=1};
+  const normal={hint:failures>=1,assist:failures>=1,story:failures>=1};
   assert.deepEqual(rescueOptions(failures),normal);
   assert.deepEqual(rescueOptions(failures,true),normal);
   assert.deepEqual(rescueOptions(failures,chapterRescueAllowed('boss','hell')),{hint:false,assist:false,story:false});
@@ -62,7 +62,7 @@ test('a Hell retry uses its final unaided completion for record eligibility',()=
 test('default normal Boss and other chapters retain assistance/skip and existing completion guards',()=>{
  for(const chapter of CHAPTERS){
   const r=new RescueLedger(),allow=chapterRescueAllowed(chapter,'standard');
-  assert.equal(r.choose(chapter,true,1,allow),false);assert.ok(r.choose(chapter,true,2,allow));
+  assert.equal(r.choose(chapter,true,0,allow),false);assert.ok(r.choose(chapter,true,1,allow));
   assert.ok(r.choose(chapter,false,0,allow));assert.equal(r.skip(chapter,0,allow),false);assert.ok(r.skip(chapter,1,allow));
   assert.equal(r.skip(chapter,100,allow),false);
  }

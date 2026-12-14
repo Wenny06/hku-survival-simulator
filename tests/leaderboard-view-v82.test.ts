@@ -73,3 +73,14 @@ test('dates use Hong Kong time and the modal has constrained scroll areas with u
  const css=readFileSync(new URL('../src/leaderboard-v82.css',import.meta.url),'utf8');assert.match(css,/\.leaderboard82\{[^}]*height:calc\(664\*var\(--u\)\)[^}]*overflow:hidden/);assert.match(css,/\.lb-scroll82\{[^}]*min-height:0[^}]*overflow:auto/);assert.match(css,/\.lb-footer82\{[^}]*flex:none/);assert.match(css,/\.leaderboard82 \.lb-footer-controls82 \.button\{width:calc\(104\*var\(--u\)\);height:calc\(37\*var\(--u\)\)/);assert.match(css,/\.lb-portrait82\{[^}]*object-fit:cover/);
  const html=render(snapshot());assert.match(html,/role="dialog" aria-modal="true" aria-labelledby="leaderboardTitle82"/);assert.match(html,/class="panel leaderboard82"/);assert.match(html,/leaderboard:tab:global/);assert.match(html,/leaderboard:tab:personal/);
 });
+
+
+test('ranking copy briefly explains adjusted assisted eligibility and excludes only skipped runs',()=>{
+ const state=new LeaderboardViewState();state.tab='personal';
+ for(const language of ['en','zh'] as const){
+  const html=render(snapshot(),state,language);
+  assert.ok(html.includes(language==='zh'?'辅助成绩已折算，单关最高3星':'Assisted chapters are adjusted, up to 3 stars'));
+  assert.ok(html.includes(language==='zh'?'未跳过的完整旅程可上榜':'skipped runs do not rank'));
+  assert.doesNotMatch(html,/without assistance|without assisted clears|未靠辅助|原难度过关/);
+ }
+});

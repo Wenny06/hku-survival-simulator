@@ -1,6 +1,6 @@
 /** Shared browser / Edge Function protocol. Keep this module free of browser,
  * database and game-runtime dependencies so the same checks run on both ends. */
-import {calculateRunRating} from './run-rating-v87.ts';
+import {calculateRunRating,normalizeChapterRating107} from './run-rating-v87.ts';
 export const LEADERBOARD_STUDENT_IDS=['M01','F01','M02','F02','U01','U02','U03','U04','U05','U06','U07','U08','U09','U10'] as const;
 export const LEADERBOARD_SKILL_IDS=['shield','laser','slow','pulse','aegis','supernova','ant','cannon'] as const;
 export const LEADERBOARD_CHAPTERS=['alarm','metro','runner','classroom','boss'] as const;
@@ -10,9 +10,10 @@ export type LeaderboardChapterId=typeof LEADERBOARD_CHAPTERS[number];
 export interface LeaderboardRun{
  runId:string;studentId:LeaderboardStudentId;skillId:LeaderboardSkillId|null;routeId:'admiralty'|'hku';bossDifficulty:'standard'|'hell';stars:number;score:number;completedAt:number;gameVersion:string;
 }
+export interface LeaderboardChapterGrade{stars:number;score:number;mode:'standard'|'assisted';baseStars?:number;baseScore?:number}
 export interface LeaderboardSubmission extends LeaderboardRun{
- chapters:Record<LeaderboardChapterId,{stars:number;score:number;mode:'standard'}>;
- kind:'standard';assistedChapters:[];skippedChapters:[];
+ chapters:Record<LeaderboardChapterId,LeaderboardChapterGrade>;
+ kind:'standard'|'assisted';assistedChapters:LeaderboardChapterId[];skippedChapters:[];
 }
 export interface LeaderboardEntry{rank:number;playerId:string;nickname:string;run:LeaderboardRun}
 export interface LeaderboardPage{entries:LeaderboardEntry[];offset:number;limit:number;total:number;hasMore:boolean;updatedAt:number}
@@ -36,14 +37,30 @@ export function parseLeaderboardRun(raw:unknown):LeaderboardRun|null{
  if(!object(raw)||!id(raw.runId)||!LEADERBOARD_STUDENT_IDS.includes(raw.studentId as LeaderboardStudentId)||raw.skillId!==null&&!LEADERBOARD_SKILL_IDS.includes(raw.skillId as LeaderboardSkillId)||!['admiralty','hku'].includes(String(raw.routeId))||!['standard','hell'].includes(String(raw.bossDifficulty))||!finite(raw.stars,1,5)||Math.abs(raw.stars*10-Math.round(raw.stars*10))>1e-7||!integer(raw.score,0,100)||!date(raw.completedAt)||typeof raw.gameVersion!=='string'||!/^[A-Za-z0-9][A-Za-z0-9._-]{0,31}$/.test(raw.gameVersion))return null;
  return{runId:raw.runId,studentId:raw.studentId as LeaderboardStudentId,skillId:raw.skillId as LeaderboardSkillId|null,routeId:raw.routeId as LeaderboardRun['routeId'],bossDifficulty:raw.bossDifficulty as LeaderboardRun['bossDifficulty'],stars:raw.stars,score:raw.score,completedAt:raw.completedAt,gameVersion:raw.gameVersion};
 }
+/** Final aided clears may rank only after the shared discount has been applied.
+ * Base values are paired so repeated parsing cannot apply the discount twice. */
 export function parseLeaderboardSubmission(raw:unknown):LeaderboardSubmission|null{
  const run=parseLeaderboardRun(raw);
- if(!run||!object(raw)||raw.kind!=='standard'||!Array.isArray(raw.assistedChapters)||raw.assistedChapters.length||!Array.isArray(raw.skippedChapters)||raw.skippedChapters.length||!object(raw.chapters)||Object.keys(raw.chapters).length!==LEADERBOARD_CHAPTERS.length)return null;
+ if(!run||!object(raw)||!['standard','assisted'].includes(String(raw.kind))||!Array.isArray(raw.assistedChapters)||!Array.isArray(raw.skippedChapters)||raw.skippedChapters.length||!object(raw.chapters)||Object.keys(raw.chapters).length!==LEADERBOARD_CHAPTERS.length)return null;
+ const suppliedAssisted=raw.assistedChapters;
+ if(suppliedAssisted.some(chapter=>!LEADERBOARD_CHAPTERS.includes(chapter as LeaderboardChapterId))||new Set(suppliedAssisted).size!==suppliedAssisted.length)return null;
  const chapters={} as LeaderboardSubmission['chapters'];
- for(const chapter of LEADERBOARD_CHAPTERS){const grade=raw.chapters[chapter];if(!object(grade)||grade.mode!=='standard'||!integer(grade.stars,1,5)||!integer(grade.score,0,100))return null;chapters[chapter]={stars:grade.stars,score:grade.score,mode:'standard'};}
- const rating=calculateRunRating(chapters,run.bossDifficulty);
+ for(const chapter of LEADERBOARD_CHAPTERS){
+  const grade=raw.chapters[chapter];
+  if(!object(grade)||!['standard','assisted'].includes(String(grade.mode))||!integer(grade.stars,1,5)||!integer(grade.score,0,100))return null;
+  const assisted=grade.mode==='assisted',paired=grade.baseStars!==undefined||grade.baseScore!==undefined;
+  if(paired&&(!integer(grade.baseStars,1,5)||!integer(grade.baseScore,0,100))||assisted&&!paired||grade.assisted!==undefined&&grade.assisted!==assisted)return null;
+  if(chapter==='boss'&&run.bossDifficulty==='hell'&&assisted)return null;
+  const normalized=normalizeChapterRating107(chapter,{stars:grade.stars,score:grade.score,...(paired?{baseStars:grade.baseStars as number,baseScore:grade.baseScore as number}:{})},assisted,run.bossDifficulty);
+  if(normalized.stars!==grade.stars||normalized.score!==grade.score)return null;
+  chapters[chapter]={stars:normalized.stars,score:normalized.score,mode:assisted?'assisted':'standard',...(normalized.baseStars!==undefined?{baseStars:normalized.baseStars,baseScore:normalized.baseScore}:{})};
+ }
+ const assistedChapters=LEADERBOARD_CHAPTERS.filter(chapter=>chapters[chapter].mode==='assisted');
+ if(raw.kind!==(assistedChapters.length?'assisted':'standard')||suppliedAssisted.length!==assistedChapters.length||assistedChapters.some(chapter=>!suppliedAssisted.includes(chapter)))return null;
+ const modes=Object.fromEntries(LEADERBOARD_CHAPTERS.map(chapter=>[chapter,chapters[chapter].mode]));
+ const rating=calculateRunRating(chapters,run.bossDifficulty,modes);
  if(!rating.complete||Math.abs(run.stars-rating.stars)>1e-7||run.score!==rating.score)return null;
- return{...run,chapters,kind:'standard',assistedChapters:[],skippedChapters:[]};
+ return{...run,chapters,kind:assistedChapters.length?'assisted':'standard',assistedChapters,skippedChapters:[]};
 }
 export const parseSubmission=parseLeaderboardSubmission;
 export function parseLeaderboardEntry(raw:unknown):LeaderboardEntry|null{

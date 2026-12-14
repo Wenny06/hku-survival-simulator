@@ -10,7 +10,7 @@ export const PROFILE_TRIAL_GUIDE_STEP:HomeGuideStep={
  cardHeight:264,
 };
 export const PROFILE_GUIDE_STEPS:readonly HomeGuideStep[]=[
- {id:'profile-best',selectors:['.student-profile .profile-achievement'],title:{en:'Your best full adventure',zh:'最好的一次，留在这里'},body:{en:'See this student’s latest title and best full run. Assisted clears and skips stay in history, outside best scores.',zh:'这里展示该角色最近获得的称号与整局最佳成绩。以辅助或跳过通关的记录会保留，但不参与最佳成绩。'}},
+ {id:'profile-best',selectors:['.student-profile .profile-achievement'],title:{en:'Your best full adventure',zh:'最好的一次，留在这里'},body:{en:'See this student’s latest title and best full run. Assisted scores are adjusted and can count for bests; skipped runs stay in history.',zh:'这里展示该角色最近获得的称号与整局最佳成绩。辅助成绩折算后可参与最佳；跳过的记录仍会保留。'}},
  {id:'profile-campus',selectors:['.student-profile .profile-campus'],title:{en:'Pick a campus for practice',zh:'先选这次练习的校区'},body:{en:'Choose Admiralty Centre or HKU Main Campus before opening a chapter. The highlighted campus is selected.',zh:'先选择海富中心或港大本部，再进入章节练习。亮起的校区就是当前选择。'}},
  {id:'profile-chapters',selectors:['.student-profile .chapter-grid'],title:{en:'Practice one chapter',zh:'想练哪关，直接进入'},body:{en:'Open any of the five chapters for practice. A single-chapter attempt does not replace your best full-run record.',zh:'五个关卡都能单独练习。单章练习不会替代完整游玩的最佳记录。'}},
  {id:'profile-records',selectors:['.student-profile .profile-records67'],title:{en:'Revisit your scorecards',zh:'游玩记录，重看成绩卡'},body:{en:'Open this student’s best scorecard and previous runs. Records show stars, scores and the way each run was cleared.',zh:'查看该角色的最佳成绩卡与历次记录，重看星级、总分和每次的通关方式。'}},

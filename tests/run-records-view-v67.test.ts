@@ -35,15 +35,16 @@ test('every character has a separate tab in both languages without game-selectio
  }
 });
 
-test('assisted and skipped totals remain in the list but can never replace the best standard card',()=>{
- const standard=run('standard'),help=run('help',{overall:{stars:5,score:100,titleId:'hku-legend'},kind:'assisted',assistedChapters:['metro'],rescueModes:{...standard.rescueModes,metro:'assisted'}}),skip=run('skip',{overall:{stars:5,score:100,titleId:'hku-legend'},kind:'story',skippedChapters:['runner'],rescueModes:{...standard.rescueModes,runner:'story'}});
+test('adjusted assisted totals may be best while skipped runs remain history only',()=>{
+ const standard=run('standard'),help=run('help',{overall:{stars:5,score:98,titleId:'hku-legend'},kind:'assisted',assistedChapters:['metro'],rescueModes:{...standard.rescueModes,metro:'assisted'}}),skip=run('skip',{overall:{stars:5,score:100,titleId:'hku-legend'},kind:'story',skippedChapters:['runner'],rescueModes:{...standard.rescueModes,runner:'story'}});
  assert.equal(recordBest([help,skip,standard],null,'M01')?.kind,'saved');
- assert.equal((recordBest([help,skip,standard],null,'M01') as any).record.id,'standard');
+ assert.equal((recordBest([help,skip,standard],null,'M01') as any).record.id,'help');
  const h=runRecordsHTML(options([standard,help,skip]));
- assert.match(h,/data-act="records-open:standard"/);assert.equal((h.match(/data-run-id=/g)||[]).length,3);assert.equal((h.match(/rr-excluded67/g)||[]).length,2);
+ assert.match(h,/data-act="records-open:help"/);assert.equal((h.match(/data-run-id=/g)||[]).length,3);assert.equal((h.match(/rr-excluded67/g)||[]).length,1);assert.match(h,/辅助成绩已折算，单关最高3星/);
  assert.match(h,/辅助通关/);assert.match(h,/跳过章节/);assert.match(h,/不计入最佳/);assert.match(h,/仅作记录参考/);
- const noBest=runRecordsHTML(options([help,skip]));assert.match(noBest,/尚无可计入最佳的标准通关/);
- assert.match(noBest,/data-act="records-open:help"/);assert.match(noBest,/data-act="records-open:skip"/);
+ const aidedBest=runRecordsHTML(options([help]));assert.match(aidedBest,/data-act="records-open:help"/);assert.doesNotMatch(aidedBest,/尚无可计入最佳/);
+ const noBest=runRecordsHTML(options([skip]));assert.match(noBest,/尚无可计入最佳的完整成绩/);
+ assert.match(noBest,/data-act="records-open:skip"/);
 });
 
 test('legacy best totals are preserved honestly; equal new best totals open the complete stored card',()=>{

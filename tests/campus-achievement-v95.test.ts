@@ -53,23 +53,23 @@ test('repair is additive for legacy counts, existing titles and lifetime counter
  assert.equal(JSON.stringify([lower,best]),source);assert.equal(recoverRecordedProgress(progress,[lower,best]),false);
 });
 
-test('a full assisted second campus counts exploration while standard best and leaderboard stay untouched',()=>{
+test('a full assisted second campus keeps exploration separate while its discounted score may rank',()=>{
  const storage=new Storage(),progress=new DeviceProgress(storage),standard=card(0),assisted=card(1,'assisted');
  progress.recordCompletion(completion(standard));const before=progress.getStudent('M01')!;
  progress.recordExperience('M01','hku','assisted');const saved=new DeviceProgress(storage).getStudent('M01')!;
  assert.deepEqual(saved.completedRoutes,['admiralty']);assert.deepEqual(saved.exploredRoutes,['admiralty','hku']);
  assert.ok(saved.achievements.includes('both-campuses'));assert.equal(saved.completedRuns,1);assert.equal(saved.assistedRuns,1);
  assert.equal(saved.bestScore,before.bestScore);assert.equal(saved.bestStars,before.bestStars);assert.deepEqual(saved.lifetime,before.lifetime);
- assert.equal(parseRunRecord(assisted)!.eligible,false);assert.equal(bestRunRecord([standard,assisted])!.id,standard.id);
- assert.equal(bestLeaderboardSubmission([standard,assisted])!.runId,standard.id);
+ assert.equal(parseRunRecord(assisted)!.eligible,true);assert.equal(bestRunRecord([standard,assisted])!.id,assisted.id);
+ assert.equal(bestLeaderboardSubmission([standard,assisted])!.runId,assisted.id);
 });
 
-test('historical full assisted cards recover exploration but never become a standard score',()=>{
+test('historical full assisted cards recover exploration and a discounted best without inventing standard clears',()=>{
  const storage=new Storage(),progress=new DeviceProgress(storage),first=card(0,'assisted'),second=card(1,'assisted');
  assert.equal(recoverRecordedProgress(progress,[first,second]),true);const saved=progress.getStudent('M01')!;
  assert.ok(saved.achievements.includes('both-campuses'));assert.equal(saved.completedRuns,0);assert.equal(saved.assistedRuns,2);
- assert.deepEqual(saved.completedRoutes,[]);assert.deepEqual(saved.exploredRoutes,['admiralty','hku']);assert.equal(saved.bestStars,0);assert.equal(saved.bestScore,0);
- assert.equal(bestLeaderboardSubmission([first,second]),null);assert.equal(recoverRecordedProgress(progress,[first,second]),false);
+ assert.deepEqual(saved.completedRoutes,[]);assert.deepEqual(saved.exploredRoutes,['admiralty','hku']);assert.equal(saved.bestStars,4.6);assert.equal(saved.bestScore,92);
+ assert.equal(bestLeaderboardSubmission([first,second])!.runId,first.id);assert.equal(recoverRecordedProgress(progress,[first,second]),false);
 });
 
 test('skips and incomplete or malformed records never invent a second completed campus',()=>{

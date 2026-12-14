@@ -12,16 +12,16 @@ export const RECORD_STUDENTS:readonly StudentId[]=[...CHARACTERS,...FIXED_CAST.m
 export const RECORDS_COPY={
  open:{en:'Play Records',zh:'游玩记录'},
  title:{en:'Every morning, kept',zh:'每个早晨，都有记录'},
- best:{en:'Best standard run',zh:'最佳标准成绩'},
- rules:{en:'Best compares stars, then score. Only chapters cleared with help or skipped exclude a run; every run stays here.',zh:'先比较总星级，同星级再比较评分。仅实际辅助通关或跳过的章节影响最佳资格，所有记录仍保留。'},
- noBest:{en:'No eligible standard clear yet.',zh:'尚无可计入最佳的标准通关。'},
+ best:{en:'Best full-run result',zh:'最佳整局成绩'},
+ rules:{en:'Stars first, then score. Assisted chapters are adjusted, up to 3 stars; skipped runs do not count for bests.',zh:'先比星级，再比评分。辅助成绩已折算，单关最高3星；跳过不计入最佳。'},
+ noBest:{en:'No eligible full-run result yet.',zh:'尚无可计入最佳的完整成绩。'},
  noRuns:{en:'No saved full-day runs for this student yet.',zh:'这位角色还没有保存的整局记录。'},
  savedFromNow:{en:'Each new full-day finish saves its own report card. Old versions kept only summary results.',zh:'此后每次整局结束都会保存当局成绩卡。旧版本只保留汇总成绩。'},
  allRuns:{en:'Full-day history',zh:'每次整局记录'},
  view:{en:'View report card',zh:'查看成绩卡'},
  viewBest:{en:'Open best report',zh:'打开最佳成绩卡'},
  standard:{en:'Standard clear',zh:'标准通关'},
- assisted:{en:'Assisted clear',zh:'辅助通关'},
+ assisted:{en:'Assisted · adjusted',zh:'辅助通关 · 已折算'},
  skipped:{en:'Chapter skipped',zh:'跳过章节'},
  excluded:{en:'Not eligible for best',zh:'不计入最佳'},
  skipReference:{en:'Skipped chapters contribute no stars or points to this record total; it is for reference only.',zh:'跳过章节不贡献星级或分数，本局总星级与评分仅作记录参考。'},
@@ -50,7 +50,7 @@ export type RecordBest={kind:'saved';record:RunRecord}|{kind:'legacy';legacy:Com
 /** A tied full snapshot is useful and remains the same valid best total. */
 export function recordBest(records:readonly RunRecord[],legacy:CompletedStudent|null,student:StudentId):RecordBest{
  const saved=bestRunRecord([...records],student);
- const prior=legacy&&legacy.completedRuns>0&&legacy.bestStars>0?legacy:null;
+ const prior=legacy&&legacy.bestStars>0?legacy:null;
  if(saved&&(!prior||saved.overall.stars>prior.bestStars||saved.overall.stars===prior.bestStars&&saved.overall.score>=prior.bestScore))return{kind:'saved',record:saved};
  return prior?{kind:'legacy',legacy:prior}:saved?{kind:'saved',record:saved}:null;
 }

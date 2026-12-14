@@ -10,7 +10,7 @@ Object.assign(DICTIONARY,{
  'profile.days':{en:'Full days cleared: {n}',zh:'已完整通关{n}次'},
  'profile.chapters':{en:'Choose a chapter',zh:'选择练习章节'},
  'profile.campus':{en:'Campus for this practice',zh:'本次练习校区'},
- 'profile.note':{en:'Practice chapters freely. Titles and best results come from full-day clears.',zh:'可自由练习章节；称号和最佳成绩只在完整通关后记录。'},
+ 'profile.note':{en:'Practise any chapter. Full runs without skips can count for bests; assisted scores are adjusted.',zh:'可自由练习章节；未跳过的整局成绩可计入最佳，辅助成绩已折算。'},
  'profile.local':{en:'Saved in this browser on this device. No game account needed.',zh:'记录保存在本设备当前浏览器，无需游戏账户。'},
  'profile.unavailable':{en:'Browser storage is unavailable. Titles are kept for this tab only.',zh:'浏览器存储不可用，称号暂时只保留在本标签页。'},
  'profile.fullDay':{en:'Play a full day',zh:'重新完整游玩'},

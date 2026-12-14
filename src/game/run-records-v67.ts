@@ -1,8 +1,8 @@
 import {CHAPTERS,type ChapterId,type ProgressStorage} from './device-progress.ts';
 import {ROUTES,type StudentId,type RouteId} from './config.ts';
 import {EARNED_TITLES,type EarnedTitleId} from './earned-titles.ts';
-import {gradeRun,type ChapterGrade,type GradePart} from './chapter-grades.ts';
-import {calculateRunRating} from './run-rating-v87.ts';
+import {gradeRun,normalizeChapterGrade107,type ChapterGrade,type GradePart} from './chapter-grades.ts';
+import {calculateRunRating,calculateLegacyRunRating87} from './run-rating-v87.ts';
 import type {CompletionMode} from './rescue.ts';
 import type {FinalReportRun} from '../final-report.ts';
 import {createIndexedDBRunRecordsBackend,createLocalRunRecordsBackend,createMemoryRunRecordsBackend,type RunRecordsBackend} from './run-records-storage-v67.ts';
@@ -33,12 +33,13 @@ const validChapterList=(value:unknown):value is ChapterId[]=>Array.isArray(value
 
 function grade(raw:unknown,chapter:ChapterId):ChapterGrade|null{
  if(!object(raw)||raw.chapter!==chapter||!integer(raw.stars,1,5)||!integer(raw.score,0,100)||!Array.isArray(raw.parts)||raw.parts.length>30)return null;
+ if((raw.baseStars!==undefined||raw.baseScore!==undefined)&&(!integer(raw.baseStars,1,5)||!integer(raw.baseScore,0,100))||raw.assisted!==undefined&&typeof raw.assisted!=='boolean')return null;
  const parts:GradePart[]=[];
  for(const item of raw.parts){
-  if(!object(item)||!text(item.id,60)||!text(item.en,240)||!text(item.zh,240)||!finite(item.max,0,100)||!finite(item.points,0,item.max))return null;
+  if(!object(item)||!text(item.id,60)||!text(item.en,240)||!text(item.zh,240)||!finite(item.max,0,100)||!finite(item.points,item.id==='assistance-discount107'&&item.max===0?-100:0,item.max))return null;
   parts.push({id:item.id,en:item.en,zh:item.zh,points:item.points,max:item.max});
  }
- return{chapter,stars:raw.stars,score:raw.score,parts};
+ return{chapter,stars:raw.stars,score:raw.score,parts,...(typeof raw.baseStars==='number'&&typeof raw.baseScore==='number'?{baseStars:raw.baseStars,baseScore:raw.baseScore}:{}),...(typeof raw.assisted==='boolean'?{assisted:raw.assisted}:{})};
 }
 function report(raw:unknown):FinalReportRun|null{
  if(!object(raw)||!object(raw.chapterGrades)||!Array.isArray(raw.earnedTitles)||raw.earnedTitles.length>500)return null;
@@ -48,8 +49,8 @@ function report(raw:unknown):FinalReportRun|null{
  if(raw.bossDifficulty!==undefined&&!bossDifficulty(raw.bossDifficulty)||raw.bossTargetSeconds!==undefined&&!finite(raw.bossTargetSeconds,1,600))return null;
  return{chapterGrades:grades,earnedTitles:[...new Set(raw.earnedTitles.filter(title))],coinsEarned:raw.coinsEarned,totalTime:raw.totalTime,deaths:raw.deaths,trainRemaining:raw.trainRemaining,checkinRemaining:raw.checkinRemaining,energy:raw.energy,satiety:raw.satiety,timesPicked:raw.timesPicked,helpGiven:raw.helpGiven,...(bossDifficulty(raw.bossDifficulty)?{bossDifficulty:raw.bossDifficulty}:{}),...(typeof raw.bossTargetSeconds==='number'?{bossTargetSeconds:raw.bossTargetSeconds}:{})};
 }
-/** Final clear modes outrank old assistance-toggle flags. Existing chapter
- * grades remain intact; canonical Hell totals gain the shared difficulty bonus. */
+/** Final clear modes decide assistance. Full aided clears receive the shared
+ * discount and may rank; a skipped or unfinished chapter never may. */
 export function parseRunRecord(raw:unknown):RunRecord|null{
  if(!object(raw)||raw.version!==1||!text(raw.id,160)||!/^[A-Za-z0-9][A-Za-z0-9:_.-]*$/.test(raw.id)||!student(raw.studentId)||!ROUTES.includes(raw.routeId as RouteId)||!integer(raw.completedAt,0,8.64e15)||!text(raw.gameVersion,32)||!finite(raw.bossSeconds,1,600)||!mode(raw.kind)||!object(raw.overall)||!finite(raw.overall.stars,0,5)||!integer(raw.overall.score,0,100)||!title(raw.overall.titleId)||!object(raw.rescueModes)||!validChapterList(raw.assistedChapters)||!validChapterList(raw.skippedChapters)||!['report-journal','report-ticket','report-student'].includes(String(raw.theme))||!text(raw.heroKey,100))return null;
  if(!new RegExp(`^(?:char|v49|v50)-${raw.studentId}-(?:victory|peace|hug|front|portrait)$`).test(raw.heroKey))return null;
@@ -64,16 +65,20 @@ export function parseRunRecord(raw:unknown):RunRecord|null{
  const skipped=chapterList(finalEvidence?CHAPTERS.filter(chapter=>modes[chapter]==='story'):[...raw.skippedChapters,...CHAPTERS.filter(chapter=>modes[chapter]==='story')]);
  const kind:CompletionMode=skipped.length||!finalEvidence&&raw.kind==='story'?'story':assisted.length||!finalEvidence&&raw.kind==='assisted'?'assisted':'standard';
  const difficulty=bossDifficulty(raw.bossDifficulty)?raw.bossDifficulty:parsedReport.bossDifficulty??'standard';
- const rating=calculateRunRating(parsedReport.chapterGrades,difficulty),overall={stars:raw.overall.stars,score:raw.overall.score,titleId:raw.overall.titleId};let validHellTotal=true;
- if(difficulty==='hell'&&rating.complete){
-  const matches=(stars:number,score:number)=>Math.abs(overall.stars-stars)<1e-7&&overall.score===score;
-  validHellTotal=matches(rating.baseStars,rating.baseScore)||matches(rating.stars,rating.score);
-  if(validHellTotal){const adjusted=gradeRun(parsedReport.chapterGrades,parsedReport.deaths,'hell');overall.stars=adjusted.stars;overall.score=adjusted.score;overall.titleId=adjusted.titleId;parsedReport.bossDifficulty='hell';}
- }
- const eligible=validHellTotal&&kind==='standard'&&assisted.length===0&&skipped.length===0&&CHAPTERS.every(chapter=>modes[chapter]==='standard'&&!!parsedReport.chapterGrades[chapter]);
+ const incoming={stars:raw.overall.stars,score:raw.overall.score,titleId:raw.overall.titleId};
+ const rating=calculateRunRating(parsedReport.chapterGrades,difficulty,modes),legacy=calculateLegacyRunRating87(parsedReport.chapterGrades,difficulty);
+ const matches=(stars:number,score:number)=>Math.abs(incoming.stars-stars)<1e-7&&incoming.score===score;
+ // Existing immutable cards may contain the old raw/old-Hell total. Migrate
+ // those once, retaining original chapter bases so future reads are stable.
+ const adjustedPolicy=assisted.length>0||difficulty==='hell';
+ const validPolicyTotal=!adjustedPolicy||!rating.complete||matches(rating.stars,rating.score)||matches(legacy.baseStars,legacy.baseScore)||matches(legacy.stars,legacy.score);
+ for(const chapter of CHAPTERS){const g=parsedReport.chapterGrades[chapter];if(g&&modes[chapter]!=='story')parsedReport.chapterGrades[chapter]=normalizeChapterGrade107(g,modes[chapter]==='assisted',difficulty);}
+ const overall={...incoming};
+ if(adjustedPolicy&&validPolicyTotal&&finalEvidence){const adjusted=gradeRun(parsedReport.chapterGrades,parsedReport.deaths,difficulty,modes);overall.stars=adjusted.stars;overall.score=adjusted.score;overall.titleId=adjusted.titleId;if(difficulty==='hell')parsedReport.bossDifficulty='hell';}
+ const eligible=validPolicyTotal&&kind!=='story'&&skipped.length===0&&!(difficulty==='hell'&&modes.boss==='assisted')&&CHAPTERS.every(chapter=>(modes[chapter]==='standard'||modes[chapter]==='assisted')&&!!parsedReport.chapterGrades[chapter]);
  return{version:1,id:raw.id,studentId:raw.studentId,routeId:raw.routeId as RouteId,completedAt:raw.completedAt,gameVersion:raw.gameVersion,bossSeconds:raw.bossSeconds,...(bossDifficulty(raw.bossDifficulty)?{bossDifficulty:raw.bossDifficulty}:{}),report:parsedReport,overall,kind,rescueModes:modes,assistedChapters:assisted,skippedChapters:skipped,theme:raw.theme as RecordReportTheme,heroKey:raw.heroKey,eligible,...(loadout?{loadout}:{})};
 }
-/** Stars and score are always taken together from one real standard run. */
+/** Stars and score are always taken together from one real eligible run with its assistance adjustment. */
 export function compareRunRecords(a:RunRecord,b:RunRecord):number{return b.overall.stars-a.overall.stars||b.overall.score-a.overall.score||a.completedAt-b.completedAt||a.id.localeCompare(b.id);}
 export function bestRunRecord(records:readonly RunRecord[],studentId?:StudentId):RunRecord|null{
  const candidates=records.map(parseRunRecord).filter((record):record is RunRecord=>!!record&&record.eligible&&(!studentId||record.studentId===studentId));

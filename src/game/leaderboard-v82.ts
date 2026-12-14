@@ -25,15 +25,15 @@ function asRun(record:RunRecord):LeaderboardRun|null{
 function eligible(records:readonly unknown[]):RunRecord[]{return records.map(parseRunRecord).filter((record):record is RunRecord=>!!record&&record.eligible).sort(compareRunRecords);}
 function asSubmission(record:RunRecord):LeaderboardSubmission|null{
  const run=asRun(record);if(!run)return null;
- const chapters=Object.fromEntries(LEADERBOARD_CHAPTERS.map(chapter=>[chapter,{stars:record.report.chapterGrades[chapter]!.stars,score:record.report.chapterGrades[chapter]!.score,mode:'standard'}]));
- return parseLeaderboardSubmission({...run,chapters,kind:'standard',assistedChapters:[],skippedChapters:[]});
+ const chapters=Object.fromEntries(LEADERBOARD_CHAPTERS.map(chapter=>{const grade=record.report.chapterGrades[chapter]!;return[chapter,{stars:grade.stars,score:grade.score,mode:record.rescueModes[chapter],...(grade.baseStars!==undefined&&grade.baseScore!==undefined?{baseStars:grade.baseStars,baseScore:grade.baseScore}:{})}]}));
+ return parseLeaderboardSubmission({...run,chapters,kind:record.kind,assistedChapters:record.assistedChapters,skippedChapters:[]});
 }
 export function personalTop10(records:readonly unknown[]):LeaderboardPersonalEntry[]{
  const entries:LeaderboardPersonalEntry[]=[];
  for(const record of eligible(records)){const submission=asSubmission(record);if(submission){const {chapters,kind,assistedChapters,skippedChapters,...run}=submission;entries.push({rank:entries.length+1,run,recordId:record.id});}if(entries.length===10)break;}
  return entries;
 }
-/** Only actual complete, unaided records with consistent saved chapter totals
+/** Only actual complete, unskipped records with consistent adjusted chapter totals
  * can be submitted. Old records retain an unknown skill as null. */
 export function bestLeaderboardSubmission(records:readonly unknown[]):LeaderboardSubmission|null{
  for(const record of eligible(records)){

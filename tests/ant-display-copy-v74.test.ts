@@ -11,7 +11,7 @@ test('all ordinary rescue copy retains its original objects and Ant changes only
   for(const skill of [undefined,'shield','laser','slow','pulse','aegis','supernova'] as const){assert.equal(rescueHintForSkill(chapter,skill),RESCUE_HINTS[chapter]);assert.equal(assistDetailForSkill(chapter,skill),ASSIST_DETAILS[chapter])}
   if(chapter!=='boss'){assert.equal(rescueHintForSkill(chapter,'ant'),RESCUE_HINTS[chapter]);assert.equal(assistDetailForSkill(chapter,'ant'),ASSIST_DETAILS[chapter])}
  }
- assert.deepEqual(rescueOptions(1),{hint:true,assist:false,story:true});assert.deepEqual(rescueOptions(2),{hint:true,assist:true,story:true});assert.deepEqual(rescueOptions(3,false),{hint:false,assist:false,story:false});
+ assert.deepEqual(rescueOptions(1),{hint:true,assist:true,story:true});assert.deepEqual(rescueOptions(2),{hint:true,assist:true,story:true});assert.deepEqual(rescueOptions(3,false),{hint:false,assist:false,story:false});
 });
 
 test('Ant failure help explains automatic persistent shrinking without Q, two charges or a cooldown',()=>{

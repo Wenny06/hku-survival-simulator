@@ -35,7 +35,7 @@ test('personal Top10 merges fourteen characters, routes and exact skills and exc
  const assisted=record('assisted',1,100,5,{assistedChapters:['alarm'],rescueModes:{alarm:'assisted',metro:'standard',runner:'standard',classroom:'standard',boss:'standard'}}),skipped=record('skipped',2,100,5,{skippedChapters:['boss'],rescueModes:{alarm:'standard',metro:'standard',runner:'standard',classroom:'standard',boss:'story'}}),incomplete=record('incomplete',3,100,5);delete incomplete.report.chapterGrades.boss;
  const inconsistent=record('inconsistent',4,100,5);inconsistent.overall.score=99;
  const raw=[...records,assisted,skipped,incomplete,inconsistent,null,{...legacy,id:'practice',kind:'practice'}],before=structuredClone(raw),top=personalTop10(raw);
- assert.equal(top.length,10);assert.deepEqual(top.map(item=>item.recordId),['legacy',...Array.from({length:9},(_,i)=>`character-${13-i}`)]);assert.deepEqual(top.map(item=>item.rank),[1,2,3,4,5,6,7,8,9,10]);assert.equal(top[0].run.skillId,null);assert.ok(top.some(item=>item.run.routeId==='hku'));assert.ok(top.some(item=>item.run.routeId==='admiralty'));
+ assert.equal(top.length,10);assert.deepEqual(top.map(item=>item.recordId),['legacy','assisted',...Array.from({length:8},(_,i)=>`character-${13-i}`)]);assert.deepEqual(top.map(item=>item.rank),[1,2,3,4,5,6,7,8,9,10]);assert.equal(top[0].run.skillId,null);assert.ok(top.some(item=>item.run.routeId==='hku'));assert.ok(top.some(item=>item.run.routeId==='admiralty'));
  assert.deepEqual(raw,before);top[0].run.score=0;assert.equal(personalTop10(raw)[0].run.score,99);assert.equal(bestLeaderboardSubmission(raw)!.runId,'legacy');assert.equal(bestLeaderboardSubmission(raw)!.skillId,null);
 });
 

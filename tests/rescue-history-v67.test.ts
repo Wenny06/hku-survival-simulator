@@ -37,7 +37,7 @@ test('the actual winning model mode overrides a stale assistance selection',()=>
 
 test('failed, premature, duplicate and invalid rescue requests do not alter final modes',()=>{
  const r=new RescueLedger(),invalid='not-a-chapter' as ChapterId;
- for(const chapter of CHAPTERS){assert.equal(r.choose(chapter,true,1),false);assert.equal(r.choose(chapter,true,NaN),false);assert.equal(r.skip(chapter,0),false);assert.equal(r.skip(chapter,NaN),false)}
+ for(const chapter of CHAPTERS){assert.equal(r.choose(chapter,true,0),false);assert.equal(r.choose(chapter,true,NaN),false);assert.equal(r.skip(chapter,0),false);assert.equal(r.skip(chapter,NaN),false)}
  assert.equal(r.choose(invalid,true,9),false);assert.equal(r.skip(invalid,9),false);assert.equal(r.usedKind,'standard');
  r.complete('alarm');assert.equal(r.skip('alarm',3),false);assert.ok(r.skip('metro',3));assert.equal(r.skip('metro',3),false);assert.deepEqual([...r.skippedChapters],['metro']);
 });

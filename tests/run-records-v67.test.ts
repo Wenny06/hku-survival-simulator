@@ -45,7 +45,7 @@ test('all fourteen students keep separate immutable full cards after reload, wit
  for(const studentId of allStudents){assert.deepEqual(reloaded.list(studentId).map(record=>record.id),[`later-${studentId}`,`first-${studentId}`]);const best=reloaded.best(studentId)!;assert.equal(best.id,`first-${studentId}`);assert.equal(best.theme,'report-ticket');assert.equal(best.heroKey,`v49-${studentId}-peace`);assert.equal(best.report.totalTime,322.45);assert.equal(best.report.satiety,83.2);assert.equal(best.report.chapterGrades.boss!.parts.length,4);}
 });
 
-test('only final assisted clears or skips are excluded; old sticky toggle flags are recovered from complete final modes',async()=>{
+test('final assisted clears are discounted, skips excluded and accidental help flags recover from final modes',async()=>{
  const records=new RunRecords(null);await records.ready;
  const standard=run('standard','M01',{overall:{stars:3,score:62,titleId:'determined-student'}});await records.append(standard);
  await records.append(run('assisted','M01',{kind:'assisted',assistedChapters:['alarm'],rescueModes:{...standard.rescueModes,alarm:'assisted'}}));
@@ -53,7 +53,7 @@ test('only final assisted clears or skips are excluded; old sticky toggle flags 
  await records.append(run('rewound-help','M01',{kind:'standard',assistedChapters:['metro']}));
  await records.append(run('rewound-skip','M01',{kind:'standard',skippedChapters:['runner']}));
  assert.equal(records.list('M01').length,5);assert.equal(records.best('M01')!.id,'rewound-help');
- for(const id of ['assisted','skipped'])assert.equal(records.get(id)!.eligible,false,id);
+ assert.equal(records.get('assisted')!.eligible,true);assert.equal(records.get('assisted')!.report.chapterGrades.alarm!.score,60);assert.equal(records.get('skipped')!.eligible,false);
  for(const id of ['rewound-help','rewound-skip']){assert.equal(records.get(id)!.eligible,true,id);assert.equal(records.get(id)!.kind,'standard');assert.deepEqual(records.get(id)!.assistedChapters,[]);assert.deepEqual(records.get(id)!.skippedChapters,[]);}
  const oldKind=run('old-kind','M02',{kind:'assisted',assistedChapters:['runner']});assert.equal(parseRunRecord(oldKind)!.eligible,true);assert.equal(parseRunRecord(oldKind)!.kind,'standard');
  const uncertain=run('missing-clear','M02',{kind:'assisted',assistedChapters:['runner']});delete uncertain.rescueModes.boss;assert.equal(parseRunRecord(uncertain)!.eligible,false);assert.equal(parseRunRecord(uncertain)!.kind,'assisted');
@@ -94,7 +94,7 @@ test('malformed cards cannot create a best, and an incomplete standard snapshot 
  const malformed:unknown[]=[null,[],{...base,version:2},{...base,studentId:'__proto__'},{...base,routeId:'elsewhere'},{...base,completedAt:NaN},{...base,overall:{...base.overall,score:101}},{...base,overall:{...base.overall,stars:Infinity}},{...base,heroKey:'https://bad.example/image.png'},{...base,heroKey:'v49-U10-hug'},{...base,assistedChapters:['unknown']},{...base,skippedChapters:['unknown']},{...base,rescueModes:{...base.rescueModes,unknown:'assisted'}},{...base,report:{...base.report,coinsEarned:-1}},{...base,report:{...base.report,chapterGrades:{alarm:{chapter:'alarm',stars:5,score:100,parts:[{id:'x',en:'X',zh:'X',points:120,max:100}]}}}}];
  for(const raw of malformed){assert.equal(parseRunRecord(raw),null);assert.equal(await records.append(raw),false);}
  const incomplete=run('incomplete');delete incomplete.report.chapterGrades.boss;assert.equal(await records.append(incomplete),true);assert.equal(records.get('incomplete')!.eligible,false);assert.equal(records.best('M01'),null);
- const falseFlag={...run('lie'),kind:'assisted',rescueModes:{...base.rescueModes,alarm:'assisted'},eligible:true};assert.equal(parseRunRecord(falseFlag)!.eligible,false);
+ const falseFlag={...run('lie'),kind:'assisted',rescueModes:{...base.rescueModes,alarm:'assisted'},eligible:true};assert.equal(parseRunRecord(falseFlag)!.eligible,true);assert.equal(parseRunRecord(falseFlag)!.report.chapterGrades.alarm!.stars,3);
 });
 
 test('storage outages retain every card honestly in local or tab memory instead of crashing or dropping the newest run',async()=>{

@@ -80,3 +80,12 @@ test('profile trial reminder highlights all store categories without claiming a 
   assert.match(rendered,language==='en'?/Coin unlocks resume after expiry; paid items stay/:/到期恢复金币解锁，已购买内容永久保留/);
  }
 });
+
+
+test('passport best guidance includes adjusted assisted results and keeps skips in history',()=>{
+ const step=PROFILE_GUIDE_STEPS.find(step=>step.id==='profile-best')!;
+ assert.match(step.body.en,/Assisted scores are adjusted and can count for bests/);
+ assert.match(step.body.zh,/辅助成绩折算后可参与最佳/);
+ assert.doesNotMatch(step.body.en,/Assisted clears and skips.*outside best/);
+ assert.match(step.body.zh,/跳过的记录仍会保留/);
+});

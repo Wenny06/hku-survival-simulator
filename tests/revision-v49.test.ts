@@ -16,9 +16,9 @@ class Storage implements ProgressStorage{data=new Map<string,string>();getItem(k
 const close=(a:number,b:number)=>assert.ok(Math.abs(a-b)<1e-6,`${a} != ${b}`);
 const wallet=()=>{const storage=new Storage();storage.setItem(WORKSHOP_KEY,JSON.stringify({version:1,coins:2000,owned:['cast-U01','skill-laser'],avatars:[],claims:['preserved'],chapterClaims:[],clearCredits:{}}));return{storage,shop:new Workshop(storage)}};
 
-test('first-failure hints and skipping, second-failure assistance never enable themselves',()=>{
- for(let n=0;n<=6;n++)assert.deepEqual(rescueOptions(n),{hint:n>=1,assist:n>=2,story:n>=1});
- const r=new RescueLedger();for(const c of CHAPTERS){assert.equal(r.choose(c,true,1),false);assert.equal(r.assisted.has(c),false);assert.equal(r.choose(c,true,2),true);assert.equal(r.assisted.has(c),true);assert.equal(r.choose(c,false,0),true);assert.equal(r.assisted.has(c),false)}assert.equal(r.kind,'standard');
+test('first-failure hints, assistance and skipping never enable themselves',()=>{
+ for(let n=0;n<=6;n++)assert.deepEqual(rescueOptions(n),{hint:n>=1,assist:n>=1,story:n>=1});
+ const r=new RescueLedger();for(const c of CHAPTERS){assert.equal(r.choose(c,true,0),false);assert.equal(r.assisted.has(c),false);assert.equal(r.choose(c,true,2),true);assert.equal(r.assisted.has(c),true);assert.equal(r.choose(c,false,0),true);assert.equal(r.assisted.has(c),false)}assert.equal(r.kind,'standard');
 });
 test('story continuation is gated, idempotent, separate from challenge clears and reset per journey',()=>{
  const r=new RescueLedger();assert.equal(r.skip('alarm',0),false);assert.equal(r.skip('alarm',1),true);assert.equal(r.skip('alarm',3),false);r.choose('metro',true,2);r.complete('metro');assert.equal(r.modes.alarm,'story');assert.equal(r.modes.metro,'assisted');assert.equal(r.kind,'story');r.reset();assert.deepEqual(r.modes,{});assert.equal(r.assisted.size,0);assert.equal(r.kind,'standard');r.complete('alarm');assert.equal(r.modes.alarm,'standard');

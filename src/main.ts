@@ -298,6 +298,17 @@ class MorningScene extends Phaser.Scene{
    }
    else if(inspect==='shop'){this.openShop((q.get('tab')||'students') as ShopTab)}
    else if(inspect==='result'){session.newDay();session.bossDifficulty=parseBossDifficulty(q.get('boss-difficulty'));Object.assign(session.report,{bossDifficulty:session.bossDifficulty,bossTargetSeconds:bossDuration(session.bossDifficulty)});for(const chapter of CHAPTERS){session.rescue.complete(chapter);session.report.chapterGrades[chapter]=gradeChapter(chapter,{hits:0,remaining:20,escapeSeconds:2,energy:100,stamina:90,correctChoices:5,questions:5,survivalSeconds:bossDuration(session.bossDifficulty),bossTargetSeconds:bossDuration(session.bossDifficulty),skillAt:10,retries:0,helpGiven:2})}Object.assign(session.report,{totalTime:282,deaths:5,coinsEarned:264,energy:63,satiety:56,trainRemaining:2,checkinRemaining:27,timesPicked:1,helpGiven:2,earnedTitles:['first-day','retry-five','determined-student']});const theme=q.get('theme');if(theme&&cosmeticItem(theme)){workshop.purchaseCosmetic(theme);styles.equip(theme,session.studentId)}this.enter('result')}
+   else if(inspect==='scored-journey'&&fixture){
+    session.newDay();session.bossDifficulty=parseBossDifficulty(q.get('boss-difficulty'));
+    const aided=q.get('assisted')==='all'?[...CHAPTERS]:(q.get('assisted')||'runner').split(',');
+    for(const chapter of CHAPTERS.filter(c=>c!=='boss')){
+     const assisted=aided.includes(chapter);session.rescue.complete(chapter,assisted);
+     session.report.chapterGrades[chapter]=gradeChapter(chapter,{hits:0,remaining:100,escapeSeconds:2,energy:100,stamina:100,correctChoices:5,questions:5,helpGiven:2,assisted});
+     session.journey.complete(chapter);session.charge.complete(chapter);
+    }
+    if(aided.includes('boss')&&session.bossDifficulty!=='hell')session.rescue.choose('boss',true,1);
+    this.startBoss();this.boss.elapsed=this.boss.duration;this.boss.mode='won';this.finish(true);
+   }
    else if(inspect==='skipped-journey'&&fixture){
     session.newDay();session.bossDifficulty='standard';
     for(const chapter of CHAPTERS.filter(c=>c!=='boss')){session.rescue.skip(chapter,1);session.journey.complete(chapter);session.charge.complete(chapter)}
@@ -554,12 +565,19 @@ class MorningScene extends Phaser.Scene{
  playEquippedSkill(id:SkillId){audio.play('sfx_v49_equip',.45);audio.play('sfx_skill_'+(id==='aegis'?'shield':id==='supernova'?'laser':isPassiveSkill(id)||isCannonSkill(id)?'pulse':id),.45)}
  retryChapter(){this.handle('retry')}
  completedLoadout():ClearedLoadout{return{skill:this.boss.skill,victory:styles.victory(session.studentId),report:styles.report as ClearedLoadout['report']}}
- archiveJourney(){if(!session.journey.claimCompletion())return;clearedLoadouts.record(session.studentId,this.completedLoadout(),{routeId:session.routeId});const rating=gradeRun(session.report.chapterGrades,session.report.deaths,session.report.bossDifficulty??session.bossDifficulty),kind=session.rescue.usedKind;if(kind==='standard')progress.recordCompletion({characterId:session.studentId,routeId:session.routeId,titleId:rating.titleId,stars:rating.stars,score:rating.score,chapters:session.report.chapterGrades,deathsInRun:session.report.deaths});else progress.recordExperience(session.studentId,session.routeId,kind)}
+ archiveJourney(){
+  if(!session.journey.claimCompletion())return;
+  clearedLoadouts.record(session.studentId,this.completedLoadout(),{routeId:session.routeId});
+  const rating=gradeRun(session.report.chapterGrades,session.report.deaths,session.report.bossDifficulty??session.bossDifficulty,session.rescue.modes),kind=session.rescue.usedKind;
+  const completion={characterId:session.studentId,routeId:session.routeId,titleId:rating.titleId,stars:rating.stars,score:rating.score,chapters:session.report.chapterGrades,deathsInRun:session.report.deaths};
+  if(kind==='standard')progress.recordCompletion(completion);
+  else{progress.recordExperience(session.studentId,session.routeId,kind);if(kind==='assisted')progress.restoreBest(completion);}
+ }
  saveRunRecord(){
   if(rehearsal||session.journey.mode!=='full'||!session.journey.hasArchived||session.recordSaved)return;
   const modes={...session.rescue.modes},record:RunRecordInput={
-   version:1,id:session.runId,studentId:session.studentId,routeId:session.routeId,completedAt:Date.now(),gameVersion:'8.7',bossSeconds:bossDuration(session.bossDifficulty),bossDifficulty:session.bossDifficulty,
-   report:structuredClone(session.report),overall:gradeRun(session.report.chapterGrades,session.report.deaths,session.report.bossDifficulty??session.bossDifficulty),kind:session.rescue.usedKind,rescueModes:modes,
+   version:1,id:session.runId,studentId:session.studentId,routeId:session.routeId,completedAt:Date.now(),gameVersion:'10.7',bossSeconds:bossDuration(session.bossDifficulty),bossDifficulty:session.bossDifficulty,
+   report:structuredClone(session.report),overall:gradeRun(session.report.chapterGrades,session.report.deaths,session.report.bossDifficulty??session.bossDifficulty,modes),kind:session.rescue.usedKind,rescueModes:modes,
    assistedChapters:CHAPTERS.filter(c=>modes[c]==='assisted'),
    skippedChapters:CHAPTERS.filter(c=>modes[c]==='story'),theme:styles.report as RunRecord['theme'],heroKey:victoryKey(),loadout:this.completedLoadout(),
   };
@@ -723,7 +741,7 @@ class MorningScene extends Phaser.Scene{
   else if(action==='records-back'){this.recordsCard=null;this.recordsLegacy=false}
   else if(action.startsWith('records-student:')){const id=action.slice(16);if([...CHARACTERS,...FIXED_CAST.map(s=>s.id)].some(student=>student===id)){this.recordsStudent=id as StudentId;this.recordsPage=0;this.recordsCard=null;this.recordsLegacy=false}}
   else if(action.startsWith('records-open:')){const id=action.slice(13),record=runRecords.get(id);if(record?.studentId===this.recordsStudent){this.recordsCard=id;this.recordsLegacy=false}}
-  else if(action==='records-legacy'){if(progress.getStudent(this.recordsStudent)?.completedRuns){this.recordsCard=null;this.recordsLegacy=true}}
+  else if(action==='records-legacy'){if(progress.getStudent(this.recordsStudent)?.bestStars){this.recordsCard=null;this.recordsLegacy=true}}
   else if(action.startsWith('records-page:')){const page=Number(action.slice(13));if(Number.isInteger(page)&&page>=0)this.recordsPage=page}
   this.clearInput();audio.play('sfx_v49_page',.35);this.drawUI();
   if(action==='records-close')ui.querySelector<HTMLButtonElement>('[data-act="records"]')?.focus();
@@ -886,7 +904,7 @@ class MorningScene extends Phaser.Scene{
   progress.recordAttempt(session.studentId,delta,session.routeId);
   if(win){
    const metrics=chapter==='alarm'?{hits:a.hits,escapeSeconds:a.escapeElapsed}:chapter==='metro'?{remaining:m.remaining,bumps:m.bumps}:chapter==='runner'?{remaining:r.remaining,hits:r.hits,wrongAnswers:r.wrongAnswers,helpGiven:r.helpGiven}:chapter==='classroom'?{energy:c.energy,stamina:c.stamina,correctChoices:c.stats.correctChoices,questions:c.stats.questions,timesPicked:c.timesPicked}:{survivalSeconds:b.elapsed,bossTargetSeconds:b.duration,skillUsed:b.skillUsed,skillAt:b.skillAt};
-   session.rescue.complete(chapter,chapter==='alarm'?a.assisted:chapter==='metro'?m.assisted:chapter==='runner'?r.assisted:chapter==='classroom'?c.assisted:b.assisted);this.lastGrade=gradeChapter(chapter,{...metrics,retries:session.chapterDeaths[chapter]});session.report.chapterGrades[chapter]=this.lastGrade;
+   session.rescue.complete(chapter,chapter==='alarm'?a.assisted:chapter==='metro'?m.assisted:chapter==='runner'?r.assisted:chapter==='classroom'?c.assisted:b.assisted);this.lastGrade=gradeChapter(chapter,{...metrics,retries:session.chapterDeaths[chapter],assisted:session.rescue.modes[chapter]==='assisted',bossDifficulty:session.bossDifficulty});session.report.chapterGrades[chapter]=this.lastGrade;
    if(chapter!=='boss')session.charge.complete(chapter);
    if(chapter==='boss')Object.assign(session.report,{bossTime:b.elapsed,bossDestroyed:b.destroyed,bossSkillUsed:b.skillUsed,bossDifficulty:b.difficulty,bossTargetSeconds:b.duration});
    if(chapter==='metro')session.report.trainRemaining=m.remaining;
@@ -1218,7 +1236,7 @@ class MorningScene extends Phaser.Scene{
 
  starHTML(value:number){const n=Math.max(0,Math.min(5,value));return `<span class="fraction-stars" aria-label="${n.toFixed(1)} / 5"><span>★★★★★</span><i style="width:${n/5*100}%">★★★★★</i></span><small class="star-number">${n.toFixed(1)}/5</small>`}
  chargeHTML(value:number,animate=false,from=value){return `<div class="charge-label"><span>✦ ${t('charge.collect')}</span></div><div class="charge-meter ${value>=100?'ready':''} ${animate?'animate':''}" role="progressbar" aria-label="${t('skillCharge')}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(value)}" style="--charge-from:${from}%;--charge-to:${value}%"><i style="width:${value}%"></i><em>✦</em></div>`}
- gradeHTML(g:ChapterGrade){return `<div class="chapter-grade"><span>${t('grade.chapter')}</span><div>${this.starHTML(g.stars)}<b>${g.score}/100</b></div><details class="grade-rubric"><summary>${t('grade.rules')}</summary>${g.parts.map(p=>`<p><span>${loc.pick(p)}</span><b>${p.points}/${p.max}</b></p>`).join('')}</details></div>`}
+ gradeHTML(g:ChapterGrade){return `<div class="chapter-grade"><span>${t('grade.chapter')}</span><div>${this.starHTML(g.stars)}<b>${g.score}/100</b></div>${g.assisted?`<small>${loc.pick({en:"Assisted score adjusted · max 3★",zh:"辅助成绩已折算 · 本关最高3星"})}</small>`:""}<details class="grade-rubric"><summary>${t('grade.rules')}</summary>${g.parts.map(p=>`<p><span>${loc.pick(p)}</span><b>${p.max===0&&p.points<0?p.points:p.points+"/"+p.max}</b></p>`).join('')}</details></div>`}
  outcomeHTML(win:boolean){const chapter=this.phase as ChapterId,prop={alarm:'ui-U02-6',metro:'v4-item-travel-card',runner:'v4-item-student-card',classroom:'ui-U02-16',boss:'v42-work-paper'}[chapter];return `<div class="outcome-vignette ${win?'success':'failure'} outcome-${chapter}" aria-hidden="true"><div class="outcome-sparkles">✦ <i>✧</i> ✦ <i>✧</i></div>${win?`<div class="outcome-packer">${[0,1,2].map(n=>art(session.fixedId?heroKey('packing'+n):'v45-pack-'+session.characterId+'-'+n,'outcome-pack frame-'+n)).join('')}</div>`:failureAvatarHTML(session.studentId,path,true)}${art(prop,'outcome-prop')}<span class="outcome-mark">${win?'✦':chapter==='classroom'?'!':chapter==='alarm'?'z Z':'…'}</span></div>`}
  endHTML(){
   if(this.libraryPlay)return this.libraryEndHTML();
@@ -1238,7 +1256,7 @@ class MorningScene extends Phaser.Scene{
   const id=this.albumCharacter,record=progress.getStudent(id),earned=new Set(record?.titles||[]);const overallIds:EarnedTitleId[]=['hku-legend','campus-pro','morning-survivor','determined-student','against-the-odds'];
   return `<div class="modal-scrim album-scrim"><section class="panel achievement-album" role="dialog" aria-modal="true" aria-labelledby="albumHeading"><header><div><span class="eyebrow">HKU SURVIVAL SIMULATOR</span><h2 id="albumHeading">${t('album.title')}</h2></div>${btn('album-close','×','secondary',`aria-label="${t('album.close')}"`)}</header><p>${t('album.intro')}</p><div class="album-students">${([...CHARACTERS,...FIXED_CAST.filter(s=>roster.unlocked(s.id)).map(s=>s.id)] as StudentId[]).map(c=>btn('album-student:'+c,studentArt(c,'portrait')+html(studentName(c)),'secondary '+(id===c?'chosen':''))).join('')}</div><div class="album-summary"><b>${html(studentName(id))}</b><span>${t('album.count',{n:record?.achievements.length||0,total:ACHIEVEMENTS.length})}</span></div><h3>${t('album.overallTitles')}</h3><div class="album-overall">${overallIds.map(k=>`<div class="title-badge ${earned.has(k)?'earned':'locked'}"><span>${earned.has(k)?'★':'◇'}</span><b>${loc.pick(EARNED_TITLES[k])}</b><small>${t('album.title.'+k)}</small><small>${t(earned.has(k)?'album.earned':'album.locked')}</small></div>`).join('')}</div>${['journey','classroom','challenge'].map(cat=>`<h3>${t('album.'+cat)}</h3><div class="achievement-grid">${ACHIEVEMENTS.filter(a=>a.category===cat).map(a=>`<article class="achievement-card ${earned.has(a.id)?'earned':'locked'}"><span class="badge-symbol">${earned.has(a.id)?'✦':'◇'}</span><div><b>${loc.pick(a)}</b><p>${loc.pick(a.condition)}</p><small>${t(earned.has(a.id)?'album.earned':'album.locked')}</small></div></article>`).join('')}</div>`).join('')}<footer>${t(progress.persistent?'profile.local':'profile.unavailable')}</footer></section></div>`;
  }
- resultHTML(){const r=session.report,rating=gradeRun(r.chapterGrades,r.deaths,r.bossDifficulty??'standard'),kind=session.rescue.usedKind;
+ resultHTML(){const r=session.report,rating=gradeRun(r.chapterGrades,r.deaths,r.bossDifficulty??'standard',session.rescue.modes),kind=session.rescue.usedKind;
   return `<div class="result-shade"></div>${this.tools(false)}${renderFinalReport({report:r,loc,theme:styles.report,skinUrl:path('v50-'+styles.report),heroHtml:art(victoryKey(),'fr-hero'),name:studentName(),routeName:t(session.routeId),kind,rescueModes:session.rescue.modes,overall:rating,starHTML:n=>this.starHTML(n),buttonsHtml:btn('album',t('album.open'),'secondary')+btn('again',t('playAgain'),'primary')+btn('menu',t('changeStudent'),'secondary'),persistent:progress.persistent})}`;
  }
  setText(id:string,value:string){const el=document.getElementById(id);if(el&&el.textContent!==value)el.textContent=value}

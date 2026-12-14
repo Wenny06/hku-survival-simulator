@@ -33,7 +33,7 @@ test('optional boss metadata survives persistent reload as an immutable snapshot
  source.bossDifficulty='standard';source.report.bossDifficulty='standard';source.report.bossTargetSeconds=35;
  const reload=new RunRecords(storage,{indexedDB:null});await reload.ready;const kept=reload.get('hell')!;
  assert.equal(kept.bossDifficulty,'hell');assert.equal(kept.report.bossDifficulty,'hell');assert.equal(kept.report.bossTargetSeconds,45);
- assert.equal(kept.eligible,true);assert.deepEqual(kept.overall,{stars:4.3,score:86,titleId:'campus-pro'});
+ assert.equal(kept.eligible,true);assert.deepEqual(kept.overall,{stars:5,score:94,titleId:'hku-legend'});
 });
 
 test('unknown boss modes and invalid optional durations cannot enter a saved card',()=>{
