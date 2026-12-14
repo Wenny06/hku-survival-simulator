@@ -1,29 +1,45 @@
-export type FunctionShortcutAction100='lang'|'sound'|'hand-mode';
-export interface FunctionShortcutContext100{
- phase:string;
- section?:string;
+export interface HandShortcutKeyEvent102{
+ code:string;
  repeat?:boolean;
- composing?:boolean;
- alt?:boolean;
- ctrl?:boolean;
- meta?:boolean;
- shift?:boolean;
- editable?:boolean;
+ isComposing?:boolean;
+ ctrlKey?:boolean;
+ altKey?:boolean;
+ metaKey?:boolean;
+ shiftKey?:boolean;
 }
+const isShift102=(code:string)=>code==='ShiftLeft'||code==='ShiftRight';
+const hasModifier102=(event:HandShortcutKeyEvent102)=>!!(event.ctrlKey||event.altKey||event.metaKey);
 
-/** Recognize the page's reserved keys even when a particular action is not
- * available, allowing its caller to suppress browser fullscreen/devtools. */
-export function isFunctionShortcut100(code:string):boolean{
- return code==='F10'||code==='F11'||code==='F12';
-}
+/** A tap on either Shift key changes hands only when released on its own.
+ * Listening to other keys lets Shift+Tab, uppercase typing and movement chords
+ * keep their ordinary meaning. This class never consumes a browser event. */
+export class HandShortcut102{
+ private held=new Set<string>();
+ private candidate:string|null=null;
 
-/** These are UI preferences, so pausing, opening a panel or editing a nickname
- * does not disable them. Hand switching follows the visible chapter control. */
-export function globalShortcutAction100(code:string,context:FunctionShortcutContext100):FunctionShortcutAction100|null{
- if(context.repeat||context.composing||context.alt||context.ctrl||context.meta||context.shift)return null;
- if(code==='F10')return 'lang';
- if(code==='F11')return 'sound';
- if(code!=='F12')return null;
- const handAvailable=context.phase==='classroom'||context.phase==='boss'||context.phase==='boss-tutorial'||context.phase==='tutorial'&&context.section==='classroom';
- return handAvailable?'hand-mode':null;
+ down(event:HandShortcutKeyEvent102,available:boolean):void{
+  const code=event.code,alreadyHeld=this.held.has(code);
+  if(code)this.held.add(code);
+  if(!isShift102(code)){
+   this.candidate=null;
+   return;
+  }
+  if(!available||alreadyHeld||event.repeat||event.isComposing||hasModifier102(event)||this.held.size!==1){
+   this.candidate=null;
+   return;
+  }
+  this.candidate=code;
+ }
+
+ up(event:HandShortcutKeyEvent102,available:boolean):boolean{
+  const code=event.code,wasHeld=this.held.delete(code),candidate=this.candidate===code;
+  this.candidate=null;
+  return isShift102(code)&&wasHeld&&candidate&&available&&!event.repeat&&!event.isComposing&&!hasModifier102(event)&&this.held.size===0;
+ }
+
+ /** Pointer actions may use Shift as a modifier without changing hands. */
+ cancelChord():void{this.candidate=null}
+
+ /** Forget held keys when focus, scene or input ownership changes. */
+ reset():void{this.held.clear();this.candidate=null}
 }

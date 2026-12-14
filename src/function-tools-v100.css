@@ -4,7 +4,7 @@
 .tools .function-tool100 .tool-content100{display:flex;flex:none;align-items:center;justify-content:center;width:100%;height:calc(22*var(--u));font-size:calc(13*var(--u));line-height:1}
 .tools .function-tool100 .tool-content100>.art{display:block;width:calc(23*var(--u));height:calc(22*var(--u));object-fit:contain}
 .tools .function-tool100 .tool-key100{display:block;flex:none;margin:0;font-size:calc(9*var(--u));font-weight:700;line-height:1;letter-spacing:.025em;color:#35516b;white-space:nowrap}
-/* Overlay the target hand inside the emblem; keep F12 on the common key row. */
+/* Overlay the target hand inside the emblem; keep Shift below the emblem. */
 .tools .hand-mode-tool97.function-tool100{gap:calc(1*var(--u));padding:calc(2*var(--u)) calc(6*var(--u))}
 .tools .hand-mode-tool97.function-tool100 .tool-content100{height:calc(22*var(--u));flex-direction:row}
 .tools .hand-mode-tool97.function-tool100 .hand-mode-emblem101{position:relative;display:block;flex:none;width:calc(27*var(--u));height:calc(25*var(--u));transform:translateY(calc(-1.5*var(--u)))}

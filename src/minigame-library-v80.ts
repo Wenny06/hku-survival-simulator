@@ -7,6 +7,7 @@ import {isSkillId,SKILL_PRICES,type SkillId} from './game/skills.ts';
 import {cosmeticItem} from './game/cosmetics.ts';
 import {equipmentStudentName} from './equipment-v56.ts';
 import type {Localizer} from './i18n.ts';
+import {controlKeys97,type HandMode} from './game/hand-mode-v97.ts';
 
 export type LibraryTab='games'|'chapters';
 export type LibraryTarget={kind:'run'}|{kind:'face'}|{kind:'incident';game:EncounterGame}|{kind:'stair';stair:typeof STAIR_GAMES[number]}|{kind:'chapter';chapter:ChapterId};
@@ -55,6 +56,7 @@ export const libraryTargetItem=(target:LibraryTarget|null)=>target?LIBRARY_CATAL
 export const libraryTargetName=(target:LibraryTarget,loc:Localizer)=>{const item=libraryTargetItem(target);return item?loc.pick(item.name):''};
 
 export const isLibraryBoss=(target:LibraryTarget|null):target is {kind:'chapter';chapter:'boss'}=>target?.kind==='chapter'&&target.chapter==='boss';
+export const libraryHandChoiceAvailable102=(target:LibraryTarget|null):boolean=>target?.kind==='chapter'&&(target.chapter==='classroom'||target.chapter==='boss');
 export const libraryThumbnailUrl=(target:LibraryTarget)=>assetUrl('/assets/v81/library/'+libraryTargetId(target).replaceAll(':','-')+'.jpg');
 /** Skills are earned by a full clear, independently of which cleared student used them. */
 export function libraryClearedSkills(entries:readonly LibraryStudent[]):SkillId[]{
@@ -82,7 +84,7 @@ export function eligibleLibraryStudents(entries:readonly LibraryStudent[]):Libra
 
 type Art=(key:string,cls?:string,alt?:string)=>string;
 const esc=(value:string|number)=>String(value).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]!));
-export function minigameLibraryHTML(state:LibraryState,entries:readonly LibraryStudent[],loc:Localizer,art:Art,_url:(key:string)=>string,busy=false){
+export function minigameLibraryHTML(state:LibraryState,entries:readonly LibraryStudent[],loc:Localizer,art:Art,_url:(key:string)=>string,busy=false,handMode:HandMode='right'){
  const zh=loc.lang==='zh',text=(en:string,cn:string)=>zh?cn:en,safeEntries=eligibleLibraryStudents(entries),selected=safeEntries.find(entry=>entry.id===state.student),skills=libraryClearedSkills(safeEntries),target=libraryTargetItem(state.selection),picker=!!target,boss=isLibraryBoss(state.selection),selectedSkill=state.skillId&&skills.includes(state.skillId)?getSkill(state.skillId):null;
  const button=(action:string,label:string,cls='secondary',disabled=false,extra='')=>`<button type="button" class="button ${cls}" data-act="${esc(action)}"${disabled?' disabled':''} ${extra}>${label}</button>`;
  const groups={incident:text('Surprise minigames','突发小游戏'),stair:text('Escalator challenges','扶梯小游戏'),run:text('Campus challenge','校园小游戏'),chapter:text('Full chapter','完整关卡')};
@@ -96,7 +98,14 @@ export function minigameLibraryHTML(state:LibraryState,entries:readonly LibraryS
    return `<button type="button" class="library-skill81 ${active?'chosen':''}" data-act="library:skill:${id}" aria-pressed="${active}"><span class="library-skill-art81" aria-hidden="true">${art('v50-icon-'+id,'','')}</span><span><strong>${esc(loc.pick(skill))}</strong><small>${text('Used in a full clear','完整通关使用过')}</small></span><span class="library-radio80" aria-hidden="true">${active?'✓':''}</span></button>`;
   }).join('')||`<p class="library-empty80">${text('Complete a full run to add a cleared skill.','完整通关后，即可保存使用过的技能。')}</p>`;
   const difficulty=`<div class="library-difficulty80"><strong>${text('Boss difficulty','Boss难度')}</strong><div>${(['standard','hell'] as const).map(level=>button('library:difficulty:'+level,text(level==='hell'?'Hell DDL':'Standard',level==='hell'?'地狱DDL挑战':'标准模式'),state.bossDifficulty===level?'secondary chosen':'secondary',false,`aria-pressed="${state.bossDifficulty===level}"`)).join('')}</div></div>`;
-  return `<div class="library-picker80 ${boss?'is-boss81':'students-only81'}"><section class="library-students80"><h3>${text('Cleared students','已通关人物')} <span>${safeEntries.length}</span></h3><div class="library-student-grid80" data-preserve-scroll="library-students">${studentCards||`<p class="library-empty80">${text('Complete a full run with a student to unlock Games & Chapters.','先用任一人物完整通关，即可解锁游戏与章节。')}</p>`}</div></section>${boss?`<section class="library-skills81"><div class="library-skill-heading81"><h3>${text('Choose a cleared skill','选择通关技能')}</h3><p>${text('Skills used by any cleared student can be equipped here.','任意通关人物使用过的技能，都可在此搭配。')}</p></div><div class="library-skill-grid81" data-preserve-scroll="library-skills">${skillCards}</div>${difficulty}</section>`:''}</div>`;
+  const picker=`<div class="library-picker80 ${boss?'is-boss81':'students-only81'}"><section class="library-students80"><h3>${text('Cleared students','已通关人物')} <span>${safeEntries.length}</span></h3><div class="library-student-grid80" data-preserve-scroll="library-students">${studentCards||`<p class="library-empty80">${text('Complete a full run with a student to unlock Games & Chapters.','先用任一人物完整通关，即可解锁游戏与章节。')}</p>`}</div></section>${boss?`<section class="library-skills81"><div class="library-skill-heading81"><h3>${text('Choose a cleared skill','选择通关技能')}</h3><p>${text('Skills used by any cleared student can be equipped here.','任意通关人物使用过的技能，都可在此搭配。')}</p></div><div class="library-skill-grid81" data-preserve-scroll="library-skills">${skillCards}</div>${difficulty}</section>`:''}</div>`;
+  if(!libraryHandChoiceAvailable102(state.selection))return picker;
+  const handChoices=(['right','left'] as const).map(mode=>{
+   const right=mode==='right',controls=controlKeys97(mode),selected=handMode===mode,label=text(right?'Right-handed':'Left-handed',right?'右手模式':'左手模式');
+   const keys=boss?`<kbd>${controls.boss}</kbd> ${text('Skill','释放技能')}`:`<kbd>${controls.sleep}</kbd> ${text('Sleep','睡觉')} · <kbd>${controls.eat}</kbd> ${text('Eat','吃东西')}`;
+   return button('library:hand:'+mode,`<strong>${label}</strong><span>${keys}</span>`, 'secondary library-hand-choice102'+(selected?' chosen':''),busy,`aria-pressed="${selected}"`);
+  }).join('');
+  return `<div class="library-picker-shell102"><section class="library-hand102" role="group" aria-labelledby="libraryHandTitle102"><div class="library-hand-heading102"><h3 id="libraryHandTitle102">${text('Preferred hand','选择惯用手')}</h3><p>${text('Press Shift in game to switch.','游戏中可按 Shift 切换。')}</p></div><div class="library-hand-options102">${handChoices}</div></section>${picker}</div>`;
  };
  const headline=picker?text(boss?'Choose student & skill':'Choose your student',boss?'选择人物与技能':'选择人物'):text('Games & Chapters','游戏与章节');
  const subtitle=picker?text(boss?'Combine a cleared student with a cleared skill.':'Choose a cleared student and start playing.',boss?'搭配已通关人物和通关使用过的技能。':'选择已通关的人物，即可开始。'):text('Pick a minigame, or practise one complete chapter.','挑一款小游戏，或练习一个完整关卡。');

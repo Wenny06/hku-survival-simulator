@@ -61,3 +61,40 @@ test('start is guarded by cleared student, Boss-only skill and character prepara
   const noKits:LibraryStudent[]=[{id:'F01',loadouts:[]}];state.choose({kind:'chapter',chapter:'boss'},noKits);assert.equal(state.skillId,null);assert.match(render(state,language,noKits),/<button[^>]*data-act="library:start"[^>]*disabled/);
  }
 });
+
+test('classroom and Boss ask for the supplied preferred hand without changing character or cleared skill selection',()=>{
+ for(const chapter of ['classroom','boss'] as const)for(const language of ['en','zh'] as const)for(const mode of ['right','left'] as const){
+  const state=new LibraryState();state.choose({kind:'chapter',chapter},entries);const before=structuredClone(state);
+  const html=minigameLibraryHTML(state,entries,new Localizer(language),art,key=>'/'+key,false,mode);
+  assert.match(html,/role="group" aria-labelledby="libraryHandTitle102"/);
+  assert.ok(html.includes(language==='zh'?'选择惯用手':'Preferred hand'));
+  assert.ok(html.includes(language==='zh'?'游戏中可按 Shift 切换。':'Press Shift in game to switch.'));
+  const handButtons=[...html.matchAll(/<button\b[^>]*data-act="library:hand:(right|left)"[^>]*>[\s\S]*?<\/button>/g)];
+  assert.equal(handButtons.length,2);
+  for(const button of handButtons){
+   assert.equal(/aria-pressed="true"/.test(button[0]),button[1]===mode);
+   assert.doesNotMatch(button[0],/disabled/);
+  }
+  if(chapter==='boss'){
+   for(const key of ['Q','P'])assert.ok(handButtons.some(button=>button[0].includes(`<kbd>${key}</kbd>`)));
+   assert.equal((html.match(/data-act="library:skill:/g)||[]).length,3);
+  }else{
+   for(const key of ['Z','E','M','I'])assert.ok(handButtons.some(button=>button[0].includes(`<kbd>${key}</kbd>`)));
+   assert.doesNotMatch(html,/library:skill:/);
+  }
+  assert.equal((html.match(/data-act="library:student:/g)||[]).length,2);
+  assert.match(html,/<button[^>]*data-act="library:start"(?![^>]*disabled)[^>]*>/);
+  assert.deepEqual(structuredClone(state),before,'rendering never changes the selected character or skill');
+ }
+ const state=new LibraryState();state.choose({kind:'chapter',chapter:'boss'},entries);
+ const busy=minigameLibraryHTML(state,entries,new Localizer('en'),art,key=>'/'+key,true,'left');
+ assert.match(busy,/<button[^>]*data-act="library:hand:right"[^>]*disabled/);
+ assert.match(busy,/<button[^>]*data-act="library:hand:left"[^>]*disabled/);
+});
+
+test('other library games and the catalogue do not ask for irrelevant hand preferences',()=>{
+ const state=new LibraryState();assert.doesNotMatch(render(state),/library:hand:|libraryHandTitle102/);
+ for(const item of [...MINIGAME_CATALOG,...CHAPTER_CATALOG].filter(item=>item.target.kind!=='chapter'||!['classroom','boss'].includes(item.target.chapter))){
+  state.choose(item.target,entries);assert.doesNotMatch(minigameLibraryHTML(state,entries,new Localizer('zh'),art,key=>'/'+key,false,'left'),/library:hand:|libraryHandTitle102/);
+ }
+});

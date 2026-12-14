@@ -1,7 +1,7 @@
 import {assetUrl} from './asset-base-v91.ts';
 import {HandModePreference97,controlKeys97,gameplayControl97,tutorialStartAction97} from './game/hand-mode-v97.ts';
 import './controls-v97.css';
-import {globalShortcutAction100,isFunctionShortcut100} from './game/function-shortcuts-v100.ts';
+import {HandShortcut102} from './game/function-shortcuts-v100.ts';
 import {shortcutToolContent100} from './function-tools-v100.ts';
 import './function-tools-v100.css';
 import {homeShopReminderHTML95} from './shop-reminders-v95.ts';
@@ -30,7 +30,7 @@ import {FIRST_LOOK_COPY,formatTrialCountdown75} from './free-look-copy-v64';
 import {RunRecords,type RunRecord,type RunRecordInput} from './game/run-records-v67';
 import {ClearedLoadouts,CLEARED_LOADOUTS_KEY,clearedLoadoutId,type ClearedLoadout} from './game/cleared-loadouts-v80';
 import {libraryStudents,syncLibraryClears} from './game/library-access-v80';
-import {LibraryState,minigameLibraryHTML,parseLibraryTarget,libraryTargetName,libraryClearedSkills,isLibraryBoss,type LibraryTarget} from './minigame-library-v80';
+import {LibraryState,minigameLibraryHTML,parseLibraryTarget,libraryTargetName,libraryClearedSkills,isLibraryBoss,libraryHandChoiceAvailable102,type LibraryTarget} from './minigame-library-v80';
 import './minigame-library-v80.css';
 import {LeaderboardClient,LEADERBOARD_PROFILE_KEY} from './game/leaderboard-v82';
 import {leaderboardHTML,leaderboardError,type LeaderboardViewState} from './leaderboard-v82';
@@ -117,7 +117,6 @@ import {CHARACTERS, ROUTES, isStudentId, emptyReport, formatTime, clamp, type Ch
 import './style.css';
 import './style-v50.css';
 import './loading-book.css';
-import './loading-shortcuts-v100.css';
 import './campus-shop-v51.css';
 import './final-report.css';
 import './style-v51.css';
@@ -254,6 +253,7 @@ const studentArt=(id:StudentId,pose:string,cls='',alt='')=>art('char-'+id+'-'+po
 class MorningScene extends Phaser.Scene{
  phase:Phase='menu';section:Section='alarm';phaseAge=0;paused=false;pauseSource='';portrait=false;
  alarm=new AlarmModel();metro=new MetroModel();runner=new RunnerModel();classroom=new ClassroomModel(7025);boss=new AssignmentBoss('M01');
+ handShortcut102=new HandShortcut102();
  held=new Set<string>();touchHeld=new Set<string>();lastMode='';endShown=false;overlay='';notice='';noticeTime=0;
  timeline:Array<{at:number;fn:()=>void}>=[];beepTime=0;lastProf='';renderedUI='';
  images=new Map<string,Phaser.GameObjects.Image>();texts=new Map<string,Phaser.GameObjects.Text>();used=new Set<string>();arm!:Phaser.GameObjects.Graphics;cinema!:Phaser.GameObjects.Graphics;g!:Phaser.GameObjects.Graphics;
@@ -391,15 +391,20 @@ class MorningScene extends Phaser.Scene{
   return `<div class="menu-veil home-veil-${home}"></div>${homeAtmosphereHTML(home)}${this.tools(false)}<main class="menu"><div class="eyebrow">${t('morning')}</div><h1>HKU <span>Survival Simulator</span></h1>${loc.lang==='zh'?'<div class="chinese-brand">港大生存模拟器</div>':''}<p class="tagline">${t('tagline')}</p><div class="home-student-tabs"><div><button class="home-tab ${collection?'':'chosen'}" data-act="home-tab:campus">${t('cast.original')}</button><button class="home-tab ${collection?'chosen':''}" data-act="home-tab:collection">${t('cast.library')} <small>${FIXED_CAST.filter(s=>roster.unlocked(s.id)).length}/10</small></button></div><button class="button secondary create-student ${workshop.freeLookAvailable?'first-look-shop64':''}" data-act="shop">${t('shop.open')}${homeShopReminderHTML95(workshop.freeLookAvailable,this.shop.notices)}</button><button class="button secondary create-student owned-gear56" data-act="my-gear">${t('gear.open')}</button>${btn('leaderboard:open',loc.pick({en:'Leaderboard',zh:'排行榜'}),'secondary create-student leaderboard-entry82')}<span class="coin-chip">◉ <small>${t('shop.coins')}</small> <b>${workshop.coinsText}</b></span></div><div class="selection-label"><strong>${t('selectStudent')}</strong><small id="homeTrialClock75">${workshop.freeLookAvailable?this.trialHomeLabel():t(selected&&progress.canPractice(session.studentId)?'profile.hint':collection?'cast.hint':'equal')}</small></div>${collection?castLibraryHTML(workshop,roster,session.hasChosen?session.studentId:null,loc,art,id=>progress.canPractice(id)):`<div class="students">${CHARACTERS.map((c,i)=>renderStudentCard({id:c,index:i,selected:selected&&session.characterId===c,cleared:progress.canPractice(c),loc,art,roster})).join('')}</div>`}<div class="route-row"><div class="route-heading"><strong>${t('selectRoute')}</strong><small>${t('simulated')}</small></div>${ROUTES.map(r=>`<button class="route-card ${session.routeId===r?'selected':''}" data-act="route:${r}">${art(r==='admiralty'?'bg-B07':'bg-B09')}<span><b>${t(r)}</b><small>${t(r+'.detail')}</small></span><i>${session.routeId===r?'✓':'○'}</i></button>`).join('')}</div><div class="menu-bottom"><span>${this.refundNotice?t('cast.refund',{n:this.refundNotice}):this.welcomeNotice?t('coins.welcome',{n:this.welcomeNotice}):''}<small>${t(workshop.persistent?'cast.local':'profile.unavailable')}</small></span>${btn('library:open',(libraryOpen?'':'<span class="library-lock81" aria-hidden="true"><svg viewBox="0 0 20 22" width="14" height="16" focusable="false"><path d="M5 9V6a5 5 0 0 1 10 0v3"/><rect x="2" y="9" width="16" height="11" rx="3"/><path d="M10 13v3"/></svg></span>')+html(libraryName),'secondary library-entry80',libraryOpen?'':`disabled title="${html(libraryLockNote)}" aria-label="${html(libraryName+' · '+libraryLockNote)}"`)}${btn('album',t('album.open'),'secondary album-entry')}${btn('start',t(this.castLoading?'cast.preparing':'start')+(selected?' · '+html(studentName()):''),'primary large',selected&&!this.castLoading?'':'disabled')}</div></main>`;
  }
 
- clearInput(){if(this.dalgonaPointer){try{this.dalgonaPointer.board.releasePointerCapture(this.dalgonaPointer.id)}catch{}this.dalgonaPointer=null;this.runner.endDalgonaTrace()}this.held.clear();this.touchHeld.clear();this.pieceDrag?.node?.remove();this.pieceDrag=null;this.runner.setBalanceDirection(0);this.trainingEmbed?.send('clear-input')}
+ clearInput(){this.handShortcut102.reset();if(this.dalgonaPointer){try{this.dalgonaPointer.board.releasePointerCapture(this.dalgonaPointer.id)}catch{}this.dalgonaPointer=null;this.runner.endDalgonaTrace()}this.held.clear();this.touchHeld.clear();this.pieceDrag?.node?.remove();this.pieceDrag=null;this.runner.setBalanceDirection(0);this.trainingEmbed?.send('clear-input')}
+ handShortcutAvailable102(){
+  if(this.iris?.active||this.portrait)return false;
+  if(this.overlay==='library')return this.phase==='menu'&&!this.castLoading&&libraryHistoryReady&&libraryHandChoiceAvailable102(this.library.selection);
+  return this.phase==='classroom'||this.phase==='boss'||this.phase==='boss-tutorial'||this.phase==='tutorial'&&this.section==='classroom';
+ }
  bindInput(){
-  // Capture preferences before onboarding focus traps and ordinary gameplay keys.
-  window.addEventListener('keydown',e=>{
-   if(!isFunctionShortcut100(e.code))return;
-   e.preventDefault();e.stopImmediatePropagation();
-   const action=globalShortcutAction100(e.code,{phase:this.phase,section:this.section,repeat:e.repeat,composing:e.isComposing,alt:e.altKey,ctrl:e.ctrlKey,meta:e.metaKey,shift:e.shiftKey});
-   if(action){audio.input();this.handle(action)}
+  // A Shift tap switches hands on release; modifier combinations remain ordinary input.
+  window.addEventListener('keydown',e=>this.handShortcut102.down(e,this.handShortcutAvailable102()),true);
+  window.addEventListener('keyup',e=>{
+   if(!this.handShortcut102.up(e,this.handShortcutAvailable102()))return;
+   audio.input();this.handle(this.overlay==='library'?'library:hand:'+(handMode97.mode==='right'?'left':'right'):'hand-mode');
   },true);
+  window.addEventListener('pointerdown',()=>this.handShortcut102.cancelChord(),true);
   window.addEventListener('keydown',e=>{
    if(!e.repeat)audio.input();
    if(this.nicknameRequired95()){
@@ -436,7 +441,7 @@ class MorningScene extends Phaser.Scene{
   window.addEventListener('storage',e=>{if(rehearsal||fixture)return;if(e.key===DEVICE_PROGRESS_KEY||e.key===WORKSHOP_KEY||e.key===ROSTER_KEY||e.key===COSMETIC_KEY||e.key===CLEARED_LOADOUTS_KEY){progress.reload();clearedLoadouts.reload();workshop.reload();roster.reload();styles.reload();if(this.phase==='menu'){workshop.syncMilestones(progress.getAll());this.drawUI()}}});
   window.addEventListener('storage',e=>{if(rehearsal||fixture||e.key!==LEADERBOARD_PROFILE_KEY)return;leaderboardClient.reloadProfile();if(this.phase==='menu'){if(this.overlay==='leaderboard')this.leaderboard.nicknameDraft=leaderboardClient.snapshot().profile.nickname||'';this.drawUI()}});
   window.addEventListener('blur',()=>{if(rehearsal){this.clearInput();return}if(this.trainingEmbed&&document.activeElement===this.trainingEmbed.frame){this.held.clear();return}if(this.activePhase())this.setPaused(true,'away');this.clearInput()});
-  document.addEventListener('visibilitychange',()=>{if(document.hidden&&this.activePhase())this.setPaused(true,'away')});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){this.handShortcut102.reset();if(this.activePhase())this.setPaused(true,'away')}});
   const moveBoss=(e:PointerEvent)=>{if(this.phase!=='boss'||this.paused||this.portrait||this.endShown||this.iris?.active|| (e.target as HTMLElement).closest('button'))return;const box=app.getBoundingClientRect();this.boss.moveTo((e.clientX-box.left)/box.width*1280,(e.clientY-box.top)/box.height*720);if(rehearsal&&this.trainingMode==='play')this.trainingCoach.clear()};
   app.addEventListener('pointermove',moveBoss);app.addEventListener('pointerdown',moveBoss);
   const release=()=>this.touchHeld.clear();window.addEventListener('pointerup',release);window.addEventListener('pointercancel',release);
@@ -672,6 +677,7 @@ class MorningScene extends Phaser.Scene{
   else if(action.startsWith('library:tab:')){const tab=action.slice(12);if(tab==='games'||tab==='chapters'){this.library.tab=tab;this.library.back()}}
   else if(action.startsWith('library:choose:')){const target=parseLibraryTarget(action.slice(15));if(target)this.library.choose(target,entries)}
   else if(action.startsWith('library:student:')){const id=action.slice(16);if(isStudentId(id))this.library.selectStudent(id,entries)}
+  else if(action.startsWith('library:hand:')){const mode=action.slice(13);if(!this.castLoading&&libraryHistoryReady&&libraryHandChoiceAvailable102(this.library.selection)&&(mode==='right'||mode==='left'))handMode97.set(mode)}
   else if(action.startsWith('library:skill:'))this.library.selectSkill(action.slice(14),entries);
   else if(action.startsWith('library:difficulty:')){const difficulty=action.slice(19);if(difficulty==='standard'||difficulty==='hell')this.library.bossDifficulty=difficulty}
   if(this.library.selection&&isFixedStudent(this.library.student))this.ensureCastTextures(this.library.student);
@@ -1169,9 +1175,9 @@ class MorningScene extends Phaser.Scene{
  }
  handModeTool97(){
   const targetLeft=handMode97.mode==='right',label=loc.pick(targetLeft?{en:'Left',zh:'左'}:{en:'Right',zh:'右'}),name=loc.pick(targetLeft?{en:'Switch to left-handed mode · P skill, M sleep, I eat',zh:'切换为左手模式 · P技能、M睡觉、I吃东西'}:{en:'Switch to right-handed mode · Q skill, Z sleep, E eat',zh:'切换为右手模式 · Q技能、Z睡觉、E吃东西'});
-  return btn('hand-mode',shortcutToolContent100(`<span class="hand-mode-emblem101" aria-hidden="true"><svg class="hand-mode-icon97" viewBox="0 0 30 28" aria-hidden="true" focusable="false"><path d="M10 14V6a2 2 0 0 1 4 0v7-9a2 2 0 0 1 4 0v9-7a2 2 0 0 1 4 0v8-4a2 2 0 0 1 4 0v9c0 5-4 7-8 7-4 0-6-2-8-4l-5-5a2 2 0 0 1 3-3l2 2Z"/></svg><span class="hand-mode-label101${loc.lang==='en'?' is-en':''}">${label}</span></span>`,'F12'),'tool hand-mode-tool97 function-tool100'+(targetLeft?' is-left':''),`aria-label="${html(name)} (F12)" aria-keyshortcuts="F12" title="${html(name)} · F12" data-hand-mode="${handMode97.mode}"`);
+  return btn('hand-mode',shortcutToolContent100(`<span class="hand-mode-emblem101" aria-hidden="true"><svg class="hand-mode-icon97" viewBox="0 0 30 28" aria-hidden="true" focusable="false"><path d="M10 14V6a2 2 0 0 1 4 0v7-9a2 2 0 0 1 4 0v9-7a2 2 0 0 1 4 0v8-4a2 2 0 0 1 4 0v9c0 5-4 7-8 7-4 0-6-2-8-4l-5-5a2 2 0 0 1 3-3l2 2Z"/></svg><span class="hand-mode-label101${loc.lang==='en'?' is-en':''}">${label}</span></span>`,'Shift'),'tool hand-mode-tool97 function-tool100'+(targetLeft?' is-left':''),`aria-label="${html(name)} (Shift)" aria-keyshortcuts="Shift" title="${html(name)} · Shift" data-hand-mode="${handMode97.mode}"`);
  }
- tools(pausable=true){if(rehearsal)return '';const handModeVisible=this.phase==='classroom'||this.phase==='boss'||this.phase==='boss-tutorial'||this.phase==='tutorial'&&this.section==='classroom';return `<div class="tools">${btn('lang',shortcutToolContent100(loc.lang==='en'?'中文':'EN','F10'),'tool function-tool100',`aria-label="${t('language')} (F10)" aria-keyshortcuts="F10" title="${t('language')} · F10"`)}${btn('sound',shortcutToolContent100(art('ui-U02-'+(audio.muted?19:18)),'F11'),'tool function-tool100',`aria-label="${t('sound')} (F11)" aria-keyshortcuts="F11" title="${t('sound')} · F11"`)}${handModeVisible?this.handModeTool97():''}${pausable?btn('pause','<svg class="pause-icon95" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect x="5" y="4" width="6" height="20" rx="1" fill="#fffcf0" stroke="#2c4b5e" stroke-width="2.2"/><rect x="17" y="4" width="6" height="20" rx="1" fill="#fffcf0" stroke="#2c4b5e" stroke-width="2.2"/></svg>'+'<small class="pause-shortcut95">Esc</small>','tool pause-tool95',`aria-label="${t('pause')} (Esc)" aria-keyshortcuts="Escape" title="${t('pause')} · Esc"`):btn('settings',art('ui-U02-20'),'tool',`aria-label="${t('settings')}"`)}</div>`}
+ tools(pausable=true){if(rehearsal)return '';const handModeVisible=this.phase==='classroom'||this.phase==='boss'||this.phase==='boss-tutorial'||this.phase==='tutorial'&&this.section==='classroom';return `<div class="tools">${btn('lang',loc.lang==='en'?'中文':'EN','tool',`aria-label="${t('language')}"`)}${btn('sound',art('ui-U02-'+(audio.muted?19:18)),'tool',`aria-label="${t('sound')}"`)}${handModeVisible?this.handModeTool97():''}${pausable?btn('pause','<svg class="pause-icon95" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect x="5" y="4" width="6" height="20" rx="1" fill="#fffcf0" stroke="#2c4b5e" stroke-width="2.2"/><rect x="17" y="4" width="6" height="20" rx="1" fill="#fffcf0" stroke="#2c4b5e" stroke-width="2.2"/></svg>'+'<small class="pause-shortcut95">Esc</small>','tool pause-tool95',`aria-label="${t('pause')} (Esc)" aria-keyshortcuts="Escape" title="${t('pause')} · Esc"`):btn('settings',art('ui-U02-20'),'tool',`aria-label="${t('settings')}"`)}</div>`}
  chapterNo(){return ['alarm','metro','runner','classroom'].indexOf(this.section)+1}
  nicknameRequired95(){return this.phase==='menu'&&!rehearsal&&!fixture&&!this.qa&&nicknameGateRequired(leaderboardClient.snapshot())}
  drawUI(){
@@ -1206,7 +1212,7 @@ class MorningScene extends Phaser.Scene{
   if(this.overlay==='album')s+=this.albumHTML();
   if(this.overlay==='cast-detail'&&p==='menu')s+=castDetailHTML(this.castViewed,workshop,roster,loc,art);
   if(this.overlay==='skillshop'&&p==='menu')s+=skillShopHTML(this.skillStudent,workshop,roster,loc);
-  if(this.overlay==='library'&&p==='menu')s+=minigameLibraryHTML(this.library,libraryStudents(progress,clearedLoadouts),loc,art,path,!!this.castLoading||!libraryHistoryReady);
+  if(this.overlay==='library'&&p==='menu')s+=minigameLibraryHTML(this.library,libraryStudents(progress,clearedLoadouts),loc,art,path,!!this.castLoading||!libraryHistoryReady,handMode97.mode);
   if(this.overlay==='equipment'&&p==='menu')s+=equipmentHTML(this.equipment,workshop,roster,styles,loc,art,path);
   if(this.overlay==='shop'&&p==='menu')s+=campusShopHTML(this.shop,workshop,roster,styles,loc,art,path,session.studentId);
   if(this.endShown&&!this.story)s+=this.endHTML();

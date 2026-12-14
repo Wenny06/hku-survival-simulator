@@ -66,3 +66,16 @@
 .library-end-kit80{display:flex;flex-direction:column;gap:calc(6*var(--u));padding:calc(14*var(--u));border:calc(1*var(--u)) solid #bed4c4;background:#edf5e8;border-radius:calc(10*var(--u));font-size:calc(14*var(--u));color:#416e61;margin:calc(16*var(--u)) 0}
 .library-end-kit80>span{font-size:calc(12*var(--u));color:#708576}
 .library-end-note80{font-size:calc(12*var(--u));color:#7b8b7c;line-height:1.5}
+
+/* Hand preference is chosen alongside the cleared character, before play. */
+.library-picker-shell102{display:flex;flex-direction:column;flex:1;min-height:0;min-width:0;gap:calc(15*var(--u))}
+.library-hand102{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center;gap:calc(16*var(--u));flex:none;min-width:0;padding:calc(10*var(--u)) calc(13*var(--u));border:calc(1*var(--u)) solid #bbcfb7;border-radius:calc(11*var(--u));background:#f7faeafb}
+.library-hand-heading102{display:flex;flex-direction:column;gap:calc(5*var(--u));min-width:0}
+.library-hand-heading102 h3{margin:0;font-size:calc(16*var(--u));line-height:1.25;color:#345f59}
+.library-hand-heading102 p{margin:0;font-size:calc(11*var(--u));line-height:1.35;color:#748875}
+.library-hand-options102{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(10*var(--u));min-width:0}
+.minigame-library80 .library-hand-choice102{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(5*var(--u));min-width:0;min-height:calc(51*var(--u));padding:calc(7*var(--u)) calc(10*var(--u));border-color:#a9c1aa;box-shadow:0 calc(2*var(--u)) #a0b69d}
+.library-hand-choice102 strong{font-size:calc(13.5*var(--u));line-height:1.2}
+.library-hand-choice102>span{font-size:calc(10.5*var(--u));line-height:1.25;white-space:nowrap;color:#668371}
+.library-hand-choice102 kbd{font:inherit;font-weight:700;padding:calc(1*var(--u)) calc(4*var(--u));border:calc(1*var(--u)) solid #a6bba3;border-radius:calc(3*var(--u));background:#fffcef;color:#426961}
+.library-hand-choice102:focus-visible{outline:calc(3*var(--u)) solid #c9a251;outline-offset:calc(2*var(--u))}

@@ -15,11 +15,13 @@ export class HandModePreference97{
   }catch{/* The default controls remain available without browser storage. */}
  }
  get mode():HandMode{return this.current}
- toggle():HandMode{
-  this.current=this.current==='right'?'left':'right';
+ set(mode:HandMode):HandMode{
+  if((mode!=='right'&&mode!=='left')||mode===this.current)return this.current;
+  this.current=mode;
   try{this.storage?.setItem(HAND_MODE_KEY97,JSON.stringify({version:1,mode:this.current}))}catch{/* The selected controls still work for the current visit. */}
   return this.current;
  }
+ toggle():HandMode{return this.set(this.current==='right'?'left':'right')}
 }
 
 export interface ControlKeys97{boss:'Q'|'P';sleep:'Z'|'M';eat:'E'|'I'}

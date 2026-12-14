@@ -82,3 +82,16 @@ test('the introduction shortcut ignores unrelated keys and never starts from liv
  for(const phase of ['tutorial','boss-tutorial'])for(const code of ['Enter','Escape','KeyQ','KeyP','KeyZ','KeyM','ArrowLeft',' ','Spacebar'])assert.equal(tutorialStartAction97({phase},code),null,phase+' '+code);
  for(const phase of ['menu','sleep','gate','alarm','metro','runner','classroom','boss','report'])assert.equal(tutorialStartAction97({phase},'Space'),null,phase);
 });
+
+
+test('an explicit library hand choice is idempotent and survives another visit',()=>{
+ const storage=new Storage(),preference=new HandModePreference97(storage);
+ assert.equal(preference.set('left'),'left');
+ assert.equal(preference.set('left'),'left','selecting the highlighted option must not toggle it');
+ assert.equal(new HandModePreference97(storage).mode,'left');
+ assert.equal(preference.set('right'),'right');
+ assert.equal(new HandModePreference97(storage).mode,'right');
+ const blocked=new HandModePreference97({getItem(){throw Error('blocked')},setItem(){throw Error('blocked')}});
+ assert.equal(blocked.set('left'),'left');
+ assert.equal(blocked.set('left'),'left');
+});

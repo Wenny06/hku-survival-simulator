@@ -1,4 +1,1 @@
-/* Keep loader preference shortcuts in the same two existing compact buttons. */
-.book-loader-tools .loading-function-tool100{flex-direction:column;gap:calc(1*var(--u));padding:calc(3*var(--u)) calc(12*var(--u))}
-.book-loader-tools .loading-function-tool100 .tool-content100{display:flex;align-items:center;justify-content:center;gap:calc(4*var(--u));font-size:calc(14*var(--u));line-height:1.25}
-.book-loader-tools .loading-function-tool100 .tool-key100{display:block;font-size:calc(9*var(--u));font-weight:700;line-height:1;color:#52766c;letter-spacing:.03em}
+/* Retired loader shortcut styles; loading controls use their original layout. */
