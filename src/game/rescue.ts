@@ -1,4 +1,5 @@
 import {CHAPTERS,type ChapterId} from './device-progress.ts';
+import {SKILL_COOLDOWN_SECONDS} from './skills.ts';
 export type CompletionMode='standard'|'assisted'|'story';
 /** Hell Boss retries remain an unaided challenge; every other chapter and the
  * standard Boss retain their ordinary failure-based rescue options. */
@@ -22,7 +23,7 @@ export const RESCUE_HINTS:Record<ChapterId,{en:string;zh:string}>={
  metro:{en:'Use the openings at the ends of the rails. The green marker is you; enter the door fully.',zh:'从栏杆两端绕过去。绿色标记是你，整个人进门才算。'},
  runner:{en:'Jump a little before obstacles. Drag each face piece into its matching camera slot.',zh:'提前一点起跳。拼脸时把碎片拖入摄像框的对应位置。'},
  classroom:{en:'Copy a neighbour when asked. Stop sleeping or eating while the professor turns.',zh:'提问时模仿旁边同学。教授转身，就赶紧停止睡觉或吃东西。'},
- boss:{en:'Watch the next gap, not just your feet. Q is available twice, with a seven-second cooldown.',zh:'留意接下来出现的空隙。Q能用两次，效果结束后冷却7秒。'},
+ boss:{en:`Watch the next gap, not just your feet. Q is available twice, with a ${SKILL_COOLDOWN_SECONDS}-second cooldown.`,zh:`留意接下来出现的空隙。Q能用两次，效果结束后冷却${SKILL_COOLDOWN_SECONDS}秒。`},
 };
 export const ASSIST_DETAILS:Record<ChapterId,{en:string;zh:string}>={
  alarm:{en:'Longer shadow warning and a gentler escape ring.',zh:'阴影预警更长，挣脱圆环衰减更慢。'},

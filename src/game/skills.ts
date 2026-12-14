@@ -1,7 +1,7 @@
 import type {CharacterId,Section} from './config.ts';
 export type SkillId='shield'|'laser'|'slow'|'pulse'|'aegis'|'supernova'|'ant'|'cannon';
-/** Timed abilities rest for seven active seconds after their effect ends. */
-export const SKILL_COOLDOWN_SECONDS=7;
+/** Timed abilities rest for six active seconds after their effect ends. */
+export const SKILL_COOLDOWN_SECONDS=6;
 export const CANNON_SHOTS=3;
 /** Boss barrages use a 106-unit column pitch; a mortar clears three columns. */
 export const CANNON_COLUMNS=3;

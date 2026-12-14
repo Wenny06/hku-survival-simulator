@@ -1,4 +1,5 @@
 import {DICTIONARY} from './i18n';
+import {SKILL_COOLDOWN_SECONDS} from './game/skills.ts';
 Object.assign(DICTIONARY,{
  'training.before':{en:'BEFORE YOUR NEXT CHAPTER',zh:'下一章，先来试试'},'training.live':{en:'THE REAL CHAPTER · REHEARSAL',zh:'真实关卡 · 预演'},
  'training.watch':{en:'Watch full demo',zh:'看完整示范'},'training.try':{en:'Try the chapter',zh:'自己试玩'},'training.restart':{en:'Restart rehearsal',zh:'重新试玩'},
@@ -13,8 +14,8 @@ Object.assign(DICTIONARY,{
  puzzleHint:{en:'Press a piece number, then the matching slot number.',zh:'按碎片编号，再按对应位置编号。'},
  sortHint:{en:'Press two item numbers to swap. ENTER checks the order.',zh:'按两件物品的编号交换，Enter检查顺序。'},
  eventHowRps:{en:'Press 1 rock, 2 paper or 3 scissors within four seconds. Win to continue.',zh:'4秒内按1石头、2布或3剪刀，赢一局继续。'},
- 'cast.skillHelp':{en:'Keep your signature skill, or buy another. Two uses per boss attempt; The effect finishes, then a full 7s cooldown begins before the next use. Purchases are permanent and shared.',zh:'使用专属技能，或购买其他技能。每次Boss可用两次，技能效果结束后，再完整冷却7秒才可再次释放。购买永久有效，角色共享。'},
- bossDescription:{en:'Survive 35 seconds of coursework. Move with the mouse or arrow keys. Q activates your skill: two uses with a 7-second cooldown. A hit ends the attempt.',zh:'在作业雨中坚持35秒。鼠标或方向键移动，Q释放技能。可用两次，冷却7秒；被砸中则重试。'},
+ 'cast.skillHelp':{en:`Keep your signature skill, or buy another. Two uses per boss attempt; The effect finishes, then a full ${SKILL_COOLDOWN_SECONDS}s cooldown begins before the next use. Purchases are permanent and shared.`,zh:`使用专属技能，或购买其他技能。每次Boss可用两次，技能效果结束后，再完整冷却${SKILL_COOLDOWN_SECONDS}秒才可再次释放。购买永久有效，角色共享。`},
+ bossDescription:{en:`Survive 35 seconds of coursework. Move with the mouse or arrow keys. Q activates your skill: two uses with a ${SKILL_COOLDOWN_SECONDS}-second cooldown. A hit ends the attempt.`,zh:`在作业雨中坚持35秒。鼠标或方向键移动，Q释放技能。可用两次，冷却${SKILL_COOLDOWN_SECONDS}秒；被砸中则重试。`},
  bossControls:{en:'Move: mouse / WASD / arrows · Skill: Q · ESC pause',zh:'鼠标／WASD／方向键移动 · Q技能 · ESC暂停'},
  skillCharges:{en:'{n} / 2 uses left',zh:'剩余{n}／2次'},skillCooling:{en:'Cooldown {n}s',zh:'冷却{n}秒'},skillActive:{en:'Active {n}s',zh:'生效{n}秒'},skillUsed:{en:'Both uses spent',zh:'两次已用完'},
 });

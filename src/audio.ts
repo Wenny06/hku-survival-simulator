@@ -67,6 +67,8 @@ export class AudioManager {
   private nextTrackId=0;
   private lastInputGain:number|null=null;
   private loadedDuration:number|null=null;
+  private skillReadyBuffer?:AudioBuffer;
+  private skillReadyCueCount=0;
 
   constructor() {
     this.manifestReady = Promise.all(['/assets/audio/manifest.json','/assets/v45/audio/manifest.json','/assets/v46/audio/manifest.json','/assets/v49/audio/manifest.json','/assets/v50/audio/manifest.json','/assets/v52/audio/manifest.json','/assets/v54/audio/manifest.json','/assets/v56/audio/manifest.json','/assets/v58/audio/manifest.json','/assets/v61/audio/manifest.json','/assets/v64/audio/manifest.json'].map(url=>loadAudioManifest<AudioEntry>(url)))
@@ -79,7 +81,7 @@ export class AudioManager {
   /** The ready page allows the complete supplied cue to finish before entry. */
   get loadingSuccessDuration(){return this.loadedDuration??this.entries.get(this.loadingKey())?.duration??.65}
   /** A suspended browser context is not reported as audible or successfully unlocked. */
-  get playbackState(){const state=this.ctx?.state||'uninitialized';return{state,unlocked:this.unlocked,paused:this.paused,muted:this.isMuted,scene:this.scene,activeLoopKeys:[...this.loops.keys()],activeLoopIds:Object.fromEntries([...this.loops].map(([key,track])=>[key,track.id])),activeLoopGains:Object.fromEntries([...this.loops].map(([key,track])=>[key,track.gain.gain.value])),lastInputGain:this.lastInputGain,lastStartedEffect:this.lastStartedEffect,loadingSuccessAttempted:this.loadingSuccessAttempted,loadingSuccessPlayed:this.loadingSuccessPlayed,autoplayAttempted:this.autoplayAttempted,audible:state==='running'&&!this.paused&&!this.isMuted,autoplayBlocked:this.autoplayAttempted&&state==='suspended'&&!this.paused&&!this.isMuted}}
+  get playbackState(){const state=this.ctx?.state||'uninitialized';return{state,unlocked:this.unlocked,paused:this.paused,muted:this.isMuted,scene:this.scene,activeLoopKeys:[...this.loops.keys()],activeLoopIds:Object.fromEntries([...this.loops].map(([key,track])=>[key,track.id])),activeLoopGains:Object.fromEntries([...this.loops].map(([key,track])=>[key,track.gain.gain.value])),lastInputGain:this.lastInputGain,lastStartedEffect:this.lastStartedEffect,skillReadyCueCount:this.skillReadyCueCount,loadingSuccessAttempted:this.loadingSuccessAttempted,loadingSuccessPlayed:this.loadingSuccessPlayed,autoplayAttempted:this.autoplayAttempted,audible:state==='running'&&!this.paused&&!this.isMuted,autoplayBlocked:this.autoplayAttempted&&state==='suspended'&&!this.paused&&!this.isMuted}}
   /** Safe at boot: an autoplay denial never blocks asset loading. Retry on any genuine user gesture. */
   tryAutostart():void{this.autoplayAttempted=true;if(!this.isMuted)void this.unlock()}
 
@@ -95,6 +97,28 @@ export class AudioManager {
     tone.type='sine';tone.frequency.setValueAtTime(930,at);tone.frequency.exponentialRampToValueAtTime(620,at+.032);
     this.lastInputGain=.18*this.volume;gain.gain.setValueAtTime(this.lastInputGain,at);gain.gain.exponentialRampToValueAtTime(.0004,at+.035);
     tone.connect(gain);gain.connect(ctx.destination);tone.onended=()=>{tone.disconnect();gain.disconnect()};tone.start(at);tone.stop(at+.04);
+  }
+
+  /** A short two-note pixel chime, generated locally in the existing mixer.
+   * No scene change, fetch, voice duck or music-source restart is involved. */
+  skillReady():boolean{
+    const ctx=this.ctx;
+    if(!this.unlocked||this.paused||this.isMuted||ctx?.state!=='running'||typeof ctx.createBuffer!=='function')return false;
+    if(!this.skillReadyBuffer){
+      const rate=ctx.sampleRate,length=Math.ceil(rate*.38),buffer=ctx.createBuffer(1,length,rate),samples=buffer.getChannelData(0);
+      for(const [start,frequency]of [[0,880],[.12,1174.66]]){
+        for(let i=Math.floor(start*rate);i<length;i++){
+          const t=i/rate-start;if(t<0||t>.24)continue;
+          const envelope=Math.min(1,t/.008)*Math.pow(1-t/.24,2.2),phase=2*Math.PI*frequency*t;
+          samples[i]+=(Math.sin(phase)*.52+Math.sin(phase*2)*.07)*envelope;
+        }
+      }
+      this.skillReadyBuffer=buffer;
+    }
+    const track=this.makeTrack('sfx_skill_ready_v95',this.skillReadyBuffer,.24,false);if(!track)return false;
+    if(this.effects.size>=10)this.stopTrack(this.effects.values().next().value);
+    this.effects.add(track);track.source.onended=()=>{this.effects.delete(track);track.source.disconnect();track.gain.disconnect()};
+    this.lastStartedEffect=track.key;track.source.start();this.skillReadyCueCount++;return true;
   }
 
   /** Call directly from the first click/touch/key handler to satisfy browser autoplay. */

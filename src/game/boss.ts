@@ -28,6 +28,8 @@ export class AssignmentBoss{
  x=640;y=605;elapsed=0;mode:'playing'|'won'|'lost'='playing';hazards:FallingWork[]=[];warnings:WorkWarning[]=[];bursts:BossBurst[]=[];
  skillRemaining=0;skillUses=0;skillCooldown=0;destroyed=0;spawned=0;peakVisible=0;skill:SkillId;events:string[]=[];
  skillActivations:number[]=[];
+ /** Active-time stamp of a newly available second charge; never set on entry. */
+ skillReadyAt:number|null=null;
  skillAt:number|null=null;fireAt:number|null=null;fireOrigin:{x:number;y:number}|null=null;
  cannonShots:CannonShot[]=[];
  private hellStormTime=0;private random:()=>number;private nextSpawn=.5;private nextBarrage=7;private serial=0;private pulseTime=0;private novaCount=0;charged:boolean;
@@ -49,6 +51,7 @@ export class AssignmentBoss{
  moveTo(x:number,y:number){if(this.mode==='playing'){this.x=clamp(x,42,1238);this.y=clamp(y,196,676)}}
  useSkill(){
   if(!this.skillReady)return false;
+  this.skillReadyAt=null;
   this.skillUses++;this.skillAt??=this.elapsed;this.skillActivations.push(this.elapsed);
   if(isCannonSkill(this.skill)){
    this.fireAt=this.elapsed;this.skillRemaining=0;this.skillCooldown=0;
@@ -162,10 +165,16 @@ export class AssignmentBoss{
    // The effect owns its entire advertised duration. Its cooldown starts only
    // after the final active instant, including for the 8/10-second premium skills.
    if(active){this.skillRemaining=Math.max(0,this.skillRemaining-step);if(this.skillRemaining<=EPS){this.skillRemaining=0;this.skillCooldown=BOSS_SKILL_COOLDOWN}}
-   else if(this.skillCooldown>0){this.skillCooldown=Math.max(0,this.skillCooldown-step);if(this.skillCooldown<=EPS)this.skillCooldown=0}
+   else if(this.skillCooldown>0){
+    const cooling=this.skillCooldown>EPS;
+    this.skillCooldown=Math.max(0,this.skillCooldown-step);if(this.skillCooldown<=EPS)this.skillCooldown=0;
+    // The model emits exactly once at the actual usable boundary, rather than
+    // inferring readiness from UI redraws, pause/resume or an initially full bar.
+    if(cooling&&this.skillCooldown===0&&this.skillReady&&this.elapsed<this.duration-EPS){this.skillReadyAt=this.elapsed;this.events.push('skill-ready')}
+   }
    left-=step;
    if(this.elapsed>=this.duration-EPS&&this.mode==='playing'){this.elapsed=this.duration;this.mode='won';this.events.push('won')}
   }
  }
- consumeEvents(){const e=this.events;this.events=[];return e}
+ consumeEvents(){const e=this.events;this.events=[];return e.filter(event=>event!=='skill-ready'||this.skillReady)}
 }

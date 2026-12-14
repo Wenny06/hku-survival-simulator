@@ -49,15 +49,16 @@ test('difficulty is explicit and safe to parse; ordinary play remains the defaul
  assert.equal(hell.difficulty,'hell');assert.equal(hell.duration,45);assert.equal(hell.remaining,45);
 });
 
-test('default storm preserves the published pre-difficulty frame trace and RNG stream',()=>{
+test('default storm retains its deterministic frame trace with the requested six-second skill rest',()=>{
  const boss=new AssignmentBoss('M01',7025),pilot=new QAPilot(),hash=createHash('sha256');
  for(let frame=0;frame<36*120&&boss.mode==='playing';frame++){
   pilot.boss(boss);boss.tick(1/120);
   hash.update(JSON.stringify([boss.x,boss.y,boss.elapsed,boss.mode,boss.hazards,boss.warnings,boss.spawned,boss.destroyed,boss.skillRemaining,boss.skillUses,boss.skillCooldown]));
  }
  assert.equal(boss.mode,'won');
- // Generated independently from the published V7.0 engine before the change.
- assert.equal(hash.digest('hex'),'171a8e09228e7356af38cfc67b3d7abfd60170daec641a6dd0eb7901777d5334');
+ // V9.5 intentionally allows the second skill one second earlier. The RNG,
+ // standard rain profile, pilot and frame serialization remain unchanged.
+ assert.equal(hash.digest('hex'),'d965b9ce9ab6aefdc16d7aa3677bcadce156b517e9c4fd5a0e514134e53f0a3d');
 });
 
 test('Hell survives beyond the ordinary finish and clears exactly at 45 active seconds',()=>{
@@ -70,14 +71,14 @@ test('Hell survives beyond the ordinary finish and clears exactly at 45 active s
  const hit=new AssignmentBoss('M01',1,true,undefined,'hell');hit.elapsed=35;hit.hazards=[colliding(hit)];hit.tick(.01);assert.equal(hit.mode,'lost');
 });
 
-test('all six Hell skills retain two uses, full advertised effects and seven seconds of cooldown after each effect',()=>{
- assert.equal(BOSS_SKILL_USES,2);assert.equal(BOSS_SKILL_COOLDOWN,7);
+test('all six Hell skills retain two uses, full advertised effects and six seconds of cooldown after each effect',()=>{
+ assert.equal(BOSS_SKILL_USES,2);assert.equal(BOSS_SKILL_COOLDOWN,6);
  for(const skill of SKILLS){
   const b=new AssignmentBoss('M01',7025,true,skill,'hell');assert.ok(b.useSkill());
   const advance=(seconds:number)=>{let left=seconds;while(left>1e-8){const dt=Math.min(.01,left);b.hazards=[];b.warnings=[];b.moveTo(42,196);b.tick(dt);left-=dt;assert.equal(b.mode,'playing')}};
-  advance(SKILL_DURATION[skill]);close(b.skillRemaining,0);close(b.skillCooldown,7);assert.equal(b.useSkill(),false);
-  advance(6.999);assert.equal(b.useSkill(),false);advance(.001);assert.ok(b.useSkill());close(b.skillActivations[1],SKILL_DURATION[skill]+7);
-  assert.equal(b.skillUsesLeft,0);advance(SKILL_DURATION[skill]+7);assert.equal(b.useSkill(),false);
+  advance(SKILL_DURATION[skill]);close(b.skillRemaining,0);close(b.skillCooldown,6);assert.equal(b.useSkill(),false);
+  advance(5.999);assert.equal(b.useSkill(),false);advance(.001);assert.ok(b.useSkill());close(b.skillActivations[1],SKILL_DURATION[skill]+6);
+  assert.equal(b.skillUsesLeft,0);advance(SKILL_DURATION[skill]+6);assert.equal(b.useSkill(),false);
  }
 });
 
@@ -155,10 +156,10 @@ test('hard-storm calibration keeps finite clocks, bounded movement and the actua
    visiblePilot(b,state,frame);b.tick(1/120);
    assert.ok(Number.isFinite(b.elapsed)&&b.elapsed>=0&&b.elapsed<=45);
    assert.ok(b.skillRemaining>=0&&b.skillRemaining<=SKILL_DURATION[skill]);
-   assert.ok(b.skillCooldown>=0&&b.skillCooldown<=7);assert.ok(b.skillUses<=2);
+   assert.ok(b.skillCooldown>=0&&b.skillCooldown<=6);assert.ok(b.skillUses<=2);
   }
   assert.ok(b.mode==='won'||b.mode==='lost');if(b.mode==='lost')collisions++;
-  assert.ok(b.skillActivations.every((at,i)=>i===0||at-b.skillActivations[i-1]>=SKILL_DURATION[skill]+7-1e-7));
+  assert.ok(b.skillActivations.every((at,i)=>i===0||at-b.skillActivations[i-1]>=SKILL_DURATION[skill]+6-1e-7));
  }
  assert.ok(collisions>0,'the new expert storm no longer reserves an automatic safe route');
 });

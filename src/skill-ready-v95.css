@@ -1,0 +1,11 @@
+/* The cue stays within the existing skill controls, outside the moving hero. */
+.boss-skill .boss-skill-ready95{position:static;display:flex;align-items:center;gap:calc(7*var(--u));align-self:stretch;max-width:calc(260*var(--u));box-sizing:border-box;padding:calc(8*var(--u)) calc(10*var(--u));border:calc(2*var(--u)) solid #328975;border-radius:calc(10*var(--u));background:#e9fff2f5;color:#226a58;font-size:calc(14*var(--u));font-weight:700;line-height:1.3;pointer-events:none;box-shadow:0 0 calc(13*var(--u)) #66c6a74d;animation:skill-ready-glow95 1.2s ease-in-out 2}
+.boss-skill-ready95[hidden],.boss-skill-ready95.hidden{display:none!important}
+.boss-skill-ready95__spark{flex:none;font-size:calc(22*var(--u));color:#d3a93d;line-height:1;animation:skill-ready-spark95 1.2s ease-in-out 2}
+.boss-skill-ready95 kbd{flex:none;margin-left:auto;display:grid;place-items:center;min-width:calc(24*var(--u));height:calc(25*var(--u));padding:0 calc(4*var(--u));box-sizing:border-box;border:calc(1.5*var(--u)) solid #3a8d75;border-radius:calc(5*var(--u));background:#fffced;color:#246851;font:inherit;box-shadow:0 calc(2*var(--u)) #7cb89d}
+.boss-skill.has-ready-cue95 #skillButton{outline:calc(2*var(--u)) solid #66b99a;outline-offset:calc(3*var(--u))}
+.boss-skill-ready95.is-paused,.boss-skill-ready95.is-paused *,.game-paused .boss-skill-ready95,.game-paused .boss-skill-ready95 *{animation-play-state:paused}
+.boss-skill-ready95.is-gentle,.boss-skill-ready95.is-gentle *{animation:none!important}
+@keyframes skill-ready-glow95{0%,100%{box-shadow:0 0 calc(8*var(--u)) #66c6a733}50%{box-shadow:0 0 calc(18*var(--u)) #66c6a77a}}
+@keyframes skill-ready-spark95{0%,100%{transform:scale(.9)}50%{transform:scale(1.12)}}
+@media(prefers-reduced-motion:reduce){.boss-skill-ready95,.boss-skill-ready95 *{animation:none!important}}

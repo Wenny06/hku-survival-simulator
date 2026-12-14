@@ -63,12 +63,16 @@ test('Ant is vulnerable to a direct hit and swept fast work at its actual scaled
  }
 });
 
-test('all six active skills keep their published standard frame traces, budgets, collision and effect behavior',()=>{
- const traces:Record<string,string>={shield:'171a8e09228e7356af38cfc67b3d7abfd60170daec641a6dd0eb7901777d5334',laser:'92db399b6d6da1faa6fa18092095b933bf677c7b0e3f302a8cf9f992642326db',slow:'31610df0d67ebfebf1279966c26505cb9b11aab4f2045a8067a70d448a947cc4',pulse:'98fc8d7c0e745d6b8456c2fe479cdf2dc2f13e76237f8b0333289b21fd85d932',aegis:'1c4833303ac3204c834695aaef50cf6011a19be3b3f087bb4641d2effe12795c',supernova:'3d4f8e7f61fc02df30de67781d3bf66225c3fa35bd00159b49873cbf12e0d65d'};
+test('all six active skills keep standard physics, budgets and full effects with the requested six-second rest',()=>{
+ // The serialized trace includes skillCooldown, intentionally changed by V9.5.
+ // Side-by-side V9.1 verification found identical physics before the new rest
+ // boundary, then at most 4.82e-11 integration roundoff with the same rain,
+ // collisions, single skill activation and successful outcome in all six runs.
+ const traces:Record<string,string>={shield:'d965b9ce9ab6aefdc16d7aa3677bcadce156b517e9c4fd5a0e514134e53f0a3d',laser:'faca06f4ff46f7f60e325b57dcf2afc2097d6cb4ba5e97b51c0b8593eee614ac',slow:'5688f6c727347eed26e79ae9ae4354156d4f3b81cf1b3a5142c4512c32783d3e',pulse:'2f84ddf74d8d6eed97db6e826eacf7cefb0ddd53643c8b786ab35fe41aa5fdf0',aegis:'eefaafde36b5ccacb51eefc1a16760686b772a91c5dbd51a90a9b6fdd7cd0869',supernova:'e354163da0db9bb5329c0820ef9b2bc830cf3f64d8881d494d4aa75e2b6c314a'};
  for(const [skill,expected] of Object.entries(traces)){
   const b=new AssignmentBoss('M01',7025,true,skill as SkillId),pilot=new QAPilot(),hash=createHash('sha256');
   for(let frame=0;frame<36*120&&b.mode==='playing';frame++){pilot.boss(b);b.tick(1/120);hash.update(JSON.stringify([b.x,b.y,b.elapsed,b.mode,b.hazards,b.warnings,b.spawned,b.destroyed,b.skillRemaining,b.skillUses,b.skillCooldown]))}
-  assert.equal(b.mode,'won');assert.equal(hash.digest('hex'),expected,skill);
+  assert.equal(b.mode,'won');assert.equal(b.skillActivations.length,1);close(b.skillActivations[0],20+1/120);assert.equal(hash.digest('hex'),expected,skill);
  }
 });
 
