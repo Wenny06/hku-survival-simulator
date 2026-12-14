@@ -1,6 +1,9 @@
 import {assetUrl} from './asset-base-v91.ts';
 import {HandModePreference97,controlKeys97,gameplayControl97,tutorialStartAction97} from './game/hand-mode-v97.ts';
 import './controls-v97.css';
+import {globalShortcutAction100,isFunctionShortcut100} from './game/function-shortcuts-v100.ts';
+import {shortcutToolContent100} from './function-tools-v100.ts';
+import './function-tools-v100.css';
 import {homeShopReminderHTML95} from './shop-reminders-v95.ts';
 import {NicknameGateState,nicknameGateRequired,nicknameGateHTML} from './nickname-gate-v95.ts';
 import {recoverRecordedProgress} from './game/progress-recovery-v95.ts';
@@ -114,6 +117,7 @@ import {CHARACTERS, ROUTES, isStudentId, emptyReport, formatTime, clamp, type Ch
 import './style.css';
 import './style-v50.css';
 import './loading-book.css';
+import './loading-shortcuts-v100.css';
 import './campus-shop-v51.css';
 import './final-report.css';
 import './style-v51.css';
@@ -389,6 +393,13 @@ class MorningScene extends Phaser.Scene{
 
  clearInput(){if(this.dalgonaPointer){try{this.dalgonaPointer.board.releasePointerCapture(this.dalgonaPointer.id)}catch{}this.dalgonaPointer=null;this.runner.endDalgonaTrace()}this.held.clear();this.touchHeld.clear();this.pieceDrag?.node?.remove();this.pieceDrag=null;this.runner.setBalanceDirection(0);this.trainingEmbed?.send('clear-input')}
  bindInput(){
+  // Capture preferences before onboarding focus traps and ordinary gameplay keys.
+  window.addEventListener('keydown',e=>{
+   if(!isFunctionShortcut100(e.code))return;
+   e.preventDefault();e.stopImmediatePropagation();
+   const action=globalShortcutAction100(e.code,{phase:this.phase,section:this.section,repeat:e.repeat,composing:e.isComposing,alt:e.altKey,ctrl:e.ctrlKey,meta:e.metaKey,shift:e.shiftKey});
+   if(action){audio.input();this.handle(action)}
+  },true);
   window.addEventListener('keydown',e=>{
    if(!e.repeat)audio.input();
    if(this.nicknameRequired95()){
@@ -755,7 +766,7 @@ class MorningScene extends Phaser.Scene{
  handle(a:string){
   if(this.nicknameRequired95()&&!['lang','sound'].includes(a)){if(a==='nickname:submit'){const pending=this.nickname95.submit(leaderboardClient);this.drawUI();void pending.then(ok=>{if(ok){this.overlay='';void syncLeaderboardBest()}this.drawUI();if(!ok)ui.querySelector<HTMLInputElement>('#nicknameInput95')?.focus();this.homeGuide?.refresh()})}return}
   if(this.phase==='menu')this.syncTrialAccess(true);
-  if(this.iris?.active&&!['pause','resume'].includes(a))return;
+  if(this.iris?.active&&!['pause','resume','lang','sound','hand-mode'].includes(a))return;
   if(this.overlay==='leaderboard'&&!a.startsWith('leaderboard:')&&!['lang','sound'].includes(a))return;
   if(this.overlay==='library'&&!a.startsWith('library:')&&!['lang','sound'].includes(a))return;
   if(this.overlay==='records'&&!a.startsWith('records-')&&!['lang','sound'].includes(a))return;
@@ -1157,10 +1168,10 @@ class MorningScene extends Phaser.Scene{
   return `<div id="vitalsWarning" class="vitals-warning hidden" aria-hidden="true"></div>${this.tools()}${this.timerHTML()}<div class="chip left-info suspicion"><span>${t('suspicion')}<b id="suspicion"></b></span><div class="meter"><i id="suspicionbar"></i></div></div><div class="chip energy-chip"><span>${t('energy')}<b id="energy"></b></span><div class="meter"><i id="energybar"></i></div></div><div class="chip satiety-chip"><span>${t('satiety')}<b id="satiety"></b></span><div class="meter"><i id="satietybar"></i></div></div><div class="class-state ${c.professor==='looking'||c.decision?'attention':''}"><b id="profState">${t(status)}</b><span id="decisionClock"></span><div class="meter"><i id="decisionBar"></i></div></div><div class="class-feedback" id="classFeedback"></div><div id="classResultNotice" class="class-result-notice hidden" role="status" aria-live="polite"></div><div class="class-rescues" id="classRescues"></div>${renderVitalsCoach(handMode97.mode)}<div class="nap-button button secondary keyboard-caps" id="napButton">zZ ${t('nap')} <kbd>${controlKeys97(handMode97.mode).sleep}</kbd></div><div class="eat-button button secondary keyboard-caps" id="eatButton">${t('eat')} <kbd>${controlKeys97(handMode97.mode).eat}</kbd></div><div class="action-grid">${actionIds.map((a,i)=>`<button class="action-card" data-act="action:${a}" id="action-${a}"><kbd>${i+1}</kbd>${a==='bend'?'<span class="bend-icon"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="19" cy="7" r="4" fill="#4e8284"/><path d="M10 10L18 15L22 25M10 10L8 22L4 28M18 15L28 20" fill="none" stroke="#4e8284" stroke-width="3" stroke-linecap="round"/><path d="M25 27h5" stroke="#d3a357" stroke-width="3"/></svg></span>':art('ui-U02-'+(12+i))}<span><b>${loc.pick(ACTIONS[a as keyof typeof ACTIONS])}</b></span><small class="reaction-lock hidden">${t('vitalActionLocked')}</small></button>`).join('')}</div><div id="quizLayer">${c.mode==='quiz'&&!this.story?this.quizHTML():''}</div>`;
  }
  handModeTool97(){
-  const targetLeft=handMode97.mode==='right',label=loc.pick(targetLeft?{en:'Left',zh:'左手'}:{en:'Right',zh:'右手'}),name=loc.pick(targetLeft?{en:'Switch to left-handed mode · P skill, M sleep, I eat',zh:'切换为左手模式 · P技能、M睡觉、I吃东西'}:{en:'Switch to right-handed mode · Q skill, Z sleep, E eat',zh:'切换为右手模式 · Q技能、Z睡觉、E吃东西'});
-  return btn('hand-mode',`<svg class="hand-mode-icon97" viewBox="0 0 30 28" aria-hidden="true" focusable="false"><path d="M10 14V6a2 2 0 0 1 4 0v7-9a2 2 0 0 1 4 0v9-7a2 2 0 0 1 4 0v8-4a2 2 0 0 1 4 0v9c0 5-4 7-8 7-4 0-6-2-8-4l-5-5a2 2 0 0 1 3-3l2 2Z"/></svg><small>${label}</small>`,'tool hand-mode-tool97'+(targetLeft?' is-left':''),`aria-label="${html(name)}" title="${html(name)}" data-hand-mode="${handMode97.mode}"`);
+  const targetLeft=handMode97.mode==='right',label=loc.pick(targetLeft?{en:'Left',zh:'左'}:{en:'Right',zh:'右'}),name=loc.pick(targetLeft?{en:'Switch to left-handed mode · P skill, M sleep, I eat',zh:'切换为左手模式 · P技能、M睡觉、I吃东西'}:{en:'Switch to right-handed mode · Q skill, Z sleep, E eat',zh:'切换为右手模式 · Q技能、Z睡觉、E吃东西'});
+  return btn('hand-mode',shortcutToolContent100(`<span class="hand-mode-emblem101" aria-hidden="true"><svg class="hand-mode-icon97" viewBox="0 0 30 28" aria-hidden="true" focusable="false"><path d="M10 14V6a2 2 0 0 1 4 0v7-9a2 2 0 0 1 4 0v9-7a2 2 0 0 1 4 0v8-4a2 2 0 0 1 4 0v9c0 5-4 7-8 7-4 0-6-2-8-4l-5-5a2 2 0 0 1 3-3l2 2Z"/></svg><span class="hand-mode-label101${loc.lang==='en'?' is-en':''}">${label}</span></span>`,'F12'),'tool hand-mode-tool97 function-tool100'+(targetLeft?' is-left':''),`aria-label="${html(name)} (F12)" aria-keyshortcuts="F12" title="${html(name)} · F12" data-hand-mode="${handMode97.mode}"`);
  }
- tools(pausable=true){if(rehearsal)return '';const handModeVisible=this.phase==='classroom'||this.phase==='boss'||this.phase==='boss-tutorial'||this.phase==='tutorial'&&this.section==='classroom';return `<div class="tools">${btn('lang',loc.lang==='en'?'中文':'EN','tool',`aria-label="${t('language')}"`)}${btn('sound',art('ui-U02-'+(audio.muted?19:18)),'tool',`aria-label="${t('sound')}"`)}${handModeVisible?this.handModeTool97():''}${pausable?btn('pause','<svg class="pause-icon95" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect x="5" y="4" width="6" height="20" rx="1" fill="#fffcf0" stroke="#2c4b5e" stroke-width="2.2"/><rect x="17" y="4" width="6" height="20" rx="1" fill="#fffcf0" stroke="#2c4b5e" stroke-width="2.2"/></svg>'+'<small class="pause-shortcut95">Esc</small>','tool pause-tool95',`aria-label="${t('pause')} (Esc)" aria-keyshortcuts="Escape" title="${t('pause')} · Esc"`):btn('settings',art('ui-U02-20'),'tool',`aria-label="${t('settings')}"`)}</div>`}
+ tools(pausable=true){if(rehearsal)return '';const handModeVisible=this.phase==='classroom'||this.phase==='boss'||this.phase==='boss-tutorial'||this.phase==='tutorial'&&this.section==='classroom';return `<div class="tools">${btn('lang',shortcutToolContent100(loc.lang==='en'?'中文':'EN','F10'),'tool function-tool100',`aria-label="${t('language')} (F10)" aria-keyshortcuts="F10" title="${t('language')} · F10"`)}${btn('sound',shortcutToolContent100(art('ui-U02-'+(audio.muted?19:18)),'F11'),'tool function-tool100',`aria-label="${t('sound')} (F11)" aria-keyshortcuts="F11" title="${t('sound')} · F11"`)}${handModeVisible?this.handModeTool97():''}${pausable?btn('pause','<svg class="pause-icon95" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect x="5" y="4" width="6" height="20" rx="1" fill="#fffcf0" stroke="#2c4b5e" stroke-width="2.2"/><rect x="17" y="4" width="6" height="20" rx="1" fill="#fffcf0" stroke="#2c4b5e" stroke-width="2.2"/></svg>'+'<small class="pause-shortcut95">Esc</small>','tool pause-tool95',`aria-label="${t('pause')} (Esc)" aria-keyshortcuts="Escape" title="${t('pause')} · Esc"`):btn('settings',art('ui-U02-20'),'tool',`aria-label="${t('settings')}"`)}</div>`}
  chapterNo(){return ['alarm','metro','runner','classroom'].indexOf(this.section)+1}
  nicknameRequired95(){return this.phase==='menu'&&!rehearsal&&!fixture&&!this.qa&&nicknameGateRequired(leaderboardClient.snapshot())}
  drawUI(){
