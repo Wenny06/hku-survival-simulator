@@ -52,7 +52,7 @@ test('shop, assistance hints and chapter demonstration read the same cooldown co
 
 test('the bilingual ready cue is contained in the skill HUD, freezes its motion on pause and hides immediately after use',()=>{
  const classes=new Set<string>(),hudClasses=new Set<string>();const toggle=(set:Set<string>)=>(key:string,on:boolean)=>on?set.add(key):set.delete(key);
- const copy={textContent:''};const node={hidden:true,classList:{toggle:toggle(classes)},querySelector:()=>copy};const hud={classList:{toggle:toggle(hudClasses)}};
+ const copy={textContent:''},key={textContent:'Q'};const node={hidden:true,classList:{toggle:toggle(classes)},querySelector:(selector:string)=>selector==='kbd'?key:copy};const hud={classList:{toggle:toggle(hudClasses)}};
  const root={querySelector:(selector:string)=>selector==='#bossSkillReady95'?node:hud} as unknown as ParentNode;
  const m={elapsed:11,mode:'playing',skillReady:true,skillReadyAt:11};
  updateBossSkillReady95(root,m,{pick:v=>v.zh},true,true);

@@ -1,3 +1,5 @@
+import {controlKeys97,type HandMode} from './game/hand-mode-v97';
+import {trainingControlsText97,trainingControlsCode97} from './game/training';
 import {ProfessorExpressionCycle} from './game/professor-expressions-v60';
 import {demoMousePointerHTML} from './mouse-swap-v53';
 import {replaceHTMLKeepingSwapLoops} from './persistent-demo-v60';
@@ -26,7 +28,7 @@ import {eatingAssetKey} from './game/classroom-appearance';
 import {ENCOUNTER_OUTCOME_SECONDS,type EncounterGame} from './game/runner-v2';
 
 export interface DemoAssets{url:(key:string)=>string;image?:(key:string)=>CanvasImageSource|null;pose?:(pose:string)=>string;scale?:(key:string)=>number;sound?:(key:string,volume?:number)=>void;stopSound?:(key:string)=>void}
-export interface DemoPrefs{lang:string;muted:boolean;volume:number;paused:boolean}
+export interface DemoPrefs{lang:string;muted:boolean;volume:number;paused:boolean;handMode?:HandMode}
 export interface DemoSelection{student:StudentId;character:CharacterId;route:RouteId;skill:SkillId;bossDifficulty?:BossDifficulty}
 export type DemoEvent=EncounterGame;
 export const DEMO_EVENTS:readonly DemoEvent[]=[...DEMO_EVENT_ORDER];
@@ -77,7 +79,7 @@ export class DemoGuide{
  private animate=(now:number)=>{
   if(this.stopped)return;const dt=this.previous?Math.min(.05,(now-this.previous)/1000):0;this.previous=now;
   if(!this.prefs.paused&&!this.reviewHold)this.elapsed+=dt;
-  this.draw();if(now-this.lastState>350){this.lastState=now;const clip=this.chapter==='runner'?this.runnerSchedule.at(this.elapsed):null;this.state({type:'state',chapter:this.chapter,mode:'demo',elapsed:this.elapsed,ended:false,progress:this.progress,...(clip?{runnerSeed:this.runnerSchedule.seed,runnerPhase:clip.kind,runnerLocal:clip.local,runnerCycle:clip.cycle,runnerGames:this.runnerSchedule.plan(clip.cycle).games}: {})})}
+  this.draw();if(now-this.lastState>350){this.lastState=now;const clip=this.chapter==='runner'?this.runnerSchedule.at(this.elapsed):null;this.state({type:'state',chapter:this.chapter,mode:'demo',handMode:this.prefs.handMode??'right',controls:controlKeys97(this.prefs.handMode),elapsed:this.elapsed,ended:false,progress:this.progress,...(clip?{runnerSeed:this.runnerSchedule.seed,runnerPhase:clip.kind,runnerLocal:clip.local,runnerCycle:clip.cycle,runnerGames:this.runnerSchedule.plan(clip.cycle).games}: {})})}
   this.frame=requestAnimationFrame(this.animate);
  };
  private get(key:string):CanvasImageSource|null{
@@ -94,6 +96,7 @@ export class DemoGuide{
  private run(t:number){return 'run'+Math.floor(t*16)%12}
  private rect(x:number,y:number,w:number,h:number,fill:string,r=16,stroke?:string){const c=this.context;c.beginPath();c.roundRect(x,y,w,h,r);c.fillStyle=fill;c.fill();if(stroke){c.strokeStyle=stroke;c.lineWidth=3;c.stroke()}}
  private text(value:string,x:number,y:number,size=32,color='#254e59',align:CanvasTextAlign='center'){
+  value=trainingControlsText97(value,this.chapter,this.prefs.handMode);
   const c=this.context;c.font=`800 ${size}px "Trebuchet MS","PingFang SC","Microsoft YaHei",sans-serif`;c.textAlign=align;c.textBaseline='middle';c.fillStyle=color;c.fillText(value,x,y);
  }
  private marker(x:number,y:number,t:number){const c=this.context;c.save();c.translate(x,y+Math.sin(t*4)*4);c.fillStyle='#48b487';c.strokeStyle='#fff8dc';c.lineWidth=3;c.beginPath();c.moveTo(-12,-22);c.lineTo(12,-22);c.lineTo(0,-4);c.closePath();c.fill();c.stroke();c.restore()}
@@ -103,6 +106,7 @@ export class DemoGuide{
  private arrow(x:number,y:number,angle=0){const c=this.context;c.save();c.translate(x,y);c.rotate(angle);c.fillStyle='#e9b950';c.strokeStyle='#fff9df';c.lineWidth=4;c.beginPath();c.moveTo(0,-33);c.lineTo(20,-9);c.lineTo(7,-9);c.lineTo(7,20);c.lineTo(-7,20);c.lineTo(-7,-9);c.lineTo(-20,-9);c.closePath();c.fill();c.stroke();c.restore()}
  private setCue(cue:DemoCue){
   const press=cue.pressed.join('|');if(press!==this.soundCue){if(press&&!this.prefs.muted&&!this.prefs.paused)this.assets.sound?.('sfx_ui',.22);this.soundCue=press}
+  cue={...cue,en:trainingControlsText97(cue.en,this.chapter,this.prefs.handMode),zh:trainingControlsText97(cue.zh,this.chapter,this.prefs.handMode),keys:cue.keys.map(code=>trainingControlsCode97(code,this.chapter,this.prefs.handMode)),pressed:cue.pressed.map(code=>trainingControlsCode97(code,this.chapter,this.prefs.handMode))};
   const text=this.prefs.lang==='zh'?cue.zh:cue.en,key=JSON.stringify([text,cue.keys,cue.pressed,!!cue.slow,!!cue.complete]);if(key===this.lastCue)return;this.lastCue=key;
   this.cue.innerHTML=`<div class="demo-cue-copy"><span class="demo-cue-dot ${cue.complete?'complete':''}"></span><b>${esc(text)}</b></div><div class="demo-keyboard" aria-label="${this.prefs.lang==='zh'?'演示中按下的按键':'Keys being pressed in the demonstration'}">${cue.keys.map(k=>k==='Mouse'?`<span class="demo-mouse-control" aria-label="${this.prefs.lang==='zh'?'鼠标移动':'Mouse movement'}"><svg viewBox="0 0 28 32" aria-hidden="true"><path d="M5 2l17 19-9-1-5 10z" fill="#fff9e7" stroke="#577e70" stroke-width="2"/></svg><b>${this.prefs.lang==='zh'?'鼠标':'MOUSE'}</b></span>`:`<kbd class="demo-key ${cue.pressed.includes(k)?'is-pressed':''} ${k==='Space'?'space-key':''}">${demoKeyLabel(k)}</kbd>`).join('')}</div>${cue.slow?`<span class="demo-slow">${this.prefs.lang==='zh'?'慢动作':'SLOW MOTION'}</span>`:'<span class="demo-slow is-empty"></span>'}`;
  }
@@ -226,6 +230,7 @@ export class DemoGuide{
   });
  }
  private classroomText(value:string,x:number,y:number,maxWidth:number,size:number,color:string){
+  value=trainingControlsText97(value,this.chapter,this.prefs.handMode);
   const c=this.context;c.font=`800 ${size}px "Trebuchet MS","PingFang SC","Microsoft YaHei",sans-serif`;const tokens=/[\u3400-\u9fff]/.test(value)?[...value]:value.split(' '),spacer=/[\u3400-\u9fff]/.test(value)?'':' ';let line='',row=0;
   for(const token of tokens){const next=line?line+spacer+token:token;if(c.measureText(next).width>maxWidth&&line){this.text(line,x,y+row*(size+7),size,color,'left');line=token;row++}else line=next}if(line)this.text(line,x,y+row*(size+7),size,color,'left');
  }
@@ -243,7 +248,7 @@ export class DemoGuide{
    this.setCue({...ant.cue,keys:['Mouse'],pressed:[],complete:ant.complete});return;
   }
   if(cannon){
-   const shotView=cannonDemoView(t,loc,this.selection.bossDifficulty);this.skillWarning='';
+   const shotView=cannonDemoView(t,loc,this.selection.bossDifficulty,this.prefs.handMode);this.skillWarning='';
    paintCannonMortar(c,{x,y:y-43,width:1280,height:720,muzzle:cannonHeldGeometry(this.selection.student,{x,feetY:y,width:76,height:114}).muzzle,projectile:this.get('v78-rocket'),shots:shotView.flashes.map(shot=>({x:shot.x,y:shot.y,age:t-shot.at})),ammo:shotView.usesLeft});
    this.rect(45,36,360,98,'#fff8e9e6',16,'#95b6a5');this.text(loc.pick({en:'ITALIAN CANNON',zh:'意大利炮 · 即发'}),225,69,27);this.text(shotView.status,225,111,17,'#568377');
    this.setCue({...shotView.cue,keys:shotView.usesLeft>0||shotView.pressed?['Mouse','KeyQ']:['Mouse'],pressed:shotView.pressed?['KeyQ']:[],complete:shotView.complete});return;

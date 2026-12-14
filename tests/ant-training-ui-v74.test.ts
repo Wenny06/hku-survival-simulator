@@ -52,7 +52,7 @@ test('the demonstration scales the actual student and keeps the marker above the
  assert.match(demo,/this\.actor\('front',x,y,114\*scale\)/);assert.match(demo,/this\.marker\(x,y-125\*scale,t\)/);
  const boss=demo.slice(demo.indexOf(' private boss(')),branch=boss.indexOf('if(ant){'),end=boss.indexOf('if(cannon){'),timed=boss.indexOf('const duration=SKILL_DURATION');
  assert.ok(branch>=0&&branch<end&&end<timed);assert.match(boss.slice(branch,end),/keys:\['Mouse'\],pressed:\[\]/);assert.match(boss.slice(branch,end),/return;/);assert.doesNotMatch(boss.slice(branch,end),/KeyQ|sfx_v52_skill_warning/);
- assert.match(ui,/skill\?:SkillId/);assert.match(ui,/bossTrainingGoal\(loc,difficulty,skill\)/);assert.match(ui,/bossTrainingBeats\(skill\)/);assert.match(ui,/bossTrainingKeyboard\(loc,skill\)/);
+ assert.match(ui,/skill\?:SkillId/);assert.match(ui,/bossTrainingGoal\(loc,difficulty,skill\)/);assert.match(ui,/bossTrainingBeats\(skill,handMode\)/);assert.match(ui,/bossTrainingKeyboard\(loc,skill,handMode\)/);
 });
 
 class Storage{data=new Map<string,string>();getItem(key:string){return this.data.get(key)??null}setItem(key:string,value:string){this.data.set(key,value)}}

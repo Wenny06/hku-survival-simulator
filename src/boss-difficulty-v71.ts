@@ -1,7 +1,8 @@
 import type {Localizer} from './i18n.ts';
 import {bossDuration,type BossDifficulty} from './game/boss.ts';
 import {ANT_START_SECONDS,ANT_SHRINK_SECONDS,ANT_MIN_SCALE,CANNON_SHOTS,antScaleAt,isPassiveSkill,isCannonSkill,type SkillId} from './game/skills.ts';
-import {TRAINING_COPY} from './game/training.ts';
+import {TRAINING_COPY,trainingControlsText97} from './game/training.ts';
+import {controlKeys97,type HandMode} from './game/hand-mode-v97.ts';
 
 type BossLocalizer=Pick<Localizer,'pick'>;
 
@@ -16,20 +17,22 @@ export function bossTrainingGoal(loc:BossLocalizer,difficulty:BossDifficulty='st
  return loc.pick({en:`Survive ${seconds} seconds. Make two skills count.`,zh:`撑过${seconds}秒，用好两次技能。`});
 }
 
-export function bossTrainingBeats(skill?:SkillId){
- if(isCannonSkill(skill))return{
+export function bossTrainingBeats(skill?:SkillId,handMode:HandMode='right'){
+ const adapt=(beats:{en:string[];zh:string[]})=>({en:beats.en.map(line=>trainingControlsText97(line,'boss',handMode)),zh:beats.zh.map(line=>trainingControlsText97(line,'boss',handMode))});
+ if(isCannonSkill(skill))return adapt({
   en:['Move the mouse through the gaps','Q clears a three vertical columns above you',`${CANNON_SHOTS} instant shots · no cooldown or protection`],
   zh:['鼠标移动，穿过作业间隙','Q向上开炮，只清除上方3列作业',`${CANNON_SHOTS}发即发，无冷却，也不会获得保护`],
- };
- return isPassiveSkill(skill)?{
+ });
+ return adapt(isPassiveSkill(skill)?{
   en:['Move the mouse through the gaps',`Automatic after ${ANT_START_SECONDS}s · shrink over ${ANT_SHRINK_SECONDS}s`,'Your tiny body lasts for the rest of this attempt'],
   zh:['鼠标移动，穿过作业间隙',`${ANT_START_SECONDS}秒后自动生效，${ANT_SHRINK_SECONDS}秒内逐渐缩小`,'缩小后，极小体型持续到本次挑战结束'],
- }:TRAINING_COPY.boss.beats;
+ }:TRAINING_COPY.boss.beats);
 }
 
-export function bossTrainingKeyboard(loc:BossLocalizer,skill?:SkillId):string{
- if(isCannonSkill(skill))return loc.pick({en:'MOUSE MOVE · Q FIRE',zh:'鼠标移动 · Q开炮'});
- return loc.pick(isPassiveSkill(skill)?{en:'MOUSE MOVE · AUTO SHRINK',zh:'鼠标移动 · 自动缩小'}:{en:'MOUSE MOVE · Q SKILL',zh:'鼠标移动 · Q 技能'});
+export function bossTrainingKeyboard(loc:BossLocalizer,skill?:SkillId,handMode:HandMode='right'):string{
+ const key=controlKeys97(handMode).boss;
+ if(isCannonSkill(skill))return loc.pick({en:`MOUSE MOVE · ${key} FIRE`,zh:`鼠标移动 · ${key}开炮`});
+ return loc.pick(isPassiveSkill(skill)?{en:'MOUSE MOVE · AUTO SHRINK',zh:'鼠标移动 · 自动缩小'}:{en:`MOUSE MOVE · ${key} SKILL`,zh:`鼠标移动 · ${key} 技能`});
 }
 
 /** Compact, explicit choice before the finale; selecting a mode never starts it. */

@@ -2,7 +2,7 @@ import {DICTIONARY} from './i18n.ts';
 Object.assign(DICTIONARY,{
  eventHowPairs:{en:'Click cards with the mouse to flip two at a time. Or select with arrow keys / WASD, then flip with Enter / Space. Matching pictures stay up; find all five pairs.',zh:'用鼠标点击翻牌，每次翻开两张；也可用方向键／WASD选择，按Enter／空格翻牌。相同图片会保留，找到全部5对。'},
  eventDalgona:{en:'Trace the sugar cookie',zh:'糖饼慢慢刻'},
- eventHowDalgona:{en:'Hold the left mouse button (or press and hold the trackpad) to lower the needle, then drag along the etched outline. Release to lift. Staying off the line for 0.3s breaks the cookie; New cookie retries.',zh:'按住鼠标左键（或按住触控板）压下针尖，再沿刻痕拖动；松开就抬针。离开刻痕约0.3秒会碎裂，点击“再来一块”重试。'},
+ eventHowDalgona:{en:'Hold the left mouse button (or press and hold the trackpad) to lower the needle, then drag along the etched outline. Release to lift. Staying off the line for 0.3s breaks the cookie; press Space or click New cookie to retry.',zh:'按住鼠标左键（或按住触控板）压下针尖，再沿刻痕拖动；松开就抬针。离开刻痕约0.3秒会碎裂，按 Space 或点击“再来一块”重试。'},
  eventNeedle:{en:'Pin the Wheel',zh:'见缝插针'},
  eventHowNeedle:{en:'SPACE / click Fire to insert a pin into a gap.',zh:'SPACE／点击发射，把针插进空隙。'},
  'incident77.mouseClick':{en:'Mouse click',zh:'鼠标点击'},
@@ -11,7 +11,7 @@ Object.assign(DICTIONARY,{
  'incident77.traceHint':{en:'Hold the left mouse button (or press and hold the trackpad) to lower the needle. Drag along the line; release to lift.',zh:'按住鼠标左键（或按住触控板）压下针尖，再沿刻痕拖动；松开抬针。'},
  'incident77.traceProgress':{en:'Outline traced',zh:'刻痕覆盖'},
  'incident77.cookieRetry':{en:'New cookie',zh:'再来一块'},
- 'incident77.cookieBroken':{en:'The cookie broke. Try a new one and stay near the line.',zh:'糖饼碎了，换一块再试，尽量沿着刻痕慢慢移动。'},
+ 'incident77.cookieBroken':{en:'The cookie broke. Press Space or click New cookie to retry.',zh:'糖饼碎了，按 Space 或点击“再来一块”重试。'},
  'incident77.cookieOff':{en:'Back to the etched line!',zh:'快回到刻痕上！'},
  'incident77.cookieReady':{en:'Start anywhere on the outline and trace it slowly.',zh:'从刻痕任意位置开始，慢慢描完整圈。'},
  'incident77.circle':{en:'Circle',zh:'圆形'},

@@ -14,7 +14,7 @@ test('cookie artwork shares the exact 340×300 model contour and exposes a clear
   assert.match(initial,language==='zh'?/鼠标左键.*触控板.*松开抬针/:/left mouse button.*trackpad.*release to lift/);
   for(const point of q.points)assert.ok(initial.includes(`x1="${point.x}" y1="${point.y}"`));assert.match(initial,/data-act="dalgona-retry" hidden/);
   const first=q.points[0];model.startDalgonaTrace(first.x,first.y);model.moveDalgonaTrace(0,0);model.tick(.31);assert.equal(q.broken,true);
-  const broken=interactiveIncidentHTML(e,loc)!;assert.match(broken,/dalgona77-board is-broken/);assert.match(broken,/dalgona77-fractures/);assert.match(broken,/incident77-status is-wrong/);assert.doesNotMatch(broken,/data-act="dalgona-retry" hidden/);
+  const broken=interactiveIncidentHTML(e,loc)!;assert.match(broken,/aria-keyshortcuts="Space" data-act="dalgona-retry"><span>/);assert.match(broken,/<kbd>Space<\/kbd>/);assert.ok(broken.includes(loc.t('incident77.cookieBroken')));assert.match(loc.t('incident77.cookieBroken'),/Space/);assert.match(broken,/dalgona77-board is-broken/);assert.match(broken,/dalgona77-fractures/);assert.match(broken,/incident77-status is-wrong/);assert.doesNotMatch(broken,/data-act="dalgona-retry" hidden/);
   assert.equal(model.retryDalgona(),true);assert.equal(e.dalgona!.broken,false);assert.equal(e.dalgona!.attempt,2);assert.equal(e.dalgona!.progress,0);
  }
 });

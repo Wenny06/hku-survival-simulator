@@ -1,5 +1,6 @@
 import type {ChapterId,ProgressStorage} from './device-progress.ts';
 import {SKILL_COOLDOWN_SECONDS} from './skills.ts';
+import {controlKeys97,type HandMode} from './hand-mode-v97.ts';
 export const TRAINING_CHAPTERS:ChapterId[]=['alarm','metro','runner','classroom','boss'];
 export const trainingChapter=(value:string|null):ChapterId|null=>TRAINING_CHAPTERS.includes(value as ChapterId)?value as ChapterId:null;
 /** Read a snapshot; every subsequent write is private to the rehearsal. */
@@ -23,3 +24,13 @@ export class TrainingCoach{
  clear(){this.waiting=null}
 }
 export const keyLabel=(key:string)=>({ArrowLeft:'←',ArrowRight:'→',ArrowUp:'↑',ArrowDown:'↓',Space:'SPACE',Enter:'ENTER',Mouse:'MOUSE'} as Record<string,string>)[key]||key.replace('Key','').replace('Digit','');
+
+/** Demo playback remains canonical; only these chapter-specific labels move. */
+export function trainingControlsText97(text:string,chapter:ChapterId,handMode:HandMode='right'):string{
+ const keys=controlKeys97(handMode);
+ return chapter==='boss'?text.replace(/\bQ\b/g,keys.boss):chapter==='classroom'?text.replace(/\b[ZE]\b/g,key=>key==='Z'?keys.sleep:keys.eat):text;
+}
+export function trainingControlsCode97(code:string,chapter:ChapterId,handMode:HandMode='right'):string{
+ const keys=controlKeys97(handMode);
+ return chapter==='boss'&&code==='KeyQ'?'Key'+keys.boss:chapter==='classroom'&&code==='KeyZ'?'Key'+keys.sleep:chapter==='classroom'&&code==='KeyE'?'Key'+keys.eat:code;
+}

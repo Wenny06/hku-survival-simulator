@@ -29,7 +29,7 @@ test('Ant failure help explains automatic persistent shrinking without Q, two ch
 test('failure and legacy expanded rules request the equipped-skill copy without changing rescue controls',()=>{
  const main=readFileSync(new URL('../src/main.ts',import.meta.url),'utf8'),legacy=readFileSync(new URL('../src/tutorial-ui.ts',import.meta.url),'utf8'),cast=readFileSync(new URL('../src/cast-ui.ts',import.meta.url),'utf8');
  const end=main.slice(main.indexOf(' endHTML(){'),main.indexOf(' quizHTML(){'));
- assert.match(end,/loc\.pick\(rescueHintForSkill\(chapter,session\.skill\.id\)\)/);assert.match(end,/loc\.pick\(assistDetailForSkill\(chapter,session\.skill\.id\)\)/);
+ assert.match(end,/loc\.pick\(rescueHintForSkill\(chapter,session\.skill\.id(?:,handMode97\.mode)?\)\)/);assert.match(end,/loc\.pick\(assistDetailForSkill\(chapter,session\.skill\.id(?:,handMode97\.mode)?\)\)/);
  assert.match(end,/rescueOptions\(session\.chapterDeaths\[chapter\],!hardBoss\)/);assert.match(end,/options\.assist\?btn\('retry-assist'/);
  assert.match(legacy,/bossRules=legacyBossRules\(loc,skill\.id\)/);assert.match(legacy,/bossRules\.description/);assert.match(legacy,/bossRules\.controls/);assert.match(cast,/loc\.pick\(SKILL_SHOP_HELP\)/);
 });
