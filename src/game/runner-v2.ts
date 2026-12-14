@@ -11,7 +11,7 @@ export type ShotSpot=FootballDirection;
 /** All times are seconds; y is the height of the runner's feet above the floor. */
 export const RUNNER_CONFIG = {
   duration: 150,
-  maxHits: 3,
+  maxHits: 4,
   speed: 680,
   gravity: 1950,
   jumpVelocity: 790,
@@ -101,7 +101,7 @@ export function isRunnerArcadeSelection(value:unknown):value is RunnerArcadeSele
 export type RPSChoice='rock'|'paper'|'scissors';
 export const MATCH_ROUNDS = 3;
 /** Each deliberate matching swap completes one round; tile count never skips a round. */
-export interface EncounterMatch {size:4;tiles:number[];selected:number|null;cleared:number;rounds:number;target:3;lastCleared:number[];feedback:number}
+export interface EncounterMatch {size:4;tiles:number[];selected:number|null;cleared:number;rounds:number;target:3;lastCleared:number[];feedback:number;invalidSwap:boolean}
 export interface EncounterBalance {position:number;velocity:number;control:-1|0|1;progress:number;target:number;steadyLimit:number;wind:number;acted:boolean;age:number}
 export interface EncounterTiming {position:number;direction:1|-1;windowStart:number;windowEnd:number;hits:number;target:3;armed:boolean;flash:number}
 export interface ChallengeFeedback {correct:boolean;choice:number|string;remaining:number;kind:'ip'|'math'|'football'}
@@ -461,6 +461,7 @@ export class RunnerV2 {
   selectMatch(index:number){
     const e=this.encounter,q=e?.match;
     if(!this.acceptsInput()||this.mode!=='encounter'||!e||e.stage!=='input'||e.game!=='match'||!q||q.feedback>EPS||!Number.isInteger(index)||index<0||index>=16)return false;
+    q.invalidSwap=false;
     if(q.selected===null){q.selected=index;this.events.push('encounter:match:select');return true}
     const previous=q.selected;
     if(previous===index){q.selected=null;return true}
@@ -468,7 +469,7 @@ export class RunnerV2 {
     if(!adjacent){q.selected=index;return true}
     q.selected=null;[q.tiles[previous],q.tiles[index]]=[q.tiles[index],q.tiles[previous]];
     const matches=this.matchIndexes(q.tiles);
-    if(!matches.length){[q.tiles[previous],q.tiles[index]]=[q.tiles[index],q.tiles[previous]];e.failures++;q.feedback=.25;q.lastCleared=[];this.events.push('encounter:wrong');return false}
+    if(!matches.length){[q.tiles[previous],q.tiles[index]]=[q.tiles[index],q.tiles[previous]];e.failures++;q.feedback=.25;q.lastCleared=[];q.invalidSwap=true;this.events.push('encounter:wrong');return false}
     q.lastCleared=matches;q.cleared+=matches.length;q.rounds++;q.feedback=.35;this.events.push('encounter:match:clear','encounter:correct');
     if(q.rounds>=q.target)this.encounterOutcome();
     return true;
@@ -566,7 +567,7 @@ export class RunnerV2 {
     const e=this.encounter;if(!e)return;const old=e.sequence.join();
     if(e.game==='keys'||e.game==='memory'){do{e.sequence=this.shuffle([...ENCOUNTER_KEYS]).slice(0,e.game==='memory'?5:3)}while(e.sequence.join()===old)}else e.sequence=[];
     e.index=0;e.player=null;e.opponent=null;e.roundResult=null;
-    e.match=e.game==='match'?{size:4,tiles:this.makeMatchBoard(),selected:null,cleared:0,rounds:0,target:MATCH_ROUNDS,lastCleared:[],feedback:0}:null;
+    e.match=e.game==='match'?{size:4,tiles:this.makeMatchBoard(),selected:null,cleared:0,rounds:0,target:MATCH_ROUNDS,lastCleared:[],feedback:0,invalidSwap:false}:null;
     e.balance=e.game==='balance'?{position:this.random()<.5?-.22:.22,velocity:0,control:0,progress:0,target:balanceParameters(this.assisted).target,steadyLimit:balanceParameters(this.assisted).steadyLimit,wind:this.random()*Math.PI*2,acted:false,age:0}:null;
     e.timing=e.game==='timing'?{position:.08,direction:1,windowStart:TIMING_WINDOW.start,windowEnd:TIMING_WINDOW.end,hits:0,target:3,armed:true,flash:0}:null;
     this.pairsDeck=[];

@@ -92,11 +92,11 @@ test('automatic current-pin retries use active time consistently across frame pa
  demo.advanceTo(NEEDLE_FLIGHT_SECONDS+NEEDLE_RESTART_SECONDS);assert.equal(q.attempt,2);assert.equal(q.insertions,0);assert.equal(q.phase,'ready');assert.equal(demo.encounter.stage,'input');demo.advanceTo(DEMO_EVENT_DURATIONS.needle-.01);assert.equal(demo.encounter.stage,'outcome');assert.equal(q.insertions,3);assert.equal(demo.encounter.failures,1);
 });
 
-test('normal/help clocks are150/180 seconds, and two actual collisions remain safe before the third loses',()=>{
+test('normal/help clocks are150/180 seconds, and three actual collisions remain safe before the fourth loses',()=>{
  for(const assisted of [false,true]){
-  const r=new RunnerV2(1);r.assisted=assisted;assert.equal(r.duration,assisted?180:150);assert.equal(RUNNER_CONFIG.maxHits,3);
-  for(let hit=1;hit<=3;hit++){
-   r.stumble=0;r.y=0;r.vy=0;r.obstacles=[{id:'collision-'+hit,x:r.distance+100,kind:'box',w:60,h:70,hit:false}];r.tick(.2);assert.equal(r.hits,hit);assert.equal(r.mode,hit===3?'lost':'run');assert.ok(r.consumeEvents().includes('stumble'));assert.equal(r.stumble>0,true);
+  const r=new RunnerV2(1);r.assisted=assisted;assert.equal(r.duration,assisted?180:150);assert.equal(RUNNER_CONFIG.maxHits,4);
+  for(let hit=1;hit<=4;hit++){
+   r.stumble=0;r.y=0;r.vy=0;r.obstacles=[{id:'collision-'+hit,x:r.distance+100,kind:'box',w:60,h:70,hit:false}];r.tick(.2);assert.equal(r.hits,hit);assert.equal(r.mode,hit===4?'lost':'run');assert.ok(r.consumeEvents().includes('stumble'));assert.equal(r.stumble>0,true);
   }
  }
 });

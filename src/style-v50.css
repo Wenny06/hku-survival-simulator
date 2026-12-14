@@ -25,3 +25,6 @@
 .climb-panel.panel p,.climb-panel.panel .sort-hint,.climb-panel.panel .climb-meta,.climb-panel.panel .ip-question p{color:#4b6a5c}.climb-panel.panel .math-question{color:#315d5b}
 
 .scene-sunset .journal-progress-safe{top:calc(385*var(--u))}
+
+/* Keep an invalid match swap readable until the next board selection. */
+.game-match .incident-small.match-swap-error106{color:#ad5144}

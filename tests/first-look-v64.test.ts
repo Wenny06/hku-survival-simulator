@@ -15,7 +15,7 @@ class Storage{
 const oldWallet=(coins=0,owned:string[]=[])=>JSON.stringify({version:1,coins,owned,avatars:[],claims:['retained'],chapterClaims:[],clearCredits:{}});
 const firstVisit=1_800_000_000_000;
 
-test('new devices receive temporary full-shop access for exactly twenty-four hours without permanent gifts',()=>{
+test('new devices receive temporary full-shop access for exactly five days without permanent gifts',()=>{
  let now=firstVisit;const storage=new Storage(),wallet=new Workshop(storage,{now:()=>now}),roster=new FixedRoster(storage,wallet),styles=new CampusStyles(storage,wallet);
  assert.equal(wallet.trialActive,true);assert.equal(wallet.freeLookAvailable,true);assert.equal(wallet.trialRemainingMs,SHOP_TRIAL_MS);assert.equal(wallet.trialEndsAt,firstVisit+SHOP_TRIAL_MS);assert.equal(wallet.coins,0);
  for(const {id}of FIXED_CAST){assert.equal(roster.unlocked(id),true,id);assert.equal(wallet.purchaseFixed('cast-'+id),'owned');assert.equal(wallet.ownsPermanent('cast-'+id),false);}

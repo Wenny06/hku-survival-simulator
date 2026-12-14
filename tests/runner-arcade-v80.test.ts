@@ -74,10 +74,10 @@ test('each tier compresses only offscreen future hurdles and never pulls them in
  const regular=new RunnerV2(1);regular.elapsed=9.99;regular.obstacles=structuredClone(r.obstacles);const unchanged=structuredClone(regular.obstacles.filter(o=>!o.hit));regular.tick(.01);assert.deepEqual(regular.obstacles.filter(o=>!o.hit),unchanged,'formal hazards never receive arcade compression');
 });
 
-test('the first two actual collisions are safe and the third fails in ordinary and run-only modes',()=>{
- assert.equal(RUNNER_CONFIG.duration,150);assert.equal(RUNNER_CONFIG.maxHits,3);
+test('the first three actual collisions are safe and the fourth fails in ordinary and run-only modes',()=>{
+ assert.equal(RUNNER_CONFIG.duration,150);assert.equal(RUNNER_CONFIG.maxHits,4);
  for(const arcade of [false,true])for(const assisted of [false,true]){const r=new RunnerV2(1);r.assisted=assisted;if(arcade)r.startArcade({kind:'run'});assert.equal(r.duration,assisted?180:150);
-  for(let hit=1;hit<=3;hit++){r.stumble=0;r.y=0;r.vy=0;r.obstacles=[{id:'actual-hit-'+hit,x:r.distance+100,kind:'box',w:60,h:70,hit:false}];r.tick(.2);assert.equal(r.hits,hit);assert.equal(r.mode,hit===3?'lost':'run');}
+  for(let hit=1;hit<=4;hit++){r.stumble=0;r.y=0;r.vy=0;r.obstacles=[{id:'actual-hit-'+hit,x:r.distance+100,kind:'box',w:60,h:70,hit:false}];r.tick(.2);assert.equal(r.hits,hit);assert.equal(r.mode,hit===4?'lost':'run');}
  }
 });
 

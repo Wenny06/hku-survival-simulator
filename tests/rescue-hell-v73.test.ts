@@ -13,9 +13,9 @@ test('only Hell Boss restricts rescues; default and all other chapter difficulty
  }
 });
 
-test('normal rescue tiers are unchanged, while the Hell Boss policy suppresses every tier at every failure count',()=>{
+test('first-failure skips retain second-failure assistance while Hell Boss suppresses every tier',()=>{
  for(const failures of [-1,0,1,2,3,4,10,100,Infinity,NaN]){
-  const normal={hint:failures>=1,assist:failures>=2,story:failures>=3};
+  const normal={hint:failures>=1,assist:failures>=2,story:failures>=1};
   assert.deepEqual(rescueOptions(failures),normal);
   assert.deepEqual(rescueOptions(failures,true),normal);
   assert.deepEqual(rescueOptions(failures,chapterRescueAllowed('boss','hell')),{hint:false,assist:false,story:false});
@@ -63,11 +63,11 @@ test('default normal Boss and other chapters retain assistance/skip and existing
  for(const chapter of CHAPTERS){
   const r=new RescueLedger(),allow=chapterRescueAllowed(chapter,'standard');
   assert.equal(r.choose(chapter,true,1,allow),false);assert.ok(r.choose(chapter,true,2,allow));
-  assert.ok(r.choose(chapter,false,0,allow));assert.ok(r.skip(chapter,3,allow));
+  assert.ok(r.choose(chapter,false,0,allow));assert.equal(r.skip(chapter,0,allow),false);assert.ok(r.skip(chapter,1,allow));
   assert.equal(r.skip(chapter,100,allow),false);
  }
  for(const chapter of CHAPTERS.filter(c=>c!=='boss')){
   const r=new RescueLedger(),allow=chapterRescueAllowed(chapter,'hell');
-  assert.ok(r.choose(chapter,true,2,allow));assert.ok(r.skip(chapter,3,allow));
+  assert.ok(r.choose(chapter,true,2,allow));assert.ok(r.skip(chapter,1,allow));
  }
 });

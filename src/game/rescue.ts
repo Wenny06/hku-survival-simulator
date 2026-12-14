@@ -4,7 +4,7 @@ export type CompletionMode='standard'|'assisted'|'story';
 /** Hell Boss retries remain an unaided challenge; every other chapter and the
  * standard Boss retain their ordinary failure-based rescue options. */
 export const chapterRescueAllowed=(chapter:ChapterId,difficulty:'standard'|'hell'='standard')=>chapter!=='boss'||difficulty!=='hell';
-export const rescueOptions=(failures:number,allowRescue=true)=>({hint:allowRescue&&failures>=1,assist:allowRescue&&failures>=2,story:allowRescue&&failures>=3});
+export const rescueOptions=(failures:number,allowRescue=true)=>({hint:allowRescue&&failures>=1,assist:allowRescue&&failures>=2,story:allowRescue&&failures>=1});
 /** Per-run only. A retry never silently enables help or converts a loss into a clear. */
 export class RescueLedger{
  assisted=new Set<ChapterId>();modes:Partial<Record<ChapterId,CompletionMode>>={};

@@ -8,9 +8,9 @@ export interface HomeGuideStep{
 }
 export const FIRST_LOOK_GUIDE_STEP:HomeGuideStep={
  id:'first-look-gift',selectors:['.menu .home-student-tabs [data-act="shop"]'],
- title:{en:'Your first 24 hours: all free!',zh:'新手好礼：全商店限免24小时！'},
- body:{en:'From your first visit: 24 hours of free store access to all students, skills, celebrations, report cards, home and loading scenes. After expiry, coin unlocks resume; paid items stay.',zh:'首次进入起，24小时全商店免费：全部人物、技能、庆祝动作、成绩卡、首页与加载页场景均可使用。到期恢复金币解锁，已购买内容永久保留。'},
- emphasis:{en:'24 hours of free store access to all students, skills, celebrations, report cards, home and loading scenes',zh:'24小时全商店免费：全部人物、技能、庆祝动作、成绩卡、首页与加载页场景'},
+ title:{en:'Your first 5 days: all free!',zh:'新手好礼：全商店限免5天！'},
+ body:{en:'From your first visit: 5 days of free store access to all students, skills, celebrations, report cards, home and loading scenes. After expiry, coin unlocks resume; paid items stay.',zh:'首次进入起，5天全商店免费：全部人物、技能、庆祝动作、成绩卡、首页与加载页场景均可使用。到期恢复金币解锁，已购买内容永久保留。'},
+ emphasis:{en:'5 days of free store access to all students, skills, celebrations, report cards, home and loading scenes',zh:'5天全商店免费：全部人物、技能、庆祝动作、成绩卡、首页与加载页场景'},
  cardHeight:248,
 };
 /** This tour explains the home screen. Advancing a step never clicks its target. */

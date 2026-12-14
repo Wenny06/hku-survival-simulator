@@ -4,9 +4,9 @@ export const PROFILE_GUIDE_KEY='hku-profile-guide-v89';
 export const PROFILE_GUIDE_HEADING={en:'YOUR CAMPUS PASSPORT',zh:'通关详情小向导'};
 export const PROFILE_TRIAL_GUIDE_STEP:HomeGuideStep={
  id:'profile-trial',selectors:['.student-profile .profile-equipment89'],
- title:{en:'Your 24-hour pass continues',zh:'24小时全商店限免，继续有效'},
- body:{en:'First-visit pass: all students, skills, celebrations, report cards, home and loading scenes free for 24 hours. Timer never restarts. Coin unlocks resume after expiry; paid items stay.',zh:'首次进入时开启的24小时限免，在这里同样有效：全部人物、技能、庆祝动作、成绩卡、首页与加载页场景均可使用。不会重新计时；到期恢复金币解锁，已购买内容永久保留。'},
- emphasis:{en:'all students, skills, celebrations, report cards, home and loading scenes free for 24 hours',zh:'全部人物、技能、庆祝动作、成绩卡、首页与加载页场景均可使用'},
+ title:{en:'Your 5-day pass continues',zh:'5天全商店限免，继续有效'},
+ body:{en:'First-visit pass: all students, skills, celebrations, report cards, home and loading scenes free for 5 days. Timer never restarts. Coin unlocks resume after expiry; paid items stay.',zh:'首次进入时开启的5天限免，在这里同样有效：全部人物、技能、庆祝动作、成绩卡、首页与加载页场景均可使用。不会重新计时；到期恢复金币解锁，已购买内容永久保留。'},
+ emphasis:{en:'all students, skills, celebrations, report cards, home and loading scenes free for 5 days',zh:'全部人物、技能、庆祝动作、成绩卡、首页与加载页场景均可使用'},
  cardHeight:264,
 };
 export const PROFILE_GUIDE_STEPS:readonly HomeGuideStep[]=[

@@ -12,7 +12,9 @@ export interface CompletedStudent{
 export interface DeviceProgressData{version:1;lastCharacterId:StudentId|null;students:Partial<Record<StudentId,CompletedStudent>>}
 export interface ProgressStorage{getItem(key:string):string|null;setItem(key:string,value:string):void}
 export interface CompletionResult{characterId:StudentId;routeId:RouteId;titleId:EarnedTitleId;stars:number;score:number;chapters?:Partial<Record<ChapterId,StoredChapterGrade>>;deathsInRun?:number}
-export interface CompletionHistoryEntry extends CompletionResult{id:string;completedAt:number;mode:'standard'|'assisted'}
+export interface CompletionHistoryEntry extends CompletionResult{id:string;completedAt:number;mode:'standard'|'assisted'|'story';skippedChapters?:ChapterId[]}
+/** Every archived full journey unlocks practice; score eligibility stays separate. */
+export const completedJourneyCount=(record:CompletedStudent|null|undefined)=>record?(record.completedRuns+(record.assistedRuns||0)+(record.storyRuns||0)):0;
 const empty=():DeviceProgressData=>({version:1,lastCharacterId:null,students:{}});
 const object=(x:unknown):x is Record<string,unknown>=>!!x&&typeof x==='object'&&!Array.isArray(x);
 const character=(x:unknown):x is StudentId=>isStudentId(x);
@@ -35,7 +37,7 @@ export function parseDeviceProgress(raw:string|null):DeviceProgressData{
    if(integer(s.assistedRuns,1,1_000_000)&&s.latestTitleId==='campus-companion'&&!explored.includes(s.lastRouteId))explored.push(s.lastRouteId);
    const stats=lifetime(s.lifetime),achievements=unlockedAchievements(stats,s.completedRuns,explored.length);for(const a of achievements)if(!titles.includes(a))titles.push(a);
    data.students[id]={completedRuns:s.completedRuns,assistedRuns:integer(s.assistedRuns,0,1_000_000)?s.assistedRuns:0,storyRuns:integer(s.storyRuns,0,1_000_000)?s.storyRuns:0,lastRouteId:s.lastRouteId,completedRoutes:routes,exploredRoutes:explored,titles,latestTitleId:s.latestTitleId,bestStars:s.bestStars,bestScore:s.bestScore,lifetime:stats,achievements,bestChapters:chapters(s.bestChapters),gradingVersion:s.gradingVersion===2?2:1};
-  }if(character(p.lastCharacterId)&&((data.students[p.lastCharacterId]?.completedRuns||0)+(data.students[p.lastCharacterId]?.assistedRuns||0)+(data.students[p.lastCharacterId]?.storyRuns||0))>0)data.lastCharacterId=p.lastCharacterId;return data;
+  }if(character(p.lastCharacterId)&&completedJourneyCount(data.students[p.lastCharacterId])>0)data.lastCharacterId=p.lastCharacterId;return data;
  }catch{return empty()}
 }
 export class DeviceProgress{
@@ -44,7 +46,7 @@ export class DeviceProgress{
  get lastCharacterId(){return this.data.lastCharacterId}
  getAll(){return Object.keys(this.data.students).filter(isStudentId).map(id=>({id,record:this.getStudent(id)!}))}
  getStudent(id:StudentId):CompletedStudent|null{const s=this.data.students[id];return s?{...s,titles:[...s.titles],completedRoutes:[...s.completedRoutes],exploredRoutes:[...(s.exploredRoutes||s.completedRoutes)],lifetime:{...s.lifetime},achievements:[...s.achievements],bestChapters:structuredClone(s.bestChapters)}:null}
- canPractice(id:StudentId){const s=this.data.students[id];return !!s&&((s.completedRuns+(s.assistedRuns||0)+(s.storyRuns||0))>0||s.bestStars>0)}
+ canPractice(id:StudentId){const s=this.data.students[id];return !!s&&(completedJourneyCount(s)>0||s.bestStars>0)}
  reload(){if(!this.storage||!this.persistent)return;try{this.data=parseDeviceProgress(this.storage.getItem(DEVICE_PROGRESS_KEY))}catch{this.persistent=false}}
  private save(){if(this.storage&&this.persistent)try{this.storage.setItem(DEVICE_PROGRESS_KEY,JSON.stringify(this.data))}catch{this.persistent=false}}
  private award(s:CompletedStudent){const ids=unlockedAchievements(s.lifetime,s.completedRuns,(s.exploredRoutes||s.completedRoutes).length),added=ids.filter(id=>!s.achievements.includes(id));s.achievements=ids;s.titles=[...new Set([...s.titles,...ids])];return added}
@@ -71,7 +73,9 @@ export class DeviceProgress{
  restoreCompletionHistory(history:readonly CompletionHistoryEntry[]):boolean{
   const unique=new Map<string,CompletionHistoryEntry>();
   for(const result of history){
-   if(!result||!character(result.characterId)||!route(result.routeId)||!title(result.titleId)||!number(result.stars,1,5)||!integer(result.score,0,100)||!['standard','assisted'].includes(result.mode)||typeof result.id!=='string'||!/^[A-Za-z0-9][A-Za-z0-9:_.-]{0,159}$/.test(result.id)||!integer(result.completedAt,0,8.64e15)||!CHAPTERS.every(chapter=>chapters(result.chapters)[chapter]))continue;
+   if(!result||!character(result.characterId)||!route(result.routeId)||!title(result.titleId)||!number(result.stars,result.mode==='story'?0:1,5)||!integer(result.score,0,100)||!['standard','assisted','story'].includes(result.mode)||typeof result.id!=='string'||!/^[A-Za-z0-9][A-Za-z0-9:_.-]{0,159}$/.test(result.id)||!integer(result.completedAt,0,8.64e15))continue;
+   const skipped=result.skippedChapters??[],grades=chapters(result.chapters);
+   if(!Array.isArray(skipped)||skipped.some(chapter=>!CHAPTERS.includes(chapter))||(result.mode==='story'?!skipped.length:!!skipped.length)||!CHAPTERS.every(chapter=>skipped.includes(chapter)||!!grades[chapter]))continue;
    if(!unique.has(result.id))unique.set(result.id,result);
   }
   if(!unique.size)return false;
@@ -79,13 +83,14 @@ export class DeviceProgress{
   const entries=[...unique.values()].sort((a,b)=>a.completedAt-b.completedAt||a.id.localeCompare(b.id));
   for(const id of new Set(entries.map(result=>result.characterId))){
    const evidence=entries.filter(result=>result.characterId===id),latest=evidence[evidence.length-1],old=this.data.students[id],s=old||fresh(latest.routeId);
-   const hadExperience=s.completedRuns+(s.assistedRuns||0)+(s.storyRuns||0)>0,standard=evidence.filter(result=>result.mode==='standard'),assisted=evidence.filter(result=>result.mode==='assisted');
+   const hadExperience=completedJourneyCount(s)>0,standard=evidence.filter(result=>result.mode==='standard'),assisted=evidence.filter(result=>result.mode==='assisted'),story=evidence.filter(result=>result.mode==='story');
    s.completedRuns=Math.max(s.completedRuns,Math.min(1_000_000,standard.length));
    s.assistedRuns=Math.max(s.assistedRuns||0,Math.min(1_000_000,assisted.length));
+   s.storyRuns=Math.max(s.storyRuns||0,Math.min(1_000_000,story.length));
    s.completedRoutes=[...new Set([...s.completedRoutes,...standard.map(result=>result.routeId)])];
-   s.exploredRoutes=[...new Set([...(s.exploredRoutes||s.completedRoutes),...evidence.map(result=>result.routeId)])];
-   s.titles=[...new Set([...s.titles,...standard.map(result=>result.titleId),...(assisted.length?['campus-companion' as const]:[])])];
-   if(!hadExperience){s.lastRouteId=latest.routeId;s.latestTitleId=latest.mode==='assisted'?'campus-companion':latest.titleId;}
+   s.exploredRoutes=[...new Set([...(s.exploredRoutes||s.completedRoutes),...evidence.filter(result=>result.mode!=='story').map(result=>result.routeId)])];
+   s.titles=[...new Set([...s.titles,...standard.map(result=>result.titleId),...(assisted.length?['campus-companion' as const]:[]),...(story.length?['campus-story' as const]:[])])];
+   if(!hadExperience){s.lastRouteId=latest.routeId;s.latestTitleId=latest.mode==='story'?'campus-story':latest.mode==='assisted'?'campus-companion':latest.titleId;}
    this.award(s);this.data.students[id]=s;
   }
   if(!this.data.lastCharacterId)this.data.lastCharacterId=entries[entries.length-1].characterId;

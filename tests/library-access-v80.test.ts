@@ -2,13 +2,17 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {CHARACTERS,type StudentId} from '../src/game/config.ts';
 import {FIXED_CAST,FixedRoster} from '../src/game/fixed-cast.ts';
-import {DeviceProgress,CHAPTERS} from '../src/game/device-progress.ts';
+import {DeviceProgress,CHAPTERS,completedJourneyCount} from '../src/game/device-progress.ts';
 import {ClearedLoadouts,clearedLoadoutId} from '../src/game/cleared-loadouts-v80.ts';
 import {libraryStudents,syncLibraryClears} from '../src/game/library-access-v80.ts';
 import {Workshop,WORKSHOP_KEY} from '../src/game/workshop.ts';
 import {CampusStyles} from '../src/game/cosmetics.ts';
 import {RunRecords,type RunRecordInput} from '../src/game/run-records-v67.ts';
 import {gradeChapter} from '../src/game/chapter-grades.ts';
+import {recoverRecordedProgress} from '../src/game/progress-recovery-v95.ts';
+import {personalTop10,bestLeaderboardSubmission} from '../src/game/leaderboard-v82.ts';
+import {renderStudentCard} from '../src/student-cards-v56.ts';
+import {Localizer} from '../src/i18n.ts';
 
 class Storage{values=new Map<string,string>();getItem(key:string){return this.values.get(key)??null;}setItem(key:string,value:string){this.values.set(key,value);}}
 const ids:StudentId[]=[...CHARACTERS,...FIXED_CAST.map(student=>student.id)];
@@ -59,4 +63,27 @@ test('legacy import can be disabled; partial snapshots cannot prove a kit, while
  const story=run('story','M02',{kind:'story',skippedChapters:['boss'],rescueModes:{alarm:'standard',metro:'standard',runner:'standard',classroom:'standard',boss:'story'}});delete story.report.chapterGrades.boss;await q.records.append(story);
  syncLibraryClears(q.progress,q.loadouts,q.records,q.roster,q.styles,false);
  assert.equal(q.loadouts.list('M01').length,0);assert.equal(q.loadouts.list('F02').length,0);assert.equal(q.loadouts.list('F01').length,1);assert.equal(q.loadouts.list('M02').length,1);
+});
+
+
+test('fully skipped archived journeys unlock the library, saved kits and every character passport without any leaderboard entry',async()=>{
+ const q=setup();await q.records.ready;
+ for(const [index,id]of ids.entries()){
+  const story=run('skipped-full-'+id,id,{completedAt:100+index,kind:'story',skippedChapters:[...CHAPTERS],rescueModes:Object.fromEntries(CHAPTERS.map(chapter=>[chapter,'story']))});
+  story.report.chapterGrades={};story.report.coinsEarned=0;story.overall={stars:0,score:0,titleId:'campus-story'};
+  assert.ok(await q.records.append(story));
+ }
+ assert.equal(libraryStudents(q.progress,q.loadouts).length,0,'cards alone have not yet been reconciled');
+ assert.equal(recoverRecordedProgress(q.progress,q.records.list()),true);
+ syncLibraryClears(q.progress,q.loadouts,q.records,q.roster,q.styles,false);
+ const reloaded=new DeviceProgress(q.storage),entries=libraryStudents(reloaded,new ClearedLoadouts(q.storage));
+ assert.deepEqual(entries.map(entry=>entry.id),ids);
+ for(const id of ids){
+  const record=reloaded.getStudent(id)!;assert.equal(completedJourneyCount(record),1);assert.equal(record.completedRuns,0);assert.equal(record.storyRuns,1);assert.equal(record.bestStars,0);assert.equal(record.bestScore,0);
+  assert.equal(q.records.best(id),null);assert.equal(entries.find(entry=>entry.id===id)!.loadouts[0].skill,'cannon');
+  const card=renderStudentCard({id,index:0,selected:false,cleared:reloaded.canPractice(id),loc:new Localizer('zh'),art:()=>'',roster:q.roster});
+  assert.ok(card.includes('data-card-passport-id="'+id+'"'));assert.ok(card.includes('双击角色卡，查看通关详情'));
+ }
+ assert.ok(q.records.list().every(record=>!record.eligible));assert.deepEqual(personalTop10(q.records.list()),[]);assert.equal(bestLeaderboardSubmission(q.records.list()),null);
+ assert.equal(recoverRecordedProgress(reloaded,q.records.list()),false,'refresh does not recount the same full journeys');
 });

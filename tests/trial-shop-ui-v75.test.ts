@@ -16,13 +16,13 @@ function setup(){
  return{storage,wallet,roster,styles,state,advance:(ms:number)=>{now+=ms},render:(lang:'en'|'zh'='en')=>campusShopHTML(state,wallet,roster,styles,new Localizer(lang),art,url,'M01')};
 }
 test('trial timer rounds up and never displays invalid or negative time',()=>{
- assert.equal(formatTrialCountdown75(24*3600_000),'24:00:00');assert.equal(formatTrialCountdown75(3600_001),'01:00:01');assert.equal(formatTrialCountdown75(1),'00:00:01');assert.equal(formatTrialCountdown75(0),'00:00:00');
+ assert.equal(formatTrialCountdown75(120*3600_000),'120:00:00');assert.equal(formatTrialCountdown75(24*3600_000),'24:00:00');assert.equal(formatTrialCountdown75(3600_001),'01:00:01');assert.equal(formatTrialCountdown75(1),'00:00:01');assert.equal(formatTrialCountdown75(0),'00:00:00');
  for(const value of [-5,NaN,Infinity])assert.equal(formatTrialCountdown75(value),'00:00:00');
 });
 test('all six store categories keep their red reminder and use a time-bound countdown throughout the pass',()=>{
  const q=setup();
- for(const lang of ['en','zh'] as const)for(const tab of ['students','skills','victory','report','home','loading'] as const){q.state.tab=tab;const html=q.render(lang);assert.equal((html.match(/class="first-look-dot64"/g)||[]).length,6);assert.match(html,/data-shop-trial-clock75/);assert.ok(html.includes('24:00:00'));assert.ok(html.includes(new Localizer(lang).pick(TRIAL_COPY75.title)));assert.doesNotMatch(html,/forever|永久解锁|任选一个形象|仅限一次/)}
- q.wallet.purchaseFixed('cast-U10');q.advance(23*3600_000+59*60_000+59_000);assert.equal(q.wallet.trialActive,true);assert.match(q.render(),/00:00:01/);assert.equal((q.render().match(/class="first-look-dot64"/g)||[]).length,6);
+ for(const lang of ['en','zh'] as const)for(const tab of ['students','skills','victory','report','home','loading'] as const){q.state.tab=tab;const html=q.render(lang);assert.equal((html.match(/class="first-look-dot64"/g)||[]).length,6);assert.match(html,/data-shop-trial-clock75/);assert.ok(html.includes('120:00:00'));assert.ok(html.includes(new Localizer(lang).pick(TRIAL_COPY75.title)));assert.doesNotMatch(html,/forever|永久解锁|任选一个形象|仅限一次/)}
+ q.wallet.purchaseFixed('cast-U10');q.advance(119*3600_000+59*60_000+59_000);assert.equal(q.wallet.trialActive,true);assert.match(q.render(),/00:00:01/);assert.equal((q.render().match(/class="first-look-dot64"/g)||[]).length,6);
  q.advance(1000);assert.equal(q.wallet.trialActive,false);assert.doesNotMatch(q.render(),/first-look-dot64|data-shop-trial-clock75|trial-shop-banner75/);
 });
 test('trial students, every non-native skill and paid styles expose usable temporary equip controls without ownership promotion',()=>{
@@ -34,7 +34,7 @@ test('trial students, every non-native skill and paid styles expose usable tempo
 });
 test('first-visit guide emphasizes the full-store window in red and explains its start and expiry',()=>{
  const q=setup(),state=new HomeGuideState(q.storage,{seenBefore:false,freeLook:true});assert.equal(state.count,HOME_GUIDE_STEPS.length+1);
- for(const lang of ['en','zh'] as const){const html=homeGuideHTML(state,lang,homeGuideLayout({x:1000,y:160,width:120,height:42},224));assert.match(html,/height:calc\(224\*var\(--u\)\)/);assert.match(html,/<strong class="home-guide64-gift-emphasis">/);assert.ok(html.includes(lang==='zh'?'24小时全商店免费':'24 hours of free store access'));assert.ok(html.includes(lang==='zh'?'首次进入起':'From your first visit'));assert.ok(html.includes(lang==='zh'?'已购买内容永久保留':'paid items stay'));assert.doesNotMatch(html,/one collectible|One gift|0金币永久/)}
+ for(const lang of ['en','zh'] as const){const html=homeGuideHTML(state,lang,homeGuideLayout({x:1000,y:160,width:120,height:42},224));assert.match(html,/height:calc\(224\*var\(--u\)\)/);assert.match(html,/<strong class="home-guide64-gift-emphasis">/);assert.ok(html.includes(lang==='zh'?'5天全商店免费':'5 days of free store access'));assert.ok(html.includes(lang==='zh'?'首次进入起':'From your first visit'));assert.ok(html.includes(lang==='zh'?'已购买内容永久保留':'paid items stay'));assert.doesNotMatch(html,/one collectible|One gift|0金币永久/)}
 });
 test('cannon store preview has three shells and never presents a timed effect or zero-second duration',()=>{
  const state=new CampusShopState();state.trySkill('cannon');assert.equal(state.previewRemaining,5);assert.equal(state.previewScale,1);state.tick(3);assert.equal(state.previewSkill,'cannon');assert.equal(state.previewElapsed,3);

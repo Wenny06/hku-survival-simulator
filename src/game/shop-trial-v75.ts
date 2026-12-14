@@ -2,7 +2,8 @@ import type {ProgressStorage} from './device-progress.ts';
 import {FIRST_LOOK_KEY} from './first-look-v64.ts';
 
 export const SHOP_TRIAL_KEY='hku-shop-trial-v75';
-export const SHOP_TRIAL_MS=24*60*60*1000;
+export const SHOP_TRIAL_MS=5*24*60*60*1000;
+const ORIGINAL_SHOP_TRIAL_MS=24*60*60*1000;
 export type ShopTrialRecord={version:1;status:'trial';startedAt:number;endsAt:number}|{version:1;status:'legacy'};
 export interface ShopTrialOptions{now?:()=>number}
 const LEGACY_KEYS=['hku-avatar-workshop-v1','hku-device-progress-v1','hku-fixed-cast-v1','hku-campus-styles-v1','hku-home-guide-v54','hku-language','hku-muted','hku-volume','hku-playtest-wallet-v69'] as const;
@@ -11,7 +12,13 @@ let nullFallback:ShopTrialRecord|null=null;
 const legacy=():ShopTrialRecord=>({version:1,status:'legacy'});
 const timestamp=(value:unknown):value is number=>typeof value==='number'&&Number.isSafeInteger(value)&&value>=0&&value<=8.64e15;
 export function parseShopTrial(raw:string|null):ShopTrialRecord|null{
- try{const r=raw===null?null:JSON.parse(raw);if(r?.version!==1)return null;if(r.status==='legacy')return legacy();if(r.status==='trial'&&timestamp(r.startedAt)&&timestamp(r.endsAt)&&r.endsAt-r.startedAt===SHOP_TRIAL_MS)return{version:1,status:'trial',startedAt:r.startedAt,endsAt:r.endsAt};}catch{/* Existing invalid markers never restart a trial. */}
+ try{
+  const r=raw===null?null:JSON.parse(raw);if(r?.version!==1)return null;if(r.status==='legacy')return legacy();
+  if(r.status==='trial'&&timestamp(r.startedAt)&&timestamp(r.endsAt)&&[ORIGINAL_SHOP_TRIAL_MS,SHOP_TRIAL_MS].includes(r.endsAt-r.startedAt)&&timestamp(r.startedAt+SHOP_TRIAL_MS)){
+   // Extend a valid old pass from its original arrival time, never from today.
+   return{version:1,status:'trial',startedAt:r.startedAt,endsAt:r.startedAt+SHOP_TRIAL_MS};
+  }
+ }catch{/* Existing invalid markers never restart a trial. */}
  return null;
 }
 function oldGrant(raw:string|null):'available'|'claimed'|'legacy'|null{
@@ -21,7 +28,7 @@ function oldGrant(raw:string|null):'available'|'claimed'|'legacy'|null{
 }
 /** The wall-clock window is fixed on the first eligible visit. Its marker is
  * separate from coins and ownership, so reloading or resetting a wallet cannot
- * promote a temporary item or restart the twenty-four hours. */
+ * promote a temporary item or restart the five days. */
 export class ShopTrial{
  private record:ShopTrialRecord=legacy();private storage:ProgressStorage|null;private now:()=>number;private persistent:boolean;
  constructor(storage:ProgressStorage|null,options:ShopTrialOptions={}){

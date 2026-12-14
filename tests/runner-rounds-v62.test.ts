@@ -36,6 +36,28 @@ test('three actual board refills require three matching swaps; idle time, invali
  const before=[...q.tiles];r.selectMatch(wrong[0]);assert.equal(r.selectMatch(wrong[1]),false);assert.deepEqual(q.tiles,before);assert.equal(q.rounds,0);r.tick(.5);assert.equal(q.rounds,0);
 });
 
+test('a nonmatching swap leaves a readable hint until the next accepted selection in full and library games',()=>{
+ for(const arcade of [false,true]){
+  const r=arcade?new RunnerV2(7025):match();
+  if(arcade){assert.ok(r.startArcade({kind:'incident',game:'match'}));r.tick(RUNNER_CONFIG.eventInstructionTime);}
+  const e=r.encounter!,q=e.match!,legal=r.availableMatchMoves;
+  assert.equal(q.invalidSwap,false);
+  const wrong=Array.from({length:16},(_,i)=>[i,i+1] as const).find(([a,b])=>a%4<3&&!legal.some(m=>m[0]===a&&m[1]===b));assert.ok(wrong);
+  const before=[...q.tiles];r.selectMatch(wrong[0]);assert.equal(r.selectMatch(wrong[1]),false);
+  assert.deepEqual(q.tiles,before);assert.equal(q.invalidSwap,true);assert.equal(q.rounds,0);assert.equal(r.wrongAnswers,0);assert.equal(r.doorWait,0);
+  assert.equal(r.selectMatch(0),false);assert.equal(q.invalidSwap,true,'input during the existing feedback lock does not dismiss the hint');
+  r.tick(5);assert.equal(q.feedback,0);assert.equal(q.invalidSwap,true,'the hint outlasts the quarter-second swap feedback');
+  for(const language of ['en','zh'] as const){
+   const loc=new Localizer(language),html=incidentHTML(e,loc,()=>''),tip=language==='zh'?'只有能连成三个的图标才能交换。':'Swap only to make a match of 3 or more.';
+   assert.ok(html.includes(tip));assert.match(html,/class="incident-small match-swap-error106" role="status" aria-live="polite"/);
+  }
+  assert.equal(r.selectMatch(-1),false);assert.equal(q.invalidSwap,true,'invalid controls do not dismiss the hint');
+  const [a,b]=r.availableMatchMoves[0];assert.ok(r.selectMatch(a));assert.equal(q.invalidSwap,false);
+  assert.ok(r.selectMatch(b));assert.equal(q.rounds,1);assert.equal(q.invalidSwap,false);
+  for(const language of ['en','zh'] as const){const loc=new Localizer(language),html=incidentHTML(e,loc,()=>'' );assert.doesNotMatch(html,/match-swap-error106/);assert.ok(html.includes(loc.t('event.swap')));}
+ }
+});
+
 test('live round text and the real mouse-input demonstration both describe three completed rounds',()=>{
  const demo=new EncounterDemoPlayback('match'),q=demo.encounter.match!,seen=new Set<number>();
  for(let t=0;t<DEMO_EVENT_DURATIONS.match;t+=1/120){demo.advanceTo(t);seen.add(q.rounds);}

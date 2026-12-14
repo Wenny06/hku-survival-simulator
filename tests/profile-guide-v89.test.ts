@@ -68,7 +68,7 @@ test('profile spotlights match the actual passport controls and contain only pre
  }
 });
 
-test('profile trial reminder highlights all store categories without claiming a fresh24-hour grant',()=>{
+test('profile trial reminder highlights all store categories without claiming a fresh5-day grant',()=>{
  const state=new ProfileGuideState(device().storage,{freeLook:true});
  assert.equal(state.step.id,'profile-trial');assert.ok(state.step.selectors[0].includes('profile-equipment89'));
  for(const language of ['en','zh'] as const){

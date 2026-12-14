@@ -45,13 +45,13 @@ test('equipment and actual double-click passport guidance is present without cha
  assert.match(byId('my-gear').selectors[0],/my-gear/);assert.match(byId('my-gear').body.en,/without buying/);assert.equal(HOME_GUIDE_KEY,'hku-home-guide-v54');
 });
 
-test('a live first-visit trial leads the tour and emphasizes the full-store 24-hour entitlement in red markup',()=>{
+test('a live first-visit trial leads the tour and emphasizes the full-store 5-day entitlement in red markup',()=>{
  const d=device(),state=new HomeGuideState(d.storage,{seenBefore:false,freeLook:true});
  assert.equal(state.active,true);assert.equal(state.step.id,'first-look-gift');assert.equal(state.count,HOME_GUIDE_STEPS.length+1);
  for(const language of ['en','zh'] as const){
   const rendered=homeGuideHTML(state,language,homeGuideLayout({x:1000,y:160,width:120,height:42}));
   assert.match(rendered,/home-guide64-gift/);assert.match(rendered,/<strong class="home-guide64-gift-emphasis">/);assert.match(rendered,/1 \/ 13/);
-  assert.ok(rendered.includes(language==='zh'?'24小时全商店免费':'24 hours of free store access'));
+  assert.ok(rendered.includes(language==='zh'?'5天全商店免费':'5 days of free store access'));
   assert.ok(rendered.includes(language==='zh'?'首次进入起':'From your first visit'));
  }
  state.present();state.next();assert.equal(state.step.id,'students');state.skip();assert.equal(d.writes.length,2);assert.ok(d.writes.every(k=>k===HOME_GUIDE_KEY));

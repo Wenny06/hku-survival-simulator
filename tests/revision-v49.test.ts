@@ -16,12 +16,12 @@ class Storage implements ProgressStorage{data=new Map<string,string>();getItem(k
 const close=(a:number,b:number)=>assert.ok(Math.abs(a-b)<1e-6,`${a} != ${b}`);
 const wallet=()=>{const storage=new Storage();storage.setItem(WORKSHOP_KEY,JSON.stringify({version:1,coins:2000,owned:['cast-U01','skill-laser'],avatars:[],claims:['preserved'],chapterClaims:[],clearCredits:{}}));return{storage,shop:new Workshop(storage)}};
 
-test('rescue appears at exactly 1/2/3 failures, never enables itself and original difficulty remains selectable',()=>{
- for(let n=0;n<=6;n++)assert.deepEqual(rescueOptions(n),{hint:n>=1,assist:n>=2,story:n>=3});
+test('first-failure hints and skipping, second-failure assistance never enable themselves',()=>{
+ for(let n=0;n<=6;n++)assert.deepEqual(rescueOptions(n),{hint:n>=1,assist:n>=2,story:n>=1});
  const r=new RescueLedger();for(const c of CHAPTERS){assert.equal(r.choose(c,true,1),false);assert.equal(r.assisted.has(c),false);assert.equal(r.choose(c,true,2),true);assert.equal(r.assisted.has(c),true);assert.equal(r.choose(c,false,0),true);assert.equal(r.assisted.has(c),false)}assert.equal(r.kind,'standard');
 });
 test('story continuation is gated, idempotent, separate from challenge clears and reset per journey',()=>{
- const r=new RescueLedger();assert.equal(r.skip('alarm',2),false);assert.equal(r.skip('alarm',3),true);assert.equal(r.skip('alarm',3),false);r.choose('metro',true,2);r.complete('metro');assert.equal(r.modes.alarm,'story');assert.equal(r.modes.metro,'assisted');assert.equal(r.kind,'story');r.reset();assert.deepEqual(r.modes,{});assert.equal(r.assisted.size,0);assert.equal(r.kind,'standard');r.complete('alarm');assert.equal(r.modes.alarm,'standard');
+ const r=new RescueLedger();assert.equal(r.skip('alarm',0),false);assert.equal(r.skip('alarm',1),true);assert.equal(r.skip('alarm',3),false);r.choose('metro',true,2);r.complete('metro');assert.equal(r.modes.alarm,'story');assert.equal(r.modes.metro,'assisted');assert.equal(r.kind,'story');r.reset();assert.deepEqual(r.modes,{});assert.equal(r.assisted.size,0);assert.equal(r.kind,'standard');r.complete('alarm');assert.equal(r.modes.alarm,'standard');
 });
 test('standard timings stay 25s / 120s; opt-in assistance changes only its documented parameters',()=>{
  const a=new AlarmModel(),m=new MetroModel(),r=new RunnerV2(1),b=new AssignmentBoss('M01',1);assert.equal(m.duration,25);assert.equal(r.duration,150);close(a.timing.warning,.78);const warning=a.timing.warning;a.assisted=true;close(a.timing.warning,warning*1.35);m.assisted=true;r.assisted=true;b.assisted=true;assert.equal(m.duration,35);assert.equal(r.duration,180);m.tick(.5,0,0);close(m.remaining,34.5);a.mode='escape';a.escapeProgress=50;a.tick(1);close(a.escapeProgress,36);assert.equal(a.escapeRemaining,5);close(b.spawnInterval,.4*1.28);assert.equal(RUNNER_CONFIG.memoryPreview,2);assert.equal(RUNNER_CONFIG.memoryInput,Infinity);assert.equal(RUNNER_CONFIG.encounterSymbolTime,3);

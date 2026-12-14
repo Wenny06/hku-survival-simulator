@@ -13,14 +13,43 @@ const students:StudentId[]=[...CHARACTERS,...FIXED_CAST.map(s=>s.id)];
 const START=1_800_000_000_000;
 function walletRecord(coins=5000,owned:string[]=[]){return JSON.stringify({version:1,coins,owned,paidSkills:[],avatars:[],selectedId:null,claims:['retained'],chapterClaims:[],clearCredits:{}});}
 
-test('first-visit trial is decided before later initialization writes and lasts exactly one wall-clock day',()=>{
+test('first-visit trial is decided before later initialization writes and lasts exactly five wall-clock days',()=>{
  const storage=new Storage();let now=START;const trial=new ShopTrial(storage,{now:()=>now});
- assert.equal(trial.active,true);assert.equal(trial.remainingMs,SHOP_TRIAL_MS);assert.equal(trial.endsAt,START+SHOP_TRIAL_MS);
+ assert.equal(SHOP_TRIAL_MS,5*24*60*60*1000);assert.equal(trial.active,true);assert.equal(trial.remainingMs,SHOP_TRIAL_MS);assert.equal(trial.endsAt,START+SHOP_TRIAL_MS);
  assert.deepEqual(JSON.parse(storage.getItem(SHOP_TRIAL_KEY)!),{version:1,status:'trial',startedAt:START,endsAt:START+SHOP_TRIAL_MS});
  storage.setItem('hku-muted','false');storage.setItem('hku-device-progress-v1','existing after initialization');
  now+=12345;const wallet=new Workshop(storage,{now:()=>now});assert.equal(wallet.trialActive,true);assert.equal(wallet.trialRemainingMs,SHOP_TRIAL_MS-12345);assert.equal(wallet.trialEndsAt,START+SHOP_TRIAL_MS);
  now=START+SHOP_TRIAL_MS-1;assert.equal(wallet.trialRemainingMs,1);assert.equal(wallet.trialActive,true);
  now++;assert.equal(wallet.trialRemainingMs,0);assert.equal(wallet.trialActive,false);assert.equal(new Workshop(storage,{now:()=>now}).trialActive,false);
+});
+
+test('valid old24-hour passes extend to five days from arrival, including a previously expired first day',()=>{
+ const originalDay=24*60*60*1000;
+ for(const elapsed of [0,originalDay-1,originalDay,2*originalDay,SHOP_TRIAL_MS-1,SHOP_TRIAL_MS,SHOP_TRIAL_MS+1]){
+  const storage=new Storage();let now=START+elapsed;
+  storage.setItem(SHOP_TRIAL_KEY,JSON.stringify({version:1,status:'trial',startedAt:START,endsAt:START+originalDay}));
+  const retained={wallet:walletRecord(321,['cast-U01','skill-laser']),progress:'original progression',records:'original scorecards'};
+  storage.setItem(WORKSHOP_KEY,retained.wallet);storage.setItem('hku-device-progress-v1',retained.progress);storage.setItem('hku-run-records-v67',retained.records);
+  const trial=new ShopTrial(storage,{now:()=>now});
+  assert.equal(trial.endsAt,START+SHOP_TRIAL_MS);assert.equal(trial.remainingMs,Math.max(0,SHOP_TRIAL_MS-elapsed));assert.equal(trial.active,elapsed<SHOP_TRIAL_MS);
+  assert.deepEqual(JSON.parse(storage.getItem(SHOP_TRIAL_KEY)!),{version:1,status:'trial',startedAt:START,endsAt:START+SHOP_TRIAL_MS});
+  assert.equal(storage.getItem(WORKSHOP_KEY),retained.wallet);assert.equal(storage.getItem('hku-device-progress-v1'),retained.progress);assert.equal(storage.getItem('hku-run-records-v67'),retained.records);
+  now+=1234;const reloaded=new ShopTrial(storage,{now:()=>now});assert.equal(reloaded.endsAt,START+SHOP_TRIAL_MS);assert.equal(reloaded.remainingMs,Math.max(0,SHOP_TRIAL_MS-elapsed-1234));
+ }
+});
+
+test('only exact old or current trial windows migrate; malformed and retired markers never grant a fresh pass',()=>{
+ const originalDay=24*60*60*1000;
+ for(const duration of [0,originalDay-1,originalDay+1,2*originalDay,SHOP_TRIAL_MS-1,SHOP_TRIAL_MS+1]){
+  const storage=new Storage(),raw=JSON.stringify({version:1,status:'trial',startedAt:START,endsAt:START+duration});
+  storage.setItem(SHOP_TRIAL_KEY,raw);assert.equal(parseShopTrial(raw),null);assert.equal(new ShopTrial(storage,{now:()=>START+2*originalDay}).active,false);
+ }
+ const nearLimit=8.64e15-originalDay;
+ assert.equal(parseShopTrial(JSON.stringify({version:1,status:'trial',startedAt:nearLimit,endsAt:8.64e15})),null,'an extension beyond the timestamp limit is invalid');
+ for(const marker of [{version:1,status:'legacy'},{version:1,status:'claimed',purchase:'cast-U10'}]){
+  const storage=new Storage();storage.setItem(marker.status==='legacy'?SHOP_TRIAL_KEY:FIRST_LOOK_KEY,JSON.stringify(marker));
+  assert.equal(new ShopTrial(storage,{now:()=>START}).active,false);
+ }
 });
 
 test('damaged, impossible and preexisting-device markers cannot mint or extend a trial',()=>{
@@ -29,7 +58,7 @@ test('damaged, impossible and preexisting-device markers cannot mint or extend a
  }
  for(const key of ['hku-language','hku-playtest-wallet-v69']){const storage=new Storage();storage.setItem(key,'preexisting');assert.equal(new ShopTrial(storage,{now:()=>START}).active,false);}
  const invalidClock=new Storage();assert.equal(new ShopTrial(invalidClock,{now:()=>NaN}).active,false);assert.equal(new ShopTrial(invalidClock,{now:()=>START}).active,false);
- const storage=new Storage();let now=START;const trial=new ShopTrial(storage,{now:()=>now});now=START-1;assert.equal(trial.remainingMs,0,'clock rollback never adds more than a day');now=START+1;assert.equal(trial.remainingMs,SHOP_TRIAL_MS-1);
+ const storage=new Storage();let now=START;const trial=new ShopTrial(storage,{now:()=>now});now=START-1;assert.equal(trial.remainingMs,0,'clock rollback never extends the original window');now=START+1;assert.equal(trial.remainingMs,SHOP_TRIAL_MS-1);
 });
 
 test('the whole active shop is temporary access, never an ownership or paid-skill ledger promotion',()=>{

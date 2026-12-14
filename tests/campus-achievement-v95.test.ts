@@ -1,11 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {DeviceProgress,DEVICE_PROGRESS_KEY,CHAPTERS,type ProgressStorage} from '../src/game/device-progress.ts';
+import {DeviceProgress,DEVICE_PROGRESS_KEY,CHAPTERS,completedJourneyCount,type ProgressStorage,type CompletionHistoryEntry} from '../src/game/device-progress.ts';
 import {recoverRecordedProgress} from '../src/game/progress-recovery-v95.ts';
 import {recordFixture} from '../src/game/records-fixture-v67.ts';
 import {bestRunRecord,parseRunRecord,type RunRecordInput} from '../src/game/run-records-v67.ts';
 import {bestLeaderboardSubmission} from '../src/game/leaderboard-v82.ts';
 import type {StudentId} from '../src/game/config.ts';
+import {gradeRun} from '../src/game/chapter-grades.ts';
 
 class Storage implements ProgressStorage{
  data=new Map<string,string>();writes=0;
@@ -14,6 +15,12 @@ class Storage implements ProgressStorage{
 }
 const card=(index:number,kind:'standard'|'assisted'|'story'='standard',student:StudentId='M01'):RunRecordInput=>recordFixture(student,index,kind);
 const completion=(record:RunRecordInput)=>({characterId:record.studentId,routeId:record.routeId,titleId:record.overall.titleId,stars:record.overall.stars,score:record.overall.score,chapters:record.report.chapterGrades});
+function skippedCard(index:number,student:StudentId,skipped:readonly typeof CHAPTERS[number][]):RunRecordInput{
+ const record=card(index,'standard',student);record.kind='story';record.skippedChapters=[...skipped];
+ for(const chapter of CHAPTERS)if(skipped.includes(chapter)){record.rescueModes[chapter]='story';delete record.report.chapterGrades[chapter];}
+ record.overall=gradeRun(record.report.chapterGrades,record.report.deaths);return record;
+}
+
 
 test('a lower-scoring second campus still unlocks the explorer in the normal completion path',()=>{
  const storage=new Storage(),progress=new DeviceProgress(storage),best=card(1),lower=card(0);
@@ -100,4 +107,47 @@ test('legacy known assisted last campus is recovered without fabricating skipped
  raw.students.M01.latestTitleId='campus-story';raw.students.M01.storyRuns=1;storage.setItem(DEVICE_PROGRESS_KEY,JSON.stringify(raw));
  assert.equal(new DeviceProgress(storage).getStudent('M01')!.achievements.includes('both-campuses'),false);
  assert.equal(CHAPTERS.length,5);
+});
+
+test('complete journeys with a skipped Boss or all skipped chapters recover every student without a ranked best',()=>{
+ const ids:StudentId[]=['M01','M02','F01','F02','U01','U02','U03','U04','U05','U06','U07','U08','U09','U10'];
+ const storage=new Storage(),progress=new DeviceProgress(storage),records=ids.map((id,index)=>skippedCard(index,id,index%2?CHAPTERS:['boss']));
+ const before=JSON.stringify(records);assert.equal(recoverRecordedProgress(progress,records),true);
+ const writes=storage.writes;
+ for(const id of ids){
+  const record=progress.getStudent(id)!;assert.equal(progress.canPractice(id),true,id);assert.equal(completedJourneyCount(record),1,id);
+  assert.equal(record.storyRuns,1);assert.equal(record.completedRuns,0);assert.equal(record.assistedRuns,0);assert.equal(record.latestTitleId,'campus-story');
+  assert.equal(record.bestStars,0);assert.equal(record.bestScore,0);assert.deepEqual(record.bestChapters,{});assert.deepEqual(record.completedRoutes,[]);assert.deepEqual(record.exploredRoutes,[]);
+  assert.equal(record.achievements.includes('both-campuses'),false);assert.equal(bestRunRecord(records,id),null);
+  assert.equal(new DeviceProgress(storage).canPractice(id),true,'refresh preserves the journey unlock');
+ }
+ assert.equal(bestLeaderboardSubmission(records),null);assert.equal(JSON.stringify(records),before);
+ assert.equal(recoverRecordedProgress(progress,[...records,...records].reverse()),false);assert.equal(storage.writes,writes,'repeated boot never recounts the journey');
+});
+
+test('a recovered skipped journey preserves previous normal bests, counters and campus rewards',()=>{
+ const storage=new Storage(),progress=new DeviceProgress(storage),normal=card(0),story=skippedCard(1,'M01',['alarm','boss']);
+ progress.recordCompletion(completion(normal));progress.recordAttempt('M01',{waterUses:12,helped:4});progress.recordExperience('M01','hku','story');
+ const before=progress.getStudent('M01')!,input=[normal,story];recoverRecordedProgress(progress,input);const after=progress.getStudent('M01')!;
+ assert.equal(after.storyRuns,1,'already archived story evidence is not added twice');assert.equal(after.completedRuns,1);assert.equal(completedJourneyCount(after),2);
+ assert.equal(after.bestScore,before.bestScore);assert.equal(after.bestStars,before.bestStars);assert.deepEqual(after.bestChapters,before.bestChapters);assert.deepEqual(after.lifetime,before.lifetime);
+ assert.deepEqual(after.completedRoutes,['admiralty']);assert.deepEqual(after.exploredRoutes,['admiralty']);assert.equal(after.achievements.includes('both-campuses'),false);
+ assert.equal(bestLeaderboardSubmission(input)!.runId,normal.id);assert.equal(bestRunRecord(input)!.id,normal.id);
+});
+
+test('unfinished skipped journeys cannot unlock practice before the final chapter is resolved',()=>{
+ const progress=new DeviceProgress(null),noBoss=skippedCard(0,'M01',['alarm']),missingMode=skippedCard(1,'F01',['boss']),earlyExit=skippedCard(2,'U01',['alarm','metro']);
+ delete noBoss.rescueModes.boss;delete noBoss.report.chapterGrades.boss;delete missingMode.rescueModes.runner;delete earlyExit.report.chapterGrades.classroom;
+ assert.equal(recoverRecordedProgress(progress,[noBoss,missingMode,earlyExit]),false);
+ for(const id of ['M01','F01','U01'] as const)assert.equal(progress.canPractice(id),false,id);
+});
+
+test('completion-history validation accepts only fully evidenced skipped journeys and keeps score restoration separate',()=>{
+ const progress=new DeviceProgress(null),record=skippedCard(0,'M01',CHAPTERS);
+ const full:CompletionHistoryEntry={...completion(record),id:record.id,completedAt:record.completedAt,mode:'story',skippedChapters:[...CHAPTERS]};
+ const invalid:CompletionHistoryEntry[]=[{...full,mode:'standard'},{...full,mode:'assisted'},{...full,skippedChapters:[]},{...full,skippedChapters:['boss']},{...full,skippedChapters:['bogus'] as typeof full.skippedChapters}];
+ for(const candidate of invalid)assert.equal(progress.restoreCompletionHistory([candidate]),false);
+ assert.equal(progress.restoreCompletionHistory([full]),true);assert.equal(completedJourneyCount(progress.getStudent('M01')),1);assert.equal(progress.restoreBest(full),false);
+ assert.equal(progress.getStudent('M01')!.bestScore,0);assert.equal(progress.restoreCompletionHistory([full,full]),false);
+ assert.equal(completedJourneyCount(null),0);assert.equal(completedJourneyCount(undefined),0);
 });
