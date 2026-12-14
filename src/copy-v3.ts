@@ -13,7 +13,7 @@ Object.assign(DICTIONARY,{
  'runner.hint':{en:'Each wrong stair answer adds 2 seconds at the door. All correct? Tap your student card and walk in.',zh:'上楼题目每错一次，门禁处增加2秒等待。全部答对？直接刷学生卡进去。'},
  'classroom.description':{en:'Survive 60 seconds. When the professor asks a question, watch the three classmates beside you and choose a reaction. There is also a little energy to recover between questions.',zh:'坚持60秒。教授提问时，观察身旁三位同学的动作，再选择你的反应。提问之间，也可以想办法恢复一点体力。'},
  'classroom.controls':{en:'1–6 choose a classroom reaction. Watch the room. Z or the separate desk button toggles a nap.',zh:'1—6选择课堂动作，留意教室里的变化。Z或独立桌边按钮切换小睡。'},
- 'classroom.hint':{en:'Full energy and a clean survival are required for five stars.',zh:'五星需要满体力，并顺利坚持到下课。'},
+ 'classroom.hint':{en:'Keep energy and stamina up to earn more points.',zh:'保持精力和体力，争取更高分数。'},
  classroomLooking:{en:'The professor turns…',zh:'教授转过身来……'},classroomChoose:{en:'A question. What is everyone doing?',zh:'突然提问，大家在做什么？'},
  sleepSafe:{en:'A little recharge',zh:'补一点电'},sleepWake:{en:'Sit up',zh:'坐起来'},nap:{en:'Nap',zh:'小睡'},
  stairIP:{en:'Who am I?',zh:'我是谁？'},stairIPHint:{en:'Name the silhouette. Four correct guesses take you upstairs.',zh:'看轮廓选名字，猜对四个就能上楼。'},

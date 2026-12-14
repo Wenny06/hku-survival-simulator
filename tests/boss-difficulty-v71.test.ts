@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {AssignmentBoss,BOSS_SECONDS,BOSS_SKILL_COOLDOWN,BOSS_SKILL_USES,BOSS_AVATAR,BOSS_HELL_PROFILE,bossDuration,parseBossDifficulty} from '../src/game/boss.ts';
+import {AssignmentBoss,BOSS_SECONDS,BOSS_HELL_SECONDS,BOSS_SKILL_COOLDOWN,BOSS_SKILL_USES,BOSS_AVATAR,BOSS_HELL_PROFILE,bossDuration,parseBossDifficulty} from '../src/game/boss.ts';
 import {SKILL_DURATION,type SkillId} from '../src/game/skills.ts';
 import {QAPilot} from '../src/game/qa-pilot.ts';
 
@@ -41,12 +41,12 @@ function visiblePilot(b:AssignmentBoss,state:{target:number},frame:number){
 }
 
 test('difficulty is explicit and safe to parse; ordinary play remains the default 35-second finale',()=>{
- assert.equal(BOSS_SECONDS,35);assert.equal(bossDuration(),35);assert.equal(bossDuration('standard'),35);assert.equal(bossDuration('hell'),45);
+ assert.equal(BOSS_SECONDS,35);assert.equal(BOSS_HELL_SECONDS,40);assert.equal(bossDuration(),35);assert.equal(bossDuration('standard'),35);assert.equal(bossDuration('hell'),40);
  for(const input of [undefined,null,'','standard','HELL',0,{},['hell']])assert.equal(parseBossDifficulty(input),'standard');
  assert.equal(parseBossDifficulty('hell'),'hell');
  const normal=new AssignmentBoss('M01',1),hell=new AssignmentBoss('M01',1,true,undefined,'hell');
  assert.equal(normal.difficulty,'standard');assert.equal(normal.duration,35);
- assert.equal(hell.difficulty,'hell');assert.equal(hell.duration,45);assert.equal(hell.remaining,45);
+ assert.equal(hell.difficulty,'hell');assert.equal(hell.duration,40);assert.equal(hell.remaining,40);
 });
 
 test('default storm retains its deterministic frame trace with the requested six-second skill rest',()=>{
@@ -61,11 +61,11 @@ test('default storm retains its deterministic frame trace with the requested six
  assert.equal(hash.digest('hex'),'d965b9ce9ab6aefdc16d7aa3677bcadce156b517e9c4fd5a0e514134e53f0a3d');
 });
 
-test('Hell survives beyond the ordinary finish and clears exactly at 45 active seconds',()=>{
+test('Hell survives beyond the ordinary finish and clears exactly at 40 active seconds',()=>{
  const b=new AssignmentBoss('M01',7025,true,undefined,'hell');b.elapsed=34.99;b.tick(.01);
- assert.equal(b.mode,'playing');close(b.remaining,10);
- b.elapsed=44.99;b.hazards=[colliding(b)];b.tick(.01);
- assert.equal(b.mode,'won');assert.equal(b.elapsed,45);assert.equal(b.remaining,0);
+ assert.equal(b.mode,'playing');close(b.remaining,5);
+ b.elapsed=39.99;b.hazards=[colliding(b)];b.tick(.01);
+ assert.equal(b.mode,'won');assert.equal(b.elapsed,40);assert.equal(b.remaining,0);
  assert.equal(b.consumeEvents().filter(e=>e==='won').length,1);
  const frozen=JSON.stringify(b);for(const dt of [0,-1,NaN,Infinity,5])b.tick(dt);assert.equal(JSON.stringify(b),frozen);
  const hit=new AssignmentBoss('M01',1,true,undefined,'hell');hit.elapsed=35;hit.hazards=[colliding(hit)];hit.tick(.01);assert.equal(hit.mode,'lost');
@@ -85,11 +85,11 @@ test('all six Hell skills retain two uses, full advertised effects and six secon
 test('Hell generation is deterministic and delivers substantially more accepted rain and fall speed than V7.1',()=>{
  // Independently recorded from published V7.1 using this exact seed/path/time
  // protocol. Clearing each frame isolates generation; this is not a win test.
- const prior={count:8126,meanVY:359.3402808945943};
+ const prior={count:8126,seconds:45,meanVY:359.3402808945943};
  let count=0,speed=0,peakSpeed=0,oldRouteCrossings=0;
  for(const seed of SEEDS){
   const b=new AssignmentBoss('M01',seed,false,undefined,'hell'),twin=new AssignmentBoss('M01',seed,false,undefined,'hell');
-  for(let frame=0;frame<45*120;frame++){
+  for(let frame=0;frame<BOSS_HELL_SECONDS*120;frame++){
    const x=640+240*Math.sin(frame/120*.37);b.moveTo(x,605);twin.moveTo(x,605);
    b.hazards=[];twin.hazards=[];b.tick(1/120);twin.tick(1/120);
    assert.deepEqual(b.hazards,twin.hazards);assert.deepEqual(b.warnings,twin.warnings);
@@ -102,9 +102,10 @@ test('Hell generation is deterministic and delivers substantially more accepted 
     if(Math.abs(w.x+w.vx*arrival-oldRoute)<80)oldRouteCrossings++;
    }
   }
-  assert.equal(b.mode,'won');assert.equal(b.elapsed,45);assert.equal(b.spawned,twin.spawned);
+  assert.equal(b.mode,'won');assert.equal(b.elapsed,40);assert.equal(b.spawned,twin.spawned);
  }
- assert.ok(count>prior.count*2.25&&count<prior.count*2.75,`${count} vs ${prior.count} accepted works`);
+ const currentRate=count/BOSS_HELL_SECONDS,priorRate=prior.count/prior.seconds;
+ assert.ok(currentRate>priorRate*2.25&&currentRate<priorRate*2.75,`${currentRate} vs ${priorRate} accepted works per second`);
  assert.ok(speed/count>prior.meanVY*1.4&&speed/count<prior.meanVY*1.6);
  assert.ok(peakSpeed>630&&peakSpeed<=638);
  assert.ok(oldRouteCrossings>500,'ordinary rain must freely cross the formerly protected route');
@@ -114,7 +115,7 @@ test('Hell barrage warnings release exactly their marked columns and frozen spee
  let releases=0,boundaryReleases=0;
  const b=new AssignmentBoss('M01',7025,false,undefined,'hell');
  const issued=new Map<number,{stage:number;speed:number;xs:number[];gap:number}>();
- for(let frame=0;frame<45*120;frame++){
+ for(let frame=0;frame<BOSS_HELL_SECONDS*120;frame++){
   const previous=[...b.warnings];b.hazards=[];b.tick(1/120);
   for(const warning of b.warnings){
    assert.ok(warning.remaining>0&&warning.remaining<=BOSS_HELL_PROFILE.barrageWarning);
@@ -152,9 +153,9 @@ test('hard-storm calibration keeps finite clocks, bounded movement and the actua
  let collisions=0;
  for(const skill of SKILLS)for(const seed of SEEDS){
   const b=new AssignmentBoss('M01',seed,true,skill,'hell'),state={target:640};
-  for(let frame=0;frame<46*120&&b.mode==='playing';frame++){
+  for(let frame=0;frame<(BOSS_HELL_SECONDS+1)*120&&b.mode==='playing';frame++){
    visiblePilot(b,state,frame);b.tick(1/120);
-   assert.ok(Number.isFinite(b.elapsed)&&b.elapsed>=0&&b.elapsed<=45);
+   assert.ok(Number.isFinite(b.elapsed)&&b.elapsed>=0&&b.elapsed<=40);
    assert.ok(b.skillRemaining>=0&&b.skillRemaining<=SKILL_DURATION[skill]);
    assert.ok(b.skillCooldown>=0&&b.skillCooldown<=6);assert.ok(b.skillUses<=2);
   }

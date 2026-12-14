@@ -41,7 +41,7 @@ test('Boss restart retains selected difficulty/equipment and resets Ant delay, w
  let boss=new AssignmentBoss('M01',7025,true,'ant','hell');boss.elapsed=25;boss.tick(.001);assert.equal(boss.avatarScale,.14);assert.equal(boss.skillUsed,true);
  const rescue=new RescueLedger();rescue.choose('boss',true,2);rescue.choose('boss',false,0,false);
  restartPausedChapter(playing('boss'),{startSection:()=>assert.fail('Boss must use its own start path'),startBoss:()=>{boss=new AssignmentBoss('M01',7025,true,'ant','hell');boss.assisted=chapterRescueAllowed('boss',boss.difficulty)&&rescue.assisted.has('boss')}});
- assert.equal(boss.difficulty,'hell');assert.equal(boss.duration,45);assert.equal(boss.skill,'ant');assert.equal(boss.elapsed,0);assert.equal(boss.avatarScale,1);assert.equal(boss.skillAt,null);assert.deepEqual(boss.skillActivations,[]);assert.equal(boss.skillUses,0);assert.equal(boss.skillCooldown,0);assert.equal(boss.assisted,false);assert.equal(rescue.assistedChapters.has('boss'),false);
+ assert.equal(boss.difficulty,'hell');assert.equal(boss.duration,40);assert.equal(boss.skill,'ant');assert.equal(boss.elapsed,0);assert.equal(boss.avatarScale,1);assert.equal(boss.skillAt,null);assert.deepEqual(boss.skillActivations,[]);assert.equal(boss.skillUses,0);assert.equal(boss.skillCooldown,0);assert.equal(boss.assisted,false);assert.equal(rescue.assistedChapters.has('boss'),false);
 });
 
 test('restarting an unfinished practice chapter preserves its mode and chapter instead of creating a new day',()=>{

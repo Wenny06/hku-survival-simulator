@@ -15,7 +15,7 @@ test('Cannon HUD and guide advertise exactly three immediate shots without timed
   assert.doesNotMatch(cannonStatus(0,loc),/Q|cooldown|冷却/);assert.equal(cannonStatus(-1,loc),cannonStatus(0,loc));assert.equal(cannonStatus(9,loc),cannonStatus(3,loc));
   for(const difficulty of ['standard','hell'] as const){
    const texts=[bossTrainingGoal(loc,difficulty,'cannon'),...bossTrainingBeats('cannon')[language],bossTrainingKeyboard(loc,'cannon'),bossDifficultyHTML(loc,difficulty,'cannon'),cannonControls(loc)].join(' ');
-   assert.ok(texts.includes(difficulty==='hell'?'45':'35'));assert.match(texts,/3/);assert.match(texts,/Q/);assert.match(texts,language==='zh'?/3列/:/three vertical columns/);
+   assert.ok(texts.includes(difficulty==='hell'?'40':'35'));assert.match(texts,/3/);assert.match(texts,/Q/);assert.match(texts,language==='zh'?/3列/:/three vertical columns/);
    assert.doesNotMatch(texts,/two skills|both skills|Two uses|7s|7-second|两次|冷却7秒|效果剩余/i);
   }
  }
@@ -30,7 +30,7 @@ test('the demo fires three rapid shots independently of cooldown and ends with a
   if(i)assert.ok(at-CANNON_DEMO_SHOT_TIMES[i-1]<1,'each subsequent demonstration shot arrives within one second');
  }
  for(const difficulty of ['standard','hell'] as const){
-  const duration=difficulty==='hell'?45:35,after=cannonDemoView(5,loc,difficulty),end=cannonDemoView(duration-.01,loc,difficulty);
+  const duration=difficulty==='hell'?40:35,after=cannonDemoView(5,loc,difficulty),end=cannonDemoView(duration-.01,loc,difficulty);
   assert.equal(after.usesLeft,0);assert.equal(after.flashes.length,0);assert.equal(after.pressed,false);assert.equal(after.complete,false);assert.equal(end.complete,true);assert.ok(end.cue.en.includes(String(duration)));
  }
 });

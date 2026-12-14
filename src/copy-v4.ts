@@ -9,7 +9,7 @@ Object.assign(DICTIONARY,{
  'runner.hint':{en:'Wrong maths or silhouette answers add one second at the door. Item swaps have no penalty.',zh:'数学或猜图答错，每次在门禁处等一秒；交换物品不罚时。'},
  'classroom.description':{en:'Get through a minute of class. React when a question interrupts the lecture, and stay aware of your surroundings. Naps restore energy; finish your burger, fries and cola to fill up. You have one eight-second marketing rescue if called on.',zh:'坚持一分钟课堂。讲课被提问打断时及时反应，并留意身旁。小睡恢复体力，吃完汉堡、薯条和可乐就能吃饱。被点名后，有一次八秒营销题自救机会。'},
  'classroom.controls':{en:'1–6 choose a reaction when prompted. Z toggles a nap; E toggles a bite or sip. Press again to stop. Energy slowly fades after four seconds awake.',zh:'出现提示时按1—6选择反应。Z切换小睡，E吃一口或喝一口，再按一次停止。清醒超过四秒后体力会慢慢下降。'},
- 'classroom.hint':{en:'A full recharge is part of a five-star morning.',zh:'想要五星早晨，也要补满电。'},
+ 'classroom.hint':{en:'Keep energy and stamina up to earn more points.',zh:'保持精力和体力，争取更高分数。'},
  escapeTitle:{en:'BREAK FREE!',zh:'挣脱它！'},escapeHint:{en:'Alternate ← → rapidly. Keep the ring full!',zh:'快速交替← →，把圆环填满！'},escapeFail:{en:'The hand kept its grip. Try again.',zh:'还没挣脱，重新试一次。'},
  stairSort:{en:'A place for everything',zh:'生活用品排排站'},sortHint:{en:'Find the hidden order. Select two unlocked items to swap. Correct positions lock and move you up the stair.',zh:'找出隐藏顺序，选择两件未锁定物品交换。位置正确就会锁定，并让你向上走。'},sortCheck:{en:'Check order',zh:'检查顺序'},sortFound:{en:'Positions found',zh:'已找对位置'},sortWalking:{en:'Heading up…',zh:'正在上楼……'},
  'item.student-card':{en:'Student card',zh:'学生卡'},'item.travel-card':{en:'Travel card',zh:'交通卡'},'item.umbrella':{en:'Umbrella',zh:'雨伞'},'item.laptop':{en:'Laptop',zh:'电脑'},'item.noodles':{en:'Cup noodles',zh:'杯面'},

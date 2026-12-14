@@ -471,7 +471,7 @@ export interface RunScore {
   breakdown: ScoreBreakdown[];
 }
 
-/** Energy leads the grade; full credit in arrival needs 15 train / 30 check-in seconds. */
+/** Energy contributes points; successful star ratings depend on the score alone. */
 export function scoreRun(input: ScoreRunInput): RunScore {
   const finite = (value: number | undefined, fallback = 0): number => Number.isFinite(value) ? value! : fallback;
   const energy = clamp(finite(input.energy), 0, 100);
@@ -490,8 +490,6 @@ export function scoreRun(input: ScoreRunInput): RunScore {
   ];
   const score = Math.round(clamp(breakdown.reduce((sum, item) => sum + item.points, 0), 0, 100));
   let stars: RunScore['stars'] = score >= 90 ? 5 : score >= 75 ? 4 : score >= 55 ? 3 : score >= 35 ? 2 : 1;
-  const fiveStarEligible = input.success && energy >= 100 && survived >= CLASSROOM_SECONDS && input.timesPicked === 0 && score >= 90;
-  if (!fiveStarEligible && stars === 5) stars = 4;
   if (!input.success && stars > 3) stars = 3;
   const titleId=earnedTitleId(energy),title=EARNED_TITLES[titleId];
   return { stars, score, title, titleId, breakdown };

@@ -17,7 +17,7 @@ test('Ant instructions describe an automatic persistent ability without manual s
   const loc=new Localizer(language);
   for(const difficulty of ['standard','hell'] as const){
    const goal=bossTrainingGoal(loc,difficulty,'ant'),beats=bossTrainingBeats('ant')[language],keyboard=bossTrainingKeyboard(loc,'ant'),selector=bossDifficultyHTML(loc,difficulty,'ant');
-   assert.ok(goal.includes(difficulty==='hell'?'45':'35'));assert.ok(goal.includes(String(ANT_START_SECONDS)));
+   assert.ok(goal.includes(difficulty==='hell'?'40':'35'));assert.ok(goal.includes(String(ANT_START_SECONDS)));
    assert.match(beats.join(' '),language==='zh'?/本次挑战结束/:/rest of this attempt/);
    assert.ok(beats.join(' ').includes(String(ANT_SHRINK_SECONDS)));
    assert.doesNotMatch([goal,...beats,keyboard,selector].join(' '),/\bQ\b|two skills|both skills|Two uses|cooldown|两次|冷却/);
@@ -34,7 +34,7 @@ test('the Ant demo countdown, shrink and persistent body size follow the product
  for(const language of ['en','zh'] as const){
   const loc=new Localizer(language);
   for(const difficulty of ['standard','hell'] as const){
-   const duration=difficulty==='hell'?45:35;
+   const duration=difficulty==='hell'?40:35;
    for(const time of [0,9.9]){
     const view=bossAntDemoView(time,loc,difficulty);assert.equal(view.scale,1);assert.equal(view.percentage,100);assert.match(view.status,language==='zh'?/秒后自动/:/Automatic in/);
    }

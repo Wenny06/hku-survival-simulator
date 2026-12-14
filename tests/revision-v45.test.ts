@@ -28,7 +28,7 @@ test('a missed classroom response opens an eight-second rescue without draining 
 test('every chapter has its own bounded, inspectable rubric and retries reduce only that chapter',()=>{
  const inputs={alarm:{hits:0,escapeSeconds:2},metro:{remaining:12,bumps:0},runner:{remaining:60,hits:0,wrongAnswers:0,helpGiven:2},classroom:{energy:100,stamina:100,correctChoices:5,questions:5,timesPicked:0},boss:{survivalSeconds:BOSS_SECONDS,skillUsed:true,skillAt:10}};
  for(const chapter of CHAPTERS){const best=gradeChapter(chapter,inputs[chapter]),retry=gradeChapter(chapter,{...inputs[chapter],retries:5});assert.equal(best.stars,5,chapter);assert.equal(best.score,100,chapter);assert.ok(retry.stars<best.stars);assert.ok(best.parts.every(p=>p.points>=0&&p.points<=p.max));assert.equal(best.parts.reduce((n,p)=>n+p.max,0),100);}
- assert.equal(gradeChapter('classroom',{...inputs.classroom,energy:99.9}).stars,4);
+ assert.equal(gradeChapter('classroom',{...inputs.classroom,energy:99.9}).stars,5);
 });
 test('overall stars are the exact arithmetic mean of five chapter stars, not classroom energy',()=>{
  const grades=Object.fromEntries(CHAPTERS.map((chapter,i)=>[chapter,{chapter,stars:i+1,score:20*(i+1),parts:[]}])) as Parameters<typeof gradeRun>[0];const r=gradeRun(grades);assert.equal(r.complete,true);assert.equal(r.stars,3);assert.equal(r.score,60);assert.equal(r.titleId,'determined-student');grades.alarm!.stars=2;assert.equal(gradeRun(grades).stars,3.2);assert.equal(gradeRun(grades,10).titleId,'against-the-odds');assert.equal(gradeRun({}).complete,false);

@@ -27,7 +27,7 @@ test('the finale offers two explicit, accessible choices with a standard default
 test('the story goal and demonstration finish use the selected production duration',()=>{
  assert.deepEqual(bossDemoParameters(),bossDemoParameters('standard'));
  const standard=bossDemoParameters('standard'),hell=bossDemoParameters('hell');
- assert.equal(standard.duration,35);assert.equal(hell.duration,45);
+ assert.equal(standard.duration,35);assert.equal(hell.duration,40);
  assert.ok(hell.count>standard.count);assert.ok(hell.speed>standard.speed);
  for(const difficulty of ['standard','hell'] as const){
   const preview=bossDemoParameters(difficulty);assert.equal(preview.duration,bossDuration(difficulty));assert.equal(preview.loopSeconds,preview.duration+1);

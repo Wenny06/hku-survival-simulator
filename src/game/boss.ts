@@ -1,9 +1,10 @@
 import {clamp,randomSeed,type CharacterId} from './config.ts';
 import {SKILLS,SKILL_DURATION,SKILL_COOLDOWN_SECONDS,ANT_START_SECONDS,antScaleAt,isPassiveSkill,CANNON_SHOTS,CANNON_COLUMN_WIDTH,CANNON_FLIGHT_SECONDS,isCannonSkill,type SkillId} from './skills.ts';
 export const BOSS_SECONDS=35;
+export const BOSS_HELL_SECONDS=40;
 export type BossDifficulty='standard'|'hell';
 export const parseBossDifficulty=(value:unknown):BossDifficulty=>value==='hell'?'hell':'standard';
-export const bossDuration=(difficulty:BossDifficulty='standard')=>difficulty==='hell'?45:BOSS_SECONDS;
+export const bossDuration=(difficulty:BossDifficulty='standard')=>difficulty==='hell'?BOSS_HELL_SECONDS:BOSS_SECONDS;
 /** Hell is a dense expert storm. Its marked barrage gap describes that volley
  * only: unrelated rain is never culled to reserve a globally protected route. */
 export const BOSS_HELL_PROFILE=Object.freeze({spawnStart:.15,spawnEnd:.05,fallBase:330,fallRandom:98,fallRamp:210,extraChance:.80,extraFallBase:405,extraFallRandom:113,driftScale:1.35,barrageWarning:.95,barrageIntervals:[2.15,1.6,1.1] as readonly number[],barrageFallBase:420,barrageFallRamp:83});

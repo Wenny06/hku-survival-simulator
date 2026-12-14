@@ -20,7 +20,7 @@ function tree(){const root=new FakeNode(),coach=new FakeNode(),copy=new FakeNode
 
 test('the unused-skill reminder starts exactly at fifteen active seconds in either Boss duration',()=>{
  const loc=new Localizer('en');
- for(const bossDuration of [35,45]){
+ for(const bossDuration of [35,40]){
   const {root,coach}=tree();
   for(const elapsed of [0,14,14.999999]){updateBossSkillCoach(root,model({elapsed}),loc);assert.equal(coach.hidden,true)}
   for(const elapsed of [15,15.000001,bossDuration-.001]){updateBossSkillCoach(root,model({elapsed}),loc);assert.equal(coach.hidden,false)}

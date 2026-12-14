@@ -576,7 +576,7 @@ class MorningScene extends Phaser.Scene{
  saveRunRecord(){
   if(rehearsal||session.journey.mode!=='full'||!session.journey.hasArchived||session.recordSaved)return;
   const modes={...session.rescue.modes},record:RunRecordInput={
-   version:1,id:session.runId,studentId:session.studentId,routeId:session.routeId,completedAt:Date.now(),gameVersion:'10.7',bossSeconds:bossDuration(session.bossDifficulty),bossDifficulty:session.bossDifficulty,
+   version:1,id:session.runId,studentId:session.studentId,routeId:session.routeId,completedAt:Date.now(),gameVersion:'11.0',bossSeconds:bossDuration(session.bossDifficulty),bossDifficulty:session.bossDifficulty,
    report:structuredClone(session.report),overall:gradeRun(session.report.chapterGrades,session.report.deaths,session.report.bossDifficulty??session.bossDifficulty,modes),kind:session.rescue.usedKind,rescueModes:modes,
    assistedChapters:CHAPTERS.filter(c=>modes[c]==='assisted'),
    skippedChapters:CHAPTERS.filter(c=>modes[c]==='story'),theme:styles.report as RunRecord['theme'],heroKey:victoryKey(),loadout:this.completedLoadout(),

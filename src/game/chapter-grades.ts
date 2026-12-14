@@ -1,4 +1,4 @@
-import {BOSS_SECONDS} from './boss.ts';
+import {bossDuration} from './boss.ts';
 import type {ChapterId} from './device-progress.ts';
 import type {EarnedTitleId} from './earned-titles.ts';
 import {calculateRunRating,normalizeChapterRating107,type RunRatingGrade,type RunRatingModes} from './run-rating-v87.ts';
@@ -23,6 +23,7 @@ export function normalizeChapterGrade107(grade:ChapterGrade,assisted=false,diffi
 }
 export function gradeChapter(chapter:ChapterId,input:GradeInput):ChapterGrade{
  const i=input,p:GradePart[]=[],add=(id:string,en:string,zh:string,value:number,max:number)=>p.push({id,en,zh,points:Math.round(clamp(value,0,max)*10)/10,max});
+ const bossTarget=typeof i.bossTargetSeconds==='number'&&Number.isFinite(i.bossTargetSeconds)&&i.bossTargetSeconds>0&&i.bossTargetSeconds<=600?i.bossTargetSeconds:bossDuration(i.bossDifficulty??'standard');
  if(chapter==='alarm'){
   add('dodge','Clean dodges','闪避表现',55-(i.hits||0)*18,55);add('escape','Escape rhythm','挣脱节奏',25*clamp((6-(i.escapeSeconds||0))/4),25);add('retry','Attempts','重试表现',20-7*(i.retries||0),20);
  }else if(chapter==='metro'){
@@ -32,11 +33,11 @@ export function gradeChapter(chapter:ChapterId,input:GradeInput):ChapterGrade{
  }else if(chapter==='classroom'){
   add('responses','Convincing reactions','课堂应对',40*clamp((i.correctChoices||0)/Math.max(5,i.questions||5)),40);add('composure','Staying unnoticed','保持低调',20-12*(i.timesPicked||0),20);add('resources','Energy and stamina','精力与体力',15*clamp((i.energy||0)/100)+10*clamp((i.stamina||0)/100),25);add('retry','Attempts','重试表现',15-5*(i.retries||0),15);
  }else{
-  const target=i.bossTargetSeconds===45?45:BOSS_SECONDS;
+  const target=bossTarget;
   add('survival','Storm survived','作业雨生存',50*clamp((i.survivalSeconds||0)/target),50);add('dodging','No direct hit','闪避作业',25*clamp((i.survivalSeconds||0)/target),25);add('skill','Ability timing / no ability','技能时机／徒手通关',!i.skillUsed||((i.skillAt??target)>=8)?10:6,10);add('retry','Attempts','重试表现',15-4*(i.retries||0),15);
  }
- const score=Math.round(p.reduce((n,x)=>n+x.points,0));let rating=stars(score);if(chapter==='classroom'&&(i.energy||0)<100)rating=Math.min(4,rating);
- const difficulty=chapter==='boss'&&i.bossDifficulty==='hell'&&(i.survivalSeconds||0)<(i.bossTargetSeconds===45?45:BOSS_SECONDS)?'standard':i.bossDifficulty??'standard';
+ const score=Math.round(p.reduce((n,x)=>n+x.points,0)),rating=stars(score);
+ const difficulty=chapter==='boss'&&i.bossDifficulty==='hell'&&(i.survivalSeconds||0)<bossTarget?'standard':i.bossDifficulty??'standard';
  return normalizeChapterGrade107({chapter,stars:rating,score,parts:p},i.assisted===true,difficulty);
 }
 export function gradeRun(grades:Partial<Record<ChapterId,ChapterGrade>>,deaths=0,bossDifficulty:'standard'|'hell'='standard',modes?:RunRatingModes){
