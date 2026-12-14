@@ -9,6 +9,8 @@ export type LeaderboardSkillId=typeof LEADERBOARD_SKILL_IDS[number];
 export type LeaderboardChapterId=typeof LEADERBOARD_CHAPTERS[number];
 export interface LeaderboardRun{
  runId:string;studentId:LeaderboardStudentId;skillId:LeaderboardSkillId|null;routeId:'admiralty'|'hku';bossDifficulty:'standard'|'hell';stars:number;score:number;completedAt:number;gameVersion:string;
+ /** Older public API responses omitted the clear mode; absence stays unknown. */
+ kind?:'standard'|'assisted';
 }
 export interface LeaderboardChapterGrade{stars:number;score:number;mode:'standard'|'assisted';baseStars?:number;baseScore?:number}
 export interface LeaderboardSubmission extends LeaderboardRun{
@@ -35,7 +37,8 @@ export function normalizeNickname(raw:unknown):NormalizedNickname|null{
 }
 export function parseLeaderboardRun(raw:unknown):LeaderboardRun|null{
  if(!object(raw)||!id(raw.runId)||!LEADERBOARD_STUDENT_IDS.includes(raw.studentId as LeaderboardStudentId)||raw.skillId!==null&&!LEADERBOARD_SKILL_IDS.includes(raw.skillId as LeaderboardSkillId)||!['admiralty','hku'].includes(String(raw.routeId))||!['standard','hell'].includes(String(raw.bossDifficulty))||!finite(raw.stars,1,5)||Math.abs(raw.stars*10-Math.round(raw.stars*10))>1e-7||!integer(raw.score,0,100)||!date(raw.completedAt)||typeof raw.gameVersion!=='string'||!/^[A-Za-z0-9][A-Za-z0-9._-]{0,31}$/.test(raw.gameVersion))return null;
- return{runId:raw.runId,studentId:raw.studentId as LeaderboardStudentId,skillId:raw.skillId as LeaderboardSkillId|null,routeId:raw.routeId as LeaderboardRun['routeId'],bossDifficulty:raw.bossDifficulty as LeaderboardRun['bossDifficulty'],stars:raw.stars,score:raw.score,completedAt:raw.completedAt,gameVersion:raw.gameVersion};
+ if(raw.kind!==undefined&&raw.kind!=='standard'&&raw.kind!=='assisted')return null;
+ return{runId:raw.runId,studentId:raw.studentId as LeaderboardStudentId,skillId:raw.skillId as LeaderboardSkillId|null,routeId:raw.routeId as LeaderboardRun['routeId'],bossDifficulty:raw.bossDifficulty as LeaderboardRun['bossDifficulty'],stars:raw.stars,score:raw.score,completedAt:raw.completedAt,gameVersion:raw.gameVersion,...(raw.kind!==undefined?{kind:raw.kind}:{})};
 }
 /** Final aided clears may rank only after the shared discount has been applied.
  * Base values are paired so repeated parsing cannot apply the discount twice. */
@@ -60,7 +63,10 @@ export function parseLeaderboardSubmission(raw:unknown):LeaderboardSubmission|nu
  const modes=Object.fromEntries(LEADERBOARD_CHAPTERS.map(chapter=>[chapter,chapters[chapter].mode]));
  const rating=calculateRunRating(chapters,run.bossDifficulty,modes);
  if(!rating.complete||Math.abs(run.stars-rating.stars)>1e-7||run.score!==rating.score)return null;
- return{...run,chapters,kind:assistedChapters.length?'assisted':'standard',assistedChapters,skippedChapters:[]};
+ // Keep the established submission shape and key order. `kind` is already
+ // part of an immutable submission, and is now also retained by public reads.
+ const {kind:_publicKind,...submissionRun}=run;
+ return{...submissionRun,chapters,kind:assistedChapters.length?'assisted':'standard',assistedChapters,skippedChapters:[]};
 }
 export const parseSubmission=parseLeaderboardSubmission;
 export function parseLeaderboardEntry(raw:unknown):LeaderboardEntry|null{

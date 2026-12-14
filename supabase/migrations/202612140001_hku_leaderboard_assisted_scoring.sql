@@ -83,7 +83,7 @@ begin
  v_kind:=case when jsonb_array_length(v_assisted)>0 then 'assisted' else 'standard' end;
  if p_run->>'kind'<>v_kind
   or jsonb_array_length(p_run->'assistedChapters')<>jsonb_array_length(v_assisted)
-  or not(p_run->'assistedChapters' @> v_assisted and v_assisted @> p_run->'assistedChapters') then return null; end if;
+  or not(((p_run->'assistedChapters') @> v_assisted) and (v_assisted @> (p_run->'assistedChapters'))) then return null; end if;
  v_expected_stars:=round(v_sum_stars::numeric/5,1);v_expected_score:=round(v_sum_score::numeric/5);
  if v_hell then v_expected_stars:=least(5,v_expected_stars+1);v_expected_score:=least(100,v_expected_score+10);end if;
  if jsonb_typeof(p_run->'stars') is distinct from 'number'

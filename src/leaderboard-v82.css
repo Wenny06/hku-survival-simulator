@@ -78,3 +78,5 @@
 .leaderboard82 .lb-footer-controls82 .button{width:calc(104*var(--u));height:calc(37*var(--u));min-height:0;padding:calc(6*var(--u)) calc(8*var(--u));font-size:calc(12*var(--u));box-shadow:0 calc(3*var(--u)) #8fae9b}
 .leaderboard82 .button:focus-visible{outline:calc(3*var(--u)) solid #d4ae59;outline-offset:calc(3*var(--u))}.leaderboard82 .button:disabled{opacity:.5;cursor:default}
 @media(prefers-reduced-motion:no-preference){.lb-live-status82.is-loading82>i{width:calc(10*var(--u));height:calc(10*var(--u));border:calc(2*var(--u)) solid #c6d8b8;border-top-color:#729c77;border-radius:50%;animation:lb-spin82 1.2s linear infinite}.lb-empty82.is-loading82>.lb-connection-art82{animation:lb-breathe82 1.5s ease-in-out infinite}@keyframes lb-spin82{to{transform:rotate(360deg)}}@keyframes lb-breathe82{50%{opacity:.45}}}
+
+.lb-meta82>i.is-assisted109{border-color:#d6ae69;background:#fff0cf;color:#87591f}

@@ -19,6 +19,14 @@ function record(id='run-1',index=0,score=80,stars=4,extra:Partial<RunRecordInput
   overall:{stars,score,titleId:'first-day'},kind:'standard',rescueModes:Object.fromEntries(LEADERBOARD_CHAPTERS.map(chapter=>[chapter,'standard'])),assistedChapters:[],skippedChapters:[],theme:'report-ticket',heroKey:`v49-${studentId}-peace`,...extra};
 }
 function run(id='run-1',score=80,stars=4):LeaderboardRun{return{runId:id,studentId:'M01',skillId:'shield',routeId:'hku',bossDifficulty:'standard',stars,score,completedAt:1_800_000_000_000,gameVersion:'8.2'};}
+
+test('personal public summaries keep the actual final assisted clear mode',()=>{
+ const aided=record('aided-badge',0,100,5,{kind:'assisted',assistedChapters:['runner'],rescueModes:{alarm:'standard',metro:'standard',runner:'assisted',classroom:'standard',boss:'standard'}});
+ const rows=personalTop10([aided,record('plain-badge',1,80,4)]);
+ assert.equal(rows.find(row=>row.recordId==='aided-badge')?.run.kind,'assisted');
+ assert.equal(rows.find(row=>row.recordId==='plain-badge')?.run.kind,'standard');
+ for(const row of rows){assert.ok(!('chapters' in row.run));assert.ok(!('assistedChapters' in row.run));}
+});
 function entry(value=run(),playerId='player-1',rank=1):LeaderboardEntry{return{rank,playerId,nickname:playerId==='player-1'?'玩家 One':'玩家 Two',run:value};}
 function page(entries:LeaderboardEntry[],offset=0,limit=25,total=entries.length){return{version:1,entries,offset,limit,total,hasMore:offset+entries.length<total,updatedAt:1_800_000_000_000};}
 const response=(value:unknown,status=200)=>new Response(JSON.stringify(value),{status,headers:{'Content-Type':'application/json'}});

@@ -30,7 +30,7 @@ function asSubmission(record:RunRecord):LeaderboardSubmission|null{
 }
 export function personalTop10(records:readonly unknown[]):LeaderboardPersonalEntry[]{
  const entries:LeaderboardPersonalEntry[]=[];
- for(const record of eligible(records)){const submission=asSubmission(record);if(submission){const {chapters,kind,assistedChapters,skippedChapters,...run}=submission;entries.push({rank:entries.length+1,run,recordId:record.id});}if(entries.length===10)break;}
+ for(const record of eligible(records)){const submission=asSubmission(record);if(submission){const {chapters,assistedChapters,skippedChapters,...run}=submission;entries.push({rank:entries.length+1,run,recordId:record.id});}if(entries.length===10)break;}
  return entries;
 }
 /** Only actual complete, unskipped records with consistent adjusted chapter totals

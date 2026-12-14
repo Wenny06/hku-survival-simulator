@@ -84,3 +84,36 @@ test('ranking copy briefly explains adjusted assisted eligibility and excludes o
   assert.doesNotMatch(html,/without assistance|without assisted clears|未靠辅助|原难度过关/);
  }
 });
+
+test('assisted clear badges survive every ranking surface, independently of Boss difficulty',()=>{
+ for(const language of ['zh','en'] as const){
+  for(const bossDifficulty of ['standard','hell'] as const){
+   const aided=run({kind:'assisted',bossDifficulty});
+   const entry={rank:4,playerId:'aided-player',nickname:'Aided Player',run:aided};
+   const personal={rank:1,recordId:aided.runId,run:aided};
+   const personalState=new LeaderboardViewState();personalState.tab='personal';
+   const surfaces=[
+    render(snapshot({personal:[personal]}),personalState,language),
+    render(snapshot({personal:[personal]}),undefined,language),
+    render(snapshot({configured:true,status:'ready',global:{entries:[entry],offset:0,limit:25,total:1,hasMore:false,updatedAt:1}}),undefined,language),
+    render(snapshot({configured:true,status:'ready',me:entry,global:{entries:[],offset:0,limit:25,total:0,hasMore:false,updatedAt:1}}),undefined,language),
+   ];
+   for(const html of surfaces){
+    assert.ok(html.includes(`<i class="is-assisted109">${language==='zh'?'辅助通关':'Assisted clear'}</i>`));
+    assert.doesNotMatch(html,/>标准<|>Standard<|>无辅助<|>Unassisted</);
+    assert.equal(html.includes('<i class="is-hell82">'),bossDifficulty==='hell');
+   }
+  }
+ }
+});
+
+test('only explicit standard clears receive an unassisted label; old responses remain neutral',()=>{
+ const state=new LeaderboardViewState();state.tab='personal';
+ for(const language of ['zh','en'] as const){
+  for(const kind of [undefined,'standard'] as const){
+   const html=render(snapshot({personal:[{rank:1,recordId:'old',run:run({kind})}]}),state,language);
+   const label=kind==='standard'?(language==='zh'?'无辅助':'Unassisted'):(language==='zh'?'已通关':'Completed');
+   assert.ok(html.includes(`<i class="">${label}</i>`));assert.doesNotMatch(html,/is-assisted109/);
+  }
+ }
+});
