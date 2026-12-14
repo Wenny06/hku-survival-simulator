@@ -68,7 +68,8 @@ test('classroom and Boss ask for the supplied preferred hand without changing ch
   const html=minigameLibraryHTML(state,entries,new Localizer(language),art,key=>'/'+key,false,mode);
   assert.match(html,/role="group" aria-labelledby="libraryHandTitle102"/);
   assert.ok(html.includes(language==='zh'?'选择惯用手':'Preferred hand'));
-  assert.ok(html.includes(language==='zh'?'游戏中可按 Shift 切换。':'Press Shift in game to switch.'));
+  assert.ok(html.includes(language==='zh'?'游戏中可点击右上角手形按钮切换。':'Use the hand button in game to switch.'));
+  assert.doesNotMatch(html,/Shift|F10|F11|F12/);
   const handButtons=[...html.matchAll(/<button\b[^>]*data-act="library:hand:(right|left)"[^>]*>[\s\S]*?<\/button>/g)];
   assert.equal(handButtons.length,2);
   for(const button of handButtons){

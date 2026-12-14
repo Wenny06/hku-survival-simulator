@@ -105,7 +105,7 @@ export function minigameLibraryHTML(state:LibraryState,entries:readonly LibraryS
    const keys=boss?`<kbd>${controls.boss}</kbd> ${text('Skill','释放技能')}`:`<kbd>${controls.sleep}</kbd> ${text('Sleep','睡觉')} · <kbd>${controls.eat}</kbd> ${text('Eat','吃东西')}`;
    return button('library:hand:'+mode,`<strong>${label}</strong><span>${keys}</span>`, 'secondary library-hand-choice102'+(selected?' chosen':''),busy,`aria-pressed="${selected}"`);
   }).join('');
-  return `<div class="library-picker-shell102"><section class="library-hand102" role="group" aria-labelledby="libraryHandTitle102"><div class="library-hand-heading102"><h3 id="libraryHandTitle102">${text('Preferred hand','选择惯用手')}</h3><p>${text('Press Shift in game to switch.','游戏中可按 Shift 切换。')}</p></div><div class="library-hand-options102">${handChoices}</div></section>${picker}</div>`;
+  return `<div class="library-picker-shell102"><section class="library-hand102" role="group" aria-labelledby="libraryHandTitle102"><div class="library-hand-heading102"><h3 id="libraryHandTitle102">${text('Preferred hand','选择惯用手')}</h3><p>${text('Use the hand button in game to switch.','游戏中可点击右上角手形按钮切换。')}</p></div><div class="library-hand-options102">${handChoices}</div></section>${picker}</div>`;
  };
  const headline=picker?text(boss?'Choose student & skill':'Choose your student',boss?'选择人物与技能':'选择人物'):text('Games & Chapters','游戏与章节');
  const subtitle=picker?text(boss?'Combine a cleared student with a cleared skill.':'Choose a cleared student and start playing.',boss?'搭配已通关人物和通关使用过的技能。':'选择已通关的人物，即可开始。'):text('Pick a minigame, or practise one complete chapter.','挑一款小游戏，或练习一个完整关卡。');
